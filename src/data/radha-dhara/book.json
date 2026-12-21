@@ -1,0 +1,43 @@
+{
+  "id": "radha-tattvatita-dhara",
+  "title": "श्रीराधातत्वातीतधारा",
+  "name": "Śrī Rādhā Tattvātīta Dhārā",
+  "dedication": "Dedicated to the service of Yugala Sarkar by a speck of dust clinging to the sole of Śrīmatī Rādhārāṇī’s lotus foot.",
+  "status": "Work in progress",
+  "section": {
+    "id": 1,
+    "title": "मल्लिका-दाला १",
+    "name": "Mallikā Dālā 1",
+    "artwork": {
+      "src": "/book-art/radha-tattvatita-dhara/mallika-dala-1.webp",
+      "alt": "Mallikā Dālā 1 cover with white jasmine and a gold frame on blue",
+      "width": 1199,
+      "height": 1312
+    }
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "(श्री-गोपीश्वर-महादेव-श्री-रूपमञ्जरी-वन्दनम्)",
+      "opening": "॥ प्रथमः अध्यायः ॥",
+      "closing": "इति श्रीराधातत्वातीतधारा  गोपीश्वर-महादेव-श्रीरूपमञ्जरी-पूजनं नाम प्रथमोऽध्यायः सम्पूर्णः ॥",
+      "verseCount": 173
+    },
+    {
+      "id": 2,
+      "title": "॥ श्रीराधा-नाम-रहस्यम् ॥",
+      "opening": "॥ अथ द्वितीयोऽध्यायः ॥",
+      "closing": "इति श्रीराधातत्वातीत-धारा  राधा-नाम-रहस्यं नाम द्वितीयोऽध्यायः सम्पूर्णः ॥",
+      "verseCount": 825
+    },
+    {
+      "id": 3,
+      "title": "महालक्ष्मीतत्त्वं नाम तृतीयोऽध्यायः ॥",
+      "opening": "अथ श्रीराधातत्वातीत-धारा  ।",
+      "closing": "",
+      "verseCount": 3350
+    }
+  ],
+  "totalShlokas": 1000000,
+  "shlokasPerSection": 50000
+}

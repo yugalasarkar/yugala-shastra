@@ -1,0 +1,340 @@
+{
+  "parva_number": 1,
+  "parva_id": "harivamsha-parva",
+  "name_sa": "हरिवंशपर्व",
+  "name_iast": "Harivaṃśaparva",
+  "total_adhyayas": 55,
+  "total_verses": 2864,
+  "chapters": [
+    {
+      "id": 1,
+      "title": "अध्यायः १",
+      "summary": "54 श्लोकाः",
+      "verseCount": 54
+    },
+    {
+      "id": 2,
+      "title": "अध्यायः २",
+      "summary": "57 श्लोकाः",
+      "verseCount": 57
+    },
+    {
+      "id": 3,
+      "title": "अध्यायः ३",
+      "summary": "135 श्लोकाः",
+      "verseCount": 135
+    },
+    {
+      "id": 4,
+      "title": "अध्यायः ४",
+      "summary": "33 श्लोकाः",
+      "verseCount": 33
+    },
+    {
+      "id": 5,
+      "title": "अध्यायः ५",
+      "summary": "55 श्लोकाः",
+      "verseCount": 55
+    },
+    {
+      "id": 6,
+      "title": "अध्यायः ६",
+      "summary": "53 श्लोकाः",
+      "verseCount": 53
+    },
+    {
+      "id": 7,
+      "title": "अध्यायः ७",
+      "summary": "89 श्लोकाः",
+      "verseCount": 89
+    },
+    {
+      "id": 8,
+      "title": "अध्यायः ८",
+      "summary": "44 श्लोकाः",
+      "verseCount": 44
+    },
+    {
+      "id": 9,
+      "title": "अध्यायः ९",
+      "summary": "66 श्लोकाः",
+      "verseCount": 66
+    },
+    {
+      "id": 10,
+      "title": "अध्यायः १०",
+      "summary": "38 श्लोकाः",
+      "verseCount": 38
+    },
+    {
+      "id": 11,
+      "title": "अध्यायः ११",
+      "summary": "57 श्लोकाः",
+      "verseCount": 57
+    },
+    {
+      "id": 12,
+      "title": "अध्यायः १२",
+      "summary": "23 श्लोकाः",
+      "verseCount": 23
+    },
+    {
+      "id": 13,
+      "title": "अध्यायः १३",
+      "summary": "33 श्लोकाः",
+      "verseCount": 33
+    },
+    {
+      "id": 14,
+      "title": "अध्यायः १४",
+      "summary": "30 श्लोकाः",
+      "verseCount": 30
+    },
+    {
+      "id": 15,
+      "title": "अध्यायः १५",
+      "summary": "38 श्लोकाः",
+      "verseCount": 38
+    },
+    {
+      "id": 16,
+      "title": "अध्यायः १६",
+      "summary": "46 श्लोकाः",
+      "verseCount": 46
+    },
+    {
+      "id": 17,
+      "title": "अध्यायः १७",
+      "summary": "42 श्लोकाः",
+      "verseCount": 42
+    },
+    {
+      "id": 18,
+      "title": "अध्यायः १८",
+      "summary": "81 श्लोकाः",
+      "verseCount": 81
+    },
+    {
+      "id": 19,
+      "title": "अध्यायः १९",
+      "summary": "22 श्लोकाः",
+      "verseCount": 22
+    },
+    {
+      "id": 20,
+      "title": "अध्यायः २०",
+      "summary": "143 श्लोकाः",
+      "verseCount": 143
+    },
+    {
+      "id": 21,
+      "title": "अध्यायः २१",
+      "summary": "5 श्लोकाः",
+      "verseCount": 5
+    },
+    {
+      "id": 22,
+      "title": "अध्यायः २२",
+      "summary": "11 श्लोकाः",
+      "verseCount": 11
+    },
+    {
+      "id": 23,
+      "title": "अध्यायः २३",
+      "summary": "36 श्लोकाः",
+      "verseCount": 36
+    },
+    {
+      "id": 24,
+      "title": "अध्यायः २४",
+      "summary": "38 श्लोकाः",
+      "verseCount": 38
+    },
+    {
+      "id": 25,
+      "title": "अध्यायः २५",
+      "summary": "51 श्लोकाः",
+      "verseCount": 51
+    },
+    {
+      "id": 26,
+      "title": "अध्यायः २६",
+      "summary": "49 श्लोकाः",
+      "verseCount": 49
+    },
+    {
+      "id": 27,
+      "title": "अध्यायः २७",
+      "summary": "58 श्लोकाः",
+      "verseCount": 58
+    },
+    {
+      "id": 28,
+      "title": "अध्यायः २८",
+      "summary": "36 श्लोकाः",
+      "verseCount": 36
+    },
+    {
+      "id": 29,
+      "title": "अध्यायः २९",
+      "summary": "81 श्लोकाः",
+      "verseCount": 81
+    },
+    {
+      "id": 30,
+      "title": "अध्यायः ३०",
+      "summary": "48 श्लोकाः",
+      "verseCount": 48
+    },
+    {
+      "id": 31,
+      "title": "अध्यायः ३१",
+      "summary": "61 श्लोकाः",
+      "verseCount": 61
+    },
+    {
+      "id": 32,
+      "title": "अध्यायः ३२",
+      "summary": "90 श्लोकाः",
+      "verseCount": 90
+    },
+    {
+      "id": 33,
+      "title": "अध्यायः ३३",
+      "summary": "61 श्लोकाः",
+      "verseCount": 61
+    },
+    {
+      "id": 34,
+      "title": "अध्यायः ३४",
+      "summary": "40 श्लोकाः",
+      "verseCount": 40
+    },
+    {
+      "id": 35,
+      "title": "अध्यायः ३५",
+      "summary": "22 श्लोकाः",
+      "verseCount": 22
+    },
+    {
+      "id": 36,
+      "title": "अध्यायः ३६",
+      "summary": "31 श्लोकाः",
+      "verseCount": 31
+    },
+    {
+      "id": 37,
+      "title": "अध्यायः ३७",
+      "summary": "33 श्लोकाः",
+      "verseCount": 33
+    },
+    {
+      "id": 38,
+      "title": "अध्यायः ३८",
+      "summary": "56 श्लोकाः",
+      "verseCount": 56
+    },
+    {
+      "id": 39,
+      "title": "अध्यायः ३९",
+      "summary": "41 श्लोकाः",
+      "verseCount": 41
+    },
+    {
+      "id": 40,
+      "title": "अध्यायः ४०",
+      "summary": "64 श्लोकाः",
+      "verseCount": 64
+    },
+    {
+      "id": 41,
+      "title": "अध्यायः ४१",
+      "summary": "28 श्लोकाः",
+      "verseCount": 28
+    },
+    {
+      "id": 42,
+      "title": "अध्यायः ४२",
+      "summary": "37 श्लोकाः",
+      "verseCount": 37
+    },
+    {
+      "id": 43,
+      "title": "अध्यायः ४३",
+      "summary": "31 श्लोकाः",
+      "verseCount": 31
+    },
+    {
+      "id": 44,
+      "title": "अध्यायः ४४",
+      "summary": "52 श्लोकाः",
+      "verseCount": 52
+    },
+    {
+      "id": 45,
+      "title": "अध्यायः ४५",
+      "summary": "77 श्लोकाः",
+      "verseCount": 77
+    },
+    {
+      "id": 46,
+      "title": "अध्यायः ४६",
+      "summary": "61 श्लोकाः",
+      "verseCount": 61
+    },
+    {
+      "id": 47,
+      "title": "अध्यायः ४७",
+      "summary": "59 श्लोकाः",
+      "verseCount": 59
+    },
+    {
+      "id": 48,
+      "title": "अध्यायः ४८",
+      "summary": "82 श्लोकाः",
+      "verseCount": 82
+    },
+    {
+      "id": 49,
+      "title": "अध्यायः ४९",
+      "summary": "29 श्लोकाः",
+      "verseCount": 29
+    },
+    {
+      "id": 50,
+      "title": "अध्यायः ५०",
+      "summary": "48 श्लोकाः",
+      "verseCount": 48
+    },
+    {
+      "id": 51,
+      "title": "अध्यायः ५१",
+      "summary": "33 श्लोकाः",
+      "verseCount": 33
+    },
+    {
+      "id": 52,
+      "title": "अध्यायः ५२",
+      "summary": "60 श्लोकाः",
+      "verseCount": 60
+    },
+    {
+      "id": 53,
+      "title": "अध्यायः ५३",
+      "summary": "78 श्लोकाः",
+      "verseCount": 78
+    },
+    {
+      "id": 54,
+      "title": "अध्यायः ५४",
+      "summary": "86 श्लोकाः",
+      "verseCount": 86
+    },
+    {
+      "id": 55,
+      "title": "अध्यायः ५५",
+      "summary": "52 श्लोकाः",
+      "verseCount": 52
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "id": "garga-samhita",
+  "title": "श्रीगर्गसंहिता",
+  "titleIast": "Śrī Garga Saṃhitā",
+  "totalKhandas": 10,
+  "totalAdhyayas": 263,
+  "totalVerses": 10446,
+  "khandas": [
+    {
+      "id": 1,
+      "name": "गोलोकखण्डम् (Goloka-khaṇḍa)",
+      "totalAdhyayas": 20,
+      "totalVerses": 942,
+      "description": "गोलोकखण्डम् — 20 अध्यायाः, 942 श्लोकाः।"
+    },
+    {
+      "id": 2,
+      "name": "वृन्दावनखण्डम् (Vṛndāvana-khaṇḍa)",
+      "totalAdhyayas": 26,
+      "totalVerses": 1050,
+      "description": "वृन्दावनखण्डम् — 26 अध्यायाः, 1050 श्लोकाः।"
+    },
+    {
+      "id": 3,
+      "name": "गिरिराजखण्डम् (Girirāja-khaṇḍa)",
+      "totalAdhyayas": 11,
+      "totalVerses": 359,
+      "description": "गिरिराजखण्डम् — 11 अध्यायाः, 359 श्लोकाः।"
+    },
+    {
+      "id": 4,
+      "name": "माधुर्यखण्डम् (Mādhurya-khaṇḍa)",
+      "totalAdhyayas": 24,
+      "totalVerses": 691,
+      "description": "माधुर्यखण्डम् — 24 अध्यायाः, 691 श्लोकाः।"
+    },
+    {
+      "id": 5,
+      "name": "मथुराखण्डम् (Mathurā-khaṇḍa)",
+      "totalAdhyayas": 25,
+      "totalVerses": 1032,
+      "description": "मथुराखण्डम् — 25 अध्यायाः, 1032 श्लोकाः।"
+    },
+    {
+      "id": 6,
+      "name": "द्वारकाखण्डम् (Dvārakā-khaṇḍa)",
+      "totalAdhyayas": 22,
+      "totalVerses": 864,
+      "description": "द्वारकाखण्डम् — 22 अध्यायाः, 864 श्लोकाः।"
+    },
+    {
+      "id": 7,
+      "name": "विश्वजित्खण्डम् (Viśvajit-khaṇḍa)",
+      "totalAdhyayas": 50,
+      "totalVerses": 2162,
+      "description": "विश्वजित्खण्डम् — 50 अध्यायाः, 2162 श्लोकाः।"
+    },
+    {
+      "id": 8,
+      "name": "बलभद्रखण्डम् (Balabhadra-khaṇḍa)",
+      "totalAdhyayas": 13,
+      "totalVerses": 359,
+      "description": "बलभद्रखण्डम् — 13 अध्यायाः, 359 श्लोकाः।"
+    },
+    {
+      "id": 9,
+      "name": "विज्ञानखण्डम् (Vijñāna-khaṇḍa)",
+      "totalAdhyayas": 10,
+      "totalVerses": 293,
+      "description": "विज्ञानखण्डम् — 10 अध्यायाः, 293 श्लोकाः।"
+    },
+    {
+      "id": 10,
+      "name": "अश्वमेधखण्डम् (Aśvamedha-khaṇḍa)",
+      "totalAdhyayas": 62,
+      "totalVerses": 2694,
+      "description": "अश्वमेधखण्डम् — 62 अध्यायाः, 2694 श्लोकाः।"
+    }
+  ]
+}

@@ -1,0 +1,884 @@
+{
+  "khanda": 2,
+  "khandaName": "भूमिखण्डः",
+  "khandaIast": "Bhūmi-khaṇḍa",
+  "totalAdhyayas": 125,
+  "totalVerses": 6514,
+  "adhyayas": [
+    {
+      "adhyaya": 1,
+      "title": "ऋषीणां सूतंप्रति प्रह्लादचरित्रजिज्ञासया प्रश्नः",
+      "titleIast": "ṛṣīṇāṃ sūtaṃprati prahlādacaritrajijñāsayā praśnaḥ",
+      "totalVerses": 58,
+      "summary": "ṛṣīṇāṃ sūtaṃprati prahlādacaritrajijñāsayā praśnaḥ • 58 ślokas"
+    },
+    {
+      "adhyaya": 2,
+      "title": "तृतीयपुत्रद्वारा मृतपुत्रसंजीवनम्",
+      "titleIast": "tṛtīyaputradvārā mṛtaputrasaṃjīvanam",
+      "totalVerses": 27,
+      "summary": "tṛtīyaputradvārā mṛtaputrasaṃjīvanam • 27 ślokas"
+    },
+    {
+      "adhyaya": 3,
+      "title": "इन्द्रलोकं प्रति गच्छतः शिवशर्मपुत्रस्य विष्णुशर्मणो मध्येमार्गर्मिद्रप्रेरणया मेनिकाकृतविघ्नज्ञानम",
+      "titleIast": "indralokaṃ prati gacchataḥ śivaśarmaputrasya viṣṇuśarmaṇo madhyemārgarmidrapreraṇayā menikākṛtavighnajñānama",
+      "totalVerses": 72,
+      "summary": "indralokaṃ prati gacchataḥ śivaśarmaputrasya viṣṇuśarmaṇo madhyemārgarmidrapreraṇayā menikākṛtavighnajñānama • 72 ślokas"
+    },
+    {
+      "adhyaya": 4,
+      "title": "शिवशर्मद्विजेन कनिष्ठपुत्रस्य सोमशर्मणः सत्वपरीक्षणम् तत्र सोमशर्मणः समीपे कुम्भं दत्वा तीर्थयात्रामिषेण बहिर्गत्वा दशवर्षपर्यतं पत्न्या सह तपश्चरित्वा माययाऽऽत्मनः पत्न्याश्च शरीरं कुष्ठरोगग्रस्तं विधाय पुत्रसमीपं प्रत्यागमनम",
+      "titleIast": "śivaśarmadvijena kaniṣṭhaputrasya somaśarmaṇaḥ satvaparīkṣaṇam tatra somaśarmaṇaḥ samīpe kumbhaṃ datvā tīrthayātrāmiṣeṇa bahirgatvā daśavarṣaparyataṃ patnyā saha tapaścaritvā māyayā''tmanaḥ patnyāśca śarīraṃ kuṣṭharogagrastaṃ vidhāya putrasamīpaṃ pratyāgamanama",
+      "totalVerses": 60,
+      "summary": "śivaśarmadvijena kaniṣṭhaputrasya somaśarmaṇaḥ satvaparīkṣaṇam tatra somaśarmaṇaḥ samīpe kumbhaṃ datvā tīrthayātrāmiṣeṇa bahirgatvā daśavarṣaparyataṃ patnyā saha tapaścaritvā māyayā''tmanaḥ patnyāśca śarīraṃ kuṣṭharogagrastaṃ vidhāya putrasamīpaṃ pratyāgamanama • 60 ślokas"
+    },
+    {
+      "adhyaya": 5,
+      "title": "शिवशर्मकृता पुत्रप्रशंसा",
+      "titleIast": "śivaśarmakṛtā putrapraśaṃsā",
+      "totalVerses": 111,
+      "summary": "śivaśarmakṛtā putrapraśaṃsā • 111 ślokas"
+    },
+    {
+      "adhyaya": 6,
+      "title": "इन्द्रस्य स्वाराज्यश्रियं दृष्ट्वा दनुदुःखम्",
+      "titleIast": "indrasya svārājyaśriyaṃ dṛṣṭvā danuduḥkham",
+      "totalVerses": 33,
+      "summary": "indrasya svārājyaśriyaṃ dṛṣṭvā danuduḥkham • 33 ślokas"
+    },
+    {
+      "adhyaya": 7,
+      "title": "कश्यपेन दित्यै पञ्चमहाभूतेन्द्रियैः सहात्मनोमैत्र्या ज्ञानविवेकतिरस्कारपूर्वकं तैः सह गर्भागारं प्रति प्रवेशवर्णनम्",
+      "titleIast": "kaśyapena dityai pañcamahābhūtendriyaiḥ sahātmanomaitryā jñānavivekatiraskārapūrvakaṃ taiḥ saha garbhāgāraṃ prati praveśavarṇanam",
+      "totalVerses": 83,
+      "summary": "kaśyapena dityai pañcamahābhūtendriyaiḥ sahātmanomaitryā jñānavivekatiraskārapūrvakaṃ taiḥ saha garbhāgāraṃ prati praveśavarṇanam • 83 ślokas"
+    },
+    {
+      "adhyaya": 8,
+      "title": "देहदुःखानुभवोद्विग्नस्यात्मनो वैराग्येण सह समागमः",
+      "titleIast": "dehaduḥkhānubhavodvignasyātmano vairāgyeṇa saha samāgamaḥ",
+      "totalVerses": 105,
+      "summary": "dehaduḥkhānubhavodvignasyātmano vairāgyeṇa saha samāgamaḥ • 105 ślokas"
+    },
+    {
+      "adhyaya": 9,
+      "title": "ध्यानाश्रयेणात्मनो देहबन्धविनिर्मुक्तिपुरःसरं स्वरूपावगतिवर्णनम्",
+      "titleIast": "dhyānāśrayeṇātmano dehabandhavinirmuktipuraḥsaraṃ svarūpāvagativarṇanam",
+      "totalVerses": 20,
+      "summary": "dhyānāśrayeṇātmano dehabandhavinirmuktipuraḥsaraṃ svarūpāvagativarṇanam • 20 ślokas"
+    },
+    {
+      "adhyaya": 10,
+      "title": "पितरं कश्यपं प्रत्यागत्य स्वकष्टविनिवेदनम् कश्य पेन तान्प्रति देवानां जयकारणवर्णनम् दैत्यान्प्रति कश्यपेन तपस्याकरणायाज्ञाकरणम् बलिप्रभृतिदैत्यानां परस्परं मन्त्रं कृत्वा तपःकरणम्",
+      "titleIast": "pitaraṃ kaśyapaṃ pratyāgatya svakaṣṭavinivedanam kaśya pena tānprati devānāṃ jayakāraṇavarṇanam daityānprati kaśyapena tapasyākaraṇāyājñākaraṇam baliprabhṛtidaityānāṃ parasparaṃ mantraṃ kṛtvā tapaḥkaraṇam",
+      "totalVerses": 50,
+      "summary": "pitaraṃ kaśyapaṃ pratyāgatya svakaṣṭavinivedanam kaśya pena tānprati devānāṃ jayakāraṇavarṇanam daityānprati kaśyapena tapasyākaraṇāyājñākaraṇam baliprabhṛtidaityānāṃ parasparaṃ mantraṃ kṛtvā tapaḥkaraṇam • 50 ślokas"
+    },
+    {
+      "adhyaya": 11,
+      "title": "तत्र रेवातीरवर्ति वामनक्षेत्रवासि सोमशर्मब्राह्मणाय तस्य पत्न्या सुमना नाम्न्या सांसारिकदुःखप्रदर्शनोपदेशकरणपुरःसरं ऋणसम्बन्ध्यादिचतुर्विधपुत्राणां लक्षणवर्णने प्रथमं न्यासापहारकपुत्रलक्षणकथनम्",
+      "titleIast": "tatra revātīravarti vāmanakṣetravāsi somaśarmabrāhmaṇāya tasya patnyā sumanā nāmnyā sāṃsārikaduḥkhapradarśanopadeśakaraṇapuraḥsaraṃ ṛṇasambandhyādicaturvidhaputrāṇāṃ lakṣaṇavarṇane prathamaṃ nyāsāpahārakaputralakṣaṇakathanam",
+      "totalVerses": 46,
+      "summary": "tatra revātīravarti vāmanakṣetravāsi somaśarmabrāhmaṇāya tasya patnyā sumanā nāmnyā sāṃsārikaduḥkhapradarśanopadeśakaraṇapuraḥsaraṃ ṛṇasambandhyādicaturvidhaputrāṇāṃ lakṣaṇavarṇane prathamaṃ nyāsāpahārakaputralakṣaṇakathanam • 46 ślokas"
+    },
+    {
+      "adhyaya": 12,
+      "title": "ऋणसम्बन्धिपुत्रलक्षणवर्णनम्",
+      "titleIast": "ṛṇasambandhiputralakṣaṇavarṇanam",
+      "totalVerses": 128,
+      "summary": "ṛṇasambandhiputralakṣaṇavarṇanam • 128 ślokas"
+    },
+    {
+      "adhyaya": 13,
+      "title": "ब्रह्मचर्य तपः सत्य दान नियम क्षमा शौचाहिंसा शान्त्यस्तेय दम शुश्रूषाणां लक्षणानि",
+      "titleIast": "brahmacarya tapaḥ satya dāna niyama kṣamā śaucāhiṃsā śāntyasteya dama śuśrūṣāṇāṃ lakṣaṇāni",
+      "totalVerses": 35,
+      "summary": "brahmacarya tapaḥ satya dāna niyama kṣamā śaucāhiṃsā śāntyasteya dama śuśrūṣāṇāṃ lakṣaṇāni • 35 ślokas"
+    },
+    {
+      "adhyaya": 14,
+      "title": "सोमशर्मप्रश्रोत्तरं सुमनया स्ववृत्तान्तनिरूपणम्",
+      "titleIast": "somaśarmapraśrottaraṃ sumanayā svavṛttāntanirūpaṇam",
+      "totalVerses": 47,
+      "summary": "somaśarmapraśrottaraṃ sumanayā svavṛttāntanirūpaṇam • 47 ślokas"
+    },
+    {
+      "adhyaya": 15,
+      "title": "पापिमरणलक्षणवर्णनम्",
+      "titleIast": "pāpimaraṇalakṣaṇavarṇanam",
+      "totalVerses": 22,
+      "summary": "pāpimaraṇalakṣaṇavarṇanam • 22 ślokas"
+    },
+    {
+      "adhyaya": 16,
+      "title": "पापिनां मरणोत्तरं नानाविधक्लेशयोनिवर्णनम्",
+      "titleIast": "pāpināṃ maraṇottaraṃ nānāvidhakleśayonivarṇanam",
+      "totalVerses": 21,
+      "summary": "pāpināṃ maraṇottaraṃ nānāvidhakleśayonivarṇanam • 21 ślokas"
+    },
+    {
+      "adhyaya": 17,
+      "title": "सुमनोपदेशेन सोमशर्मणः पुत्रप्रात्युपायजिज्ञासया वसिष्ठं प्रति गमनम्",
+      "titleIast": "sumanopadeśena somaśarmaṇaḥ putraprātyupāyajijñāsayā vasiṣṭhaṃ prati gamanam",
+      "totalVerses": 58,
+      "summary": "sumanopadeśena somaśarmaṇaḥ putraprātyupāyajijñāsayā vasiṣṭhaṃ prati gamanam • 58 ślokas"
+    },
+    {
+      "adhyaya": 18,
+      "title": "सोमशर्मणो ब्राह्मणत्वकारणवर्णनम्",
+      "titleIast": "somaśarmaṇo brāhmaṇatvakāraṇavarṇanam",
+      "totalVerses": 42,
+      "summary": "somaśarmaṇo brāhmaṇatvakāraṇavarṇanam • 42 ślokas"
+    },
+    {
+      "adhyaya": 19,
+      "title": "सुमनया सह सोमशर्मणो रेवाकपिलासङ्गमतीर्थे तपःकरणम्",
+      "titleIast": "sumanayā saha somaśarmaṇo revākapilāsaṅgamatīrthe tapaḥkaraṇam",
+      "totalVerses": 75,
+      "summary": "sumanayā saha somaśarmaṇo revākapilāsaṅgamatīrthe tapaḥkaraṇam • 75 ślokas"
+    },
+    {
+      "adhyaya": 20,
+      "title": "हरिणा सोमशर्मणे वंशतारकपुत्रवरप्रदानम्",
+      "titleIast": "hariṇā somaśarmaṇe vaṃśatārakaputravarapradānam",
+      "totalVerses": 60,
+      "summary": "hariṇā somaśarmaṇe vaṃśatārakaputravarapradānam • 60 ślokas"
+    },
+    {
+      "adhyaya": 21,
+      "title": "सुव्रताख्यानकथनम्",
+      "titleIast": "suvratākhyānakathanam",
+      "totalVerses": 37,
+      "summary": "suvratākhyānakathanam • 37 ślokas"
+    },
+    {
+      "adhyaya": 22,
+      "title": "सुव्रतस्य पूर्वजन्मचरित्रवर्णनम्",
+      "titleIast": "suvratasya pūrvajanmacaritravarṇanam",
+      "totalVerses": 49,
+      "summary": "suvratasya pūrvajanmacaritravarṇanam • 49 ślokas"
+    },
+    {
+      "adhyaya": 23,
+      "title": "सृष्टिसंहारकारणवर्णनम्",
+      "titleIast": "sṛṣṭisaṃhārakāraṇavarṇanam",
+      "totalVerses": 45,
+      "summary": "sṛṣṭisaṃhārakāraṇavarṇanam • 45 ślokas"
+    },
+    {
+      "adhyaya": 24,
+      "title": "इन्द्रात्पुत्रवधं श्रुत्वा दुःखितया दित्या कश्यपाय पुत्रवधे निवेदिते कश्यपेन शक्रं प्रति क्रोधादग्निकुण्डे जटाप्रक्षेपाद्वृत्रासुरोत्पादनम्",
+      "titleIast": "indrātputravadhaṃ śrutvā duḥkhitayā dityā kaśyapāya putravadhe nivedite kaśyapena śakraṃ prati krodhādagnikuṇḍe jaṭāprakṣepādvṛtrāsurotpādanam",
+      "totalVerses": 51,
+      "summary": "indrātputravadhaṃ śrutvā duḥkhitayā dityā kaśyapāya putravadhe nivedite kaśyapena śakraṃ prati krodhādagnikuṇḍe jaṭāprakṣepādvṛtrāsurotpādanam • 51 ślokas"
+    },
+    {
+      "adhyaya": 25,
+      "title": "रम्भासक्तस्य वृत्रस्य रम्भाऽऽग्रहेण मधुपानम्",
+      "titleIast": "rambhāsaktasya vṛtrasya rambhā''graheṇa madhupānam",
+      "totalVerses": 26,
+      "summary": "rambhāsaktasya vṛtrasya rambhā''graheṇa madhupānam • 26 ślokas"
+    },
+    {
+      "adhyaya": 26,
+      "title": "शक्रेण वृत्रवधाद्दुःखितयादित्या कश्यपप्रार्थनया शक्रवधार्थं गर्भं धृत्वा मेरुपर्वते कश्यपेन सह तपस्याकरणार्थगमनम्",
+      "titleIast": "śakreṇa vṛtravadhādduḥkhitayādityā kaśyapaprārthanayā śakravadhārthaṃ garbhaṃ dhṛtvā meruparvate kaśyapena saha tapasyākaraṇārthagamanam",
+      "totalVerses": 32,
+      "summary": "śakreṇa vṛtravadhādduḥkhitayādityā kaśyapaprārthanayā śakravadhārthaṃ garbhaṃ dhṛtvā meruparvate kaśyapena saha tapasyākaraṇārthagamanam • 32 ślokas"
+    },
+    {
+      "adhyaya": 27,
+      "title": "पृथुना सर्ववर्गेषु राज्यासने राजवर्गस्थापनम्",
+      "titleIast": "pṛthunā sarvavargeṣu rājyāsane rājavargasthāpanam",
+      "totalVerses": 31,
+      "summary": "pṛthunā sarvavargeṣu rājyāsane rājavargasthāpanam • 31 ślokas"
+    },
+    {
+      "adhyaya": 28,
+      "title": "पृथुचरित्रवर्णनम्",
+      "titleIast": "pṛthucaritravarṇanam",
+      "totalVerses": 121,
+      "summary": "pṛthucaritravarṇanam • 121 ślokas"
+    },
+    {
+      "adhyaya": 29,
+      "title": "धरणीप्रार्थनया पृथुना पृथिव्याः समीकरणपुरराष्ट्रादिप्रतिष्ठापनपुरःसरं विविधवत्सदोग्धृदुग्धकल्पनयादोहनम्",
+      "titleIast": "dharaṇīprārthanayā pṛthunā pṛthivyāḥ samīkaraṇapurarāṣṭrādipratiṣṭhāpanapuraḥsaraṃ vividhavatsadogdhṛdugdhakalpanayādohanam",
+      "totalVerses": 91,
+      "summary": "dharaṇīprārthanayā pṛthunā pṛthivyāḥ samīkaraṇapurarāṣṭrādipratiṣṭhāpanapuraḥsaraṃ vividhavatsadogdhṛdugdhakalpanayādohanam • 91 ślokas"
+    },
+    {
+      "adhyaya": 30,
+      "title": "वेनस्य पापांशनिर्गमनानन्तरं शुद्धिविषये संशयानानां महर्षीणा प्रश्नोत्तरम्",
+      "titleIast": "venasya pāpāṃśanirgamanānantaraṃ śuddhiviṣaye saṃśayānānāṃ maharṣīṇā praśnottaram",
+      "totalVerses": 85,
+      "summary": "venasya pāpāṃśanirgamanānantaraṃ śuddhiviṣaye saṃśayānānāṃ maharṣīṇā praśnottaram • 85 ślokas"
+    },
+    {
+      "adhyaya": 31,
+      "title": "तपस्याकरणाय मेरुपर्वतं प्रति गमनम्",
+      "titleIast": "tapasyākaraṇāya meruparvataṃ prati gamanam",
+      "totalVerses": 19,
+      "summary": "tapasyākaraṇāya meruparvataṃ prati gamanam • 19 ślokas"
+    },
+    {
+      "adhyaya": 32,
+      "title": "गङ्गातीरेऽगस्य तपःकरणात्प्रादुर्भूतवासुदेवस्यांगेन स्तोत्रकरणम् तत्स्तुतिसन्तुष्टेन भगवतांगाय शक्रसमपुत्रप्राप्तिरूपवरप्रदानम्",
+      "titleIast": "gaṅgātīre'gasya tapaḥkaraṇātprādurbhūtavāsudevasyāṃgena stotrakaraṇam tatstutisantuṣṭena bhagavatāṃgāya śakrasamaputraprāptirūpavarapradānam",
+      "totalVerses": 75,
+      "summary": "gaṅgātīre'gasya tapaḥkaraṇātprādurbhūtavāsudevasyāṃgena stotrakaraṇam tatstutisantuṣṭena bhagavatāṃgāya śakrasamaputraprāptirūpavarapradānam • 75 ślokas"
+    },
+    {
+      "adhyaya": 33,
+      "title": "सुनीथाचरित्रम् सुशंखगन्धर्वताडनाल्लब्धकुपुत्रशापया सुनीथया पितृकृतप्रतिबोधेन खिन्नया निर्जनवनं प्रति गमनम्",
+      "titleIast": "sunīthācaritram suśaṃkhagandharvatāḍanāllabdhakuputraśāpayā sunīthayā pitṛkṛtapratibodhena khinnayā nirjanavanaṃ prati gamanam",
+      "totalVerses": 35,
+      "summary": "sunīthācaritram suśaṃkhagandharvatāḍanāllabdhakuputraśāpayā sunīthayā pitṛkṛtapratibodhena khinnayā nirjanavanaṃ prati gamanam • 35 ślokas"
+    },
+    {
+      "adhyaya": 34,
+      "title": "सखीभ्यो निजदुष्कर्मनिरूपणानन्तरं सखीभिर्ब्रह्मेन्द्रहरादित्यकृष्णचन्द्रयुधिष्ठिराणां दोषित्ववर्णनपुरःसरं सुनीथायाः प्रशंसाकरणपूर्वकं मोहनीविद्योपदेशकरणम् सखीभिः सह भ्राम्यन्त्या सुनीथया नन्दनवने तपस्यतोऽत्रिपुत्र स्यांगस्यदर्शनम्",
+      "titleIast": "sakhībhyo nijaduṣkarmanirūpaṇānantaraṃ sakhībhirbrahmendraharādityakṛṣṇacandrayudhiṣṭhirāṇāṃ doṣitvavarṇanapuraḥsaraṃ sunīthāyāḥ praśaṃsākaraṇapūrvakaṃ mohanīvidyopadeśakaraṇam sakhībhiḥ saha bhrāmyantyā sunīthayā nandanavane tapasyato'triputra syāṃgasyadarśanam",
+      "totalVerses": 47,
+      "summary": "sakhībhyo nijaduṣkarmanirūpaṇānantaraṃ sakhībhirbrahmendraharādityakṛṣṇacandrayudhiṣṭhirāṇāṃ doṣitvavarṇanapuraḥsaraṃ sunīthāyāḥ praśaṃsākaraṇapūrvakaṃ mohanīvidyopadeśakaraṇam sakhībhiḥ saha bhrāmyantyā sunīthayā nandanavane tapasyato'triputra syāṃgasyadarśanam • 47 ślokas"
+    },
+    {
+      "adhyaya": 35,
+      "title": "रम्भामुखादंगवृत्तं श्रुत्वा तदाप्तये सुनीथाया निश्चयः",
+      "titleIast": "rambhāmukhādaṃgavṛttaṃ śrutvā tadāptaye sunīthāyā niścayaḥ",
+      "totalVerses": 15,
+      "summary": "rambhāmukhādaṃgavṛttaṃ śrutvā tadāptaye sunīthāyā niścayaḥ • 15 ślokas"
+    },
+    {
+      "adhyaya": 36,
+      "title": "रम्भासहायेन मेरुपर्वते सुनीथया गायनप्रभावादंगवशीकरणम्",
+      "titleIast": "rambhāsahāyena meruparvate sunīthayā gāyanaprabhāvādaṃgavaśīkaraṇam",
+      "totalVerses": 57,
+      "summary": "rambhāsahāyena meruparvate sunīthayā gāyanaprabhāvādaṃgavaśīkaraṇam • 57 ślokas"
+    },
+    {
+      "adhyaya": 37,
+      "title": "धर्मेण प्रजां पालयतो वेनस्य पापोदयसमये छद्मलिङ्गधारिणा पापपुरुषेण सह संवादे धर्मश्रद्धाविध्वंसः",
+      "titleIast": "dharmeṇa prajāṃ pālayato venasya pāpodayasamaye chadmaliṅgadhāriṇā pāpapuruṣeṇa saha saṃvāde dharmaśraddhāvidhvaṃsaḥ",
+      "totalVerses": 61,
+      "summary": "dharmeṇa prajāṃ pālayato venasya pāpodayasamaye chadmaliṅgadhāriṇā pāpapuruṣeṇa saha saṃvāde dharmaśraddhāvidhvaṃsaḥ • 61 ślokas"
+    },
+    {
+      "adhyaya": 38,
+      "title": "पापपुरुषोपदेशेन नास्तिक्यबुद्धिप्रादुर्भावाद्वेनस्य वैदिकधर्मकर्मपरित्यागपुरःसरमुन्मार्गवर्तने मातापित्रादिवंद्यजनतिरस्करणम",
+      "titleIast": "pāpapuruṣopadeśena nāstikyabuddhiprādurbhāvādvenasya vaidikadharmakarmaparityāgapuraḥsaramunmārgavartane mātāpitrādivaṃdyajanatiraskaraṇama",
+      "totalVerses": 41,
+      "summary": "pāpapuruṣopadeśena nāstikyabuddhiprādurbhāvādvenasya vaidikadharmakarmaparityāgapuraḥsaramunmārgavartane mātāpitrādivaṃdyajanatiraskaraṇama • 41 ślokas"
+    },
+    {
+      "adhyaya": 39,
+      "title": "रेवातीरे तृणबिदोराश्रमे वेनस्य तपस्याकरणम् तत्तपस्यासन्तुष्टवासुदेवेनाविर्भूय वेनाय स्वरूपकथनम",
+      "titleIast": "revātīre tṛṇabidorāśrame venasya tapasyākaraṇam tattapasyāsantuṣṭavāsudevenāvirbhūya venāya svarūpakathanama",
+      "totalVerses": 127,
+      "summary": "revātīre tṛṇabidorāśrame venasya tapasyākaraṇam tattapasyāsantuṣṭavāsudevenāvirbhūya venāya svarūpakathanama • 127 ślokas"
+    },
+    {
+      "adhyaya": 40,
+      "title": "नित्यनैमित्तिकदानफलवर्णनम्",
+      "titleIast": "nityanaimittikadānaphalavarṇanam",
+      "totalVerses": 46,
+      "summary": "nityanaimittikadānaphalavarṇanam • 46 ślokas"
+    },
+    {
+      "adhyaya": 41,
+      "title": "भार्यातीर्थवर्णनप्रस्तावे वाराणसीस्थ कृकलवैश्यपत्न्याः सुकलानाम्न्याः पातिव्रत्यचरित्रवर्णनम्",
+      "titleIast": "bhāryātīrthavarṇanaprastāve vārāṇasīstha kṛkalavaiśyapatnyāḥ sukalānāmnyāḥ pātivratyacaritravarṇanam",
+      "totalVerses": 84,
+      "summary": "bhāryātīrthavarṇanaprastāve vārāṇasīstha kṛkalavaiśyapatnyāḥ sukalānāmnyāḥ pātivratyacaritravarṇanam • 84 ślokas"
+    },
+    {
+      "adhyaya": 42,
+      "title": "पातिव्रत्यविषये सुदेवायाश्चरित्रवर्णनम्",
+      "titleIast": "pātivratyaviṣaye sudevāyāścaritravarṇanam",
+      "totalVerses": 75,
+      "summary": "pātivratyaviṣaye sudevāyāścaritravarṇanam • 75 ślokas"
+    },
+    {
+      "adhyaya": 43,
+      "title": "इक्ष्वाकुभूपस्यसैनिकैः सह मेरुपर्वते गङ्गातीरे महायुद्धे लुब्धकसैनिकानां । वराहाणां च महायुद्धे लुब्धकानां बहूनां वराहाणां च नाशः",
+      "titleIast": "ikṣvākubhūpasyasainikaiḥ saha meruparvate gaṅgātīre mahāyuddhe lubdhakasainikānāṃ | varāhāṇāṃ ca mahāyuddhe lubdhakānāṃ bahūnāṃ varāhāṇāṃ ca nāśaḥ",
+      "totalVerses": 82,
+      "summary": "ikṣvākubhūpasyasainikaiḥ saha meruparvate gaṅgātīre mahāyuddhe lubdhakasainikānāṃ | varāhāṇāṃ ca mahāyuddhe lubdhakānāṃ bahūnāṃ varāhāṇāṃ ca nāśaḥ • 82 ślokas"
+    },
+    {
+      "adhyaya": 44,
+      "title": "इक्ष्वाकुणा वराहयूथपतिहननम्",
+      "titleIast": "ikṣvākuṇā varāhayūthapatihananam",
+      "totalVerses": 11,
+      "summary": "ikṣvākuṇā varāhayūthapatihananam • 11 ślokas"
+    },
+    {
+      "adhyaya": 45,
+      "title": "स्वपतिं हतं दृष्ट्वा तत्पत्न्या शूकर्या लुब्धकैः सह महायुद्धकरणे झार्झरेण तस्या अङ्गे शरवेधकरणम्",
+      "titleIast": "svapatiṃ hataṃ dṛṣṭvā tatpatnyā śūkaryā lubdhakaiḥ saha mahāyuddhakaraṇe jhārjhareṇa tasyā aṅge śaravedhakaraṇam",
+      "totalVerses": 32,
+      "summary": "svapatiṃ hataṃ dṛṣṭvā tatpatnyā śūkaryā lubdhakaiḥ saha mahāyuddhakaraṇe jhārjhareṇa tasyā aṅge śaravedhakaraṇam • 32 ślokas"
+    },
+    {
+      "adhyaya": 46,
+      "title": "भूमौ पतितायाः श्वसन्त्याः शूकर्याः सुदेवया शीतलजलेन मुखसेचनम्",
+      "titleIast": "bhūmau patitāyāḥ śvasantyāḥ śūkaryāḥ sudevayā śītalajalena mukhasecanam",
+      "totalVerses": 66,
+      "summary": "bhūmau patitāyāḥ śvasantyāḥ śūkaryāḥ sudevayā śītalajalena mukhasecanam • 66 ślokas"
+    },
+    {
+      "adhyaya": 47,
+      "title": "शूकर्या आत्मनः पूर्वजन्मचरित्रवर्णने कलिङ्गदेशीयश्रीपुरनगरवास्तव्यवसुदत्तब्राह्मणतनयायाः सुदेवानाम्न्यादुराचारदूषितायाः पतिवञ्चनादिवर्णनम्",
+      "titleIast": "śūkaryā ātmanaḥ pūrvajanmacaritravarṇane kaliṅgadeśīyaśrīpuranagaravāstavyavasudattabrāhmaṇatanayāyāḥ sudevānāmnyādurācāradūṣitāyāḥ pativañcanādivarṇanam",
+      "totalVerses": 65,
+      "summary": "śūkaryā ātmanaḥ pūrvajanmacaritravarṇane kaliṅgadeśīyaśrīpuranagaravāstavyavasudattabrāhmaṇatanayāyāḥ sudevānāmnyādurācāradūṣitāyāḥ pativañcanādivarṇanam • 65 ślokas"
+    },
+    {
+      "adhyaya": 48,
+      "title": "वसुदत्तभार्यया भर्तारं प्रति निरर्गलकन्यादोषवर्णनप्रसङ्गेन वैदर्भदेशीयोग्रसेनराजतनयाया माथुरोग्रसेनराजभार्यायाः पद्मावतीनाम्न्याः पतिं विना पितृ गृहमागताया उच्छृंखलतयोपवनभूमिषु विक्रीडनवर्णनम्",
+      "titleIast": "vasudattabhāryayā bhartāraṃ prati nirargalakanyādoṣavarṇanaprasaṅgena vaidarbhadeśīyograsenarājatanayāyā māthurograsenarājabhāryāyāḥ padmāvatīnāmnyāḥ patiṃ vinā pitṛ gṛhamāgatāyā ucchṛṃkhalatayopavanabhūmiṣu vikrīḍanavarṇanam",
+      "totalVerses": 27,
+      "summary": "vasudattabhāryayā bhartāraṃ prati nirargalakanyādoṣavarṇanaprasaṅgena vaidarbhadeśīyograsenarājatanayāyā māthurograsenarājabhāryāyāḥ padmāvatīnāmnyāḥ patiṃ vinā pitṛ gṛhamāgatāyā ucchṛṃkhalatayopavanabhūmiṣu vikrīḍanavarṇanam • 27 ślokas"
+    },
+    {
+      "adhyaya": 49,
+      "title": "कदाचिद्वनक्रीडाहृतचेतसस्तस्याः कस्यचित्सरसस्तीरे गोभिलेन दैत्येन दर्शनम्",
+      "titleIast": "kadācidvanakrīḍāhṛtacetasastasyāḥ kasyacitsarasastīre gobhilena daityena darśanam",
+      "totalVerses": 54,
+      "summary": "kadācidvanakrīḍāhṛtacetasastasyāḥ kasyacitsarasastīre gobhilena daityena darśanam • 54 ślokas"
+    },
+    {
+      "adhyaya": 50,
+      "title": "दैत्यं प्रति शप्तुकामां तां प्रति गोभिलेन दैत्येन पतिव्रतानां पुंश्चलीनां च कर्मवर्णनपुरःसरं तस्याः पद्मावत्याः पुंश्चलीत्वनिर्णयकरणम्",
+      "titleIast": "daityaṃ prati śaptukāmāṃ tāṃ prati gobhilena daityena pativratānāṃ puṃścalīnāṃ ca karmavarṇanapuraḥsaraṃ tasyāḥ padmāvatyāḥ puṃścalītvanirṇayakaraṇam",
+      "totalVerses": 63,
+      "summary": "daityaṃ prati śaptukāmāṃ tāṃ prati gobhilena daityena pativratānāṃ puṃścalīnāṃ ca karmavarṇanapuraḥsaraṃ tasyāḥ padmāvatyāḥ puṃścalītvanirṇayakaraṇam • 63 ślokas"
+    },
+    {
+      "adhyaya": 51,
+      "title": "पित्रादिभिर्ज्ञातदोषायाः पद्मावत्याः पतिगृहं प्रति प्रेषणम्",
+      "titleIast": "pitrādibhirjñātadoṣāyāḥ padmāvatyāḥ patigṛhaṃ prati preṣaṇam",
+      "totalVerses": 53,
+      "summary": "pitrādibhirjñātadoṣāyāḥ padmāvatyāḥ patigṛhaṃ prati preṣaṇam • 53 ślokas"
+    },
+    {
+      "adhyaya": 52,
+      "title": "तत्र पतिगृहे मङ्गलानाम्न्याः स्वसपत्न्याः पातिव्रत्यदर्शनेन व्रीडितायाः सुदेवाया रात्रौ पश्चात्तापेन मरणम्",
+      "titleIast": "tatra patigṛhe maṅgalānāmnyāḥ svasapatnyāḥ pātivratyadarśanena vrīḍitāyāḥ sudevāyā rātrau paścāttāpena maraṇam",
+      "totalVerses": 47,
+      "summary": "tatra patigṛhe maṅgalānāmnyāḥ svasapatnyāḥ pātivratyadarśanena vrīḍitāyāḥ sudevāyā rātrau paścāttāpena maraṇam • 47 ślokas"
+    },
+    {
+      "adhyaya": 53,
+      "title": "सुकलायाः पातिव्रत्यभङ्गार्थं समुद्युक्तस्येन्द्रस्य श्रमवैफल्यम्",
+      "titleIast": "sukalāyāḥ pātivratyabhaṅgārthaṃ samudyuktasyendrasya śramavaiphalyam",
+      "totalVerses": 109,
+      "summary": "sukalāyāḥ pātivratyabhaṅgārthaṃ samudyuktasyendrasya śramavaiphalyam • 109 ślokas"
+    },
+    {
+      "adhyaya": 54,
+      "title": "इन्द्रस्य स्वयं सह रतिकंदर्पाभ्यां सुकलासमीपं प्रतिगमने सुकलया तं दृष्ट्वा स्वगृहमध्ये प्रवेशकरणम्",
+      "titleIast": "indrasya svayaṃ saha ratikaṃdarpābhyāṃ sukalāsamīpaṃ pratigamane sukalayā taṃ dṛṣṭvā svagṛhamadhye praveśakaraṇam",
+      "totalVerses": 25,
+      "summary": "indrasya svayaṃ saha ratikaṃdarpābhyāṃ sukalāsamīpaṃ pratigamane sukalayā taṃ dṛṣṭvā svagṛhamadhye praveśakaraṇam • 25 ślokas"
+    },
+    {
+      "adhyaya": 55,
+      "title": "सुकलासाधने शक्रमदनयोः साध्यासाध्यत्वविषये विवादानन्तरं मदनेन सुकलां प्रति क्रीडाद्तीप्रेषणम्",
+      "titleIast": "sukalāsādhane śakramadanayoḥ sādhyāsādhyatvaviṣaye vivādānantaraṃ madanena sukalāṃ prati krīḍādtīpreṣaṇam",
+      "totalVerses": 25,
+      "summary": "sukalāsādhane śakramadanayoḥ sādhyāsādhyatvaviṣaye vivādānantaraṃ madanena sukalāṃ prati krīḍādtīpreṣaṇam • 25 ślokas"
+    },
+    {
+      "adhyaya": 56,
+      "title": "तन्मदनेंद्रचरित्रं दृष्ट्वा सत्यधर्मादीनां परस्परं संवादः",
+      "titleIast": "tanmadaneṃdracaritraṃ dṛṣṭvā satyadharmādīnāṃ parasparaṃ saṃvādaḥ",
+      "totalVerses": 37,
+      "summary": "tanmadaneṃdracaritraṃ dṛṣṭvā satyadharmādīnāṃ parasparaṃ saṃvādaḥ • 37 ślokas"
+    },
+    {
+      "adhyaya": 57,
+      "title": "क्रीडया मदनदूत्या सुकलां प्रत्यागत्य तां वाक्यैर्मोहयित्वा तया सहोपवनं प्रति गमनम्",
+      "titleIast": "krīḍayā madanadūtyā sukalāṃ pratyāgatya tāṃ vākyairmohayitvā tayā sahopavanaṃ prati gamanam",
+      "totalVerses": 38,
+      "summary": "krīḍayā madanadūtyā sukalāṃ pratyāgatya tāṃ vākyairmohayitvā tayā sahopavanaṃ prati gamanam • 38 ślokas"
+    },
+    {
+      "adhyaya": 58,
+      "title": "इन्द्रसुकलयोः संवादे सुकलयेन्द्रस्य निराशीकरणम्",
+      "titleIast": "indrasukalayoḥ saṃvāde sukalayendrasya nirāśīkaraṇam",
+      "totalVerses": 43,
+      "summary": "indrasukalayoḥ saṃvāde sukalayendrasya nirāśīkaraṇam • 43 ślokas"
+    },
+    {
+      "adhyaya": 59,
+      "title": "कृत्वा गृहं प्रति प्रयातुकामस्य कृकलस्य मध्येमार्गं धर्मेण पितृबन्धनदर्शनम् धर्मकृकलसंवादे धर्मेण पतिव्रतामाहात्म्यकथनम्",
+      "titleIast": "kṛtvā gṛhaṃ prati prayātukāmasya kṛkalasya madhyemārgaṃ dharmeṇa pitṛbandhanadarśanam dharmakṛkalasaṃvāde dharmeṇa pativratāmāhātmyakathanam",
+      "totalVerses": 34,
+      "summary": "kṛtvā gṛhaṃ prati prayātukāmasya kṛkalasya madhyemārgaṃ dharmeṇa pitṛbandhanadarśanam dharmakṛkalasaṃvāde dharmeṇa pativratāmāhātmyakathanam • 34 ślokas"
+    },
+    {
+      "adhyaya": 60,
+      "title": "कृकलवैश्येन धर्मोपदेशाद्गृहमागत्य पत्नीहस्तेनान्नं विपाच्य श्राद्धकरणे तत्पितृमुक्तिवर्णनम्",
+      "titleIast": "kṛkalavaiśyena dharmopadeśādgṛhamāgatya patnīhastenānnaṃ vipācya śrāddhakaraṇe tatpitṛmuktivarṇanam",
+      "totalVerses": 32,
+      "summary": "kṛkalavaiśyena dharmopadeśādgṛhamāgatya patnīhastenānnaṃ vipācya śrāddhakaraṇe tatpitṛmuktivarṇanam • 32 ślokas"
+    },
+    {
+      "adhyaya": 61,
+      "title": "पितृतीर्थवर्णनम्",
+      "titleIast": "pitṛtīrthavarṇanam",
+      "totalVerses": 60,
+      "summary": "pitṛtīrthavarṇanam • 60 ślokas"
+    },
+    {
+      "adhyaya": 62,
+      "title": "सुकर्मपिप्पलसंवादः",
+      "titleIast": "sukarmapippalasaṃvādaḥ",
+      "totalVerses": 82,
+      "summary": "sukarmapippalasaṃvādaḥ • 82 ślokas"
+    },
+    {
+      "adhyaya": 63,
+      "title": "मातपितृतीर्थमाहात्म्यम्",
+      "titleIast": "mātapitṛtīrthamāhātmyam",
+      "totalVerses": 29,
+      "summary": "mātapitṛtīrthamāhātmyam • 29 ślokas"
+    },
+    {
+      "adhyaya": 64,
+      "title": "मातापितृतीर्थमाहात्म्यवर्णने नहुषस्य ययातेश्च चरित्रवर्णनम्",
+      "titleIast": "mātāpitṛtīrthamāhātmyavarṇane nahuṣasya yayāteśca caritravarṇanam",
+      "totalVerses": 95,
+      "summary": "mātāpitṛtīrthamāhātmyavarṇane nahuṣasya yayāteśca caritravarṇanam • 95 ślokas"
+    },
+    {
+      "adhyaya": 65,
+      "title": "शरीरदोषवर्णनम्",
+      "titleIast": "śarīradoṣavarṇanam",
+      "totalVerses": 9,
+      "summary": "śarīradoṣavarṇanam • 9 ślokas"
+    },
+    {
+      "adhyaya": 66,
+      "title": "प्रथमतः शरीरोत्पत्तिपूर्वकशरीरवर्णनम्",
+      "titleIast": "prathamataḥ śarīrotpattipūrvakaśarīravarṇanam",
+      "totalVerses": 225,
+      "summary": "prathamataḥ śarīrotpattipūrvakaśarīravarṇanam • 225 ślokas"
+    },
+    {
+      "adhyaya": 67,
+      "title": "मर्त्यलोके मनुष्यकृतानां सुकृतदुष्कृतकर्मणां विपाकः",
+      "titleIast": "martyaloke manuṣyakṛtānāṃ sukṛtaduṣkṛtakarmaṇāṃ vipākaḥ",
+      "totalVerses": 115,
+      "summary": "martyaloke manuṣyakṛtānāṃ sukṛtaduṣkṛtakarmaṇāṃ vipākaḥ • 115 ślokas"
+    },
+    {
+      "adhyaya": 68,
+      "title": "सुकृतकर्मफलकथनम्",
+      "titleIast": "sukṛtakarmaphalakathanam",
+      "totalVerses": 17,
+      "summary": "sukṛtakarmaphalakathanam • 17 ślokas"
+    },
+    {
+      "adhyaya": 69,
+      "title": "विविधशिवधर्मकथनम्",
+      "titleIast": "vividhaśivadharmakathanam",
+      "totalVerses": 39,
+      "summary": "vividhaśivadharmakathanam • 39 ślokas"
+    },
+    {
+      "adhyaya": 70,
+      "title": "महादारुणयमलोकपीडावर्णनम्",
+      "titleIast": "mahādāruṇayamalokapīḍāvarṇanam",
+      "totalVerses": 11,
+      "summary": "mahādāruṇayamalokapīḍāvarṇanam • 11 ślokas"
+    },
+    {
+      "adhyaya": 71,
+      "title": "देवलोकसंस्थानवर्णनम्",
+      "titleIast": "devalokasaṃsthānavarṇanam",
+      "totalVerses": 27,
+      "summary": "devalokasaṃsthānavarṇanam • 27 ślokas"
+    },
+    {
+      "adhyaya": 72,
+      "title": "ययातिना स्वशरीरप्रशंसापूर्वकं स्वर्गागमनास्वीकरणम्",
+      "titleIast": "yayātinā svaśarīrapraśaṃsāpūrvakaṃ svargāgamanāsvīkaraṇam",
+      "totalVerses": 32,
+      "summary": "yayātinā svaśarīrapraśaṃsāpūrvakaṃ svargāgamanāsvīkaraṇam • 32 ślokas"
+    },
+    {
+      "adhyaya": 73,
+      "title": "मातलौ स्वर्ग गते सति ययातिना स्वराज्ये विष्णुसेवाज्ञोद्धोषणम्",
+      "titleIast": "mātalau svarga gate sati yayātinā svarājye viṣṇusevājñoddhoṣaṇam",
+      "totalVerses": 17,
+      "summary": "mātalau svarga gate sati yayātinā svarājye viṣṇusevājñoddhoṣaṇam • 17 ślokas"
+    },
+    {
+      "adhyaya": 74,
+      "title": "नृपाज्ञाश्रवणोत्तरं सर्वैः प्रजाजनैर्भागवतधर्मस्वीकरणम्",
+      "titleIast": "nṛpājñāśravaṇottaraṃ sarvaiḥ prajājanairbhāgavatadharmasvīkaraṇam",
+      "totalVerses": 29,
+      "summary": "nṛpājñāśravaṇottaraṃ sarvaiḥ prajājanairbhāgavatadharmasvīkaraṇam • 29 ślokas"
+    },
+    {
+      "adhyaya": 75,
+      "title": "वैष्णवधर्माचरणेन ययातेः सदा तारुण्यं तत्प्रजानां च मृत्युराहित्यवर्णनम्",
+      "titleIast": "vaiṣṇavadharmācaraṇena yayāteḥ sadā tāruṇyaṃ tatprajānāṃ ca mṛtyurāhityavarṇanam",
+      "totalVerses": 35,
+      "summary": "vaiṣṇavadharmācaraṇena yayāteḥ sadā tāruṇyaṃ tatprajānāṃ ca mṛtyurāhityavarṇanam • 35 ślokas"
+    },
+    {
+      "adhyaya": 76,
+      "title": "अमृत्युभूतलं दृष्ट्वा यमधर्मस्य स्वर्गं प्रति गमनोत्तरमिन्द्राय ययातिकर्मनिवेदनपुरःसरं ययातेः स्वर्गानयनाय प्रार्थनम्",
+      "titleIast": "amṛtyubhūtalaṃ dṛṣṭvā yamadharmasya svargaṃ prati gamanottaramindrāya yayātikarmanivedanapuraḥsaraṃ yayāteḥ svargānayanāya prārthanam",
+      "totalVerses": 33,
+      "summary": "amṛtyubhūtalaṃ dṛṣṭvā yamadharmasya svargaṃ prati gamanottaramindrāya yayātikarmanivedanapuraḥsaraṃ yayāteḥ svargānayanāya prārthanam • 33 ślokas"
+    },
+    {
+      "adhyaya": 77,
+      "title": "नृत्यगीतपरवशतयाऽशौचलेशमात्रेण ययातेः शरीरे जराप्रवेशः",
+      "titleIast": "nṛtyagītaparavaśatayā'śaucaleśamātreṇa yayāteḥ śarīre jarāpraveśaḥ",
+      "totalVerses": 108,
+      "summary": "nṛtyagītaparavaśatayā'śaucaleśamātreṇa yayāteḥ śarīre jarāpraveśaḥ • 108 ślokas"
+    },
+    {
+      "adhyaya": 78,
+      "title": "पितुराज्ञां श्रुत्वा त्रिभिः पुत्रैस्तदाज्ञाप्रत्याख्याने ययातिना तान्प्रति शापदानम्",
+      "titleIast": "piturājñāṃ śrutvā tribhiḥ putraistadājñāpratyākhyāne yayātinā tānprati śāpadānam",
+      "totalVerses": 64,
+      "summary": "piturājñāṃ śrutvā tribhiḥ putraistadājñāpratyākhyāne yayātinā tānprati śāpadānam • 64 ślokas"
+    },
+    {
+      "adhyaya": 79,
+      "title": "शर्मिष्ठादेवयानीसपत्नीभ्यां क्लेशो न भविष्यति सर्वथा त्वन्मनोरथान्पूरयि ष्यामीति प्रतिज्ञां कृत्वाऽश्रुबिन्दुमत्या गान्धर्वविवाहेन वरणम्",
+      "titleIast": "śarmiṣṭhādevayānīsapatnībhyāṃ kleśo na bhaviṣyati sarvathā tvanmanorathānpūrayi ṣyāmīti pratijñāṃ kṛtvā'śrubindumatyā gāndharvavivāhena varaṇam",
+      "totalVerses": 40,
+      "summary": "śarmiṣṭhādevayānīsapatnībhyāṃ kleśo na bhaviṣyati sarvathā tvanmanorathānpūrayi ṣyāmīti pratijñāṃ kṛtvā'śrubindumatyā gāndharvavivāhena varaṇam • 40 ślokas"
+    },
+    {
+      "adhyaya": 80,
+      "title": "शर्मिष्ठादेवयान्योर्वर्तनवर्णनम्",
+      "titleIast": "śarmiṣṭhādevayānyorvartanavarṇanam",
+      "totalVerses": 19,
+      "summary": "śarmiṣṭhādevayānyorvartanavarṇanam • 19 ślokas"
+    },
+    {
+      "adhyaya": 81,
+      "title": "इन्द्राज्ञया मेनिकाप्सरसोऽश्रुबिन्दुमतीं प्रत्यागमनम",
+      "titleIast": "indrājñayā menikāpsaraso'śrubindumatīṃ pratyāgamanama",
+      "totalVerses": 74,
+      "summary": "indrājñayā menikāpsaraso'śrubindumatīṃ pratyāgamanama • 74 ślokas"
+    },
+    {
+      "adhyaya": 82,
+      "title": "अश्रुबिन्दुमत्याः स्वर्गगमनायात्याग्रहं दृष्ट्वा ययातिना पूरुपुत्राय नीत्युपदेशं कृत्वा राज्यं समर्प्य तस्मै तारुण्यं दत्त्वा जराग्रहणम्",
+      "titleIast": "aśrubindumatyāḥ svargagamanāyātyāgrahaṃ dṛṣṭvā yayātinā pūruputrāya nītyupadeśaṃ kṛtvā rājyaṃ samarpya tasmai tāruṇyaṃ dattvā jarāgrahaṇam",
+      "totalVerses": 28,
+      "summary": "aśrubindumatyāḥ svargagamanāyātyāgrahaṃ dṛṣṭvā yayātinā pūruputrāya nītyupadeśaṃ kṛtvā rājyaṃ samarpya tasmai tāruṇyaṃ dattvā jarāgrahaṇam • 28 ślokas"
+    },
+    {
+      "adhyaya": 83,
+      "title": "राज्ञो ययातेः सर्वप्रजाश्वासनपुरःसरं बहुभिः प्रजाजनैः सह तयाश्रुबिन्दुमत्या च सहैंद्रादिलोकान् गत्वा पश्चाद्वैष्णवलोकं प्रति गमनम्",
+      "titleIast": "rājño yayāteḥ sarvaprajāśvāsanapuraḥsaraṃ bahubhiḥ prajājanaiḥ saha tayāśrubindumatyā ca sahaiṃdrādilokān gatvā paścādvaiṣṇavalokaṃ prati gamanam",
+      "totalVerses": 83,
+      "summary": "rājño yayāteḥ sarvaprajāśvāsanapuraḥsaraṃ bahubhiḥ prajājanaiḥ saha tayāśrubindumatyā ca sahaiṃdrādilokān gatvā paścādvaiṣṇavalokaṃ prati gamanam • 83 ślokas"
+    },
+    {
+      "adhyaya": 84,
+      "title": "एवं पितृसेवां कृत्वा पूरोराज्यप्राप्तिरूपफलावाप्तिः",
+      "titleIast": "evaṃ pitṛsevāṃ kṛtvā pūrorājyaprāptirūpaphalāvāptiḥ",
+      "totalVerses": 21,
+      "summary": "evaṃ pitṛsevāṃ kṛtvā pūrorājyaprāptirūpaphalāvāptiḥ • 21 ślokas"
+    },
+    {
+      "adhyaya": 85,
+      "title": "गुरुतीर्थमाहात्म्यवर्णने च्यवनचरित्रम् च्यवनस्य द्विजस्य तीर्थयात्राप्रसङ्गेन पर्यट्य नर्मदादक्षिणकूल ओंकारेश्वरं समागत्य वटच्छायायां स्थितिः",
+      "titleIast": "gurutīrthamāhātmyavarṇane cyavanacaritram cyavanasya dvijasya tīrthayātrāprasaṅgena paryaṭya narmadādakṣiṇakūla oṃkāreśvaraṃ samāgatya vaṭacchāyāyāṃ sthitiḥ",
+      "totalVerses": 76,
+      "summary": "gurutīrthamāhātmyavarṇane cyavanacaritram cyavanasya dvijasya tīrthayātrāprasaṅgena paryaṭya narmadādakṣiṇakūla oṃkāreśvaraṃ samāgatya vaṭacchāyāyāṃ sthitiḥ • 76 ślokas"
+    },
+    {
+      "adhyaya": 86,
+      "title": "कुञ्जलेन तस्या दिव्यादेव्याः पूर्वजन्माचरितदुष्कर्मकथनम्",
+      "titleIast": "kuñjalena tasyā divyādevyāḥ pūrvajanmācaritaduṣkarmakathanam",
+      "totalVerses": 96,
+      "summary": "kuñjalena tasyā divyādevyāḥ pūrvajanmācaritaduṣkarmakathanam • 96 ślokas"
+    },
+    {
+      "adhyaya": 87,
+      "title": "अशून्यशयनव्रतकथनम्",
+      "titleIast": "aśūnyaśayanavratakathanam",
+      "totalVerses": 39,
+      "summary": "aśūnyaśayanavratakathanam • 39 ślokas"
+    },
+    {
+      "adhyaya": 88,
+      "title": "पित्राज्ञयोज्ज्वलपुत्रेण प्लक्षद्वीपं गत्वा दिव्यादेवीं प्रति पित्रुद्दिष्टव्रतस्तोत्रादिकथनम्",
+      "titleIast": "pitrājñayojjvalaputreṇa plakṣadvīpaṃ gatvā divyādevīṃ prati pitruddiṣṭavratastotrādikathanam",
+      "totalVerses": 54,
+      "summary": "pitrājñayojjvalaputreṇa plakṣadvīpaṃ gatvā divyādevīṃ prati pitruddiṣṭavratastotrādikathanam • 54 ślokas"
+    },
+    {
+      "adhyaya": 89,
+      "title": "द्वितीयपुत्रं समुज्ज्वलाख्यं प्रति वार्ताश्रवणाय कुञ्जलेन प्रश्ने कृते सति समुज्ज्वलेन नर्मदातीरे व्याधोद्धारपूर्वककृष्णहंसकथावर्णनम्",
+      "titleIast": "dvitīyaputraṃ samujjvalākhyaṃ prati vārtāśravaṇāya kuñjalena praśne kṛte sati samujjvalena narmadātīre vyādhoddhārapūrvakakṛṣṇahaṃsakathāvarṇanam",
+      "totalVerses": 51,
+      "summary": "dvitīyaputraṃ samujjvalākhyaṃ prati vārtāśravaṇāya kuñjalena praśne kṛte sati samujjvalena narmadātīre vyādhoddhārapūrvakakṛṣṇahaṃsakathāvarṇanam • 51 ślokas"
+    },
+    {
+      "adhyaya": 90,
+      "title": "कुञ्जलेन कृष्णहंसकथानकावसरे तीर्थचरित्रवर्णनम्",
+      "titleIast": "kuñjalena kṛṣṇahaṃsakathānakāvasare tīrthacaritravarṇanam",
+      "totalVerses": 54,
+      "summary": "kuñjalena kṛṣṇahaṃsakathānakāvasare tīrthacaritravarṇanam • 54 ślokas"
+    },
+    {
+      "adhyaya": 91,
+      "title": "ब्रह्महत्याऽगम्यागमनदोषदूषितस्य शक्रस्य मालवदेशे सुरैः स्नापनं कृत्वा वाराणस्यादितीर्थेषु स्नापनेन शुद्ध्यनन्तरं शक्रेण मालवदेशाय चतुर्भ्यस्तीर्थेभ्यश्च वरप्रदानम्",
+      "titleIast": "brahmahatyā'gamyāgamanadoṣadūṣitasya śakrasya mālavadeśe suraiḥ snāpanaṃ kṛtvā vārāṇasyāditīrtheṣu snāpanena śuddhyanantaraṃ śakreṇa mālavadeśāya caturbhyastīrthebhyaśca varapradānam",
+      "totalVerses": 40,
+      "summary": "brahmahatyā'gamyāgamanadoṣadūṣitasya śakrasya mālavadeśe suraiḥ snāpanaṃ kṛtvā vārāṇasyāditīrtheṣu snāpanena śuddhyanantaraṃ śakreṇa mālavadeśāya caturbhyastīrthebhyaśca varapradānam • 40 ślokas"
+    },
+    {
+      "adhyaya": 92,
+      "title": "तत्र कस्यचित्सिद्धस्योपदेशेनैतेषां चतुर्णां वाराणस्यादितीर्थेषु स्नानान्मुक्तिः",
+      "titleIast": "tatra kasyacitsiddhasyopadeśenaiteṣāṃ caturṇāṃ vārāṇasyāditīrtheṣu snānānmuktiḥ",
+      "totalVerses": 37,
+      "summary": "tatra kasyacitsiddhasyopadeśenaiteṣāṃ caturṇāṃ vārāṇasyāditīrtheṣu snānānmuktiḥ • 37 ślokas"
+    },
+    {
+      "adhyaya": 93,
+      "title": "तृतीयपुत्रेण विज्वलेन निजवृत्तनिवेदनावसरे मेरुपृष्ठवर्त्यानन्दकानने कस्यचित्सिद्धस्य च सपत्नीकस्य विमानेनागत्य सरस्तीरवर्तिनिजनिजशवमांसभक्षणच मत्कारवर्णनम्",
+      "titleIast": "tṛtīyaputreṇa vijvalena nijavṛttanivedanāvasare merupṛṣṭhavartyānandakānane kasyacitsiddhasya ca sapatnīkasya vimānenāgatya sarastīravartinijanijaśavamāṃsabhakṣaṇaca matkāravarṇanam",
+      "totalVerses": 43,
+      "summary": "tṛtīyaputreṇa vijvalena nijavṛttanivedanāvasare merupṛṣṭhavartyānandakānane kasyacitsiddhasya ca sapatnīkasya vimānenāgatya sarastīravartinijanijaśavamāṃsabhakṣaṇaca matkāravarṇanam • 43 ślokas"
+    },
+    {
+      "adhyaya": 94,
+      "title": "कुञ्जलेन तदुत्तरकथनम् तत्रादौ कर्ममाहाम्यकथनम्",
+      "titleIast": "kuñjalena taduttarakathanam tatrādau karmamāhāmyakathanam",
+      "totalVerses": 61,
+      "summary": "kuñjalena taduttarakathanam tatrādau karmamāhāmyakathanam • 61 ślokas"
+    },
+    {
+      "adhyaya": 95,
+      "title": "जैमिनिना स्वर्गगुणवर्णनपुरःसरं दानस्यातिश्रैष्ठ्यवर्णनम्",
+      "titleIast": "jaimininā svargaguṇavarṇanapuraḥsaraṃ dānasyātiśraiṣṭhyavarṇanam",
+      "totalVerses": 32,
+      "summary": "jaimininā svargaguṇavarṇanapuraḥsaraṃ dānasyātiśraiṣṭhyavarṇanam • 32 ślokas"
+    },
+    {
+      "adhyaya": 96,
+      "title": "नरकगामिनां स्वर्गगामिनां च वर्णनम्",
+      "titleIast": "narakagāmināṃ svargagāmināṃ ca varṇanam",
+      "totalVerses": 52,
+      "summary": "narakagāmināṃ svargagāmināṃ ca varṇanam • 52 ślokas"
+    },
+    {
+      "adhyaya": 97,
+      "title": "भार्यया सह सुबाहुनृपस्य दानमकृत्वा तपस्तप्त्वा तत्तपःप्रभावेण विष्णुलोकं प्रति गमनेऽपि विष्णोरदर्शनम्",
+      "titleIast": "bhāryayā saha subāhunṛpasya dānamakṛtvā tapastaptvā tattapaḥprabhāveṇa viṣṇulokaṃ prati gamane'pi viṣṇoradarśanam",
+      "totalVerses": 114,
+      "summary": "bhāryayā saha subāhunṛpasya dānamakṛtvā tapastaptvā tattapaḥprabhāveṇa viṣṇulokaṃ prati gamane'pi viṣṇoradarśanam • 114 ślokas"
+    },
+    {
+      "adhyaya": 98,
+      "title": "कुञ्जलाद्वासुदेवस्तोत्रं गृहीत्वा विज्वलेन तत्र गत्वा सभार्यं सुबाहुं प्रति तस्य वासुदेवस्तोत्रस्यश्रावणम्",
+      "titleIast": "kuñjalādvāsudevastotraṃ gṛhītvā vijvalena tatra gatvā sabhāryaṃ subāhuṃ prati tasya vāsudevastotrasyaśrāvaṇam",
+      "totalVerses": 78,
+      "summary": "kuñjalādvāsudevastotraṃ gṛhītvā vijvalena tatra gatvā sabhāryaṃ subāhuṃ prati tasya vāsudevastotrasyaśrāvaṇam • 78 ślokas"
+    },
+    {
+      "adhyaya": 99,
+      "title": "वासुदेवस्तोत्रश्रवणात्सभार्यस्यसुबाहोः क्षुत्तृण्निवृत्तिपूर्वकं विष्णुदर्शनपुरःसरं विष्णुलोकावाप्तिः",
+      "titleIast": "vāsudevastotraśravaṇātsabhāryasyasubāhoḥ kṣuttṛṇnivṛttipūrvakaṃ viṣṇudarśanapuraḥsaraṃ viṣṇulokāvāptiḥ",
+      "totalVerses": 45,
+      "summary": "vāsudevastotraśravaṇātsabhāryasyasubāhoḥ kṣuttṛṇnivṛttipūrvakaṃ viṣṇudarśanapuraḥsaraṃ viṣṇulokāvāptiḥ • 45 ślokas"
+    },
+    {
+      "adhyaya": 100,
+      "title": "विज्वलेन पितरं प्रत्यागत्य स्तोत्रमाहात्म्यकथनम्ः वेनेन राज्ञा विष्णुप्रशंसनम्",
+      "titleIast": "vijvalena pitaraṃ pratyāgatya stotramāhātmyakathanamḥ venena rājñā viṣṇupraśaṃsanam",
+      "totalVerses": 14,
+      "summary": "vijvalena pitaraṃ pratyāgatya stotramāhātmyakathanamḥ venena rājñā viṣṇupraśaṃsanam • 14 ślokas"
+    },
+    {
+      "adhyaya": 101,
+      "title": "कुञ्जलस्य चतुर्थपुत्रेण निजवृत्तनिवेदने कैलासपर्वतपरिसरे गङ्गातीरस्थितस्त्रीनेत्राश्रुपतितबिन्द्रुसमुत्पद्यमानकमलानि समादाय केनचिन्मुनिवेषधारिणा पुरुषेण शिवार्चनकरणवर्णनम",
+      "titleIast": "kuñjalasya caturthaputreṇa nijavṛttanivedane kailāsaparvataparisare gaṅgātīrasthitastrīnetrāśrupatitabindrusamutpadyamānakamalāni samādāya kenacinmuniveṣadhāriṇā puruṣeṇa śivārcanakaraṇavarṇanama",
+      "totalVerses": 57,
+      "summary": "kuñjalasya caturthaputreṇa nijavṛttanivedane kailāsaparvataparisare gaṅgātīrasthitastrīnetrāśrupatitabindrusamutpadyamānakamalāni samādāya kenacinmuniveṣadhāriṇā puruṣeṇa śivārcanakaraṇavarṇanama • 57 ślokas"
+    },
+    {
+      "adhyaya": 102,
+      "title": "कुञ्जलेन कमलवृत्तवर्णनारम्भे पार्वतीदोहदपूरणेच्छया महादेवस्य पार्वत्या सह नन्दनवने कल्पवृक्षतले स्थितिः पार्वतीं प्रति महादेवेन कल्पवृक्षगुणवर्ण नोत्तरं पार्वत्या चिंतनमात्रे कृते सत्यकस्मात्स्त्रीरत्नोत्पत्तिः पार्वत्या तस्याः स्त्रिया अशोकसुन्दरीनामकरणम् नहुषपत्नीत्व वरदानं च",
+      "titleIast": "kuñjalena kamalavṛttavarṇanārambhe pārvatīdohadapūraṇecchayā mahādevasya pārvatyā saha nandanavane kalpavṛkṣatale sthitiḥ pārvatīṃ prati mahādevena kalpavṛkṣaguṇavarṇa nottaraṃ pārvatyā ciṃtanamātre kṛte satyakasmātstrīratnotpattiḥ pārvatyā tasyāḥ striyā aśokasundarīnāmakaraṇam nahuṣapatnītva varadānaṃ ca",
+      "totalVerses": 74,
+      "summary": "kuñjalena kamalavṛttavarṇanārambhe pārvatīdohadapūraṇecchayā mahādevasya pārvatyā saha nandanavane kalpavṛkṣatale sthitiḥ pārvatīṃ prati mahādevena kalpavṛkṣaguṇavarṇa nottaraṃ pārvatyā ciṃtanamātre kṛte satyakasmātstrīratnotpattiḥ pārvatyā tasyāḥ striyā aśokasundarīnāmakaraṇam nahuṣapatnītva varadānaṃ ca • 74 ślokas"
+    },
+    {
+      "adhyaya": 103,
+      "title": "हुण्डदैत्येन कामुकतयाऽशोकसुन्दरीं प्रति पतिव्रतावेषच्छलेन वञ्चयित्वा स्वगृहं प्रत्यानयनम",
+      "titleIast": "huṇḍadaityena kāmukatayā'śokasundarīṃ prati pativratāveṣacchalena vañcayitvā svagṛhaṃ pratyānayanama",
+      "totalVerses": 139,
+      "summary": "huṇḍadaityena kāmukatayā'śokasundarīṃ prati pativratāveṣacchalena vañcayitvā svagṛhaṃ pratyānayanama • 139 ślokas"
+    },
+    {
+      "adhyaya": 104,
+      "title": "आयुराजादिंदुमत्यागर्भप्राप्तिः",
+      "titleIast": "āyurājādiṃdumatyāgarbhaprāptiḥ",
+      "totalVerses": 24,
+      "summary": "āyurājādiṃdumatyāgarbhaprāptiḥ • 24 ślokas"
+    },
+    {
+      "adhyaya": 105,
+      "title": "इन्दुमत्याः प्रसवसमये तत्पुत्रं नहुषं प्रति हुण्डदैत्येनापहृत्य स्वगृहं प्रत्यानयनम्",
+      "titleIast": "indumatyāḥ prasavasamaye tatputraṃ nahuṣaṃ prati huṇḍadaityenāpahṛtya svagṛhaṃ pratyānayanam",
+      "totalVerses": 64,
+      "summary": "indumatyāḥ prasavasamaye tatputraṃ nahuṣaṃ prati huṇḍadaityenāpahṛtya svagṛhaṃ pratyānayanam • 64 ślokas"
+    },
+    {
+      "adhyaya": 106,
+      "title": "पुत्रापहरणेन आयुराजेन्दुमत्योः शोकवर्णनम्",
+      "titleIast": "putrāpaharaṇena āyurājendumatyoḥ śokavarṇanam",
+      "totalVerses": 19,
+      "summary": "putrāpaharaṇena āyurājendumatyoḥ śokavarṇanam • 19 ślokas"
+    },
+    {
+      "adhyaya": 107,
+      "title": "नारदेनागत्य नहुषवृत्तान्तं कथयित्वा आयुराजेन्दुमत्योः सान्त्वनम्",
+      "titleIast": "nāradenāgatya nahuṣavṛttāntaṃ kathayitvā āyurājendumatyoḥ sāntvanam",
+      "totalVerses": 16,
+      "summary": "nāradenāgatya nahuṣavṛttāntaṃ kathayitvā āyurājendumatyoḥ sāntvanam • 16 ślokas"
+    },
+    {
+      "adhyaya": 108,
+      "title": "वसिष्ठादेशेन नहुषस्य हुण्डदैत्यहननोद्यमः",
+      "titleIast": "vasiṣṭhādeśena nahuṣasya huṇḍadaityahananodyamaḥ",
+      "totalVerses": 35,
+      "summary": "vasiṣṭhādeśena nahuṣasya huṇḍadaityahananodyamaḥ • 35 ślokas"
+    },
+    {
+      "adhyaya": 109,
+      "title": "नहुषवधाश्वासितमनसा हुण्डेनाशोकसुन्दरीं प्रति गत्वा नहुषमरणवृत्तान्तनिरूपणादशोकसुन्दर्याः शोकवर्णनम् विद्वरकिन्नरेण तस्याः सान्त्वनम्",
+      "titleIast": "nahuṣavadhāśvāsitamanasā huṇḍenāśokasundarīṃ prati gatvā nahuṣamaraṇavṛttāntanirūpaṇādaśokasundaryāḥ śokavarṇanam vidvarakinnareṇa tasyāḥ sāntvanam",
+      "totalVerses": 63,
+      "summary": "nahuṣavadhāśvāsitamanasā huṇḍenāśokasundarīṃ prati gatvā nahuṣamaraṇavṛttāntanirūpaṇādaśokasundaryāḥ śokavarṇanam vidvarakinnareṇa tasyāḥ sāntvanam • 63 ślokas"
+    },
+    {
+      "adhyaya": 110,
+      "title": "नहुषस्य वसिष्ठादिमहर्षिदत्ताशीर्ग्रहणपुरःसरं शक्रप्रहितरथमारुह्य सर्वदेवदत्तायुधानि गृहीत्वा हुण्डदैत्यनिवासं प्रत्यागमनम्",
+      "titleIast": "nahuṣasya vasiṣṭhādimaharṣidattāśīrgrahaṇapuraḥsaraṃ śakraprahitarathamāruhya sarvadevadattāyudhāni gṛhītvā huṇḍadaityanivāsaṃ pratyāgamanam",
+      "totalVerses": 25,
+      "summary": "nahuṣasya vasiṣṭhādimaharṣidattāśīrgrahaṇapuraḥsaraṃ śakraprahitarathamāruhya sarvadevadattāyudhāni gṛhītvā huṇḍadaityanivāsaṃ pratyāgamanam • 25 ślokas"
+    },
+    {
+      "adhyaya": 111,
+      "title": "तत्रतत्र नहुषस्यागमेन मङ्गलगायनाद्युत्सवः",
+      "titleIast": "tatratatra nahuṣasyāgamena maṅgalagāyanādyutsavaḥ",
+      "totalVerses": 15,
+      "summary": "tatratatra nahuṣasyāgamena maṅgalagāyanādyutsavaḥ • 15 ślokas"
+    },
+    {
+      "adhyaya": 112,
+      "title": "गन्धर्वैर्नहुषमुद्दिश्यकृतं गायनं श्रुत्वाऽशोकसुन्दर्यास्तपसश्चलनम्",
+      "titleIast": "gandharvairnahuṣamuddiśyakṛtaṃ gāyanaṃ śrutvā'śokasundaryāstapasaścalanam",
+      "totalVerses": 8,
+      "summary": "gandharvairnahuṣamuddiśyakṛtaṃ gāyanaṃ śrutvā'śokasundaryāstapasaścalanam • 8 ślokas"
+    },
+    {
+      "adhyaya": 113,
+      "title": "रम्भासखीं गृहीत्वाऽशोकसुन्दर्या नहुषदर्शनाय गमनम् नहुषस्य हुण्डवधप्रतिज्ञां श्रुत्वाऽशोकसुन्दर्या हर्षः",
+      "titleIast": "rambhāsakhīṃ gṛhītvā'śokasundaryā nahuṣadarśanāya gamanam nahuṣasya huṇḍavadhapratijñāṃ śrutvā'śokasundaryā harṣaḥ",
+      "totalVerses": 48,
+      "summary": "rambhāsakhīṃ gṛhītvā'śokasundaryā nahuṣadarśanāya gamanam nahuṣasya huṇḍavadhapratijñāṃ śrutvā'śokasundaryā harṣaḥ • 48 ślokas"
+    },
+    {
+      "adhyaya": 114,
+      "title": "नहुषेण सह योद्धुं हुण्डदैत्यस्य सैनिकैः सहागमनम्",
+      "titleIast": "nahuṣeṇa saha yoddhuṃ huṇḍadaityasya sainikaiḥ sahāgamanam",
+      "totalVerses": 30,
+      "summary": "nahuṣeṇa saha yoddhuṃ huṇḍadaityasya sainikaiḥ sahāgamanam • 30 ślokas"
+    },
+    {
+      "adhyaya": 115,
+      "title": "नहुषेण हुण्डसैनिकान्हत्वा हुण्डवधः",
+      "titleIast": "nahuṣeṇa huṇḍasainikānhatvā huṇḍavadhaḥ",
+      "totalVerses": 45,
+      "summary": "nahuṣeṇa huṇḍasainikānhatvā huṇḍavadhaḥ • 45 ślokas"
+    },
+    {
+      "adhyaya": 116,
+      "title": "अशोकसुदरीं गृहीत्वा नहुषस्य वसिष्ठाश्रमं प्रत्यागमनम्",
+      "titleIast": "aśokasudarīṃ gṛhītvā nahuṣasya vasiṣṭhāśramaṃ pratyāgamanam",
+      "totalVerses": 31,
+      "summary": "aśokasudarīṃ gṛhītvā nahuṣasya vasiṣṭhāśramaṃ pratyāgamanam • 31 ślokas"
+    },
+    {
+      "adhyaya": 117,
+      "title": "इन्द्रादिभिर्देवैर्नागपुरे नहुषस्य राज्याभिषेककरणम् अङ्गेंदुमत्योर्हरिलोक प्राप्तिः",
+      "titleIast": "indrādibhirdevairnāgapure nahuṣasya rājyābhiṣekakaraṇam aṅgeṃdumatyorhariloka prāptiḥ",
+      "totalVerses": 33,
+      "summary": "indrādibhirdevairnāgapure nahuṣasya rājyābhiṣekakaraṇam aṅgeṃdumatyorhariloka prāptiḥ • 33 ślokas"
+    },
+    {
+      "adhyaya": 118,
+      "title": "अश्रुबिन्दुकमलाख्यानवर्णने हुण्डपुत्रस्य विहुण्डस्य कथानकवर्णनम्",
+      "titleIast": "aśrubindukamalākhyānavarṇane huṇḍaputrasya vihuṇḍasya kathānakavarṇanam",
+      "totalVerses": 41,
+      "summary": "aśrubindukamalākhyānavarṇane huṇḍaputrasya vihuṇḍasya kathānakavarṇanam • 41 ślokas"
+    },
+    {
+      "adhyaya": 119,
+      "title": "कामोदायाः समुद्रमन्थनादुत्पत्तिवृत्तान्तवर्णनम्",
+      "titleIast": "kāmodāyāḥ samudramanthanādutpattivṛttāntavarṇanam",
+      "totalVerses": 43,
+      "summary": "kāmodāyāḥ samudramanthanādutpattivṛttāntavarṇanam • 43 ślokas"
+    },
+    {
+      "adhyaya": 120,
+      "title": "नारदस्य कामोदपुरं प्रति गत्वा कामोदया सह सम्भाषणावसरे स्वप्नावस्थावर्णनम्",
+      "titleIast": "nāradasya kāmodapuraṃ prati gatvā kāmodayā saha sambhāṣaṇāvasare svapnāvasthāvarṇanam",
+      "totalVerses": 50,
+      "summary": "nāradasya kāmodapuraṃ prati gatvā kāmodayā saha sambhāṣaṇāvasare svapnāvasthāvarṇanam • 50 ślokas"
+    },
+    {
+      "adhyaya": 121,
+      "title": "विष्णोर्भृगोः शापतो देशावतारधारणक्लेशकथावर्णनेन नारदेन तस्याः शो कोत्पादनम्",
+      "titleIast": "viṣṇorbhṛgoḥ śāpato deśāvatāradhāraṇakleśakathāvarṇanena nāradena tasyāḥ śo kotpādanam",
+      "totalVerses": 52,
+      "summary": "viṣṇorbhṛgoḥ śāpato deśāvatāradhāraṇakleśakathāvarṇanena nāradena tasyāḥ śo kotpādanam • 52 ślokas"
+    },
+    {
+      "adhyaya": 122,
+      "title": "कुञ्जलपक्षिणा सह च्यवनब्राह्मणस्य संवादे कुजलेनात्मवृत्तान्तवर्णनम्",
+      "titleIast": "kuñjalapakṣiṇā saha cyavanabrāhmaṇasya saṃvāde kujalenātmavṛttāntavarṇanam",
+      "totalVerses": 39,
+      "summary": "kuñjalapakṣiṇā saha cyavanabrāhmaṇasya saṃvāde kujalenātmavṛttāntavarṇanam • 39 ślokas"
+    },
+    {
+      "adhyaya": 123,
+      "title": "सिद्धाज्ज्ञानप्राप्तिः",
+      "titleIast": "siddhājjñānaprāptiḥ",
+      "totalVerses": 62,
+      "summary": "siddhājjñānaprāptiḥ • 62 ślokas"
+    },
+    {
+      "adhyaya": 124,
+      "title": "वेनकृतपृथुप्रशंसा",
+      "titleIast": "venakṛtapṛthupraśaṃsā",
+      "totalVerses": 26,
+      "summary": "venakṛtapṛthupraśaṃsā • 26 ślokas"
+    },
+    {
+      "adhyaya": 125,
+      "title": "वेनस्याश्वमेधादियज्ञकरणपूर्वकं विष्णुलोकं प्रतिगमनम्",
+      "titleIast": "venasyāśvamedhādiyajñakaraṇapūrvakaṃ viṣṇulokaṃ pratigamanam",
+      "totalVerses": 51,
+      "summary": "venasyāśvamedhādiyajñakaraṇapūrvakaṃ viṣṇulokaṃ pratigamanam • 51 ślokas"
+    }
+  ]
+}

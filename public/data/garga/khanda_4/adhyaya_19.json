@@ -1,0 +1,999 @@
+{
+  "khanda": 4,
+  "khandaName": "माधुर्यखण्डम्",
+  "khandaIast": "Mādhurya-khaṇḍa",
+  "adhyaya": 19,
+  "title": "यमुनासहस्रनामम्",
+  "titleIast": "yamunāsahasranāmam",
+  "totalVerses": 141,
+  "verses": [
+    {
+      "verse": "1",
+      "verseId": "4.19.1",
+      "text": "मान्धातोवाचनाम्नां सहस्रं कृष्णायाः सर्वसिद्धिकरं परम् । वद मां मुनिशार्दूल त्वं सर्वज्ञो निरामयः ॥ १ ॥",
+      "transliteration": "māndhātovācanāmnāṃ sahasraṃ kṛṣṇāyāḥ sarvasiddhikaraṃ param | vada māṃ muniśārdūla tvaṃ sarvajño nirāmayaḥ || 1 ||",
+      "hash": "3c9e0a21d0f9a36f9bf7c5a4558ba8ad878c9d39c95a9d8779204c47dcedb965"
+    },
+    {
+      "verse": "2",
+      "verseId": "4.19.2",
+      "text": "सौभरिरुवाचनाम्ना सहस्रं कालिन्द्या मान्धातस्ते वदाम्यहम् । सर्वसिद्धिकरं दिव्यं श्रीकृष्णवशकारकम् ॥ २ ॥",
+      "transliteration": "saubhariruvācanāmnā sahasraṃ kālindyā māndhātaste vadāmyaham | sarvasiddhikaraṃ divyaṃ śrīkṛṣṇavaśakārakam || 2 ||",
+      "hash": "f2e86d60ce621218c85f920f9de8f6af459e40af531e8d00c539b9f0ba933095"
+    },
+    {
+      "verse": "3",
+      "verseId": "4.19.3",
+      "text": "ॐअस्य श्रीकालिन्दीसहस्रनामस्तोत्रमन्त्रस्य सौभरिऋषिः श्रीयमुना देवताः अनुष्टुप् छन्दः मायाबीजमिति कीलकम् रमाबीजमिति शक्तिः श्रीकलिन्दनन्दिनी प्रसादसिद्ध्यर्थे जपे विनियोगः । अथ ध्यानम् । श्यामामम्भोजनेत्रां सघनघनरुचिं रत्नमञ्जीरकूजत् काञ्जीकेयुरयुक्तां कनकमणीमये बिभ्रतीं कुण्डले द्वे । भ्राजच्छ्रीनीलवस्त्र स्फुरदमलचलद्धारभारां मनोज्ञां ध्यायेन्मार्तण्डपुत्रीं तनुकिरणचयोद्दीप्तपाभिरामाम् ॥ ३ ॥",
+      "transliteration": "oṃasya śrīkālindīsahasranāmastotramantrasya saubhariṛṣiḥ śrīyamunā devatāḥ anuṣṭup chandaḥ māyābījamiti kīlakam ramābījamiti śaktiḥ śrīkalindanandinī prasādasiddhyarthe jape viniyogaḥ | atha dhyānam | śyāmāmambhojanetrāṃ saghanaghanaruciṃ ratnamañjīrakūjat kāñjīkeyurayuktāṃ kanakamaṇīmaye bibhratīṃ kuṇḍale dve | bhrājacchrīnīlavastra sphuradamalacaladdhārabhārāṃ manojñāṃ dhyāyenmārtaṇḍaputrīṃ tanukiraṇacayoddīptapābhirāmām || 3 ||",
+      "hash": "f6da93b1dca35c0580ebdb0c96465fcf27de3aa822cea4f00df04ab72f0f3060"
+    },
+    {
+      "verse": "4",
+      "verseId": "4.19.4",
+      "text": "इति ध्यानम् । ॐकालिन्दी यमुना कृष्णा कृष्णरूपा सनातनी । कृष्णवामांससम्भूता परमानदरुपिणी ॥ ४ ॥",
+      "transliteration": "iti dhyānam | oṃkālindī yamunā kṛṣṇā kṛṣṇarūpā sanātanī | kṛṣṇavāmāṃsasambhūtā paramānadarupiṇī || 4 ||",
+      "hash": "e6d24ec87c72751c492009cdf7fcac0c118a9b5f467a255984d29b4365a88e2f"
+    },
+    {
+      "verse": "5",
+      "verseId": "4.19.5",
+      "text": "गोलोकवासिनी श्यामा वृन्दावनविनोदिनी । राधासखी रासलीला रासमण्डलमण्डनी ॥ ५ ॥",
+      "transliteration": "golokavāsinī śyāmā vṛndāvanavinodinī | rādhāsakhī rāsalīlā rāsamaṇḍalamaṇḍanī || 5 ||",
+      "hash": "da8cf7f08c9c22febaae2176aa22cfa798bc3fbf3cf56609c180198bd755abf1"
+    },
+    {
+      "verse": "6",
+      "verseId": "4.19.6",
+      "text": "निकुञ्जमाधवीवल्ली रङ्गवल्ली मनोहरा । श्रीरासमण्डलीभूता यूथीभूता हरिप्रिया ॥ ६ ॥",
+      "transliteration": "nikuñjamādhavīvallī raṅgavallī manoharā | śrīrāsamaṇḍalībhūtā yūthībhūtā haripriyā || 6 ||",
+      "hash": "1ad978bf7c2a3fa82d4bc64c5c5786a22a0662bc52b06b773cc0d89cc4c34b71"
+    },
+    {
+      "verse": "7",
+      "verseId": "4.19.7",
+      "text": "गोलोकतटिनी दिव्या निकुञ्जतलवासिनी । दीर्घोर्मिवेग गम्भीरा पुष्पपल्लववाहिनी ॥ ७ ॥",
+      "transliteration": "golokataṭinī divyā nikuñjatalavāsinī | dīrghormivega gambhīrā puṣpapallavavāhinī || 7 ||",
+      "hash": "ab10c4a8d4ff2c87f20ad1a7bae9aa693fd5a63d4394ca1a326db3380895195f"
+    },
+    {
+      "verse": "8",
+      "verseId": "4.19.8",
+      "text": "घनश्यामा मेघमाला बलाका पद्ममालिनी । परिपूर्णतमा पूर्णा पूर्णब्रह्मप्रिया परा ॥ ८ ॥",
+      "transliteration": "ghanaśyāmā meghamālā balākā padmamālinī | paripūrṇatamā pūrṇā pūrṇabrahmapriyā parā || 8 ||",
+      "hash": "db6b3ad32060d40b9c387dd541e398a440e3f284722a6ff29f9259ea43b57be6"
+    },
+    {
+      "verse": "9",
+      "verseId": "4.19.9",
+      "text": "महावेगवती साक्षान्निकुञ्जद्वारनिर्गता । महानदी मन्दगतिर्विरजा वेगभेदनी ॥ ९ ॥",
+      "transliteration": "mahāvegavatī sākṣānnikuñjadvāranirgatā | mahānadī mandagatirvirajā vegabhedanī || 9 ||",
+      "hash": "6e45e9067a33855600dce1ce1c8cf29834f7632c7ccef766f13109b2996e4939"
+    },
+    {
+      "verse": "10",
+      "verseId": "4.19.10",
+      "text": "अनेकब्रह्माण्डगता ब्रह्मद्रवसमाकुला । गङ्गामिश्रा निर्जलाभा निर्मला सरितां वरा ॥ १० ॥",
+      "transliteration": "anekabrahmāṇḍagatā brahmadravasamākulā | gaṅgāmiśrā nirjalābhā nirmalā saritāṃ varā || 10 ||",
+      "hash": "5f51f32588d3afe3de4af055d9f90e54012c5942becdb502775c4cbbf3c41f4b"
+    },
+    {
+      "verse": "11",
+      "verseId": "4.19.11",
+      "text": "रत्नबद्धोभयतटी हंसपद्मादिसङ्कुला । नदी निर्मलपानीया सर्वब्रह्माण्डपावनी ॥ ११ ॥",
+      "transliteration": "ratnabaddhobhayataṭī haṃsapadmādisaṅkulā | nadī nirmalapānīyā sarvabrahmāṇḍapāvanī || 11 ||",
+      "hash": "8e72628975f1c3593a61496182b8dea395bb268fdaec0bd799f7cdf6d8b4f5d2"
+    },
+    {
+      "verse": "12",
+      "verseId": "4.19.12",
+      "text": "वैकुण्ठपरिखीभूता परिखा पापहारिणी । ब्रह्मलोकगता ब्राह्मी स्वर्गा स्वर्गनिवासिनी ॥ १२ ॥",
+      "transliteration": "vaikuṇṭhaparikhībhūtā parikhā pāpahāriṇī | brahmalokagatā brāhmī svargā svarganivāsinī || 12 ||",
+      "hash": "c0808028ab6c0030e77ed542eb6bce1851eae39c0965a296377b5931ae04cc81"
+    },
+    {
+      "verse": "13",
+      "verseId": "4.19.13",
+      "text": "उल्लसन्ती प्रोत्पतन्ती मेरुमाला महोज्ज्वला । श्रीगङ्गाम्भःशिखरिणी गण्डशैलविभेदिनी ॥ १३ ॥",
+      "transliteration": "ullasantī protpatantī merumālā mahojjvalā | śrīgaṅgāmbhaḥśikhariṇī gaṇḍaśailavibhedinī || 13 ||",
+      "hash": "b00abb172dbf5a6008c75fb5d4a555185bbf5a97b6ddeba40c59013e6e9295fa"
+    },
+    {
+      "verse": "14",
+      "verseId": "4.19.14",
+      "text": "देशान्पुनन्ती गच्छन्ती वहन्ती भूमिमध्यगा । मार्तण्डतनुजा पुण्या कलिन्दगिरिनन्दिनी ॥ १४ ॥",
+      "transliteration": "deśānpunantī gacchantī vahantī bhūmimadhyagā | mārtaṇḍatanujā puṇyā kalindagirinandinī || 14 ||",
+      "hash": "ab04abc1ca6d6d93452eb39bd52b131eed5a4032f68b127325ee96ce86eb26e4"
+    },
+    {
+      "verse": "15",
+      "verseId": "4.19.15",
+      "text": "यमस्वसा मन्दहासा सुद्विजा रचिताम्बरा । नीलाम्बरा पद्ममुखी चरन्ती चारुदर्शना ॥ १५ ॥",
+      "transliteration": "yamasvasā mandahāsā sudvijā racitāmbarā | nīlāmbarā padmamukhī carantī cārudarśanā || 15 ||",
+      "hash": "34ba591873816834b3bbca2a276aec2acc3f0d10fa2330d9bcc116dab3990258"
+    },
+    {
+      "verse": "16",
+      "verseId": "4.19.16",
+      "text": "रम्भोरूः पद्मनयना माधवी प्रमदोत्तमा । तपश्चरन्ती सुश्रोणी कूजन्नूपुरमेखला ॥ १६ ॥",
+      "transliteration": "rambhorūḥ padmanayanā mādhavī pramadottamā | tapaścarantī suśroṇī kūjannūpuramekhalā || 16 ||",
+      "hash": "17879ef16f5a4f246cb6461198a186b2c079d6c569c281e084d7e419a2efce75"
+    },
+    {
+      "verse": "17",
+      "verseId": "4.19.17",
+      "text": "जलस्थिता श्यामलाङ्गी खाण्डवाभा विहारिणी । गाण्डीविभाषिणी वन्या श्रीकृष्णं वरमिच्छती ॥ १७ ॥",
+      "transliteration": "jalasthitā śyāmalāṅgī khāṇḍavābhā vihāriṇī | gāṇḍīvibhāṣiṇī vanyā śrīkṛṣṇaṃ varamicchatī || 17 ||",
+      "hash": "6ebcb5052eb832bd28c750be9b944177d33567311a4fb27ff3eda26af1a82268"
+    },
+    {
+      "verse": "18",
+      "verseId": "4.19.18",
+      "text": "द्वारकागमना राज्ञी पट्टराज्ञी परङ्गता । महाराज्ञी रत्नभूषा गोमतीतीरचारिणी ॥ १८ ॥",
+      "transliteration": "dvārakāgamanā rājñī paṭṭarājñī paraṅgatā | mahārājñī ratnabhūṣā gomatītīracāriṇī || 18 ||",
+      "hash": "1b8e0eec64536f90edca10c2398d99a1905b85c064e3a530ea81f3771b0640ad"
+    },
+    {
+      "verse": "19",
+      "verseId": "4.19.19",
+      "text": "स्वकीया च सुखा स्वार्था स्वभक्तकार्यसाधिनी । नवलाङ्गाबला मुग्धा वराङ्गा वामलोचना ॥ १९ ॥",
+      "transliteration": "svakīyā ca sukhā svārthā svabhaktakāryasādhinī | navalāṅgābalā mugdhā varāṅgā vāmalocanā || 19 ||",
+      "hash": "efad6e7fe68e9f8af99d9de30ed18a399298822ed7f6cad0b556f61c940c5cff"
+    },
+    {
+      "verse": "20",
+      "verseId": "4.19.20",
+      "text": "अज्ञातयौवना दीना प्रभाकान्तिर्द्युतिश्छविः । सुशोभा परमा कीर्तिः कुशलाऽज्ञातयौवना ॥ २० ॥",
+      "transliteration": "ajñātayauvanā dīnā prabhākāntirdyutiśchaviḥ | suśobhā paramā kīrtiḥ kuśalā'jñātayauvanā || 20 ||",
+      "hash": "d6363eda38946e311e6a968353976c4c24b6230ad87ab55e8bebcc3d7a9fcbbc"
+    },
+    {
+      "verse": "21",
+      "verseId": "4.19.21",
+      "text": "नवोढा मध्यगा मध्या प्रौढिः प्रौढा प्रगल्भका । धीराऽधीरा धैर्यधरा जेष्ठा श्रेष्ठा कुलाङ्गना ॥ २१ ॥",
+      "transliteration": "navoḍhā madhyagā madhyā prauḍhiḥ prauḍhā pragalbhakā | dhīrā'dhīrā dhairyadharā jeṣṭhā śreṣṭhā kulāṅganā || 21 ||",
+      "hash": "11bde5a0eba2b70ffc0d84f9e029cb8b5041623a30b869a8847bb8b917af3317"
+    },
+    {
+      "verse": "22",
+      "verseId": "4.19.22",
+      "text": "क्षणप्रभा चञ्चलार्चा विद्युत्सौदामिनी तडित् । स्वाधीनपतिका लक्ष्मीः पुष्टा स्वाधीनभर्तृका ॥ २२ ॥",
+      "transliteration": "kṣaṇaprabhā cañcalārcā vidyutsaudāminī taḍit | svādhīnapatikā lakṣmīḥ puṣṭā svādhīnabhartṛkā || 22 ||",
+      "hash": "f428b1f4b55bffac75a3b727015e54d1a44a6d2528d6781d7ecc9a4144600dce"
+    },
+    {
+      "verse": "23",
+      "verseId": "4.19.23",
+      "text": "कलहान्तरिता भीरुरिच्छाप्रोत्कण्ठिताकुला । कशिपुस्था दिव्यशय्या गोविन्दहृतमानसा ॥ २३ ॥",
+      "transliteration": "kalahāntaritā bhīruricchāprotkaṇṭhitākulā | kaśipusthā divyaśayyā govindahṛtamānasā || 23 ||",
+      "hash": "ade56fc63f80f71d59ecc7e867fef14dd345ad409d1eff777360ccde57c66f39"
+    },
+    {
+      "verse": "24",
+      "verseId": "4.19.24",
+      "text": "खण्डिताखण्डशोभाढ्या विप्रलब्धाभिसारिका । विरहार्ता विरहिणी नारी प्रोषितभर्तृका ॥ २४ ॥",
+      "transliteration": "khaṇḍitākhaṇḍaśobhāḍhyā vipralabdhābhisārikā | virahārtā virahiṇī nārī proṣitabhartṛkā || 24 ||",
+      "hash": "2a7ef1788a6bb57112bfe7746c2b9fd64dec41c743f48e210cac0ecd103de9d5"
+    },
+    {
+      "verse": "25",
+      "verseId": "4.19.25",
+      "text": "मानिनी मानदा प्राज्ञा मन्दारवनवासिनी । झङ्कारिणी झणत्कारी रणन्मञ्जीरनूपुरा ॥ २५ ॥",
+      "transliteration": "māninī mānadā prājñā mandāravanavāsinī | jhaṅkāriṇī jhaṇatkārī raṇanmañjīranūpurā || 25 ||",
+      "hash": "9bd0d46582a17d2bc72ec8a677e838d6c339726046c2ea7d33ecb81b085a5b58"
+    },
+    {
+      "verse": "26",
+      "verseId": "4.19.26",
+      "text": "मेखलाऽमेखला काञ्ची काञ्चीनी काञ्चनामयी । कञ्चुकी कञ्चुकमणिः श्रीकण्ठाढ्या महामणिः ॥ २६ ॥",
+      "transliteration": "mekhalā'mekhalā kāñcī kāñcīnī kāñcanāmayī | kañcukī kañcukamaṇiḥ śrīkaṇṭhāḍhyā mahāmaṇiḥ || 26 ||",
+      "hash": "ad3eb173b2ba7dde4138514458c4f9ece815523a5a35f82ca05ec7afe3e333fe"
+    },
+    {
+      "verse": "27",
+      "verseId": "4.19.27",
+      "text": "श्रीहारिणी पद्महारा मुक्ता मुक्तफलार्चिता । रत्नकङ्कणकेयूरा स्फुरदङ्गुलिभूषणा ॥ २७ ॥",
+      "transliteration": "śrīhāriṇī padmahārā muktā muktaphalārcitā | ratnakaṅkaṇakeyūrā sphuradaṅgulibhūṣaṇā || 27 ||",
+      "hash": "f1d38d29cce1c70e8f7db43326f2afe5759159512fd488b762394d8cebadb186"
+    },
+    {
+      "verse": "28",
+      "verseId": "4.19.28",
+      "text": "दर्पणा दर्पणीभूता दुष्टदर्पविनाशिनी । कम्बुग्रीवा कम्बुधरा ग्रैवेयकविराजिता ॥ २८ ॥",
+      "transliteration": "darpaṇā darpaṇībhūtā duṣṭadarpavināśinī | kambugrīvā kambudharā graiveyakavirājitā || 28 ||",
+      "hash": "6ee75c0e614a91857b31e28fbc95393b87826cfedb0e949038d5b2693f7fdd35"
+    },
+    {
+      "verse": "29",
+      "verseId": "4.19.29",
+      "text": "ताटङ्किनी दन्तधरा हेमकुण्डलमण्डिता । शिखाभूषा भालपुष्पा नासामौक्तिकशोभिता ॥ २९ ॥",
+      "transliteration": "tāṭaṅkinī dantadharā hemakuṇḍalamaṇḍitā | śikhābhūṣā bhālapuṣpā nāsāmauktikaśobhitā || 29 ||",
+      "hash": "55ae2e180158964bc0d81c4367722778e6fa5a48f1e02d5a58af72910617561a"
+    },
+    {
+      "verse": "30",
+      "verseId": "4.19.30",
+      "text": "मणिभूमिगता देवी रैवताद्रिविहारिणी । वृन्दावनगता वृन्दा वृन्दारण्यनिवासिनी ॥ ३० ॥",
+      "transliteration": "maṇibhūmigatā devī raivatādrivihāriṇī | vṛndāvanagatā vṛndā vṛndāraṇyanivāsinī || 30 ||",
+      "hash": "1b6ab4b7a562ab5d87b03eb980d3e7af9b7dac575fa167dd2b6ef9aed83da630"
+    },
+    {
+      "verse": "31",
+      "verseId": "4.19.31",
+      "text": "वृन्दावनलता माध्वी वृन्दारण्यविभूषणा । सौन्दर्यलहरी लक्ष्मीर्मथुरातीर्थवासिनी ॥ ३१ ॥",
+      "transliteration": "vṛndāvanalatā mādhvī vṛndāraṇyavibhūṣaṇā | saundaryalaharī lakṣmīrmathurātīrthavāsinī || 31 ||",
+      "hash": "1a8972e5270f0e0b6d6f6a2d560cb27f375a397854c12f5851e00c230abb44da"
+    },
+    {
+      "verse": "32",
+      "verseId": "4.19.32",
+      "text": "विश्रान्तवासिनी काम्या रम्या गोकुलवासिनी । रमणस्थलशोभाढ्या महावनमहानदी ॥ ३२ ॥",
+      "transliteration": "viśrāntavāsinī kāmyā ramyā gokulavāsinī | ramaṇasthalaśobhāḍhyā mahāvanamahānadī || 32 ||",
+      "hash": "ab1b765442840ad338311d1f175e4de6435fe0a0fbf548412df136c9bcbdd62a"
+    },
+    {
+      "verse": "33",
+      "verseId": "4.19.33",
+      "text": "प्रणता प्रोन्नता पुष्टा भारती भरतार्चिता । तीर्थराजगतिर्गोत्रा गङ्गासागरसङ्गमा ॥ ३३ ॥",
+      "transliteration": "praṇatā pronnatā puṣṭā bhāratī bharatārcitā | tīrtharājagatirgotrā gaṅgāsāgarasaṅgamā || 33 ||",
+      "hash": "38bba7041f23ea9730806c00f4b99e29cb65f860a0b2ffd5367be5682c4c4ee2"
+    },
+    {
+      "verse": "34",
+      "verseId": "4.19.34",
+      "text": "सप्ताब्धिभेदिनी लोला सप्तद्वीपगता बलात् । लुठन्ती शैलान् भिद्यन्ती स्फुरन्ती वेगवत्तरा ॥ ३४ ॥",
+      "transliteration": "saptābdhibhedinī lolā saptadvīpagatā balāt | luṭhantī śailān bhidyantī sphurantī vegavattarā || 34 ||",
+      "hash": "4edde09adf607fbcdfb3851b1387656e78e575b4bca9499c97bd80d00f083047"
+    },
+    {
+      "verse": "35",
+      "verseId": "4.19.35",
+      "text": "काञ्चनी कञ्चनीभूमिः काञ्चनीभूमिभाविता । लोकदृष्टिर्लोकलीला लोकालोकाचलार्चिता ॥ ३५ ॥",
+      "transliteration": "kāñcanī kañcanībhūmiḥ kāñcanībhūmibhāvitā | lokadṛṣṭirlokalīlā lokālokācalārcitā || 35 ||",
+      "hash": "0592464d1db4f8ff696f26640bb7aa14dd561e609fe8dfdb9a286a52c0f74d03"
+    },
+    {
+      "verse": "36",
+      "verseId": "4.19.36",
+      "text": "शैलोद्गता स्वर्गगता स्वर्गर्चा स्वर्गपूजिता । वृन्दावनी वनाध्यक्षा रक्षा कक्षा तटीपटी ॥ ३६ ॥",
+      "transliteration": "śailodgatā svargagatā svargarcā svargapūjitā | vṛndāvanī vanādhyakṣā rakṣā kakṣā taṭīpaṭī || 36 ||",
+      "hash": "d97b11e154af7f5d7bc295215facd8f4d4a3b3258f5ae52d2d58399f7e9acfae"
+    },
+    {
+      "verse": "37",
+      "verseId": "4.19.37",
+      "text": "असिकुण्डगता कच्छा स्वच्छन्दोच्छलितादिजा । कुहरस्था रथप्रस्था प्रस्था शान्ततराऽऽतुरा ॥ ३७ ॥",
+      "transliteration": "asikuṇḍagatā kacchā svacchandocchalitādijā | kuharasthā rathaprasthā prasthā śāntatarā''turā || 37 ||",
+      "hash": "2274203d0e3a3ca7e140c6e62d1805f4cf2b4efd5be0d9a85a7100496a62fc4c"
+    },
+    {
+      "verse": "38",
+      "verseId": "4.19.38",
+      "text": "अम्बुच्छटा शीकराभा दर्दुरा दार्दुरीधरा । पापाङ्कुशा पापसिंही पापद्रुमकुठारिणी ॥ ३८ ॥",
+      "transliteration": "ambucchaṭā śīkarābhā dardurā dārdurīdharā | pāpāṅkuśā pāpasiṃhī pāpadrumakuṭhāriṇī || 38 ||",
+      "hash": "bdcff0940af211a37a2fb4f6e1685281a64d0488c67e0066a9b7705f7c6533c9"
+    },
+    {
+      "verse": "39",
+      "verseId": "4.19.39",
+      "text": "पुण्यसङ्घा पुण्यकीर्तिः पुण्यदा पुण्यवर्द्धिनी । मधोर्वननदी मुख्या अतुला तालवनस्थिता ॥ ३९ ॥",
+      "transliteration": "puṇyasaṅghā puṇyakīrtiḥ puṇyadā puṇyavarddhinī | madhorvananadī mukhyā atulā tālavanasthitā || 39 ||",
+      "hash": "8afc567a8131c24120a0b34da6e9af1be8a47fa2bbb7bfe333e81465bf525d58"
+    },
+    {
+      "verse": "40",
+      "verseId": "4.19.40",
+      "text": "कुमुद्वननदी कुब्जा कुमुदाम्भोजवर्द्धिनी । प्लवरूपा वेगवती सिंहसर्पादिवाहिनी ॥ ४० ॥",
+      "transliteration": "kumudvananadī kubjā kumudāmbhojavarddhinī | plavarūpā vegavatī siṃhasarpādivāhinī || 40 ||",
+      "hash": "d615fa0fe588f127187bba9db4592094118ad8f761f6525e5649020312c422f7"
+    },
+    {
+      "verse": "41",
+      "verseId": "4.19.41",
+      "text": "बहुली बहुदा बह्वी बहुला वनवन्दिता । राधाकुण्डकलाराध्या कृष्णकुण्डजलाश्रिता ॥ ४१ ॥",
+      "transliteration": "bahulī bahudā bahvī bahulā vanavanditā | rādhākuṇḍakalārādhyā kṛṣṇakuṇḍajalāśritā || 41 ||",
+      "hash": "f549a439e0894724cfcf8691bc75373ff224c682f00601b4d15d64c047158fff"
+    },
+    {
+      "verse": "42",
+      "verseId": "4.19.42",
+      "text": "ललिताकुण्डगा घण्टा विशाखाकुण्डमण्डिता । गोविन्दकुण्डनिलया गोपकुण्डतरङ्गिणी ॥ ४२ ॥",
+      "transliteration": "lalitākuṇḍagā ghaṇṭā viśākhākuṇḍamaṇḍitā | govindakuṇḍanilayā gopakuṇḍataraṅgiṇī || 42 ||",
+      "hash": "6dfbe9214c42a72bf6b5856ed6513c1e78c2c52e863d1345f2b81ab28568059e"
+    },
+    {
+      "verse": "43",
+      "verseId": "4.19.43",
+      "text": "श्रीगङ्गा मानसी गङ्गा कुसुमाम्बरभाविनी । गोवर्धिनी गोधनाढ्या मयूरी वरवर्णिनी ॥ ४३ ॥",
+      "transliteration": "śrīgaṅgā mānasī gaṅgā kusumāmbarabhāvinī | govardhinī godhanāḍhyā mayūrī varavarṇinī || 43 ||",
+      "hash": "04dcf52d1436c258f22df22e6f9d5f49832a5551b008a5f3b15674431471d61c"
+    },
+    {
+      "verse": "44",
+      "verseId": "4.19.44",
+      "text": "सारसी नीलकण्ठाभा कूजत्कोकिलपोतकी । गिरिराजप्रसूर्भूरिरातपत्राऽऽतपत्रिणी ॥ ४४ ॥",
+      "transliteration": "sārasī nīlakaṇṭhābhā kūjatkokilapotakī | girirājaprasūrbhūrirātapatrā''tapatriṇī || 44 ||",
+      "hash": "0c46b8cb90018328d44d409e8959179f20416731d3587105b22f0720e041be2f"
+    },
+    {
+      "verse": "45",
+      "verseId": "4.19.45",
+      "text": "गोवर्धनाङ्का गोदन्ती दिव्यौषधिनिधिः सृतिः । पारदी पारदमयी नारदी शारदी भृतिः ॥ ४५ ॥",
+      "transliteration": "govardhanāṅkā godantī divyauṣadhinidhiḥ sṛtiḥ | pāradī pāradamayī nāradī śāradī bhṛtiḥ || 45 ||",
+      "hash": "3deaca9d4704c9698b9c2e79ddd6521bb86783113ad4f570fcd4e966d340b16a"
+    },
+    {
+      "verse": "46",
+      "verseId": "4.19.46",
+      "text": "श्रीकृष्णचरणाङ्कस्था कामा कामवनाञ्चिता । कामाटवी नन्दिनी च नन्दग्राममहीधरा ॥ ४६ ॥",
+      "transliteration": "śrīkṛṣṇacaraṇāṅkasthā kāmā kāmavanāñcitā | kāmāṭavī nandinī ca nandagrāmamahīdharā || 46 ||",
+      "hash": "6e7c909517d8b54b5a028ffb67d23e2e85762b740433f3b42b49364fdae28f3c"
+    },
+    {
+      "verse": "47",
+      "verseId": "4.19.47",
+      "text": "बृहत्सानुद्युतिः प्रोता नन्दीश्वरसमन्विता । काकली कोकिलमयी भाण्डीरकुशकौशला ॥ ४७ ॥",
+      "transliteration": "bṛhatsānudyutiḥ protā nandīśvarasamanvitā | kākalī kokilamayī bhāṇḍīrakuśakauśalā || 47 ||",
+      "hash": "86347830bd66687fbf99c4c6d910c4bab5038352ad4c015d4694e1c6eafb98b9"
+    },
+    {
+      "verse": "48",
+      "verseId": "4.19.48",
+      "text": "लोहार्गलप्रदा कारा काश्मीरवसनावृता । बर्हिषदी शोणपुरी शूरक्षेत्रपुराधिका ॥ ४८ ॥",
+      "transliteration": "lohārgalapradā kārā kāśmīravasanāvṛtā | barhiṣadī śoṇapurī śūrakṣetrapurādhikā || 48 ||",
+      "hash": "d26b67dcc63f732f69973341387bc559912529c187a3b102a74041df2aff9f47"
+    },
+    {
+      "verse": "49",
+      "verseId": "4.19.49",
+      "text": "नानाऽऽभरणशोभाढ्या नानावर्णसमन्विता । नानानारीकन्दबाढ्या रङ्गा रङ्गमहीरुहा ॥ ४९ ॥",
+      "transliteration": "nānā''bharaṇaśobhāḍhyā nānāvarṇasamanvitā | nānānārīkandabāḍhyā raṅgā raṅgamahīruhā || 49 ||",
+      "hash": "c9c3794f425c7fb8c81c0515cf27f322ce0d5a731ed4feaf7259e9352d3f4a09"
+    },
+    {
+      "verse": "50",
+      "verseId": "4.19.50",
+      "text": "नानालोकगताभ्यर्चिः नानाजलसमन्विता । स्त्रीरत्नं रत्ननिलया ललनारत्नरञ्जिनी ॥ ५० ॥",
+      "transliteration": "nānālokagatābhyarciḥ nānājalasamanvitā | strīratnaṃ ratnanilayā lalanāratnarañjinī || 50 ||",
+      "hash": "0cfa5094b6405d459697ac2e2ff82aab3347a7732f0261ce3ad63974fdfcbfcf"
+    },
+    {
+      "verse": "51",
+      "verseId": "4.19.51",
+      "text": "रङ्गिणी रङ्गभूमाढ्या रङ्गा रङ्गमहीरुहा । राजविद्या राजगुह्या जगत्कीर्तिर्घनाऽघना ॥ ५१ ॥",
+      "transliteration": "raṅgiṇī raṅgabhūmāḍhyā raṅgā raṅgamahīruhā | rājavidyā rājaguhyā jagatkīrtirghanā'ghanā || 51 ||",
+      "hash": "580404b8db0d6d51e227c6468b28338a7ebdeef1712925732c124b164eee9492"
+    },
+    {
+      "verse": "52",
+      "verseId": "4.19.52",
+      "text": "विलोलघण्टा कृष्णाङ्गा कृष्णदेहसमुद्भवा । नीलपङ्कजवर्णाभा नीलपङ्कजहारिणी ॥ ५२ ॥",
+      "transliteration": "vilolaghaṇṭā kṛṣṇāṅgā kṛṣṇadehasamudbhavā | nīlapaṅkajavarṇābhā nīlapaṅkajahāriṇī || 52 ||",
+      "hash": "7aab299b6df5eb1cc392968eca1e8aee280d6c9747a0df561ccc0cee6ebca4d0"
+    },
+    {
+      "verse": "53",
+      "verseId": "4.19.53",
+      "text": "निलाभा नीलपद्माढ्या नीलाम्भोरुहवासिनी । नागवल्ली नागपुरी नागवल्लीदलार्चिता ॥ ५३ ॥",
+      "transliteration": "nilābhā nīlapadmāḍhyā nīlāmbhoruhavāsinī | nāgavallī nāgapurī nāgavallīdalārcitā || 53 ||",
+      "hash": "038bab591266e2ee774e5538d68563e5a4d1fe5d297624f12c5adbaf26c22b96"
+    },
+    {
+      "verse": "54",
+      "verseId": "4.19.54",
+      "text": "ताम्बूलचर्चिता चर्चा मकरन्दमनोहरा । सकेसरा केसरिणी केशपाशाभिशोभिता ॥ ५४ ॥",
+      "transliteration": "tāmbūlacarcitā carcā makarandamanoharā | sakesarā kesariṇī keśapāśābhiśobhitā || 54 ||",
+      "hash": "0151dc521b06806c3d802b2fb62d0d90880ffbc8a6bae1d6f36c08481a9f7eab"
+    },
+    {
+      "verse": "55",
+      "verseId": "4.19.55",
+      "text": "कज्जलाभा कज्जलाक्ता कज्जली कलिताञ्जना । अलक्तचरणा ताम्रा लाला ताम्रीकृताम्बरा ॥ ५५ ॥",
+      "transliteration": "kajjalābhā kajjalāktā kajjalī kalitāñjanā | alaktacaraṇā tāmrā lālā tāmrīkṛtāmbarā || 55 ||",
+      "hash": "923cc35cc8ba93706c2be1323b404fbce339f6e3033c00409c5fdac44f936957"
+    },
+    {
+      "verse": "56",
+      "verseId": "4.19.56",
+      "text": "सिन्दूरिताऽलिप्तवाणी सुश्रीः श्रीखण्डमण्डिता । पाटीरपङ्कवसना जटामांसीरुचाम्बरा ॥ ५६ ॥",
+      "transliteration": "sindūritā'liptavāṇī suśrīḥ śrīkhaṇḍamaṇḍitā | pāṭīrapaṅkavasanā jaṭāmāṃsīrucāmbarā || 56 ||",
+      "hash": "1f1401430e2e300caf5772c49dc6284672179d556aae1cc2948e57ad3537f44c"
+    },
+    {
+      "verse": "57",
+      "verseId": "4.19.57",
+      "text": "आगर्य्यगुरुगन्धाक्ता तगराश्रितमारुता । सुगन्धितैलरुचिरा कुन्तलालिः सकुन्तला ॥ ५७ ॥",
+      "transliteration": "āgaryyagurugandhāktā tagarāśritamārutā | sugandhitailarucirā kuntalāliḥ sakuntalā || 57 ||",
+      "hash": "c3f90dcd687a858822f8a01a0b8b80e0ea489ae0364314ffe4f995145aa976f2"
+    },
+    {
+      "verse": "58",
+      "verseId": "4.19.58",
+      "text": "शकुन्तलाऽपांसुला च पातिव्रत्यपरायणा । सूर्यप्रभा सूर्यकन्या सूर्यदेहसमुद्भवा ॥ ५८ ॥",
+      "transliteration": "śakuntalā'pāṃsulā ca pātivratyaparāyaṇā | sūryaprabhā sūryakanyā sūryadehasamudbhavā || 58 ||",
+      "hash": "80483e1cb871ffea700d3bc0fda85f9cd9882887396f5969bdfd8d27d4a964a7"
+    },
+    {
+      "verse": "59",
+      "verseId": "4.19.59",
+      "text": "कोटिसूर्यप्रतीकाशा सूर्यजा सूर्यनन्दिनी । सञ्ज्ञा सञ्ज्ञासुता स्वेच्छा सञ्ज्ञामोदप्रदायिनी ॥ ५९ ॥",
+      "transliteration": "koṭisūryapratīkāśā sūryajā sūryanandinī | sañjñā sañjñāsutā svecchā sañjñāmodapradāyinī || 59 ||",
+      "hash": "f4c457b365c591547ad5955099265225e4dd005350130c0a1bfd2dd1d48ffcf8"
+    },
+    {
+      "verse": "60",
+      "verseId": "4.19.60",
+      "text": "सञ्ज्ञापुत्री स्फुरच्छाया तपती तापकारिणी । सावर्ण्यानुभवा वेदी वडवा सौख्यदायिनी ॥ ६० ॥",
+      "transliteration": "sañjñāputrī sphuracchāyā tapatī tāpakāriṇī | sāvarṇyānubhavā vedī vaḍavā saukhyadāyinī || 60 ||",
+      "hash": "934ff064284fc8b54fe353b32be09bed614d716a63402f8570f0eeb26c669cb4"
+    },
+    {
+      "verse": "61",
+      "verseId": "4.19.61",
+      "text": "शनैश्चरानुजा कीला चन्द्रवंशविवर्द्धिनी । चन्द्रवंशवधूश्चद्रा चन्द्रावलिसहायिनी ॥ ६१ ॥",
+      "transliteration": "śanaiścarānujā kīlā candravaṃśavivarddhinī | candravaṃśavadhūścadrā candrāvalisahāyinī || 61 ||",
+      "hash": "639f7693c4dcd3720361a28deec771db58f3b47e7e3b69d2ba4638eab4691e5e"
+    },
+    {
+      "verse": "62",
+      "verseId": "4.19.62",
+      "text": "चन्द्रावती चन्द्रलेखा चन्द्रकान्तानुगांशुका । भैरवी पिङ्गलाशङ्की लीलावत्यागरीमयी ॥ ६२ ॥",
+      "transliteration": "candrāvatī candralekhā candrakāntānugāṃśukā | bhairavī piṅgalāśaṅkī līlāvatyāgarīmayī || 62 ||",
+      "hash": "3418fa6da4e40badf73c57d5f49e53cea759da8c7381d468f6a7f1e104471818"
+    },
+    {
+      "verse": "63",
+      "verseId": "4.19.63",
+      "text": "धनश्रीर्देवगान्धारी स्वर्मणिर्गुणवर्द्धिनी । व्रजमल्ला बन्धकारी विचित्रा जयकारिणी ॥ ६३ ॥",
+      "transliteration": "dhanaśrīrdevagāndhārī svarmaṇirguṇavarddhinī | vrajamallā bandhakārī vicitrā jayakāriṇī || 63 ||",
+      "hash": "9e508d006232ae715eecc647849ff0dd52d0d3f2f91965724b18bf25f62d7fe1"
+    },
+    {
+      "verse": "64",
+      "verseId": "4.19.64",
+      "text": "गान्धारी मञ्जरी टोडी गुर्ज्जर्य्यासावरी जया । कर्णाटी रागिणी गौरी वैराटी गौरवाटिका ॥ ६४ ॥",
+      "transliteration": "gāndhārī mañjarī ṭoḍī gurjjaryyāsāvarī jayā | karṇāṭī rāgiṇī gaurī vairāṭī gauravāṭikā || 64 ||",
+      "hash": "84708dea5defdaaea52b6a38917ef244d1756287e92d64ee70a953af084ec926"
+    },
+    {
+      "verse": "65",
+      "verseId": "4.19.65",
+      "text": "चतुश्चन्द्रा कला हेरी तैलङ्गी विजयावती । ताली तलस्वरा गाना क्रियामात्रप्रकाशिनी ॥ ६५ ॥",
+      "transliteration": "catuścandrā kalā herī tailaṅgī vijayāvatī | tālī talasvarā gānā kriyāmātraprakāśinī || 65 ||",
+      "hash": "eaa162c50798567a8aaba00da8b2d471986b29fd033e76af6ffa16305a340f59"
+    },
+    {
+      "verse": "66",
+      "verseId": "4.19.66",
+      "text": "वैशाखी चाचला चारुर्माचारी घूघटी घटा । वैहागरी सोरठीशा कैदारी जलधारिका ॥ ६६ ॥",
+      "transliteration": "vaiśākhī cācalā cārurmācārī ghūghaṭī ghaṭā | vaihāgarī soraṭhīśā kaidārī jaladhārikā || 66 ||",
+      "hash": "b352fc0ac1dcbd0c6ccb41f51b3665dd310633e2ea950814565415230073ffe2"
+    },
+    {
+      "verse": "67",
+      "verseId": "4.19.67",
+      "text": "कामाकरश्रीः कल्याणी गौडकल्याणमिश्रिता । राजसञ्जीविनी हेला मन्दारी कामरूपिणी ॥ ६७ ॥",
+      "transliteration": "kāmākaraśrīḥ kalyāṇī gauḍakalyāṇamiśritā | rājasañjīvinī helā mandārī kāmarūpiṇī || 67 ||",
+      "hash": "6623305a9190935d671ea1c7fd1bc99a3c8a07794362b208038a0547541bb944"
+    },
+    {
+      "verse": "68",
+      "verseId": "4.19.68",
+      "text": "सारङ्गी मारुती होढा सागरी कामवादिनी । वैभासी मङ्गला चान्द्री रासमण्डलमण्डना ॥ ६८ ॥",
+      "transliteration": "sāraṅgī mārutī hoḍhā sāgarī kāmavādinī | vaibhāsī maṅgalā cāndrī rāsamaṇḍalamaṇḍanā || 68 ||",
+      "hash": "0f91dbf4f1d578d3c0c203c0c3f523777a7347bf06b8a9d3dfa0e9333fe08ce2"
+    },
+    {
+      "verse": "69",
+      "verseId": "4.19.69",
+      "text": "कामधेनुः कामलता कामदा कमनीयका । कल्पवृक्षस्थली स्थूला सुधासौधनिवासिनी ॥ ६९ ॥",
+      "transliteration": "kāmadhenuḥ kāmalatā kāmadā kamanīyakā | kalpavṛkṣasthalī sthūlā sudhāsaudhanivāsinī || 69 ||",
+      "hash": "41fb4651288a09d36735ac07d38cf46d9a651b28cbebf085d5511dcf3e485993"
+    },
+    {
+      "verse": "70",
+      "verseId": "4.19.70",
+      "text": "गोलोकवासिनी सुभ्रूः यष्टिभृद्द्वारपालिका । शृङ्गारप्रकरा शृङ्गा स्वच्छा शय्योपकारिका ॥ ७० ॥",
+      "transliteration": "golokavāsinī subhrūḥ yaṣṭibhṛddvārapālikā | śṛṅgāraprakarā śṛṅgā svacchā śayyopakārikā || 70 ||",
+      "hash": "e3aafc6f8ee977465c3fb31b4a3d49ff7340cad1918bb26426800d0b555c1fa6"
+    },
+    {
+      "verse": "71",
+      "verseId": "4.19.71",
+      "text": "पार्षदा सुसखीसेव्या श्रीवृन्दावनपालिका । निकुञभृत्कुञ्जपुञ्जा गुञ्जाभरणभूषिता ॥ ७१ ॥",
+      "transliteration": "pārṣadā susakhīsevyā śrīvṛndāvanapālikā | nikuñabhṛtkuñjapuñjā guñjābharaṇabhūṣitā || 71 ||",
+      "hash": "85ddb8f8ea73652ccf4868686f3dabd6d6521990c559d9d4d7eea892b3bfcb2e"
+    },
+    {
+      "verse": "72",
+      "verseId": "4.19.72",
+      "text": "निकुञ्जवासिनी प्रोष्या गोवर्धनतटीभवा । विशाखा ललिता रामा नीरुजा मधुमाधवी ॥ ७२ ॥",
+      "transliteration": "nikuñjavāsinī proṣyā govardhanataṭībhavā | viśākhā lalitā rāmā nīrujā madhumādhavī || 72 ||",
+      "hash": "1246b36651856869fb5b3188435e40c9b8fd33ba537bec84313f8285a34391c3"
+    },
+    {
+      "verse": "73",
+      "verseId": "4.19.73",
+      "text": "एका नैकसखी शुक्ला सखीमध्या महामनाः । श्रुतिरूपा ऋषिरूपा मैथिलाः कौशलाः स्त्रियः ॥ ७३ ॥",
+      "transliteration": "ekā naikasakhī śuklā sakhīmadhyā mahāmanāḥ | śrutirūpā ṛṣirūpā maithilāḥ kauśalāḥ striyaḥ || 73 ||",
+      "hash": "249cd8e9bd34ab355333fafa3c9973ff504d5091da7468f972527264ca01b6ee"
+    },
+    {
+      "verse": "74",
+      "verseId": "4.19.74",
+      "text": "अयोध्यापुरवासिन्यो यज्ञसीताः पुलिन्दकाः । रमावैकुण्ठवासिन्यः श्वेतद्वीपसखीजनाः ॥ ७४ ॥",
+      "transliteration": "ayodhyāpuravāsinyo yajñasītāḥ pulindakāḥ | ramāvaikuṇṭhavāsinyaḥ śvetadvīpasakhījanāḥ || 74 ||",
+      "hash": "99a44748e907e6a009251f8cf8b235c4ae72df73f1b4dbb76c44d1b35b76b58e"
+    },
+    {
+      "verse": "75",
+      "verseId": "4.19.75",
+      "text": "ऊर्ध्ववैकुण्ठवासिन्यो द्विव्याऽजितपदाश्रिताः । श्रीलोकचलवासिन्यः श्रीसख्यः सागरोद्भवाः ॥ ७५ ॥",
+      "transliteration": "ūrdhvavaikuṇṭhavāsinyo dvivyā'jitapadāśritāḥ | śrīlokacalavāsinyaḥ śrīsakhyaḥ sāgarodbhavāḥ || 75 ||",
+      "hash": "f9568cb42580cc97cac4edfb6f7d40e36e48848dfd6503cc504eb98bebc87f73"
+    },
+    {
+      "verse": "76",
+      "verseId": "4.19.76",
+      "text": "दिव्या अदिव्या दिव्याङ्गा व्याप्तास्त्रिगुणवृत्तयः । भूमिगोप्यो देवनार्यो लता ओषधिवीरूधः ॥ ७६ ॥",
+      "transliteration": "divyā adivyā divyāṅgā vyāptāstriguṇavṛttayaḥ | bhūmigopyo devanāryo latā oṣadhivīrūdhaḥ || 76 ||",
+      "hash": "0e930cbfdc28d91bd259a925b480c72519afe8cba937dd11a0eb7a41787ea02a"
+    },
+    {
+      "verse": "77",
+      "verseId": "4.19.77",
+      "text": "जालन्धर्य्यः सिन्धुसुताः पृथुबर्हिष्मतीभवाः । दिव्याम्बरा अप्सरसः सौतला नागकन्यकाः ॥ ७७ ॥",
+      "transliteration": "jālandharyyaḥ sindhusutāḥ pṛthubarhiṣmatībhavāḥ | divyāmbarā apsarasaḥ sautalā nāgakanyakāḥ || 77 ||",
+      "hash": "0b3df098a8b674748f544e93c91608b6e74ed5e4f87a1fcc91fcd4d7bba1a311"
+    },
+    {
+      "verse": "78",
+      "verseId": "4.19.78",
+      "text": "परं धाम परं ब्रह्म पौरुषा प्रकृतिः परा । तटस्था गुणभूर्गीता गुणागुणमयी गुणा ॥ ७८ ॥",
+      "transliteration": "paraṃ dhāma paraṃ brahma pauruṣā prakṛtiḥ parā | taṭasthā guṇabhūrgītā guṇāguṇamayī guṇā || 78 ||",
+      "hash": "c1fec8f2bdb30f2b528ed83b2125989adb5c06e87bddd00c8d16381c9628ee53"
+    },
+    {
+      "verse": "79",
+      "verseId": "4.19.79",
+      "text": "चिद्घना सदसन्माला दृष्टिर्दृश्या गुणाकरी । महत्तत्वमहङ्कारो मनो बुद्धिः प्रचेतना ॥ ७९ ॥",
+      "transliteration": "cidghanā sadasanmālā dṛṣṭirdṛśyā guṇākarī | mahattatvamahaṅkāro mano buddhiḥ pracetanā || 79 ||",
+      "hash": "633c9d9603b4123889a77148a4beae242207c808ecf4e118bc2a45bc163d4345"
+    },
+    {
+      "verse": "80",
+      "verseId": "4.19.80",
+      "text": "चेतो वृत्तिः स्वान्तरात्मा चतुर्थी चतुरक्षरा । चतुर्व्यूहा चतुर्मूर्तिः व्योमवायुरदो जलम् ॥ ८० ॥",
+      "transliteration": "ceto vṛttiḥ svāntarātmā caturthī caturakṣarā | caturvyūhā caturmūrtiḥ vyomavāyurado jalam || 80 ||",
+      "hash": "0daf5231a18e13f99632b81e71c09eba7fd4c7950d0260e67f78c3ea2caa61bd"
+    },
+    {
+      "verse": "81",
+      "verseId": "4.19.81",
+      "text": "मही शब्दो रसो गन्धः स्पर्शो रूपमनेकधा । कर्मेन्द्रियं कर्ममयी ज्ञानं ज्ञानेन्द्रियं द्विधा ॥ ८१ ॥",
+      "transliteration": "mahī śabdo raso gandhaḥ sparśo rūpamanekadhā | karmendriyaṃ karmamayī jñānaṃ jñānendriyaṃ dvidhā || 81 ||",
+      "hash": "099a5cd58ea8de5d27372b2fef59a0b81ea1fdf27a1ba2eb451a6cecc6cae8ad"
+    },
+    {
+      "verse": "82",
+      "verseId": "4.19.82",
+      "text": "त्रिधाधिभूतमध्यात्ममधिदैवमधिस्थितम् । ज्ञानशक्तिः क्रियाशक्तिः सर्वदेवाधिदेवता ॥ ८२ ॥",
+      "transliteration": "tridhādhibhūtamadhyātmamadhidaivamadhisthitam | jñānaśaktiḥ kriyāśaktiḥ sarvadevādhidevatā || 82 ||",
+      "hash": "f55a3b10113823982de61f82a6357ef09551e146266525f30ab44f5c1d8689e1"
+    },
+    {
+      "verse": "83",
+      "verseId": "4.19.83",
+      "text": "तत्वसङ्घा विराण्मूर्तिः धारणा धारणामयी । श्रुतिः स्मृतिर्वेदमूर्तिः संहिता गर्गसंहिता ॥ ८३ ॥",
+      "transliteration": "tatvasaṅghā virāṇmūrtiḥ dhāraṇā dhāraṇāmayī | śrutiḥ smṛtirvedamūrtiḥ saṃhitā gargasaṃhitā || 83 ||",
+      "hash": "8458e62f025b17015c2f1c552b2edc632ffe839b06d8bcca5251965526ab27f4"
+    },
+    {
+      "verse": "84",
+      "verseId": "4.19.84",
+      "text": "पाराशरी सैव सृष्टिः पारहंसी विधातृका । याज्ञवल्की भागवती श्रीमद्भागवतार्चिता ॥ ८४ ॥",
+      "transliteration": "pārāśarī saiva sṛṣṭiḥ pārahaṃsī vidhātṛkā | yājñavalkī bhāgavatī śrīmadbhāgavatārcitā || 84 ||",
+      "hash": "664a1525138bf99f44a83c6e05277ec9f48028ac95eae7e4c5b606e3523a2670"
+    },
+    {
+      "verse": "85",
+      "verseId": "4.19.85",
+      "text": "रामायणमयी रम्या पुराणपुरुषप्रिया । पुराणमूर्तिः पुण्याङ्गा शास्त्रमूर्तिर्महोन्नता ॥ ८५ ॥",
+      "transliteration": "rāmāyaṇamayī ramyā purāṇapuruṣapriyā | purāṇamūrtiḥ puṇyāṅgā śāstramūrtirmahonnatā || 85 ||",
+      "hash": "4b3099c4db75fc5f19a8821e4b72017f98d1f5087a01d2e5ca27ac75234e394d"
+    },
+    {
+      "verse": "86",
+      "verseId": "4.19.86",
+      "text": "मनीषा धिषणा बुद्धिर्वाणी धीः शेमुषी मतिः । गायत्री वेदसावित्री ब्रह्माणी ब्रह्मलक्षणा ॥ ८६ ॥",
+      "transliteration": "manīṣā dhiṣaṇā buddhirvāṇī dhīḥ śemuṣī matiḥ | gāyatrī vedasāvitrī brahmāṇī brahmalakṣaṇā || 86 ||",
+      "hash": "9877a7d3b5374d043fb32477ab0213d0f329593edf8f439d02b05dd7a54a19ed"
+    },
+    {
+      "verse": "87",
+      "verseId": "4.19.87",
+      "text": "दुर्गाऽपर्णा सती सत्या पार्वती चण्डिकाम्बिका । आर्या दाक्षायणी दाक्षी दक्षयज्ञविघातिनी ॥ ८७ ॥",
+      "transliteration": "durgā'parṇā satī satyā pārvatī caṇḍikāmbikā | āryā dākṣāyaṇī dākṣī dakṣayajñavighātinī || 87 ||",
+      "hash": "218c99d8cadb4c1a9e8fa7574427d0f9e891716665f903a081d06949eb9ecad5"
+    },
+    {
+      "verse": "88",
+      "verseId": "4.19.88",
+      "text": "पुलोजमा शचीन्द्राणी देवी देववरार्पिता । वायुना धारिणी धन्या वायवी वायुवेगगा ॥ ८८ ॥",
+      "transliteration": "pulojamā śacīndrāṇī devī devavarārpitā | vāyunā dhāriṇī dhanyā vāyavī vāyuvegagā || 88 ||",
+      "hash": "d50b0dca64509b2537d828577a49b7aaad6ec5d48fcefb78cefce09afba90d00"
+    },
+    {
+      "verse": "89",
+      "verseId": "4.19.89",
+      "text": "यमानुजा संयमनी सञ्ज्ञा छाया स्फुरद्द्युतिः । रत्नदेवी रत्नवृन्दा तारा तरणिमण्डला ॥ ८९ ॥",
+      "transliteration": "yamānujā saṃyamanī sañjñā chāyā sphuraddyutiḥ | ratnadevī ratnavṛndā tārā taraṇimaṇḍalā || 89 ||",
+      "hash": "93e13da0cb693b485be992d508c9e081c3ba14ff2fa6d225ca64659a76c2c4aa"
+    },
+    {
+      "verse": "90",
+      "verseId": "4.19.90",
+      "text": "रुचिः शान्तिः क्षमा शोभा दया दक्षा द्युतिस्त्रपा । तलतुष्टिर्विभा पुष्टिः सन्तुष्टिः पुष्टभावना ॥ ९० ॥",
+      "transliteration": "ruciḥ śāntiḥ kṣamā śobhā dayā dakṣā dyutistrapā | talatuṣṭirvibhā puṣṭiḥ santuṣṭiḥ puṣṭabhāvanā || 90 ||",
+      "hash": "b78140f1641c340113bb3ef88d0ed078927e7714de148fe0e09b27635f54b5f6"
+    },
+    {
+      "verse": "91",
+      "verseId": "4.19.91",
+      "text": "चतुर्भुजा चारुनेत्रा द्विभुजाऽष्टभुजाऽबला । शङ्खहस्ता पद्महस्ता चक्रहस्ता गदाधरा ॥ ९१ ॥",
+      "transliteration": "caturbhujā cārunetrā dvibhujā'ṣṭabhujā'balā | śaṅkhahastā padmahastā cakrahastā gadādharā || 91 ||",
+      "hash": "9a14c726f16a1e1ca4fddca3b88853551fd4b9df63e9082248cfce6052cc0743"
+    },
+    {
+      "verse": "92",
+      "verseId": "4.19.92",
+      "text": "निषङ्गधारिणी चर्मखड्गपाणिर्धनुर्द्धरा । धनुष्टङ्कारणी योध्री दैत्योद्भटविनाशिनी ॥ ९२ ॥",
+      "transliteration": "niṣaṅgadhāriṇī carmakhaḍgapāṇirdhanurddharā | dhanuṣṭaṅkāraṇī yodhrī daityodbhaṭavināśinī || 92 ||",
+      "hash": "e62d436bf4c35cc6a22da1095828dd79fc510c05e863c4bbfa765bf97b9320ab"
+    },
+    {
+      "verse": "93",
+      "verseId": "4.19.93",
+      "text": "रथस्था गरुडारूढा श्रीकृष्णहृदयस्थिता । वंशीधरा कृष्णवेषा स्रग्विणी वनमालिनी ॥ ९३ ॥",
+      "transliteration": "rathasthā garuḍārūḍhā śrīkṛṣṇahṛdayasthitā | vaṃśīdharā kṛṣṇaveṣā sragviṇī vanamālinī || 93 ||",
+      "hash": "ff3bf3c092d4efe76997462990c8e7d6d3ea31770672cb36e3c3a2ef990387eb"
+    },
+    {
+      "verse": "94",
+      "verseId": "4.19.94",
+      "text": "किरीटधारिणी याना मन्दमन्दगतिर्गतिः । चन्द्रकोटिप्रतीकाशा तन्वी कोमलविग्रहा ॥ ९४ ॥",
+      "transliteration": "kirīṭadhāriṇī yānā mandamandagatirgatiḥ | candrakoṭipratīkāśā tanvī komalavigrahā || 94 ||",
+      "hash": "3f0871bdb63a6d2792da771a5e047132d67414990b27a9cfc775ddf1c7a8bc0c"
+    },
+    {
+      "verse": "95",
+      "verseId": "4.19.95",
+      "text": "भैष्मी भीष्मसुता भीमा रुक्मिणी रूक्मरूपिणी । सत्यभामा जाम्बवती सत्या भद्रा सुदक्षिणा ॥ ९५ ॥",
+      "transliteration": "bhaiṣmī bhīṣmasutā bhīmā rukmiṇī rūkmarūpiṇī | satyabhāmā jāmbavatī satyā bhadrā sudakṣiṇā || 95 ||",
+      "hash": "5c01a7e8dfa7f1217b0e48b3bc1bbe6661b5d645863e20ba15952259ad5bb407"
+    },
+    {
+      "verse": "96",
+      "verseId": "4.19.96",
+      "text": "मित्रविन्दा सखीवृन्दा वृन्दारण्यध्वजोर्ध्वगा । शृङ्गारकारिणी शृङ्गा शृङ्गभूः शृङ्गदा खगा ॥ ९६ ॥",
+      "transliteration": "mitravindā sakhīvṛndā vṛndāraṇyadhvajordhvagā | śṛṅgārakāriṇī śṛṅgā śṛṅgabhūḥ śṛṅgadā khagā || 96 ||",
+      "hash": "03bc6fa74b92516a9e8e2c59494126e1d2525751f6299c3fe29e0ea608a0ac68"
+    },
+    {
+      "verse": "97",
+      "verseId": "4.19.97",
+      "text": "तितिक्षेक्षा स्मृतिःस्पर्धा स्पृहा श्रद्धा स्वनिर्वृतिः । ईशा तृष्णा भिदा प्रीतिः हिंसायाच्ञाक्लमा कृषिः ॥ ९७ ॥",
+      "transliteration": "titikṣekṣā smṛtiḥspardhā spṛhā śraddhā svanirvṛtiḥ | īśā tṛṣṇā bhidā prītiḥ hiṃsāyācñāklamā kṛṣiḥ || 97 ||",
+      "hash": "b8b0bab254864173c8d461b24dad66fef4a0f0c9c72cdd9557dcf7e18c31f69e"
+    },
+    {
+      "verse": "98",
+      "verseId": "4.19.98",
+      "text": "आशा निद्रा योगनिद्रा योगिनी योगदाऽयुगा । निष्ठा प्रतिष्ठा शमितिः सत्वप्रकृतिरुत्तमा ॥ ९८ ॥",
+      "transliteration": "āśā nidrā yoganidrā yoginī yogadā'yugā | niṣṭhā pratiṣṭhā śamitiḥ satvaprakṛtiruttamā || 98 ||",
+      "hash": "593775a17bdca59eb5da29cd0f3bb784f805cc34373a5dfb3d6364ef3f919cb7"
+    },
+    {
+      "verse": "99",
+      "verseId": "4.19.99",
+      "text": "तमःप्रकृतिदुर्मर्षी रजःप्रकृतिरानतिः । क्रियाऽक्रिया कृतिर्ग्लानिः सात्विक्याध्यात्मिकी वृषा ॥ ९९ ॥",
+      "transliteration": "tamaḥprakṛtidurmarṣī rajaḥprakṛtirānatiḥ | kriyā'kriyā kṛtirglāniḥ sātvikyādhyātmikī vṛṣā || 99 ||",
+      "hash": "e83faa3ee3e4a3205b2cc02e3fe34530f6137af4bbe78618b5dcce5e047e3d88"
+    },
+    {
+      "verse": "100",
+      "verseId": "4.19.100",
+      "text": "सेवाशिखामणिर्वृद्धिराहूतिः पिङ्गलोद्भवा । नागभाषा नागभूषा नागरी नगरी नगा ॥ १०० ॥",
+      "transliteration": "sevāśikhāmaṇirvṛddhirāhūtiḥ piṅgalodbhavā | nāgabhāṣā nāgabhūṣā nāgarī nagarī nagā || 100 ||",
+      "hash": "9467e16c24611d6fc221c5eeb38fa6a6f144ee730f44f8c1d5117e7426167904"
+    },
+    {
+      "verse": "101",
+      "verseId": "4.19.101",
+      "text": "नौर्नौङ्का भवनौर्भाव्या भवसागरसेतुका । मनोमयी दारुमयी सैकती सिकतामयी ॥ १०१ ॥",
+      "transliteration": "naurnauṅkā bhavanaurbhāvyā bhavasāgarasetukā | manomayī dārumayī saikatī sikatāmayī || 101 ||",
+      "hash": "54da4e289e6e286e7c2d9c1847f6bf21183b92876b7da3a224f109fb19104df4"
+    },
+    {
+      "verse": "102",
+      "verseId": "4.19.102",
+      "text": "लेख्या लेप्या मणिमयी प्रतिहेमविनिर्मिता । शैली शैलभवा शीला शीकराभा चलाऽचला ॥ १०२ ॥",
+      "transliteration": "lekhyā lepyā maṇimayī pratihemavinirmitā | śailī śailabhavā śīlā śīkarābhā calā'calā || 102 ||",
+      "hash": "0b7c10b15e5aca2ebd22ae56bd645dd9e36afd42846e948c65f13648995b652b"
+    },
+    {
+      "verse": "103",
+      "verseId": "4.19.103",
+      "text": "अस्थिता सुस्थिता तूली वैदकी तान्त्रिकी विधिः । सन्ध्या सन्ध्याभ्रवसना वेदसन्धिः सुधामयी ॥ १०३ ॥",
+      "transliteration": "asthitā susthitā tūlī vaidakī tāntrikī vidhiḥ | sandhyā sandhyābhravasanā vedasandhiḥ sudhāmayī || 103 ||",
+      "hash": "5111f6a7b6d153cd752bfedf9ca42770148cfdd201337523db8db22cb4e88d99"
+    },
+    {
+      "verse": "104",
+      "verseId": "4.19.104",
+      "text": "सायन्तनी शिखा वेध्या सूक्ष्मा जीवकलाकृतिः । आत्मभूता भाविताऽण्वी प्रह्वी कमलकर्णिका ॥ १०४ ॥",
+      "transliteration": "sāyantanī śikhā vedhyā sūkṣmā jīvakalākṛtiḥ | ātmabhūtā bhāvitā'ṇvī prahvī kamalakarṇikā || 104 ||",
+      "hash": "65533acd878615bc364d807c2be73b91a4fa13daa7b0b16ae3e5c03d63de1e50"
+    },
+    {
+      "verse": "105",
+      "verseId": "4.19.105",
+      "text": "नीराजनी महाविद्या कन्दली कार्यसाधनी । पूजा प्रतिष्ठा विपुला पुनन्ती पारलौकिकी ॥ १०५ ॥",
+      "transliteration": "nīrājanī mahāvidyā kandalī kāryasādhanī | pūjā pratiṣṭhā vipulā punantī pāralaukikī || 105 ||",
+      "hash": "3d4987b0b8356dc380e3205d1c81fe0a9160dfae05e9f2e047b3b7392359f099"
+    },
+    {
+      "verse": "106",
+      "verseId": "4.19.106",
+      "text": "शुक्लशुक्तिर्मौक्तिकी च प्रतीतिः परमेश्वरी । विरजोष्णिग्विराड्वेणी वेणुका वेणुनादिनी ॥ १०६ ॥",
+      "transliteration": "śuklaśuktirmauktikī ca pratītiḥ parameśvarī | virajoṣṇigvirāḍveṇī veṇukā veṇunādinī || 106 ||",
+      "hash": "1911175e7d34d7a29c1b91fbe530599c5ccc61294a757d8030b9804699183491"
+    },
+    {
+      "verse": "107",
+      "verseId": "4.19.107",
+      "text": "आवर्तिनी वार्तिकदा वार्ता वृत्तिर्विमानगा । रासाढ्या रासिनी रासा रासमण्डलवर्तिनी ॥ १०७ ॥",
+      "transliteration": "āvartinī vārtikadā vārtā vṛttirvimānagā | rāsāḍhyā rāsinī rāsā rāsamaṇḍalavartinī || 107 ||",
+      "hash": "bc832c45dd491a916db8e9c6663d06f83e31ad72a766fd61a5f176cb8b601fee"
+    },
+    {
+      "verse": "108",
+      "verseId": "4.19.108",
+      "text": "गोपगोपीश्वरी गोपी गोपीगोपालवन्दिता । गोचारिणी गोपनदी गोपानन्दप्रदायिनी ॥ १०८ ॥",
+      "transliteration": "gopagopīśvarī gopī gopīgopālavanditā | gocāriṇī gopanadī gopānandapradāyinī || 108 ||",
+      "hash": "c9ac315f545a9f6043316d7c105c0df42ffbb4dce1fb26a48d4cb6b296e5c93c"
+    },
+    {
+      "verse": "109",
+      "verseId": "4.19.109",
+      "text": "पशव्यदा गोपसेव्या कोटिशो गोगणावृता । गोपानुगा गोपवती गोविन्दपदपादुका ॥ १०९ ॥",
+      "transliteration": "paśavyadā gopasevyā koṭiśo gogaṇāvṛtā | gopānugā gopavatī govindapadapādukā || 109 ||",
+      "hash": "3d69ae928098c3ee9471764cd3fdcb00bffc2a7126368eeea335404b2ed951de"
+    },
+    {
+      "verse": "110",
+      "verseId": "4.19.110",
+      "text": "वृषभानुसुता राधा श्रीकृष्णवशकारिणी । कृष्णप्राणाधिका शश्वद्रसिका रसिकेश्वरी ॥ ११० ॥",
+      "transliteration": "vṛṣabhānusutā rādhā śrīkṛṣṇavaśakāriṇī | kṛṣṇaprāṇādhikā śaśvadrasikā rasikeśvarī || 110 ||",
+      "hash": "6b875a11e874a04d9b272fa57f0971f5d46a4438198fa5617e7f82d047c3cec1"
+    },
+    {
+      "verse": "111",
+      "verseId": "4.19.111",
+      "text": "अवटोदा ताम्रपर्णी कृतमाला विहायसी । कृष्णा वेणी भीमरथी तापी रेवा महापगा ॥ १११ ॥",
+      "transliteration": "avaṭodā tāmraparṇī kṛtamālā vihāyasī | kṛṣṇā veṇī bhīmarathī tāpī revā mahāpagā || 111 ||",
+      "hash": "23c08045c94f5d19041a86dcee14ddb27b1048be967bca9fc7decb632cf95cdf"
+    },
+    {
+      "verse": "112",
+      "verseId": "4.19.112",
+      "text": "वैयासकी च कावेरी तुङ्गभद्रा सरस्वती । चन्द्रभागा वेत्रवती ऋषिकुल्या ककुद्मिनी ॥ ११२ ॥",
+      "transliteration": "vaiyāsakī ca kāverī tuṅgabhadrā sarasvatī | candrabhāgā vetravatī ṛṣikulyā kakudminī || 112 ||",
+      "hash": "7046a9696bd9e93f40fe573f0919e0c3166f5409fc4ed4a58944dac40795f183"
+    },
+    {
+      "verse": "113",
+      "verseId": "4.19.113",
+      "text": "गौतमी कौशिकी सिन्धुः बाणगङ्गाऽतिसिद्धिदा । गोदावरी रत्नमाला गङ्गा मन्दाकिनी बला ॥ ११३ ॥",
+      "transliteration": "gautamī kauśikī sindhuḥ bāṇagaṅgā'tisiddhidā | godāvarī ratnamālā gaṅgā mandākinī balā || 113 ||",
+      "hash": "ee6738e326d89fce4f61778f275971be942babc9f925b0114f19857c51fb7b7a"
+    },
+    {
+      "verse": "114",
+      "verseId": "4.19.114",
+      "text": "स्वर्णदी जाह्नवी वेला वैष्णवी मङ्गलालया । बाला विष्णुपदी प्रोक्ता सिन्धुसागरसङ्गता ॥ ११४ ॥",
+      "transliteration": "svarṇadī jāhnavī velā vaiṣṇavī maṅgalālayā | bālā viṣṇupadī proktā sindhusāgarasaṅgatā || 114 ||",
+      "hash": "41aac496347170fabc9788771ad2b0759a0d28e18410a0390032c0cb72ec1f10"
+    },
+    {
+      "verse": "115",
+      "verseId": "4.19.115",
+      "text": "गङ्गासागरशोभाढ्या सामुद्री रत्नदा धुनी । भागीरथी स्वर्धुनी भूः श्रीवामनपदच्युता ॥ ११५ ॥",
+      "transliteration": "gaṅgāsāgaraśobhāḍhyā sāmudrī ratnadā dhunī | bhāgīrathī svardhunī bhūḥ śrīvāmanapadacyutā || 115 ||",
+      "hash": "64f0e335fa22f0e251cb6a51e1f896a68595cc6eb50803e9f2632f8c8430a3b5"
+    },
+    {
+      "verse": "116",
+      "verseId": "4.19.116",
+      "text": "लक्ष्मी रमा रमणीया भार्गवी विष्णुवल्लभा । सीताऽर्चिर्जानकी माता कलङ्करहिता कला ॥ ११६ ॥",
+      "transliteration": "lakṣmī ramā ramaṇīyā bhārgavī viṣṇuvallabhā | sītā'rcirjānakī mātā kalaṅkarahitā kalā || 116 ||",
+      "hash": "66706eaf4e08ee17ec26c0ab2108bb3d6f53af805642cb6d6da1885e874a0f0b"
+    },
+    {
+      "verse": "117",
+      "verseId": "4.19.117",
+      "text": "कृष्णपादाब्जसम्भूता सर्वा त्रिपथगामिनी । धरा विश्वम्भराऽनन्ता भूमिर्धात्री क्षमामयी ॥ ११७ ॥",
+      "transliteration": "kṛṣṇapādābjasambhūtā sarvā tripathagāminī | dharā viśvambharā'nantā bhūmirdhātrī kṣamāmayī || 117 ||",
+      "hash": "0830c3788b828072e3b24f1f5430745b1341c3a15a979ad064117d9f92c685ee"
+    },
+    {
+      "verse": "118",
+      "verseId": "4.19.118",
+      "text": "स्थिरा धरित्री धरणी उर्वी शेषफणस्थिता । अयोध्या राघवपुरी कौशिकी रघुवंशजा ॥ ११८ ॥",
+      "transliteration": "sthirā dharitrī dharaṇī urvī śeṣaphaṇasthitā | ayodhyā rāghavapurī kauśikī raghuvaṃśajā || 118 ||",
+      "hash": "92e519961480222fcf4d71f7c78359480dc87875aaae32d737097307dfb7ee19"
+    },
+    {
+      "verse": "119",
+      "verseId": "4.19.119",
+      "text": "मथुरा माथुरी पन्था यादवी ध्रुवपूजिता । मयायुर्बिल्वनीलोदा गङ्गाद्वारविनिर्गता ॥ ११९ ॥",
+      "transliteration": "mathurā māthurī panthā yādavī dhruvapūjitā | mayāyurbilvanīlodā gaṅgādvāravinirgatā || 119 ||",
+      "hash": "1bce698dfc46d91171e8cbf3d5e7dd790d1f9ce962aa7e72489641898466cdd2"
+    },
+    {
+      "verse": "120",
+      "verseId": "4.19.120",
+      "text": "कुशावर्तमयी ध्रौव्या ध्रुवमण्डलमध्यगा । काशी शिवपुरी शेषा विन्ध्या वाराणसी शिवा ॥ १२० ॥",
+      "transliteration": "kuśāvartamayī dhrauvyā dhruvamaṇḍalamadhyagā | kāśī śivapurī śeṣā vindhyā vārāṇasī śivā || 120 ||",
+      "hash": "abd4244ab9ed9a32deb9f3140509167b51760e49b2be1c3ef13d70db9a48b3d6"
+    },
+    {
+      "verse": "121",
+      "verseId": "4.19.121",
+      "text": "अवन्तिका देवपुरी प्रोज्ज्वलोज्जयिनी जिता । द्वारावती द्वारकामा कुशभूता कुशस्थली ॥ १२१ ॥",
+      "transliteration": "avantikā devapurī projjvalojjayinī jitā | dvārāvatī dvārakāmā kuśabhūtā kuśasthalī || 121 ||",
+      "hash": "5323300c06d139a6a9bddeddcac802a9b54524d756551566efd527620bbb3c00"
+    },
+    {
+      "verse": "122",
+      "verseId": "4.19.122",
+      "text": "महापुरी सप्तपुरी नन्दिग्रामस्थलस्थिता । शालग्रामशिलादित्या शम्भलग्राममध्यगा ॥ १२२ ॥",
+      "transliteration": "mahāpurī saptapurī nandigrāmasthalasthitā | śālagrāmaśilādityā śambhalagrāmamadhyagā || 122 ||",
+      "hash": "ee1943945df117a366a24a7694d23eeb024b96fac4c413273663d767f065e6dc"
+    },
+    {
+      "verse": "123",
+      "verseId": "4.19.123",
+      "text": "वंशगोपालिनी क्षिप्ता हरिमन्दिरवर्तिनी । बर्हिष्मती हस्तिपुरी शक्रप्रस्थनिवासिनी ॥ १२३ ॥",
+      "transliteration": "vaṃśagopālinī kṣiptā harimandiravartinī | barhiṣmatī hastipurī śakraprasthanivāsinī || 123 ||",
+      "hash": "140f45e7519953aca78ebfce842d963f1e84b833a17bde04bb704484bd9a0fee"
+    },
+    {
+      "verse": "124",
+      "verseId": "4.19.124",
+      "text": "दाडिमी सैन्धवी जम्बूः पौष्करी पुष्करप्रसूः । उत्पलावर्तगमना नैमिषी नैमिषावृता ॥ १२४ ॥",
+      "transliteration": "dāḍimī saindhavī jambūḥ pauṣkarī puṣkaraprasūḥ | utpalāvartagamanā naimiṣī naimiṣāvṛtā || 124 ||",
+      "hash": "cae6058f35a0822f3cbd494481e88f0b454f06bb9163a9b571e98d18601a59b3"
+    },
+    {
+      "verse": "125",
+      "verseId": "4.19.125",
+      "text": "कुरुजाङ्गलभूः काली हैमवत्यर्बुदी बुधा । शूकरक्षेत्रविदिता श्वेतवाराहधारिता ॥ १२५ ॥",
+      "transliteration": "kurujāṅgalabhūḥ kālī haimavatyarbudī budhā | śūkarakṣetraviditā śvetavārāhadhāritā || 125 ||",
+      "hash": "828c0d1905a164b8533f20b9d0b9ca9535b3cec27498dc412ac7d4c7ad3f47f6"
+    },
+    {
+      "verse": "126",
+      "verseId": "4.19.126",
+      "text": "सर्वतीर्थमयी तीर्था तीर्थानां तीर्थकारिणी । हारिणी सर्वदोषाणां दायिनी सर्वसम्पदाम् ॥ १२६ ॥",
+      "transliteration": "sarvatīrthamayī tīrthā tīrthānāṃ tīrthakāriṇī | hāriṇī sarvadoṣāṇāṃ dāyinī sarvasampadām || 126 ||",
+      "hash": "d96c2d1021b6ca3ccd0a40c4dba093910f24db8514a2d50f4a24fb1a13090daf"
+    },
+    {
+      "verse": "127",
+      "verseId": "4.19.127",
+      "text": "वर्द्धिनी तेजसां साक्षाद्गर्भवासनिकृन्तनी । गोलोकधामधनिनी निकुञ्जनिजमञ्जरी ॥ १२७ ॥",
+      "transliteration": "varddhinī tejasāṃ sākṣādgarbhavāsanikṛntanī | golokadhāmadhaninī nikuñjanijamañjarī || 127 ||",
+      "hash": "1432cfc5e8ee12a334367550bb0bae65564778f925533e2f60697030c2a24320"
+    },
+    {
+      "verse": "128",
+      "verseId": "4.19.128",
+      "text": "सर्वोत्तमा सर्वपुण्या सर्वसौन्दर्यशृङ्खला । सर्वतीर्थोपरिगता सर्वतीर्थाधिदेवता ॥ १२८ ॥",
+      "transliteration": "sarvottamā sarvapuṇyā sarvasaundaryaśṛṅkhalā | sarvatīrthoparigatā sarvatīrthādhidevatā || 128 ||",
+      "hash": "ecbe02eb9b61bb57e9a38657d34916ccc3eb5e14632c1fc28dcca0932f2b440d"
+    },
+    {
+      "verse": "129",
+      "verseId": "4.19.129",
+      "text": "श्रीदा श्रीशा श्रीनिवासा श्रीनिधिः श्रीविभावना । स्वक्षा स्वङ्गा शतानन्दा नन्दा ज्योतिर्गणेश्वरी ॥ १२९ ॥",
+      "transliteration": "śrīdā śrīśā śrīnivāsā śrīnidhiḥ śrīvibhāvanā | svakṣā svaṅgā śatānandā nandā jyotirgaṇeśvarī || 129 ||",
+      "hash": "64534dfbeb768c5fdccf3d2b60e19f2c094b14a5f468a2a142cfff8fc572a956"
+    },
+    {
+      "verse": "130",
+      "verseId": "4.19.130",
+      "text": "नाम्नां सहस्रं कालिन्द्याः कीर्तिदं कामदं परम् । महापापहरं पुण्यं आयुर्वर्द्धनमुत्तमम् ॥ १३० ॥",
+      "transliteration": "nāmnāṃ sahasraṃ kālindyāḥ kīrtidaṃ kāmadaṃ param | mahāpāpaharaṃ puṇyaṃ āyurvarddhanamuttamam || 130 ||",
+      "hash": "0621b4b5c457043f80df0922642b33da1ca8487a03c4a418af46543271d9fa14"
+    },
+    {
+      "verse": "131",
+      "verseId": "4.19.131",
+      "text": "एकवारं पठेद्रात्रौ चौरेभ्यो न भयं भवेत् । द्विवारं प्रपठेन्मार्गे दस्युभ्यो न भयं क्वचित् ॥ १३१ ॥",
+      "transliteration": "ekavāraṃ paṭhedrātrau caurebhyo na bhayaṃ bhavet | dvivāraṃ prapaṭhenmārge dasyubhyo na bhayaṃ kvacit || 131 ||",
+      "hash": "7cbab10be7024b15983286093ea1ff30125ec714779674c20ef6d99844448222"
+    },
+    {
+      "verse": "132",
+      "verseId": "4.19.132",
+      "text": "द्वितीयां तु समारभ्य पठेत्पूर्णावधिं द्विजः । दशवारमिदं भक्त्या ध्यात्वा देवीं कलिन्दजाम् ॥ १३२ ॥",
+      "transliteration": "dvitīyāṃ tu samārabhya paṭhetpūrṇāvadhiṃ dvijaḥ | daśavāramidaṃ bhaktyā dhyātvā devīṃ kalindajām || 132 ||",
+      "hash": "ce5293bd2a7c023cdc24d7d46b5185689e07c678138ca2545b29960a9d043fda"
+    },
+    {
+      "verse": "133",
+      "verseId": "4.19.133",
+      "text": "रोगी रोगात्प्रमुच्येत बद्धो मुच्येत बन्धनात् । गुर्विणी जनयेत्पुत्रं विद्यार्थी पण्डितो भवेत् ॥ १३३ ॥",
+      "transliteration": "rogī rogātpramucyeta baddho mucyeta bandhanāt | gurviṇī janayetputraṃ vidyārthī paṇḍito bhavet || 133 ||",
+      "hash": "209ae1ad75cdaab45c59d95421696f82a369539257c996a7675187b6d77c9261"
+    },
+    {
+      "verse": "134",
+      "verseId": "4.19.134",
+      "text": "मोहनं स्तम्भनं शश्वद्वशीकरणमेव च । उच्चाटनं घातनं च शोषणं दीपनं तथा ॥ १३४ ॥",
+      "transliteration": "mohanaṃ stambhanaṃ śaśvadvaśīkaraṇameva ca | uccāṭanaṃ ghātanaṃ ca śoṣaṇaṃ dīpanaṃ tathā || 134 ||",
+      "hash": "8fe76a66590ba2066b32c01b5d7554f4685cedaebd967e0bb97c4295cd7f25a4"
+    },
+    {
+      "verse": "135",
+      "verseId": "4.19.135",
+      "text": "उन्मादनं तापनं च निधिदर्शनमेव च । यद्यद्वाञ्च्छति चित्तेन तत्तत्प्राप्नोति मानवः ॥ १३५ ॥",
+      "transliteration": "unmādanaṃ tāpanaṃ ca nidhidarśanameva ca | yadyadvāñcchati cittena tattatprāpnoti mānavaḥ || 135 ||",
+      "hash": "74a5755a97018f89274b8a355db5b16600164f379973f809cb21f10ebe8d104b"
+    },
+    {
+      "verse": "136",
+      "verseId": "4.19.136",
+      "text": "ब्राह्मणो ब्रह्मवर्चस्वी राजन्यो जगतीपतिः । वैश्यो निधिपतिर्भूयाच्छूद्रः श्रुत्वा तु निर्मलः ॥ १३६ ॥",
+      "transliteration": "brāhmaṇo brahmavarcasvī rājanyo jagatīpatiḥ | vaiśyo nidhipatirbhūyācchūdraḥ śrutvā tu nirmalaḥ || 136 ||",
+      "hash": "e715ad7a24c7eede4b7c3202d3aa8f96309c97af44556705ffb8aad8c05a09e9"
+    },
+    {
+      "verse": "137",
+      "verseId": "4.19.137",
+      "text": "पूजाकाले तु यो नित्यं पठते भक्तिभावतः । लिप्यते न स पापेन पद्मपत्रमिवाम्भसा ॥ १३७ ॥",
+      "transliteration": "pūjākāle tu yo nityaṃ paṭhate bhaktibhāvataḥ | lipyate na sa pāpena padmapatramivāmbhasā || 137 ||",
+      "hash": "e348d69cb6c775b5e3b044322ff48b04e45a38764e4b6402383e03a84d7e9df8"
+    },
+    {
+      "verse": "138",
+      "verseId": "4.19.138",
+      "text": "शतवारं पठेन्नित्यं वर्षावधिमतः परम् । पटलं पद्धतिं कृत्वा स्तवं च कवचं तथा ॥ १३८ ॥",
+      "transliteration": "śatavāraṃ paṭhennityaṃ varṣāvadhimataḥ param | paṭalaṃ paddhatiṃ kṛtvā stavaṃ ca kavacaṃ tathā || 138 ||",
+      "hash": "90d9eade05cad0c449cfd3d8a5f77fe8b6d6de5d4a22c1f5fd6bd066b97df860"
+    },
+    {
+      "verse": "139",
+      "verseId": "4.19.139",
+      "text": "सप्तद्वीपमहीराज्यं प्राप्नुयान्नात्र संशयः ॥ १३९ ॥",
+      "transliteration": "saptadvīpamahīrājyaṃ prāpnuyānnātra saṃśayaḥ || 139 ||",
+      "hash": "54ca56c4cdb0a8f4f372dd1601683ba0e5a96a104f5aa1dc4c13235a258fa3ad"
+    },
+    {
+      "verse": "140",
+      "verseId": "4.19.140",
+      "text": "निष्कारणं पठेद्यस्तु यमुनाभक्तिसंयुतः । त्रैवर्ग्यमेत्य सुकृती जीवन्मुक्तो भवेदिह ॥ १४० ॥",
+      "transliteration": "niṣkāraṇaṃ paṭhedyastu yamunābhaktisaṃyutaḥ | traivargyametya sukṛtī jīvanmukto bhavediha || 140 ||",
+      "hash": "b55d0b32dc1e98e64e96d56c3052b7a09abb6c880ed22a80b3d0ff3ef7313add"
+    },
+    {
+      "verse": "141",
+      "verseId": "4.19.141",
+      "text": "निकुञ्जलीलाललितं मनोहरं कलिन्दजाकूललताकदम्बकम् । वृन्दावनोन्मत्तमिलिन्दशब्दितं व्रजेत्स गोलोकमिदं पठेच्च यः ॥ १४१ ॥",
+      "transliteration": "nikuñjalīlālalitaṃ manoharaṃ kalindajākūlalatākadambakam | vṛndāvanonmattamilindaśabditaṃ vrajetsa golokamidaṃ paṭhecca yaḥ || 141 ||",
+      "hash": "b2abfabad9964e46d9c2cd9d21f3145a6809fb212b4295fcdb9180a8fbfe5ce5"
+    }
+  ],
+  "colophon": "इति श्रीगर्गसंहितायां माधुर्यखण्डे श्रीनारदबहुलाश्वसंवादे श्रीसौभरिमान्धातृसंवादे श्रीयमुनासहस्रनामकथनं नामैकोनविंशोऽध्यायः ॥ १९ ॥"
+}

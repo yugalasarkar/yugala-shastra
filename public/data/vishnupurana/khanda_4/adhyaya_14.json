@@ -1,0 +1,342 @@
+{
+  "khanda": 4,
+  "khandaName": "पूर्वभागः — चतुर्थांशः",
+  "khandaIast": "Pūrvabhāga · Caturthāṃśa",
+  "adhyaya": 14,
+  "title": "चतुर्दशोऽध्यायः",
+  "titleIast": "caturdaśo'dhyāyaḥ",
+  "totalVerses": 47,
+  "verses": [
+    {
+      "verse": "1",
+      "verseId": "4.14.1",
+      "text": "श्रीपराशर उवाच ॥\nअनमित्रस्य पुत्रः शिनिर्नामाभवत् ॥ १ ॥",
+      "transliteration": "śrīparāśara uvāca ||\nanamitrasya putraḥ śinirnāmābhavat || 1 ||",
+      "hash": "43d155f28a3fd0a7f1b9f2b563dd12b10631dfe17d1e02f2ae9c9bfbc6bfaf63",
+      "speaker": "श्रीपराशर उवाच"
+    },
+    {
+      "verse": "2",
+      "verseId": "4.14.2",
+      "text": "तस्यापि सत्यकः सत्यकात्सात्यकिर्युयुधानापरनामा ॥ २ ॥",
+      "transliteration": "tasyāpi satyakaḥ satyakātsātyakiryuyudhānāparanāmā || 2 ||",
+      "hash": "00e04c45b0fa09d97fb2707cf33a435c879786695573b988caf579c87664f668"
+    },
+    {
+      "verse": "3",
+      "verseId": "4.14.3",
+      "text": "तस्मादपि सञ्जयः तत्पुत्रश्च कुणिः कुणेर्युगन्धरः ॥ ३ ॥",
+      "transliteration": "tasmādapi sañjayaḥ tatputraśca kuṇiḥ kuṇeryugandharaḥ || 3 ||",
+      "hash": "2e3448802912549d4a9dd12e2452794aa2ebca3243d042cf19525f7f0340185a"
+    },
+    {
+      "verse": "4",
+      "verseId": "4.14.4",
+      "text": "इत्येते शैनेयाः ॥ ४ ॥",
+      "transliteration": "ityete śaineyāḥ || 4 ||",
+      "hash": "92ccd077709c093072d9cb4675d466db93620eae09397ee2111be7be5d508959"
+    },
+    {
+      "verse": "5",
+      "verseId": "4.14.5",
+      "text": "अनमित्रस्यान्वये पृश्निस्तस्मात् श्वफल्कः तत्प्रभावः कथित एव ॥ ५ ॥",
+      "transliteration": "anamitrasyānvaye pṛśnistasmāt śvaphalkaḥ tatprabhāvaḥ kathita eva || 5 ||",
+      "hash": "2d465be8151364581275f907c46a2003a28f95d1666de12277512b3f345e9daa"
+    },
+    {
+      "verse": "6",
+      "verseId": "4.14.6",
+      "text": "श्वफल्कस्यान्यः कनीयांश्चित्रको नाम भ्राता ॥ ६ ॥",
+      "transliteration": "śvaphalkasyānyaḥ kanīyāṃścitrako nāma bhrātā || 6 ||",
+      "hash": "3cd1b6d31268fd93de6459878e75fa43cb4e7789645d708acfa101f602c0644a"
+    },
+    {
+      "verse": "7",
+      "verseId": "4.14.7",
+      "text": "श्वफल्कादक्रूरो गान्दिन्यामभवत् ॥ ७ ॥",
+      "transliteration": "śvaphalkādakrūro gāndinyāmabhavat || 7 ||",
+      "hash": "746e7821154d8c4c5ff5f66507de55db0491e8bdf9ada1c9439e632362cf533d"
+    },
+    {
+      "verse": "8",
+      "verseId": "4.14.8",
+      "text": "तथोपमद्गु मृदामृदविश्वारिमेजयगिरिक्षत्रोपक्षत्रशतघ्नारिमर्दनधर्मदृग्दृष्टधर्मगन्धमोजवाहप्रतिवाहाख्याः पुत्राः ॥ ८ ॥",
+      "transliteration": "tathopamadgu mṛdāmṛdaviśvārimejayagirikṣatropakṣatraśataghnārimardanadharmadṛgdṛṣṭadharmagandhamojavāhaprativāhākhyāḥ putrāḥ || 8 ||",
+      "hash": "969e46d67adbd5f1e4416dcdccdc219ee045dad4f8a333390cb6e0f167930f44"
+    },
+    {
+      "verse": "9",
+      "verseId": "4.14.9",
+      "text": "सुताराख्या कन्या च ॥ ९ ॥",
+      "transliteration": "sutārākhyā kanyā ca || 9 ||",
+      "hash": "75f002b43e6ce40c6a79415528cc00e91591d3e2fdce5cf44a27d7357363e936"
+    },
+    {
+      "verse": "10",
+      "verseId": "4.14.10",
+      "text": "देववानुपदेवश्चाक्रूरपुत्रौ ॥ १० ॥",
+      "transliteration": "devavānupadevaścākrūraputrau || 10 ||",
+      "hash": "4311c5bc9ce5289145efe8cd072f73c24c574cd9481400abc5ad166c24aa56da"
+    },
+    {
+      "verse": "11",
+      "verseId": "4.14.11",
+      "text": "पृथुविपृथुप्रमुखाश्चित्रकस्य पुत्रा बहवो बभूवुः ॥ ११ ॥",
+      "transliteration": "pṛthuvipṛthupramukhāścitrakasya putrā bahavo babhūvuḥ || 11 ||",
+      "hash": "c45ee43473b0ea66b982ae36b2e280a53a5635053645921dca9c8b8ce6b298f9"
+    },
+    {
+      "verse": "12",
+      "verseId": "4.14.12",
+      "text": "कुकुरभजमानशुचिकम्बलबर्हिषाख्यास्तथान्धकस्य चत्वारः पुत्राः ॥ १२ ॥",
+      "transliteration": "kukurabhajamānaśucikambalabarhiṣākhyāstathāndhakasya catvāraḥ putrāḥ || 12 ||",
+      "hash": "cfdfd0ee0bd8036c16d6d9306abe3bf9af0c73f98356b5bd7d6555851e952ec6"
+    },
+    {
+      "verse": "13",
+      "verseId": "4.14.13",
+      "text": "कुकुराद्धृष्टः तस्माच्च कपोतरोमा ततश्च विलोमा तस्मादपि तुम्बुरुसखोऽभवदनुसंज्ञश्च ॥ १३ ॥",
+      "transliteration": "kukurāddhṛṣṭaḥ tasmācca kapotaromā tataśca vilomā tasmādapi tumburusakho'bhavadanusaṃjñaśca || 13 ||",
+      "hash": "24afd80b9f18ca4886d8b3ee09e3e66a7a3f96ae9df09acf7deb42ff30d587be"
+    },
+    {
+      "verse": "16",
+      "verseId": "4.14.16",
+      "text": "आहुकस्य देवकोग्रसेनौ द्वौ पुत्रौ ॥ १६ ॥",
+      "transliteration": "āhukasya devakograsenau dvau putrau || 16 ||",
+      "hash": "cb4ea3c65273c912bbf3ceb6b367d78249324f5ca4f1102398ee5173721fe876"
+    },
+    {
+      "verse": "17",
+      "verseId": "4.14.17",
+      "text": "देववानुपदेवः सहदेवो देवरक्षितश्च देवकस्य चत्वारः पुत्राः ॥ १७ ॥",
+      "transliteration": "devavānupadevaḥ sahadevo devarakṣitaśca devakasya catvāraḥ putrāḥ || 17 ||",
+      "hash": "1a94f2a8a5d828f071c2c1976c029b4d4bd53cdae5239e042a8f62bfc3da7167"
+    },
+    {
+      "verse": "18",
+      "verseId": "4.14.18",
+      "text": "तेषां वृकदेवोपदेवा देवरक्षिता श्रीदेवा शान्तिदेवा सहदेवा देवकी च सप्त भगिन्यः ॥ १८ ॥",
+      "transliteration": "teṣāṃ vṛkadevopadevā devarakṣitā śrīdevā śāntidevā sahadevā devakī ca sapta bhaginyaḥ || 18 ||",
+      "hash": "3d66dd06f090aae02ae79767773964e692ff00704faee1c40a51cb4b4d20cea3"
+    },
+    {
+      "verse": "19",
+      "verseId": "4.14.19",
+      "text": "ताश्च सर्वा वसुदेव उपयेमे ॥ १९ ॥",
+      "transliteration": "tāśca sarvā vasudeva upayeme || 19 ||",
+      "hash": "4ff648fd0faa3c2fae81e52bd666e5c7e711c81fc0c5295ef6b504d594246e01"
+    },
+    {
+      "verse": "22",
+      "verseId": "4.14.22",
+      "text": "भजमानाच्च विदूरथः पुत्रोऽभवत् ॥ २२ ॥",
+      "transliteration": "bhajamānācca vidūrathaḥ putro'bhavat || 22 ||",
+      "hash": "9ff0b670031fc0b471aae6aec0c1d29792be91cba8324566d34739a698b432b5"
+    },
+    {
+      "verse": "23",
+      "verseId": "4.14.23",
+      "text": "विदूरथाच्छूरः शूराच्छमी शमिनः प्रतिक्षत्रः तस्मात्स्वयंभोजस्ततश्च हृदिकः ॥ २३ ॥",
+      "transliteration": "vidūrathācchūraḥ śūrācchamī śaminaḥ pratikṣatraḥ tasmātsvayaṃbhojastataśca hṛdikaḥ || 23 ||",
+      "hash": "2f04223bf5c6e54172b4e74510be7265be435520c49da101cdfc6c238f988c0d"
+    },
+    {
+      "verse": "24",
+      "verseId": "4.14.24",
+      "text": "तस्यापि कृतवर्मशतधनुर्देवार्हदेवगर्भाद्याः पुत्रा बभूवुः ॥ २४ ॥",
+      "transliteration": "tasyāpi kṛtavarmaśatadhanurdevārhadevagarbhādyāḥ putrā babhūvuḥ || 24 ||",
+      "hash": "a3fd0dc4afb90f983505e927834bed9cb46c5e3e65499c585da132a64d21f861"
+    },
+    {
+      "verse": "25",
+      "verseId": "4.14.25",
+      "text": "देवगर्भस्यापि शूरः ॥ २५ ॥",
+      "transliteration": "devagarbhasyāpi śūraḥ || 25 ||",
+      "hash": "fa89a43855e2f02ce8a9f56d69a79f5acff0b6a3d303876493f347d10a415b6d"
+    },
+    {
+      "verse": "26",
+      "verseId": "4.14.26",
+      "text": "शूरस्यापि मारिषा नाम पत्न्यभवत् ॥ २६ ॥",
+      "transliteration": "śūrasyāpi māriṣā nāma patnyabhavat || 26 ||",
+      "hash": "74f378d0799117f79579c1051e927483bc48447a7c455e9a8b4cbd98a62392b6"
+    },
+    {
+      "verse": "27",
+      "verseId": "4.14.27",
+      "text": "तस्यां चासौ दशपुत्रानजनयद्वसुदेवपूर्वान् ॥ २७ ॥",
+      "transliteration": "tasyāṃ cāsau daśaputrānajanayadvasudevapūrvān || 27 ||",
+      "hash": "89918604692a1d2f67b6022faac2cb081c3d3eee505ade78b8b0b439c6ad6dc0"
+    },
+    {
+      "verse": "28",
+      "verseId": "4.14.28",
+      "text": "वसुदेवस्य जातमात्रस्यैव तद्गृहे भगवदंशावतारमव्याहतदृष्ट्या पश्यद्भिर्देवैर्दिव्यानकदुन्दुभयो वादिताः ॥ २८ ॥",
+      "transliteration": "vasudevasya jātamātrasyaiva tadgṛhe bhagavadaṃśāvatāramavyāhatadṛṣṭyā paśyadbhirdevairdivyānakadundubhayo vāditāḥ || 28 ||",
+      "hash": "b89617f28458bd2de8b0f6ae2d002013d052e3b2bb6ece9203878970517dd4f1"
+    },
+    {
+      "verse": "29",
+      "verseId": "4.14.29",
+      "text": "ततश्चासावानकदुन्दुभिसंज्ञामवाप ॥ २९ ॥",
+      "transliteration": "tataścāsāvānakadundubhisaṃjñāmavāpa || 29 ||",
+      "hash": "9b5c9ea75bd5fa3e0c8cf132b1329933a7eac3d80bf04afb48aa3159df9172a7"
+    },
+    {
+      "verse": "30",
+      "verseId": "4.14.30",
+      "text": "तस्य च देवभागदेवश्रवोऽष्टकककुच्चक्रवत्सधारकसृञ्जयश्यामशमिकगण्डूषसंज्ञा नव भ्रातरोऽभवन् ॥ ३० ॥",
+      "transliteration": "tasya ca devabhāgadevaśravo'ṣṭakakakuccakravatsadhārakasṛñjayaśyāmaśamikagaṇḍūṣasaṃjñā nava bhrātaro'bhavan || 30 ||",
+      "hash": "1c72c9d5342a97bde8ebc75d0532cb171fe84ebf714541711fe7dfeeac90a1dc"
+    },
+    {
+      "verse": "31",
+      "verseId": "4.14.31",
+      "text": "पृथा श्रुतदेवा श्रुतकीर्तिः श्रुतश्रवा राजाधिदेवी च वसुदेवादीनां पञ्च भगिन्योऽभवन् ॥ ३१ ॥",
+      "transliteration": "pṛthā śrutadevā śrutakīrtiḥ śrutaśravā rājādhidevī ca vasudevādīnāṃ pañca bhaginyo'bhavan || 31 ||",
+      "hash": "5c803da79fa1b360d48c428cd116aca6601e403042a257cd70f302814941679a"
+    },
+    {
+      "verse": "32",
+      "verseId": "4.14.32",
+      "text": "शूरस्य कुन्तिर्नाम सखाभवत् ॥ ३२ ॥",
+      "transliteration": "śūrasya kuntirnāma sakhābhavat || 32 ||",
+      "hash": "a1fff00567660abaf35cf768df8fd899174ec734b9d77ce5f1f291c01de65519"
+    },
+    {
+      "verse": "33",
+      "verseId": "4.14.33",
+      "text": "तस्मै चापुत्राय पृथामात्मजां विधिना शूरो दत्तवान् ॥ ३३ ॥",
+      "transliteration": "tasmai cāputrāya pṛthāmātmajāṃ vidhinā śūro dattavān || 33 ||",
+      "hash": "fc8ad7331064acd84c559f070e37c61987281aadf204d6a620f1bda52616692a"
+    },
+    {
+      "verse": "34",
+      "verseId": "4.14.34",
+      "text": "तां च पाण्डुरुवाह ॥ ३४ ॥",
+      "transliteration": "tāṃ ca pāṇḍuruvāha || 34 ||",
+      "hash": "d86c6d743f8c3dd6f70310fcab9e66f32464ebceee82c0f1dbb73f999ec1bee3"
+    },
+    {
+      "verse": "35",
+      "verseId": "4.14.35",
+      "text": "तस्यां च धर्मानिलेन्द्रैर्युधिष्ठिरभीमसेनार्जुनाख्यास्त्रयः पुत्रास्समुत्पादिताः ॥ ३५ ॥",
+      "transliteration": "tasyāṃ ca dharmānilendrairyudhiṣṭhirabhīmasenārjunākhyāstrayaḥ putrāssamutpāditāḥ || 35 ||",
+      "hash": "5748c5fa4e625d6235111b9858e6c211b121501f5805ce7962779463387fd0f7"
+    },
+    {
+      "verse": "36",
+      "verseId": "4.14.36",
+      "text": "पूर्वमेवानूढायाञ्च भगवता भास्वता कानीनः कर्णो नाम पुत्रोऽजन्यत ॥ ३६ ॥",
+      "transliteration": "pūrvamevānūḍhāyāñca bhagavatā bhāsvatā kānīnaḥ karṇo nāma putro'janyata || 36 ||",
+      "hash": "e93c908dc92122d96544b57e75180c6bb36079399a4f5026afc60e9e4954f899"
+    },
+    {
+      "verse": "37",
+      "verseId": "4.14.37",
+      "text": "तस्याश्च सपत्नी माद्री नामाभूत् ॥ ३७ ॥",
+      "transliteration": "tasyāśca sapatnī mādrī nāmābhūt || 37 ||",
+      "hash": "26b81b78ac2016a4115acd06ac695937808a86c19d9c36f040ef9f33f44790f7"
+    },
+    {
+      "verse": "38",
+      "verseId": "4.14.38",
+      "text": "तस्यां च नासत्यदस्राभ्यां नकुलसहदेवौ पाण्डोः पुत्रौ जनितौ ॥ ३८ ॥",
+      "transliteration": "tasyāṃ ca nāsatyadasrābhyāṃ nakulasahadevau pāṇḍoḥ putrau janitau || 38 ||",
+      "hash": "02d1b6d153c141cf1330f9ab65f0749933d8364eedc156a686fd6146765168ea"
+    },
+    {
+      "verse": "39",
+      "verseId": "4.14.39",
+      "text": "श्रुतदेवां तु वृद्धधर्मा नाम कारूश उपयेमे ॥ ३९ ॥",
+      "transliteration": "śrutadevāṃ tu vṛddhadharmā nāma kārūśa upayeme || 39 ||",
+      "hash": "be0fac76042f4f0c9d6cfe682fa0ca4bd60b36ac410bed7cc645d577b4b2273a"
+    },
+    {
+      "verse": "40",
+      "verseId": "4.14.40",
+      "text": "तस्यां च दन्तवक्रो नाम महासुरो जज्ञे ॥ ४० ॥",
+      "transliteration": "tasyāṃ ca dantavakro nāma mahāsuro jajñe || 40 ||",
+      "hash": "bc310f8d47860f02d0d7566a0cf58b9a587b8337b2f837f43e0770232d169a92"
+    },
+    {
+      "verse": "41",
+      "verseId": "4.14.41",
+      "text": "श्रुतकीर्तिमपि केकयराज उपयेमे ॥ ४१ ॥",
+      "transliteration": "śrutakīrtimapi kekayarāja upayeme || 41 ||",
+      "hash": "7ea013d5d0f1536373e720aae92fdedb8d2fded4c647cfafa94f5a98d09f45a7"
+    },
+    {
+      "verse": "42",
+      "verseId": "4.14.42",
+      "text": "तस्यां च सन्तर्दनादयः कैकेयाः पञ्च पुत्रा बभूवुः ॥ ४२ ॥",
+      "transliteration": "tasyāṃ ca santardanādayaḥ kaikeyāḥ pañca putrā babhūvuḥ || 42 ||",
+      "hash": "c64503609e72dcf53b4cd55b6e5e7eae56b0565631470467f3f4106fe83d2e1a"
+    },
+    {
+      "verse": "43",
+      "verseId": "4.14.43",
+      "text": "राजाधिदेव्यामावन्त्यौ विन्दानुविन्दौ जज्ञाते ॥ ४३ ॥",
+      "transliteration": "rājādhidevyāmāvantyau vindānuvindau jajñāte || 43 ||",
+      "hash": "a847a9b8fbfbbacd5790ed924bd80c782e18b5834b94a4fe214bb7fa7188c447"
+    },
+    {
+      "verse": "44",
+      "verseId": "4.14.44",
+      "text": "श्रुतश्रवसमपि चेदिराजो दमघोषनामोपयेमे ॥ ४४ ॥",
+      "transliteration": "śrutaśravasamapi cedirājo damaghoṣanāmopayeme || 44 ||",
+      "hash": "4fc4050efd61cfa6405c713d2fb6a25e960c1cf8720e1ea8dd030629f593c8be"
+    },
+    {
+      "verse": "45",
+      "verseId": "4.14.45",
+      "text": "तस्यां च शिशुपालमुत्पादयामास ॥ ४५ ॥",
+      "transliteration": "tasyāṃ ca śiśupālamutpādayāmāsa || 45 ||",
+      "hash": "036dffcd197de1c067a526b8db0cf69da2b564bbd5e335f4bac083a61fcda536"
+    },
+    {
+      "verse": "48",
+      "verseId": "4.14.48",
+      "text": "पुनरपि अक्षयवीर्यशौर्यसम्पत्पराक्रमगुणस्समाक्रान्तसकलत्रैलोक्येश्वरप्रभावो दशाननो नामाभूत् ॥ ४८ ॥",
+      "transliteration": "punarapi akṣayavīryaśauryasampatparākramaguṇassamākrāntasakalatrailokyeśvaraprabhāvo daśānano nāmābhūt || 48 ||",
+      "hash": "57ed0d13b7dd1799e56c3654e904d336bd5be1752ac228a7196c8ef87424083c"
+    },
+    {
+      "verse": "49",
+      "verseId": "4.14.49",
+      "text": "बहुकालोपभुक्तभगवत्सकाशावाप्तशरीरपातोद्भवपुण्यफलो भगवता राघवरूपिणा सोऽपि निधनमुपपादितः ॥ ४९ ॥",
+      "transliteration": "bahukālopabhuktabhagavatsakāśāvāptaśarīrapātodbhavapuṇyaphalo bhagavatā rāghavarūpiṇā so'pi nidhanamupapāditaḥ || 49 ||",
+      "hash": "8de16dc3c9af78445f11de3d4b5b9a0304222be62f3817cc72aaae3892757841"
+    },
+    {
+      "verse": "50",
+      "verseId": "4.14.50",
+      "text": "पुनश्चेदिराजस्य दमघोषस्यात्मजश्शिशुपालनामाभवत् ॥ ५० ॥",
+      "transliteration": "punaścedirājasya damaghoṣasyātmajaśśiśupālanāmābhavat || 50 ||",
+      "hash": "a96f49089ebb6125d1049f8167f07dad221e05723f674ee8b2a40e98a3b4f32a"
+    },
+    {
+      "verse": "51",
+      "verseId": "4.14.51",
+      "text": "शिशुपालत्वेऽपि भगवतो भूभारावतारणायावतीर्णांशस्य पुण्डरीकनयनाख्यस्योपरि द्वेषानुबन्धमतितराञ्चकार ॥ ५१ ॥",
+      "transliteration": "śiśupālatve'pi bhagavato bhūbhārāvatāraṇāyāvatīrṇāṃśasya puṇḍarīkanayanākhyasyopari dveṣānubandhamatitarāñcakāra || 51 ||",
+      "hash": "d757bd8849f162327d798e026ccc0d82fbf0ae7bb06e3b8384a15fa453024a76"
+    },
+    {
+      "verse": "52",
+      "verseId": "4.14.52",
+      "text": "भगवता च स निधनमुपनीतस्तत्रैव परमात्मभूते मनस एकाग्रतया सायुज्यमवाप ॥ ५२ ॥",
+      "transliteration": "bhagavatā ca sa nidhanamupanītastatraiva paramātmabhūte manasa ekāgratayā sāyujyamavāpa || 52 ||",
+      "hash": "95ab7e545231f3e690069f0d4ef8c458727434838a067316697761a3d52cb4b4"
+    },
+    {
+      "verse": "53",
+      "verseId": "4.14.53",
+      "text": "भगवान् यदि प्रसन्नो यथाभिलषितं ददाति तथा अप्रसन्नोऽपि निघ्नन् दिव्यमनुपमं स्थानं प्रयच्छति ॥ ५३ ॥",
+      "transliteration": "bhagavān yadi prasanno yathābhilaṣitaṃ dadāti tathā aprasanno'pi nighnan divyamanupamaṃ sthānaṃ prayacchati || 53 ||",
+      "hash": "6639f171fe5b014a54192c57307d258f5d82f88f5cd25259210d87d541637d6b"
+    }
+  ],
+  "colophon": "इति श्रीविष्णुपुराणे चतुर्थेंऽशे चतुर्दशोऽध्यायः ॥ १४ ॥"
+}

@@ -1,0 +1,867 @@
+{
+  "khanda": 3,
+  "khandaName": "स्वर्गखण्डः",
+  "khandaIast": "Svarga-khaṇḍa",
+  "adhyaya": 18,
+  "title": "शूलभेदतीर्थ भीमेश्वरतीर्थादित्येश्वर मल्लिकेश्वर वरुणेश्वर नीराजेश्वर कोदितीर्था गस्त्येश्वर रविस्तव शक्रतीर्थर्षितीर्थ नारदतीर्थ देवतीर्थामरकण्टकतीर्थ वामनेश्वर द्वितीयर्षितीर्थ वटेश्वर भीमेश्वर वारणेश्वर सोमतीर्थ पिङ्गलेश्वर सुरभिकेश्वर नारकेश्वर कोटिकेश्वर गङ्गावतरण नन्दितीर्थ द्वीपेश्वर व्यासतीर्थैरण्डीतीर्थेक्षुनदीसङ्गमतीर्थ स्कन्दतीर्थांगिरसतीर्थ लाङ्गलतीर्थ वटेश्वर सङ्गमेश्वर भद्रतीर्थांगारेश्वर योनिसङ्गम पाण्डवेश्वर कम्बोतिकेश्वर चन्द्रभागा शक्रतीर्थ ब्रह्मावर्ततीर्थ कपिलतीर्थ नर्मदेश्वरतीर्थादित्यायतनतीर्थ मासेश्वर नागेश्वर तपोवन कुबेरभवन कालेश्वरतीर्थ मरुत्तालय नारदतीर्थाहल्यातीर्थ सोमतीर्थ स्तम्भतीर्थ योधिनीपुरस्थ विष्णुतीर्थ तापसेश्वरामोहकतीर्थ सिद्धेश्वर गणपतिलिङ्ग जनार्दन कामतीर्थांधोनतीर्थ सिद्धेश्वर क्षेत्रपाल दण्डपाल कुसुमेश्वर माहात्म्यवर्णनम्",
+  "titleIast": "śūlabhedatīrtha bhīmeśvaratīrthādityeśvara mallikeśvara varuṇeśvara nīrājeśvara koditīrthā gastyeśvara ravistava śakratīrtharṣitīrtha nāradatīrtha devatīrthāmarakaṇṭakatīrtha vāmaneśvara dvitīyarṣitīrtha vaṭeśvara bhīmeśvara vāraṇeśvara somatīrtha piṅgaleśvara surabhikeśvara nārakeśvara koṭikeśvara gaṅgāvataraṇa nanditīrtha dvīpeśvara vyāsatīrthairaṇḍītīrthekṣunadīsaṅgamatīrtha skandatīrthāṃgirasatīrtha lāṅgalatīrtha vaṭeśvara saṅgameśvara bhadratīrthāṃgāreśvara yonisaṅgama pāṇḍaveśvara kambotikeśvara candrabhāgā śakratīrtha brahmāvartatīrtha kapilatīrtha narmadeśvaratīrthādityāyatanatīrtha māseśvara nāgeśvara tapovana kuberabhavana kāleśvaratīrtha maruttālaya nāradatīrthāhalyātīrtha somatīrtha stambhatīrtha yodhinīpurastha viṣṇutīrtha tāpaseśvarāmohakatīrtha siddheśvara gaṇapatiliṅga janārdana kāmatīrthāṃdhonatīrtha siddheśvara kṣetrapāla daṇḍapāla kusumeśvara māhātmyavarṇanam",
+  "totalVerses": 122,
+  "verses": [
+    {
+      "verse": "1",
+      "verseId": "3.18.1",
+      "text": "नारद उवाच ॥\nतदाप्रभृति ब्रह्माद्या ऋषयश्च तपोधनाः । सेवंते नर्मदां राजन्कामक्रोधविवर्जिताः ॥ १ ॥",
+      "transliteration": "nārada uvāca ||\ntadāprabhṛti brahmādyā ṛṣayaśca tapodhanāḥ | sevaṃte narmadāṃ rājankāmakrodhavivarjitāḥ || 1 ||",
+      "hash": "a3cc8ee89346201851c3ef7dbdb03eb5b311f9991ab7b460a555ef1c844eed4b",
+      "speaker": "नारद उवाच"
+    },
+    {
+      "verse": "2",
+      "verseId": "3.18.2",
+      "text": "तस्मिन्निपतितं दृष्ट्वा शूलं देवस्य भूतले । तस्य पुण्यं समाख्यातं शंकरेण महात्मना ॥ २ ॥",
+      "transliteration": "tasminnipatitaṃ dṛṣṭvā śūlaṃ devasya bhūtale | tasya puṇyaṃ samākhyātaṃ śaṃkareṇa mahātmanā || 2 ||",
+      "hash": "79a171b14f2688647788108dffdd4205bfac07abc45a0bba4ab96de2ae491a8a"
+    },
+    {
+      "verse": "3",
+      "verseId": "3.18.3",
+      "text": "शूलभेदेति विख्यातं तीर्थं पुण्यतमं महत् । तत्र स्नात्वार्च्चयेद्देवं गोसहस्रफलं लभेत् ॥ ३ ॥",
+      "transliteration": "śūlabhedeti vikhyātaṃ tīrthaṃ puṇyatamaṃ mahat | tatra snātvārccayeddevaṃ gosahasraphalaṃ labhet || 3 ||",
+      "hash": "df4103f36d1f7f15a0ac9a26047ebd18a064cc4d174121de863c97d85bb64705"
+    },
+    {
+      "verse": "4",
+      "verseId": "3.18.4",
+      "text": "त्रिरात्रं कारयेद्यस्तु तस्मिन्तीर्थे नराधिप । अर्चयित्वा महादेवं पुनर्जन्म न विद्यते ॥ ४ ॥",
+      "transliteration": "trirātraṃ kārayedyastu tasmintīrthe narādhipa | arcayitvā mahādevaṃ punarjanma na vidyate || 4 ||",
+      "hash": "df350200455e486d036c493884e019785d531ce01eb8dae942f329486f89059d"
+    },
+    {
+      "verse": "5",
+      "verseId": "3.18.5",
+      "text": "भीमेश्वरं ततो गच्छेन्नर्मदेश्वरमुत्तमम् । आदित्येश्वरं महापुण्यम् तथाऽज्यमधुना सह ॥ ५ ॥",
+      "transliteration": "bhīmeśvaraṃ tato gacchennarmadeśvaramuttamam | ādityeśvaraṃ mahāpuṇyam tathā'jyamadhunā saha || 5 ||",
+      "hash": "ad65f45b3e51a798af29f96432b69e11bf3f8889ac8947c2faacc9f9f3285561"
+    },
+    {
+      "verse": "6",
+      "verseId": "3.18.6",
+      "text": "मल्लिकेश्वरमभ्यर्च्य पर्याप्तं जन्मनः फलम् । वरुणेश्वरं ततः पश्येन्नीराजेश्वरमुत्तमम् ॥ ६ ॥",
+      "transliteration": "mallikeśvaramabhyarcya paryāptaṃ janmanaḥ phalam | varuṇeśvaraṃ tataḥ paśyennīrājeśvaramuttamam || 6 ||",
+      "hash": "1c5eb904ab8c296dcf4d9457078fbe0b12773b71dc59848f56f70455c39b6d3f"
+    },
+    {
+      "verse": "7",
+      "verseId": "3.18.7",
+      "text": "सर्वतीर्थफलं तस्य पंचायतनदर्शनात् । ततो गच्छेत राजेंद्र युद्धं वै यत्र साधितम् ॥ ७ ॥",
+      "transliteration": "sarvatīrthaphalaṃ tasya paṃcāyatanadarśanāt | tato gaccheta rājeṃdra yuddhaṃ vai yatra sādhitam || 7 ||",
+      "hash": "a384a8cc6122543d8cc83e7735362b0d356a1c13d3b06242d924425eaeba0a55"
+    },
+    {
+      "verse": "8",
+      "verseId": "3.18.8",
+      "text": "कोटितीर्थं तु विख्यातमसुरा यत्र योधिताः । यत्र ते निहता राजन्दानवा बलदर्पिताः ॥ ८ ॥",
+      "transliteration": "koṭitīrthaṃ tu vikhyātamasurā yatra yodhitāḥ | yatra te nihatā rājandānavā baladarpitāḥ || 8 ||",
+      "hash": "b35096f592baf989d3aa2142aed8c0e58bf77268e90fc54594d04567eb5b7504"
+    },
+    {
+      "verse": "9",
+      "verseId": "3.18.9",
+      "text": "तेषां शिरांसि गृह्यंते निहतास्ते समागताः । तैस्तु संस्थापितो देवः शूलपाणिर्महेश्वरः ॥ ९ ॥",
+      "transliteration": "teṣāṃ śirāṃsi gṛhyaṃte nihatāste samāgatāḥ | taistu saṃsthāpito devaḥ śūlapāṇirmaheśvaraḥ || 9 ||",
+      "hash": "b3c5cf5b246173cc4c10d8e4eca727a1b6e5b489595e2fbbc9aac73f7a6017a6"
+    },
+    {
+      "verse": "10",
+      "verseId": "3.18.10",
+      "text": "कोटिर्विनिहता तत्र तेन कोटीश्वरः स्मृतः । दर्शनात्तस्य तीर्थस्य सदेहः स्वर्गमावहेत् ॥ १० ॥",
+      "transliteration": "koṭirvinihatā tatra tena koṭīśvaraḥ smṛtaḥ | darśanāttasya tīrthasya sadehaḥ svargamāvahet || 10 ||",
+      "hash": "c542ba5e2512f36c8c3f55d552956f2437eaf07ec2ccc9ae62d0428856c67787"
+    },
+    {
+      "verse": "11",
+      "verseId": "3.18.11",
+      "text": "तदा इंद्रेण क्षुद्रत्वाद्वज्रकीलेन यंत्रितः । तदाप्रभृति लोकानां स्वर्गगमत्वं निवारितम् ॥ ११ ॥",
+      "transliteration": "tadā iṃdreṇa kṣudratvādvajrakīlena yaṃtritaḥ | tadāprabhṛti lokānāṃ svargagamatvaṃ nivāritam || 11 ||",
+      "hash": "908df98e461dee7156763a10673db96f8cee5c600ff01224e020df378e7f0bd6"
+    },
+    {
+      "verse": "12",
+      "verseId": "3.18.12",
+      "text": "सघृतं श्रीफलं दत्वा दत्वा चांते प्रदक्षिणम् । सर्वतः सह देवेन शिरसादाय धारयेत् । सर्वकामेन संपूर्णो राजा भवति पांडव ॥ १२ ॥",
+      "transliteration": "saghṛtaṃ śrīphalaṃ datvā datvā cāṃte pradakṣiṇam | sarvataḥ saha devena śirasādāya dhārayet | sarvakāmena saṃpūrṇo rājā bhavati pāṃḍava || 12 ||",
+      "hash": "431944e2a61536fd6e90fca4fded5f7336ef969ef06f3af69b4edcaba7d22bb9"
+    },
+    {
+      "verse": "13",
+      "verseId": "3.18.13",
+      "text": "मृतो रुद्रत्वमाप्नोति न चेह जायते पुनः । स्वर्गं गत्वा ततो राज्यं कृत्वागत्य ततो दिवम् ॥ १३ ॥",
+      "transliteration": "mṛto rudratvamāpnoti na ceha jāyate punaḥ | svargaṃ gatvā tato rājyaṃ kṛtvāgatya tato divam || 13 ||",
+      "hash": "a52f3a1744711dc8dff5e6287a22664c5c9b6f7ec07b412d3d36c91cc1628b34"
+    },
+    {
+      "verse": "14",
+      "verseId": "3.18.14",
+      "text": "महादेवं तथोपास्य त्रयोदश्यां हि मानवः । स्नातमात्रो नरस्तत्र सर्वयज्ञफलं लभेत् ॥ १४ ॥",
+      "transliteration": "mahādevaṃ tathopāsya trayodaśyāṃ hi mānavaḥ | snātamātro narastatra sarvayajñaphalaṃ labhet || 14 ||",
+      "hash": "d4ed431fb820c47f1a6fbbdf7c87fa14c650e94067c12b35d9250cb3d0c189f4"
+    },
+    {
+      "verse": "15",
+      "verseId": "3.18.15",
+      "text": "ततो गच्छेत राजेंद्र तीर्थं परमशोभनम् । नराणां पापनाशाय अगस्त्येश्वरमुत्तमम् ॥ १५ ॥",
+      "transliteration": "tato gaccheta rājeṃdra tīrthaṃ paramaśobhanam | narāṇāṃ pāpanāśāya agastyeśvaramuttamam || 15 ||",
+      "hash": "02e26f52e16cc72811e7f86738f33d656e1c220a08ffdc4af8bfe697278d2564"
+    },
+    {
+      "verse": "16",
+      "verseId": "3.18.16",
+      "text": "तत्र स्नात्वा नरो राजन्मुच्यते ब्रह्महत्यया । कार्तिकस्य तु मासस्य कृष्णपक्षचतुर्दशी ॥ १६ ॥",
+      "transliteration": "tatra snātvā naro rājanmucyate brahmahatyayā | kārtikasya tu māsasya kṛṣṇapakṣacaturdaśī || 16 ||",
+      "hash": "26e8c79a84072e3c1d72c09f74819deb55446639bf3c72e90c1fb168700728d0"
+    },
+    {
+      "verse": "17",
+      "verseId": "3.18.17",
+      "text": "घृतेन स्नापयेद्देवं समाधिस्थो जितेंद्रियः । एकविंशकुलोपेतो न मुच्येदैश्वरात्पदात् ॥ १७ ॥",
+      "transliteration": "ghṛtena snāpayeddevaṃ samādhistho jiteṃdriyaḥ | ekaviṃśakulopeto na mucyedaiśvarātpadāt || 17 ||",
+      "hash": "87113867ff98064de9562d68829925b9433b055ff5d186f71ae357aa9dc5ce0d"
+    },
+    {
+      "verse": "18",
+      "verseId": "3.18.18",
+      "text": "धेनवोपानहंच्छत्रं तथा दद्याच्च कंबलम् । भोजनं चैव विप्राणां सर्वं कोटिगुणं भवेत् ॥ १८ ॥",
+      "transliteration": "dhenavopānahaṃcchatraṃ tathā dadyācca kaṃbalam | bhojanaṃ caiva viprāṇāṃ sarvaṃ koṭiguṇaṃ bhavet || 18 ||",
+      "hash": "b47ec8eec6452ecc4945ea5831cfa50470c98615c004cc2feeac88f3f69d3a88"
+    },
+    {
+      "verse": "19",
+      "verseId": "3.18.19",
+      "text": "ततो गच्छेत राजेंद्र रविस्तवमनुत्तमम् । तत्र स्नात्वा नरो राजन्सिंहासनगतिर्भवेत् ॥ १९ ॥",
+      "transliteration": "tato gaccheta rājeṃdra ravistavamanuttamam | tatra snātvā naro rājansiṃhāsanagatirbhavet || 19 ||",
+      "hash": "293b9ac0f627da4f593dbb277c2b4fc25940f482cfb7c615a06ec8a9f62a94b5"
+    },
+    {
+      "verse": "20",
+      "verseId": "3.18.20",
+      "text": "नर्मदा दक्षिणे कूले तीर्थं शक्रस्य विश्रुतम् । उपोष्य रजनीमेकां स्नानं तत्र समाचरेत् ॥ २० ॥",
+      "transliteration": "narmadā dakṣiṇe kūle tīrthaṃ śakrasya viśrutam | upoṣya rajanīmekāṃ snānaṃ tatra samācaret || 20 ||",
+      "hash": "46e0dbf55a6d4f882c468ec74b434af155354f9dac37e4afa2b655ad479c5080"
+    },
+    {
+      "verse": "21",
+      "verseId": "3.18.21",
+      "text": "स्नानं कृत्वा यथान्यायमर्च्चयेत्तु जनार्दनम् । गोसहस्रफलं तस्य विष्णुलोकं स गच्छति ॥ २१ ॥",
+      "transliteration": "snānaṃ kṛtvā yathānyāyamarccayettu janārdanam | gosahasraphalaṃ tasya viṣṇulokaṃ sa gacchati || 21 ||",
+      "hash": "fada949b81cb4ce7667e325ace6c3a7ba0b8dcd109cc8e56ab22b548d7d05c30"
+    },
+    {
+      "verse": "22",
+      "verseId": "3.18.22",
+      "text": "ऋषितीर्थं ततो गच्छेत्सर्वपापहरं नृणाम् । स्नातमात्रो नरस्तत्र शिवलोके महीयते ॥ २२ ॥",
+      "transliteration": "ṛṣitīrthaṃ tato gacchetsarvapāpaharaṃ nṛṇām | snātamātro narastatra śivaloke mahīyate || 22 ||",
+      "hash": "940ac232b0617918f9e48af4d30491acfc24d2ea5078b57aef2bc3fa52457a97"
+    },
+    {
+      "verse": "23",
+      "verseId": "3.18.23",
+      "text": "नारदस्य च तत्रैव तीर्थं परमशोभनम् । स्नातमात्रो नरस्तत्र गोसहस्रफलं लभेत् ॥ २३ ॥",
+      "transliteration": "nāradasya ca tatraiva tīrthaṃ paramaśobhanam | snātamātro narastatra gosahasraphalaṃ labhet || 23 ||",
+      "hash": "657aa8d798e61a2e1234f3644d5870f09531bf4a50b529f699ae04bd5b96260d"
+    },
+    {
+      "verse": "24",
+      "verseId": "3.18.24",
+      "text": "देवतीर्थं ततो गच्छेद्ब्रह्मणा निर्मितं पुरा । तत्र स्नात्वा नरो राजन्ब्रह्मलोके महीयते ॥ २४ ॥",
+      "transliteration": "devatīrthaṃ tato gacchedbrahmaṇā nirmitaṃ purā | tatra snātvā naro rājanbrahmaloke mahīyate || 24 ||",
+      "hash": "14049c44cc56650e1c1c1e759c0c3a09032b2723d546f7ea650958ce39b5f204"
+    },
+    {
+      "verse": "25",
+      "verseId": "3.18.25",
+      "text": "अमरकंटकं ततो गच्छेदमरस्थापितं पुरा । स्नातमात्रो नरस्तत्र गोसहस्रफलं लभेत् ॥ २५ ॥",
+      "transliteration": "amarakaṃṭakaṃ tato gacchedamarasthāpitaṃ purā | snātamātro narastatra gosahasraphalaṃ labhet || 25 ||",
+      "hash": "d7459305198ecabd2e1f5d6724d0b3400d6bf9e19bc3346f8c1895e86d37df74"
+    },
+    {
+      "verse": "26",
+      "verseId": "3.18.26",
+      "text": "ततो गच्छेत राजेंद्र वामनेश्वरमुत्तमम् । तत्र वामनकं दृष्ट्वा मुच्यते ब्रह्महत्यया ॥ २६ ॥",
+      "transliteration": "tato gaccheta rājeṃdra vāmaneśvaramuttamam | tatra vāmanakaṃ dṛṣṭvā mucyate brahmahatyayā || 26 ||",
+      "hash": "2ed3a637d4444bcf65482ae702d9d22040d9f1746b9538e1ebc13050240c2ce5"
+    },
+    {
+      "verse": "27",
+      "verseId": "3.18.27",
+      "text": "ऋषितीर्थं ततो गच्छेदीशानेशं पुमान्ध्रुवम् । वटेश्वरं ततो दृष्ट्वा पर्य्याप्तं जन्मनः फलम् ॥ २७ ॥",
+      "transliteration": "ṛṣitīrthaṃ tato gacchedīśāneśaṃ pumāndhruvam | vaṭeśvaraṃ tato dṛṣṭvā paryyāptaṃ janmanaḥ phalam || 27 ||",
+      "hash": "5b1896074623cb3091673b55fc2e0177244fb44f4901091f73b64e0ba4eeeb8b"
+    },
+    {
+      "verse": "28",
+      "verseId": "3.18.28",
+      "text": "भीमेश्वरं ततो गच्छेत्सर्वव्याधिविनाशनम् । स्नातमात्रो नरो राजन्सर्वदुःखात्प्रमुच्यते ॥ २८ ॥",
+      "transliteration": "bhīmeśvaraṃ tato gacchetsarvavyādhivināśanam | snātamātro naro rājansarvaduḥkhātpramucyate || 28 ||",
+      "hash": "567c7197d118b1ec669cbc733f81b9467f9cfc1dd2080a9a08c3209bc778d2ba"
+    },
+    {
+      "verse": "29",
+      "verseId": "3.18.29",
+      "text": "ततो गच्छेत राजेंद्र वारणेश्वरमुत्तमम् । तत्र स्नात्वा नरो राजन्सर्वदुःखात्प्रमुच्यते ॥ २९ ॥",
+      "transliteration": "tato gaccheta rājeṃdra vāraṇeśvaramuttamam | tatra snātvā naro rājansarvaduḥkhātpramucyate || 29 ||",
+      "hash": "90b51836ae077e7bc912f779f5524edc60c2e5413336db0f03352b72c1c26b6e"
+    },
+    {
+      "verse": "30",
+      "verseId": "3.18.30",
+      "text": "सोमतीर्थं ततो गच्छेत्पश्येच्चंद्रमनुत्तमम् । तत्र स्नात्वा नरो राजन्भक्त्या परमया युतः ॥ ३० ॥",
+      "transliteration": "somatīrthaṃ tato gacchetpaśyeccaṃdramanuttamam | tatra snātvā naro rājanbhaktyā paramayā yutaḥ || 30 ||",
+      "hash": "b358d518fc95b6fb7a8a2dca15d7ce92d0a0e45aa867b5e7935cc7bcb7d55546"
+    },
+    {
+      "verse": "31",
+      "verseId": "3.18.31",
+      "text": "तत्क्षणाद्दिव्यदेहस्थः शिववन्मोदते चिरम् । षष्टिवर्षसहस्राणि शिवलोके महीयते ॥ ३१ ॥",
+      "transliteration": "tatkṣaṇāddivyadehasthaḥ śivavanmodate ciram | ṣaṣṭivarṣasahasrāṇi śivaloke mahīyate || 31 ||",
+      "hash": "ffa38d89d35a83053a1ee1a453ff3b5190d83c3b08202fae8f5e18d60805ba67"
+    },
+    {
+      "verse": "32",
+      "verseId": "3.18.32",
+      "text": "ततो गच्छेत राजेंद्र पिंगलेश्वरमुत्तमम् । अहोरात्रोपवासेन त्रिरात्रफलमाप्नुयात् ॥ ३२ ॥",
+      "transliteration": "tato gaccheta rājeṃdra piṃgaleśvaramuttamam | ahorātropavāsena trirātraphalamāpnuyāt || 32 ||",
+      "hash": "afb5c1a6a4d1c53dea776d78dd1ec647726786efb62d833a08cf5a13478d8699"
+    },
+    {
+      "verse": "33",
+      "verseId": "3.18.33",
+      "text": "तस्मिंस्तीर्थे तु राजेंद्र कपिलां यः प्रयच्छति । यावंति तस्या रोमाणि तत्प्रसूतकुलस्य च ॥ ३३ ॥",
+      "transliteration": "tasmiṃstīrthe tu rājeṃdra kapilāṃ yaḥ prayacchati | yāvaṃti tasyā romāṇi tatprasūtakulasya ca || 33 ||",
+      "hash": "2173c97f9a640824dfd39ecb80a14a4bd806efb9d0fa290d81c33d29b0b8eed6"
+    },
+    {
+      "verse": "34",
+      "verseId": "3.18.34",
+      "text": "तावद्वर्षसहस्राणि रुद्रलोके महीयते । यस्तुप्राणपरित्यागं तत्र कुर्य्यान्नराधिप ॥ ३४ ॥",
+      "transliteration": "tāvadvarṣasahasrāṇi rudraloke mahīyate | yastuprāṇaparityāgaṃ tatra kuryyānnarādhipa || 34 ||",
+      "hash": "0a532cd21e081c727bdea758f00da4c3ec61736629f09fdc9ecc731f17513c49"
+    },
+    {
+      "verse": "35",
+      "verseId": "3.18.35",
+      "text": "अक्षयं मोदते कालं यावच्चंद्रदिवाकरौ । नर्मदातटमाश्रित्य तिष्ठंति ये तु मानवाः ॥ ३५ ॥",
+      "transliteration": "akṣayaṃ modate kālaṃ yāvaccaṃdradivākarau | narmadātaṭamāśritya tiṣṭhaṃti ye tu mānavāḥ || 35 ||",
+      "hash": "40dc6a7102405a9db5c86e01299deb603a3c83a5cb1ed17f620e00f505bb3c89"
+    },
+    {
+      "verse": "36",
+      "verseId": "3.18.36",
+      "text": "ते मृताः स्वर्गमायांति तथा सुकृतिनो यथा । सुरभिकेश्वरं गच्छेन्नारकं कोटिकेश्वरम् ॥ ३६ ॥",
+      "transliteration": "te mṛtāḥ svargamāyāṃti tathā sukṛtino yathā | surabhikeśvaraṃ gacchennārakaṃ koṭikeśvaram || 36 ||",
+      "hash": "c9396edaa80a541f5f352ab923ade44c91bab3bb44ac666e29efb0633cf08875"
+    },
+    {
+      "verse": "37",
+      "verseId": "3.18.37",
+      "text": "गंगावतरणे तत्र दिने पुण्यो न संशयः । नंदितीर्थं ततो गच्छेत्स्नानं तत्र समाचरेत् ॥ ३७ ॥",
+      "transliteration": "gaṃgāvataraṇe tatra dine puṇyo na saṃśayaḥ | naṃditīrthaṃ tato gacchetsnānaṃ tatra samācaret || 37 ||",
+      "hash": "c14327f930a1344f65130615036a16e4db8ac2b8017b47380bec845fe0e6c6fb"
+    },
+    {
+      "verse": "38",
+      "verseId": "3.18.38",
+      "text": "तुष्यते तं तु नंदीशः सोमलोके महीयते । ततो द्वीपेश्वरं गच्छेद्व्यासतीर्थं तपोवनम् ॥ ३८ ॥",
+      "transliteration": "tuṣyate taṃ tu naṃdīśaḥ somaloke mahīyate | tato dvīpeśvaraṃ gacchedvyāsatīrthaṃ tapovanam || 38 ||",
+      "hash": "1ed52fa59f8031768884aca4691ee5657954267565b6608b9cfb02ccc7c71337"
+    },
+    {
+      "verse": "39",
+      "verseId": "3.18.39",
+      "text": "निवर्तिता पुरा तत्र व्यासभीता महानदी । हुंकारिता तु व्यासेन दक्षिणेन ततो गता ॥ ३९ ॥",
+      "transliteration": "nivartitā purā tatra vyāsabhītā mahānadī | huṃkāritā tu vyāsena dakṣiṇena tato gatā || 39 ||",
+      "hash": "c00ab3387f0531b89309754ccbe73db46734059ed64a4653a4efa1ffbebb354e"
+    },
+    {
+      "verse": "40",
+      "verseId": "3.18.40",
+      "text": "प्रदक्षिणं तु यः कुर्यात्तस्मिंस्तीर्थे नराधिप । व्यासस्तस्य भवेत्प्रीतो वांछितं लभते फलम् ॥ ४० ॥",
+      "transliteration": "pradakṣiṇaṃ tu yaḥ kuryāttasmiṃstīrthe narādhipa | vyāsastasya bhavetprīto vāṃchitaṃ labhate phalam || 40 ||",
+      "hash": "a795890cb2714055b01acadbd1c2a68c729c6d8a5601f4161e882c73edb2b737"
+    },
+    {
+      "verse": "41",
+      "verseId": "3.18.41",
+      "text": "सूत्रेण वेष्टयेद्यस्तु दीप्तं देवं सवेदिकम् । क्रीडते ह्यक्षयं कालं यथा रुद्रस्तथैव सः ॥ ४१ ॥",
+      "transliteration": "sūtreṇa veṣṭayedyastu dīptaṃ devaṃ savedikam | krīḍate hyakṣayaṃ kālaṃ yathā rudrastathaiva saḥ || 41 ||",
+      "hash": "12d73277c8ee8be83163f6c096c77fe036cb1628c30384c55d9e530aac8d9fe2"
+    },
+    {
+      "verse": "42",
+      "verseId": "3.18.42",
+      "text": "ततो गच्छेत राजेंद्र एरंडीतीर्थमुत्तमम् । संगमे तु नरः स्नात्वा मुच्यते सर्वपातकैः ॥ ४२ ॥",
+      "transliteration": "tato gaccheta rājeṃdra eraṃḍītīrthamuttamam | saṃgame tu naraḥ snātvā mucyate sarvapātakaiḥ || 42 ||",
+      "hash": "416a2140ac8d54de94bff4eda538214a4f1a7d8e3b6ef2aec5d03c11c1d61a86"
+    },
+    {
+      "verse": "43",
+      "verseId": "3.18.43",
+      "text": "एरंडी त्रिषु लोकेषु विख्याता पापनाशिनी । अथवाश्वयुजे मासे शुक्लपक्षस्य चाष्टमी ॥ ४३ ॥",
+      "transliteration": "eraṃḍī triṣu lokeṣu vikhyātā pāpanāśinī | athavāśvayuje māse śuklapakṣasya cāṣṭamī || 43 ||",
+      "hash": "1e81ead90d8968ce710bf049272ed9aeafe5c96ae7423509016d24004321b28e"
+    },
+    {
+      "verse": "44",
+      "verseId": "3.18.44",
+      "text": "शुचिर्भूत्वा नरः स्नात्वा सोपवासपरायणः ॥ ४४ ॥",
+      "transliteration": "śucirbhūtvā naraḥ snātvā sopavāsaparāyaṇaḥ || 44 ||",
+      "hash": "92cd5632979abfe18755cd36f9ab49c0bb3d95fe6a9a7afca2be5758cc1f38ce"
+    },
+    {
+      "verse": "45",
+      "verseId": "3.18.45",
+      "text": "ब्राह्मणं भोजयेदेकं कोटिर्भवति भोजिता । एरंडीसंगमे स्नात्वा भक्तिभावानुरंजितः ॥ ४५ ॥",
+      "transliteration": "brāhmaṇaṃ bhojayedekaṃ koṭirbhavati bhojitā | eraṃḍīsaṃgame snātvā bhaktibhāvānuraṃjitaḥ || 45 ||",
+      "hash": "fb4fc8d1e11c9c141c7e33de410334f37fe6376bb3f11aa797e1536892c27057"
+    },
+    {
+      "verse": "46",
+      "verseId": "3.18.46",
+      "text": "शुक्तिकां शिरसि स्थाप्य अवगाह्य च वै जलम् । नर्मदोदकसंमिश्रं मुच्यते सर्वकिल्बिषैः ॥ ४६ ॥",
+      "transliteration": "śuktikāṃ śirasi sthāpya avagāhya ca vai jalam | narmadodakasaṃmiśraṃ mucyate sarvakilbiṣaiḥ || 46 ||",
+      "hash": "0d2bb37bb01b9a93c712d5b2c1920f431e3586047b094d613e1f225984470da6"
+    },
+    {
+      "verse": "47",
+      "verseId": "3.18.47",
+      "text": "प्रदक्षिणं तु यः कुर्यात्तस्मिंस्तीर्थे नराधिप । प्रदक्षिणीकृता तेन सप्तद्वीपा वसुंधरा ॥ ४७ ॥",
+      "transliteration": "pradakṣiṇaṃ tu yaḥ kuryāttasmiṃstīrthe narādhipa | pradakṣiṇīkṛtā tena saptadvīpā vasuṃdharā || 47 ||",
+      "hash": "5f9dbaf3cb8204130deb3d3c247697c34b48102eb56e77d8ae36a1a1212ae761"
+    },
+    {
+      "verse": "48",
+      "verseId": "3.18.48",
+      "text": "ततः सुवर्णतिलके स्नात्वा दत्वा च कांचनम् । कांचनेन विमानेन रुद्रलोके महीयते ॥ ४८ ॥",
+      "transliteration": "tataḥ suvarṇatilake snātvā datvā ca kāṃcanam | kāṃcanena vimānena rudraloke mahīyate || 48 ||",
+      "hash": "8e5d9a93873432499c2a0fc71b3f6107c19292629c8ab58608910f93d5eb0666"
+    },
+    {
+      "verse": "49",
+      "verseId": "3.18.49",
+      "text": "ततः स्वर्गच्युतः कालाद्राजा भवति वीर्यवान् । ततो गच्छेत राजेंद्र इक्षुनद्यास्तु संगमम् ॥ ४९ ॥",
+      "transliteration": "tataḥ svargacyutaḥ kālādrājā bhavati vīryavān | tato gaccheta rājeṃdra ikṣunadyāstu saṃgamam || 49 ||",
+      "hash": "f20d67822d2e4ad44193b04fe1c846179b469fe98a725ebb74c2907354a32a69"
+    },
+    {
+      "verse": "50",
+      "verseId": "3.18.50",
+      "text": "त्रैलोक्ये विश्रुतं दिव्यं तत्र संनिहितः शिवः । तत्र स्नात्वा नरो राजन्गाणपत्यमवाप्नुयात् ॥ ५० ॥",
+      "transliteration": "trailokye viśrutaṃ divyaṃ tatra saṃnihitaḥ śivaḥ | tatra snātvā naro rājangāṇapatyamavāpnuyāt || 50 ||",
+      "hash": "86a01c78593247f774a4200ee78320e9b234252cd5347b5e7bfc46135b426540"
+    },
+    {
+      "verse": "51",
+      "verseId": "3.18.51",
+      "text": "स्कंदतीर्थं ततो गच्छेत्सर्वपापप्रणाशनम् । आजन्मनः कृतं पापं स्नानमात्राद्व्यपोहति ॥ ५१ ॥",
+      "transliteration": "skaṃdatīrthaṃ tato gacchetsarvapāpapraṇāśanam | ājanmanaḥ kṛtaṃ pāpaṃ snānamātrādvyapohati || 51 ||",
+      "hash": "f67477b4854fade676a8a240407b507a75683bb09743fde8af2c01d30099598f"
+    },
+    {
+      "verse": "52",
+      "verseId": "3.18.52",
+      "text": "आंगिरसं ततो गच्छेत्स्नानं तत्र समाचरेत् । गोसहस्रफलं तस्य रुद्रलोके महीयते ॥ ५२ ॥",
+      "transliteration": "āṃgirasaṃ tato gacchetsnānaṃ tatra samācaret | gosahasraphalaṃ tasya rudraloke mahīyate || 52 ||",
+      "hash": "4f0bc4a1df0815cbb4a6a51435f5ca342363c03e988fa869b2478067b5e62fdc"
+    },
+    {
+      "verse": "53",
+      "verseId": "3.18.53",
+      "text": "लांगलतीर्थं ततो गच्छेत्सर्वपापप्रणाशनम् । तत्र गत्वा तु राजेंद्र स्नानं तत्र समाचरेत् ॥ ५३ ॥",
+      "transliteration": "lāṃgalatīrthaṃ tato gacchetsarvapāpapraṇāśanam | tatra gatvā tu rājeṃdra snānaṃ tatra samācaret || 53 ||",
+      "hash": "fdd5a5cc188744244e24439f5545accecd0e1855b8d8281b15d9b5bf9209ec08"
+    },
+    {
+      "verse": "54",
+      "verseId": "3.18.54",
+      "text": "सप्तजन्मकृतैः पापैर्मुच्यते नात्र संशयः । वटेश्वरं ततो गच्छेत्सर्वतीर्थमनुत्तमम् ॥ ५४ ॥",
+      "transliteration": "saptajanmakṛtaiḥ pāpairmucyate nātra saṃśayaḥ | vaṭeśvaraṃ tato gacchetsarvatīrthamanuttamam || 54 ||",
+      "hash": "e16283b49462c41068f3fbe5cdc73ae86adc77b1f4886e96f72fcf7b481312ce"
+    },
+    {
+      "verse": "55",
+      "verseId": "3.18.55",
+      "text": "तत्र स्नात्वा नरो राजन्गोसहस्रफलं लभेत् । संगमेश्वरं ततो गच्छेत्सर्वपापहरं परम् ॥ ५५ ॥",
+      "transliteration": "tatra snātvā naro rājangosahasraphalaṃ labhet | saṃgameśvaraṃ tato gacchetsarvapāpaharaṃ param || 55 ||",
+      "hash": "465b260dff295ba4821b60155cced47a461f802c81d317911363a98737591459"
+    },
+    {
+      "verse": "56",
+      "verseId": "3.18.56",
+      "text": "तत्र स्नात्वा नरो राज्यं लभते नात्र संशयः । भद्रतीर्थं समासाद्य दानं दद्यात्तु यो नरः ॥ ५६ ॥",
+      "transliteration": "tatra snātvā naro rājyaṃ labhate nātra saṃśayaḥ | bhadratīrthaṃ samāsādya dānaṃ dadyāttu yo naraḥ || 56 ||",
+      "hash": "f9b26da13d0c9906ff8d5b025ebd1a1c337bd6d18c16068569c6e1ba5d65a9d1"
+    },
+    {
+      "verse": "57",
+      "verseId": "3.18.57",
+      "text": "तस्य तीर्थप्रभावेण सर्वं कोटिगुणं भवेत् । अथ नारी भवेत्कापि तत्र स्नानं समाचरेत् ॥ ५७ ॥",
+      "transliteration": "tasya tīrthaprabhāveṇa sarvaṃ koṭiguṇaṃ bhavet | atha nārī bhavetkāpi tatra snānaṃ samācaret || 57 ||",
+      "hash": "26ab5c05c47aa51f53437d6b803549bc11291f27ccb17c36a08181fea5cc72b5"
+    },
+    {
+      "verse": "58",
+      "verseId": "3.18.58",
+      "text": "गौरीतुल्या भवेत्सा तु इंद्रं याति न संशयः । अंगारेश्वरं ततो गच्छेत्स्नानं तत्र समाचरेत् ॥ ५८ ॥",
+      "transliteration": "gaurītulyā bhavetsā tu iṃdraṃ yāti na saṃśayaḥ | aṃgāreśvaraṃ tato gacchetsnānaṃ tatra samācaret || 58 ||",
+      "hash": "efd0fcce899d68e5c19551bd8f26f6c8fd3a024e3b1dd7e11a464200a1d84b71"
+    },
+    {
+      "verse": "59",
+      "verseId": "3.18.59",
+      "text": "स्नातमात्रो नरस्तत्र रुद्रलोके महीयते । अंगारक्यां चतुर्थ्यां तु स्नानं तत्र समाचरेत् ॥ ५९ ॥",
+      "transliteration": "snātamātro narastatra rudraloke mahīyate | aṃgārakyāṃ caturthyāṃ tu snānaṃ tatra samācaret || 59 ||",
+      "hash": "4c7ae387e92b0f2a0774e3989e12c63d493a67f805c1dafc1c63a0de68494201"
+    },
+    {
+      "verse": "60",
+      "verseId": "3.18.60",
+      "text": "अक्षयं मोदते कालं मुरारिकृतशासनः । अयोनिसंगमे स्नात्वा न पश्येद्योनिमंदिरम् ॥ ६० ॥",
+      "transliteration": "akṣayaṃ modate kālaṃ murārikṛtaśāsanaḥ | ayonisaṃgame snātvā na paśyedyonimaṃdiram || 60 ||",
+      "hash": "88c61e6d2cfe56e4c33ca51d9d33f19f585d73a0c642b345a79435a2907cafb8"
+    },
+    {
+      "verse": "61",
+      "verseId": "3.18.61",
+      "text": "पांडवेश्वरकं गत्वा स्नानं तत्र समाचरेत् । अक्षयं मोदते कालमवध्यस्तु सुरासुरैः ॥ ६१ ॥",
+      "transliteration": "pāṃḍaveśvarakaṃ gatvā snānaṃ tatra samācaret | akṣayaṃ modate kālamavadhyastu surāsuraiḥ || 61 ||",
+      "hash": "073149437eabf2bc2ebac91de4825708906984fed45e392f08e1a06e7d4ff77e"
+    },
+    {
+      "verse": "62",
+      "verseId": "3.18.62",
+      "text": "विष्णुलोकं ततो गत्वा क्रीडाभोगसमन्वितः । तत्र भुक्त्वा महाभोगान्मर्त्ये राजाभिजायते ॥ ६२ ॥",
+      "transliteration": "viṣṇulokaṃ tato gatvā krīḍābhogasamanvitaḥ | tatra bhuktvā mahābhogānmartye rājābhijāyate || 62 ||",
+      "hash": "e285a7c411ab59c6352a68a65e458fca70e4c63cf2d207c790f6c8e7f7583ec8"
+    },
+    {
+      "verse": "63",
+      "verseId": "3.18.63",
+      "text": "कंबोतिकेश्वरं गच्छेत्स्नानं तत्र समाचरेत् । उत्तरायणे तु संप्राप्ते यदिच्छेत्तस्य तद्भवेत् ॥ ६३ ॥",
+      "transliteration": "kaṃbotikeśvaraṃ gacchetsnānaṃ tatra samācaret | uttarāyaṇe tu saṃprāpte yadicchettasya tadbhavet || 63 ||",
+      "hash": "c3a0c118394176dd42133cee546b1ab2a8444f4b9dba56b64c9d73f4c9f2168f"
+    },
+    {
+      "verse": "64",
+      "verseId": "3.18.64",
+      "text": "चंद्रभागां ततो गच्छेत्स्नानं तत्र समाचरेत् । स्नातमात्रो नरस्तत्र सोमलोके महीयते ॥ ६४ ॥",
+      "transliteration": "caṃdrabhāgāṃ tato gacchetsnānaṃ tatra samācaret | snātamātro narastatra somaloke mahīyate || 64 ||",
+      "hash": "d2215f3136c664f569c8360674fef07b710bf334c53676dedbee92df72bff679"
+    },
+    {
+      "verse": "65",
+      "verseId": "3.18.65",
+      "text": "ततो गच्छेत राजेंद्र तीर्थं शक्रस्य विश्रुतम् । पूजितं देवराजेन देवैरपि नमस्कृतम् ॥ ६५ ॥",
+      "transliteration": "tato gaccheta rājeṃdra tīrthaṃ śakrasya viśrutam | pūjitaṃ devarājena devairapi namaskṛtam || 65 ||",
+      "hash": "e935c2f4ba034c2dcce18d5795eaeec87a4ee9bd65527e8419650069d5e17e16"
+    },
+    {
+      "verse": "66",
+      "verseId": "3.18.66",
+      "text": "तत्र स्नात्वा नरो राजन्दानं दत्वा च कांचनम् । अथवा नीलवर्णाभं वृषभं यः समुत्सृजेत् ॥ ६६ ॥",
+      "transliteration": "tatra snātvā naro rājandānaṃ datvā ca kāṃcanam | athavā nīlavarṇābhaṃ vṛṣabhaṃ yaḥ samutsṛjet || 66 ||",
+      "hash": "71bd6b10cf7c82bbf8e34f9cbec3937672ed2764ed4c606a3ed71e113a7bb6da"
+    },
+    {
+      "verse": "67",
+      "verseId": "3.18.67",
+      "text": "वृषभस्य तु रोमाणि तत्प्रसूतिकुलेषु च । तावद्वर्षसहस्राणि नरो हरपुरे वसेत् ॥ ६७ ॥",
+      "transliteration": "vṛṣabhasya tu romāṇi tatprasūtikuleṣu ca | tāvadvarṣasahasrāṇi naro harapure vaset || 67 ||",
+      "hash": "a86d45b35f70aa01e897833b54e0236e618b50c6e05b5e5c8a261c2f6238c210"
+    },
+    {
+      "verse": "68",
+      "verseId": "3.18.68",
+      "text": "ततः स्वर्गात्परिभ्रष्टो राजा भवति वीर्यवान् । अश्वानां श्वेतवर्णानां सहस्रेषु नराधिप ॥ ६८ ॥",
+      "transliteration": "tataḥ svargātparibhraṣṭo rājā bhavati vīryavān | aśvānāṃ śvetavarṇānāṃ sahasreṣu narādhipa || 68 ||",
+      "hash": "3f371b65066de2829493c24838fa9e199c9a72b104cbe1ec41fcac6306b46e7c"
+    },
+    {
+      "verse": "69",
+      "verseId": "3.18.69",
+      "text": "स्वामी भवति मर्त्येषु तस्य तीर्थ प्रभावतः । ततो गच्छेत राजेंद्र ब्रह्मावर्त्तमनुत्तमम् ॥ ६९ ॥",
+      "transliteration": "svāmī bhavati martyeṣu tasya tīrtha prabhāvataḥ | tato gaccheta rājeṃdra brahmāvarttamanuttamam || 69 ||",
+      "hash": "22e232dc7cf15f8057a404a91f4155aa6186317fb007fdb872865628d9707575"
+    },
+    {
+      "verse": "70",
+      "verseId": "3.18.70",
+      "text": "तत्र स्नात्वा नरो राजंस्तर्पयेत्पितृदेवताः । उपोष्य रजनीमेकां पिंडं दत्वा यथाविधि ॥ ७० ॥",
+      "transliteration": "tatra snātvā naro rājaṃstarpayetpitṛdevatāḥ | upoṣya rajanīmekāṃ piṃḍaṃ datvā yathāvidhi || 70 ||",
+      "hash": "ad42e6da38678985693483d8058f1d924995e779fc8619f1b8b0028b5909bda2"
+    },
+    {
+      "verse": "71",
+      "verseId": "3.18.71",
+      "text": "कन्यागते यथाऽदित्ये अक्षयं संचितं भवेत् । ततो गच्छेत राजेंद्र कपिलातीर्थमुत्तमम् ॥ ७१ ॥",
+      "transliteration": "kanyāgate yathā'ditye akṣayaṃ saṃcitaṃ bhavet | tato gaccheta rājeṃdra kapilātīrthamuttamam || 71 ||",
+      "hash": "a81157835c896e6db949e71ec89a1d7a092a5af2682b0d3a0ccefcf9ce627f54"
+    },
+    {
+      "verse": "72",
+      "verseId": "3.18.72",
+      "text": "तत्र स्नात्वा नरो राजन्कपिलां यः प्रयच्छति । संपूर्णां पृथिवीं दत्वा यत्फलं तदवाप्नुयात् ॥ ७२ ॥",
+      "transliteration": "tatra snātvā naro rājankapilāṃ yaḥ prayacchati | saṃpūrṇāṃ pṛthivīṃ datvā yatphalaṃ tadavāpnuyāt || 72 ||",
+      "hash": "0a3287daf4e35e83b3c9fcfcb6dd1daf1b0f1c932628b65ed040babcb4de5131"
+    },
+    {
+      "verse": "73",
+      "verseId": "3.18.73",
+      "text": "नर्मदेश्वरं परं तीर्थं न भूतं न भविष्यति । तत्र स्नात्वा नरो राजन्नश्वमेधफलं लभेत् ॥ ७३ ॥",
+      "transliteration": "narmadeśvaraṃ paraṃ tīrthaṃ na bhūtaṃ na bhaviṣyati | tatra snātvā naro rājannaśvamedhaphalaṃ labhet || 73 ||",
+      "hash": "444cd7013ec41419f195501e3a5ea2b5a0f2268962992929f75a3e80f2edf735"
+    },
+    {
+      "verse": "74",
+      "verseId": "3.18.74",
+      "text": "तत्र सर्वगतो राजा पृथिव्यामभिजायते । सर्वलक्षणसंपूर्णः सर्वव्याधिविवर्जितः ॥ ७४ ॥",
+      "transliteration": "tatra sarvagato rājā pṛthivyāmabhijāyate | sarvalakṣaṇasaṃpūrṇaḥ sarvavyādhivivarjitaḥ || 74 ||",
+      "hash": "2804bfa11ec1a7df8719285b29acbc19acd2d07319fa8928132e9778352e120e"
+    },
+    {
+      "verse": "75",
+      "verseId": "3.18.75",
+      "text": "नार्मदीयोत्तरेकूले तीर्थं परमशोभनम् । आदित्यायतनं रम्यमीश्वरेण तु भावितम् ॥ ७५ ॥",
+      "transliteration": "nārmadīyottarekūle tīrthaṃ paramaśobhanam | ādityāyatanaṃ ramyamīśvareṇa tu bhāvitam || 75 ||",
+      "hash": "39ef61d2c279362b855d6dad6d627b1fa533cca337ff7ea0d46ff89535af155e"
+    },
+    {
+      "verse": "76",
+      "verseId": "3.18.76",
+      "text": "तत्र स्नात्वा तु राजेंद्र दानं दत्वा च शक्तितः । तस्य तीर्थप्रभावेण दत्तं भवति चाक्षयम् ॥ ७६ ॥",
+      "transliteration": "tatra snātvā tu rājeṃdra dānaṃ datvā ca śaktitaḥ | tasya tīrthaprabhāveṇa dattaṃ bhavati cākṣayam || 76 ||",
+      "hash": "b92c57ec54bec5369a4fa17ca0202f33bf842e7ff6248d7cff20013a5379a00c"
+    },
+    {
+      "verse": "77",
+      "verseId": "3.18.77",
+      "text": "दरिद्रा व्याधिता ये तु ये च दुष्कृतकर्मणः । मुच्यंते सर्वपापेभ्यः सूर्यलोकं प्रयांति च ॥ ७७ ॥",
+      "transliteration": "daridrā vyādhitā ye tu ye ca duṣkṛtakarmaṇaḥ | mucyaṃte sarvapāpebhyaḥ sūryalokaṃ prayāṃti ca || 77 ||",
+      "hash": "e59ccfa8437637d254e37c5f8a9b0a6359a504d2e35ad039f9f4d043203e5601"
+    },
+    {
+      "verse": "78",
+      "verseId": "3.18.78",
+      "text": "माघमासे तु संप्राप्ते शुक्लपक्षस्य सप्तमीम् । वसेदायतने यस्तु निरात्मा यो जितेंद्रियः ॥ ७८ ॥",
+      "transliteration": "māghamāse tu saṃprāpte śuklapakṣasya saptamīm | vasedāyatane yastu nirātmā yo jiteṃdriyaḥ || 78 ||",
+      "hash": "0d2ec34937a4a8ba06906f58c704d63234e259502158d14557017201b2983733"
+    },
+    {
+      "verse": "79",
+      "verseId": "3.18.79",
+      "text": "न जायते व्याधितश्च कालेंधो बधिरस्तथा । सुभगो रूपसंपन्नः स्त्रीणां भवति वल्लभः ॥ ७९ ॥",
+      "transliteration": "na jāyate vyādhitaśca kāleṃdho badhirastathā | subhago rūpasaṃpannaḥ strīṇāṃ bhavati vallabhaḥ || 79 ||",
+      "hash": "5e79fe0ab4f3a6dc529a29c742d5e9a5dc3dcfb7372428b0419c523efd3b3a98"
+    },
+    {
+      "verse": "80",
+      "verseId": "3.18.80",
+      "text": "इदं तीर्थं महापुण्यं मार्कंडेयेन भाषितम् । ये प्रयांति न राजेंद्र वंचितास्ते न संशयः ॥ ८० ॥",
+      "transliteration": "idaṃ tīrthaṃ mahāpuṇyaṃ mārkaṃḍeyena bhāṣitam | ye prayāṃti na rājeṃdra vaṃcitāste na saṃśayaḥ || 80 ||",
+      "hash": "f1dba806d695312f42386c256824d344f19708a1a3330e0011683e892c5462d1"
+    },
+    {
+      "verse": "81",
+      "verseId": "3.18.81",
+      "text": "मासेश्वरं ततो गच्छेत्स्नानं तत्र समाचरेत् । स्नातमात्रो नरस्तत्र स्वर्गलोकमवाप्नुयात् ॥ ८१ ॥",
+      "transliteration": "māseśvaraṃ tato gacchetsnānaṃ tatra samācaret | snātamātro narastatra svargalokamavāpnuyāt || 81 ||",
+      "hash": "846d975eb52467967e937ec70dae6654202fd78f80e22c45c3214282b8de517e"
+    },
+    {
+      "verse": "82",
+      "verseId": "3.18.82",
+      "text": "मोदते सर्वलोकस्थो यावदिंद्राश्चतुर्दश । ततः समीपतः स्थित्वा नागेश्वरं तपोवनम् ॥ ८२ ॥",
+      "transliteration": "modate sarvalokastho yāvadiṃdrāścaturdaśa | tataḥ samīpataḥ sthitvā nāgeśvaraṃ tapovanam || 82 ||",
+      "hash": "fe75868a22b08185fa7e4f86384285e0d0a6e171a30e472ba650e52fca9575f5"
+    },
+    {
+      "verse": "83",
+      "verseId": "3.18.83",
+      "text": "तत्र स्नात्वा तु राजेंद्र शुचिर्भूत्वा समाहितः । बहुभिर्नागकन्याभिः क्रीडते कालमक्षयम् ॥ ८३ ॥",
+      "transliteration": "tatra snātvā tu rājeṃdra śucirbhūtvā samāhitaḥ | bahubhirnāgakanyābhiḥ krīḍate kālamakṣayam || 83 ||",
+      "hash": "3d6c15516a02b8b29526b0f6675e2db269524bb9d37dd992bbfdfb2445ff57a4"
+    },
+    {
+      "verse": "84",
+      "verseId": "3.18.84",
+      "text": "कुबेरभवनं गच्छेत्कुबेरो यत्र संस्थितः । कालेश्वरं परं तीर्थं कुबेरो यत्र तोषितः ॥ ८४ ॥",
+      "transliteration": "kuberabhavanaṃ gacchetkubero yatra saṃsthitaḥ | kāleśvaraṃ paraṃ tīrthaṃ kubero yatra toṣitaḥ || 84 ||",
+      "hash": "b58137137705b0f84092a910dd994f2c0751c0ba682c25e5cf59be25b1ef3c02"
+    },
+    {
+      "verse": "85",
+      "verseId": "3.18.85",
+      "text": "यत्र स्नात्वा तु राजेंद्र सर्वसंपदमाप्नुयात् । ततः पश्चिमतो गच्छेन्मरुतालयमुत्तमम् ॥ ८५ ॥",
+      "transliteration": "yatra snātvā tu rājeṃdra sarvasaṃpadamāpnuyāt | tataḥ paścimato gacchenmarutālayamuttamam || 85 ||",
+      "hash": "9cd1b376e176714aaf9f7ce65544aa1129627d130f1b7a09e03d11805c715a78"
+    },
+    {
+      "verse": "86",
+      "verseId": "3.18.86",
+      "text": "तत्र स्नात्वा तु राजेंद्र शुचिर्भूत्वा समाहितः । कांचनं तु ततो दद्यादन्नशक्त्या तु बुद्धिमान् ॥ ८६ ॥",
+      "transliteration": "tatra snātvā tu rājeṃdra śucirbhūtvā samāhitaḥ | kāṃcanaṃ tu tato dadyādannaśaktyā tu buddhimān || 86 ||",
+      "hash": "a4446c0d40ef0a43c775500977b257094562666dc041d9ca39f10d0f7fcf7341"
+    },
+    {
+      "verse": "87",
+      "verseId": "3.18.87",
+      "text": "पुष्पकेण विमानेन वायुलोकं स गच्छति । मम तीर्थं ततो गच्छेन्माघमासे युधिष्ठिर ॥ ८७ ॥",
+      "transliteration": "puṣpakeṇa vimānena vāyulokaṃ sa gacchati | mama tīrthaṃ tato gacchenmāghamāse yudhiṣṭhira || 87 ||",
+      "hash": "02ed22e9967bfda7508004e810b343f74ebfcb0c5f6b5d2b7baccda552c8cba9"
+    },
+    {
+      "verse": "88",
+      "verseId": "3.18.88",
+      "text": "कृष्णपक्षे चतुर्दश्यां स्नानं तत्र समाचरेत् । नक्तं भोज्यं ततः कुर्यान्न गच्छेद्योनिसंकटम् ॥ ८८ ॥",
+      "transliteration": "kṛṣṇapakṣe caturdaśyāṃ snānaṃ tatra samācaret | naktaṃ bhojyaṃ tataḥ kuryānna gacchedyonisaṃkaṭam || 88 ||",
+      "hash": "6cd0d779ee25f006a7a5da9e937ff6a07a15ab331ff9eee2d7c52d834dd336ef"
+    },
+    {
+      "verse": "89",
+      "verseId": "3.18.89",
+      "text": "अहल्यातीर्थं ततो गच्छेत्स्नानं तत्र समाचरेत् । स्नातमात्रो नरस्तत्र अप्सरोभिः प्रमोदते ॥ ८९ ॥",
+      "transliteration": "ahalyātīrthaṃ tato gacchetsnānaṃ tatra samācaret | snātamātro narastatra apsarobhiḥ pramodate || 89 ||",
+      "hash": "3473220ff9471d755a4ab0f071ae4393d9ec1c71cf0b2c85b33de3dfb644304f"
+    },
+    {
+      "verse": "90",
+      "verseId": "3.18.90",
+      "text": "पारमेश्वरे तपस्तप्त्वा अहल्या मुक्तिमागमत् । चैत्रमासे तु संप्राप्ते शुक्लपक्षे त्रयोदशी ॥ ९० ॥",
+      "transliteration": "pārameśvare tapastaptvā ahalyā muktimāgamat | caitramāse tu saṃprāpte śuklapakṣe trayodaśī || 90 ||",
+      "hash": "0b8e5258a342c94a70d3d09e0bc48f3b9c9e5343cff908913d1f002136d2c10f"
+    },
+    {
+      "verse": "91",
+      "verseId": "3.18.91",
+      "text": "कामदेवदिने तस्मिन्नहल्यां तु प्रपूजयेत् । यत्र तत्र समुत्पन्नो नरस्तत्र प्रियो भवेत् ॥ ९१ ॥",
+      "transliteration": "kāmadevadine tasminnahalyāṃ tu prapūjayet | yatra tatra samutpanno narastatra priyo bhavet || 91 ||",
+      "hash": "3eb7443bc53a2b6008a3e8d9e9f898dc9e3f736dc2f0df19537350f0f8d73ab3"
+    },
+    {
+      "verse": "92",
+      "verseId": "3.18.92",
+      "text": "स्त्रीवल्लभो भवेच्छ्रीमान्कामदेव इवापरः । अयोध्यां तु समासाद्य तीर्थं शक्रस्य विश्रुतम् ॥ ९२ ॥",
+      "transliteration": "strīvallabho bhavecchrīmānkāmadeva ivāparaḥ | ayodhyāṃ tu samāsādya tīrthaṃ śakrasya viśrutam || 92 ||",
+      "hash": "2b27a33cb823034b32f37c87d41dce7732c54253cd6a4399415059ab2ca4ac23"
+    },
+    {
+      "verse": "93",
+      "verseId": "3.18.93",
+      "text": "स्नातमात्रो नरस्तत्र गोसहस्र फलं लभेत् । सोमतीर्थं ततो गच्छेत्स्नानमात्रं समाचरेत् ॥ ९३ ॥",
+      "transliteration": "snātamātro narastatra gosahasra phalaṃ labhet | somatīrthaṃ tato gacchetsnānamātraṃ samācaret || 93 ||",
+      "hash": "3b57be76bcbaaa16357af9e3980cf8e3a929840f1bb02f10aff5f158d744f08c"
+    },
+    {
+      "verse": "94",
+      "verseId": "3.18.94",
+      "text": "स्नातमात्रो नरस्तत्र सर्वपापैः प्रमुच्यते । सोमग्रहे तु राजेंद्र पापक्षयकरं भवेत् ॥ ९४ ॥",
+      "transliteration": "snātamātro narastatra sarvapāpaiḥ pramucyate | somagrahe tu rājeṃdra pāpakṣayakaraṃ bhavet || 94 ||",
+      "hash": "7c385be332334bae16d04804b9721caf37c45fd164052523e27bc9e952baa9bc"
+    },
+    {
+      "verse": "95",
+      "verseId": "3.18.95",
+      "text": "त्रैलोक्यविश्रुतं राजन्सोमतीर्थं महाफलम् । यस्तु चांद्रायणं कुर्यात्तस्मिंस्तीर्थे नराधिप ॥ ९५ ॥",
+      "transliteration": "trailokyaviśrutaṃ rājansomatīrthaṃ mahāphalam | yastu cāṃdrāyaṇaṃ kuryāttasmiṃstīrthe narādhipa || 95 ||",
+      "hash": "6eb5bfb452d08bf5e030b12f000b98223bb947c9731bcdf1298b1ce88d1189c9"
+    },
+    {
+      "verse": "96",
+      "verseId": "3.18.96",
+      "text": "सर्वपापविशुद्धात्मा सोमलोकं स गच्छति । अग्निप्रवेशे तु जलेप्यथवापि ह्यनाशने ॥ ९६ ॥",
+      "transliteration": "sarvapāpaviśuddhātmā somalokaṃ sa gacchati | agnipraveśe tu jalepyathavāpi hyanāśane || 96 ||",
+      "hash": "eaeaa3d212dd5b9a85525ff0e90500abafd279b34d63bf2c4aeeeb1d51cbe1b0"
+    },
+    {
+      "verse": "97",
+      "verseId": "3.18.97",
+      "text": "सोमतीर्थे मृतो यस्तु नासौ मर्त्येभिजायते । स्तंभतीर्थं ततो गच्छेत्स्नानं तत्र समाचरेत् ॥ ९७ ॥",
+      "transliteration": "somatīrthe mṛto yastu nāsau martyebhijāyate | staṃbhatīrthaṃ tato gacchetsnānaṃ tatra samācaret || 97 ||",
+      "hash": "bb7966349f07d2d53e94a487b739220d056e48ef97ce04e485fba83f0e6b2158"
+    },
+    {
+      "verse": "98",
+      "verseId": "3.18.98",
+      "text": "स्नातमात्रो नरस्तत्र सोमलोके महीयते । ततो गच्छेत राजेंद्र विष्णुतीर्थमनुत्तमम् ॥ ९८ ॥",
+      "transliteration": "snātamātro narastatra somaloke mahīyate | tato gaccheta rājeṃdra viṣṇutīrthamanuttamam || 98 ||",
+      "hash": "bb862cff7e9a013314038fde4dfdde37d38e8e3f68ab694260037dbd4e7c69f9"
+    },
+    {
+      "verse": "99",
+      "verseId": "3.18.99",
+      "text": "योधनीपुरविख्यातं विष्णुतीर्थमनुत्तमम् । असुरा योधितास्तत्र वासुदेवेन कोटिशः ॥ ९९ ॥",
+      "transliteration": "yodhanīpuravikhyātaṃ viṣṇutīrthamanuttamam | asurā yodhitāstatra vāsudevena koṭiśaḥ || 99 ||",
+      "hash": "9b078e6b4864b96182db4d946890a43127b168bc71326e8a1afad2506515a40a"
+    },
+    {
+      "verse": "100",
+      "verseId": "3.18.100",
+      "text": "तत्र तीर्थं समुत्पन्नं विष्णुः प्रीतो भवेदिह । अहोरात्रोपवासेन ब्रह्महत्यां व्यपोहति ॥ १०० ॥",
+      "transliteration": "tatra tīrthaṃ samutpannaṃ viṣṇuḥ prīto bhavediha | ahorātropavāsena brahmahatyāṃ vyapohati || 100 ||",
+      "hash": "c10a7f90e1b6eb2341e45964408d5b02dc3b1f87039afb14e580e77cbba5bbbe"
+    },
+    {
+      "verse": "101",
+      "verseId": "3.18.101",
+      "text": "ततो गच्छेत्तु राजेंद्र तापसेश्वरमुत्तमम् । अमोहकमिति ख्यातं पितॄन्यस्तत्र तर्पयेत् ॥ १०१ ॥",
+      "transliteration": "tato gacchettu rājeṃdra tāpaseśvaramuttamam | amohakamiti khyātaṃ pitṝnyastatra tarpayet || 101 ||",
+      "hash": "d21d041799435802120ac61969ecb934faa3a18c2f7f00a176d18097dcc1ae32"
+    },
+    {
+      "verse": "102",
+      "verseId": "3.18.102",
+      "text": "पौर्णमास्याममावास्यां श्राद्धं कुर्याद्यथाविधि । तत्र स्नात्वा नरो राजन्पितृपिंडं तु दापयेत् ॥ १०२ ॥",
+      "transliteration": "paurṇamāsyāmamāvāsyāṃ śrāddhaṃ kuryādyathāvidhi | tatra snātvā naro rājanpitṛpiṃḍaṃ tu dāpayet || 102 ||",
+      "hash": "243a9080741bb52d27dd48ea5837ac2b0fe92383a4a4f1cbe9864dce8142f04f"
+    },
+    {
+      "verse": "103",
+      "verseId": "3.18.103",
+      "text": "गजरूपाः शिलास्तत्र तोयमध्ये प्रतिष्ठिताः । तस्मिंस्तु दापयेत्पिंडं वैशाखे तु विशेषतः ॥ १०३ ॥",
+      "transliteration": "gajarūpāḥ śilāstatra toyamadhye pratiṣṭhitāḥ | tasmiṃstu dāpayetpiṃḍaṃ vaiśākhe tu viśeṣataḥ || 103 ||",
+      "hash": "7d915dc1a3a85c8a13bab5d8e8fd5181e55979da1c3eabeab1fdf1c4dd12b676"
+    },
+    {
+      "verse": "104",
+      "verseId": "3.18.104",
+      "text": "तृप्यंति पितरस्तावद्यावत्तिष्ठति मेदिनी । ततो गच्छेत राजेंद्र सिद्धेश्वरमनुत्तमम् ॥ १०४ ॥",
+      "transliteration": "tṛpyaṃti pitarastāvadyāvattiṣṭhati medinī | tato gaccheta rājeṃdra siddheśvaramanuttamam || 104 ||",
+      "hash": "9b9efd2b6d386fb726eb3b51c48ba4b12b5ec5390d7c2cf5224fa8e618ddbf5b"
+    },
+    {
+      "verse": "105",
+      "verseId": "3.18.105",
+      "text": "तत्र गत्वा तु राजेंद्र गणपत्यंतिकं व्रजेत् । ततो गच्छेत राजेंद्र लिंगो यत्र जनार्दनः ॥ १०५ ॥",
+      "transliteration": "tatra gatvā tu rājeṃdra gaṇapatyaṃtikaṃ vrajet | tato gaccheta rājeṃdra liṃgo yatra janārdanaḥ || 105 ||",
+      "hash": "66259ce74f666534dc3ac02fa13eeb91c82d20daeac1c0e91551de6355c9af6a"
+    },
+    {
+      "verse": "106",
+      "verseId": "3.18.106",
+      "text": "तत्र स्नात्वा तु राजेंद्र विष्णुलोके महीयते । नर्मदादक्षिणेकूले तीर्थं परमशोभनम् ॥ १०६ ॥",
+      "transliteration": "tatra snātvā tu rājeṃdra viṣṇuloke mahīyate | narmadādakṣiṇekūle tīrthaṃ paramaśobhanam || 106 ||",
+      "hash": "8d681090ba0a4fe0c08d638c9db4f13c20b8ae252bd865ecf0a44e3600efc19d"
+    },
+    {
+      "verse": "107",
+      "verseId": "3.18.107",
+      "text": "कामदेवः स्वयं तत्र तपस्तप्यत्यसौ महान् । दिव्यं वर्षसहस्रं तु शंकरं पर्युपासते ॥ १०७ ॥",
+      "transliteration": "kāmadevaḥ svayaṃ tatra tapastapyatyasau mahān | divyaṃ varṣasahasraṃ tu śaṃkaraṃ paryupāsate || 107 ||",
+      "hash": "50748b4592b10581b1eba3fea2607641ac1d3b1412e90d1e2c1c51f9c97f9f3f"
+    },
+    {
+      "verse": "108",
+      "verseId": "3.18.108",
+      "text": "समाधिपर्वदग्धस्तु शंकरेण महात्मना । श्वेतपर्वोपमश्चैव हुताशः शुक्लपर्वणि ॥ १०८ ॥",
+      "transliteration": "samādhiparvadagdhastu śaṃkareṇa mahātmanā | śvetaparvopamaścaiva hutāśaḥ śuklaparvaṇi || 108 ||",
+      "hash": "b0699ae54a2cdcc30530aecfbd2b38bf0ca3ae74891fc2f5de27d60f4a7039c7"
+    },
+    {
+      "verse": "109",
+      "verseId": "3.18.109",
+      "text": "एते दग्धास्तु ते सर्वे कुसुमेश्वरसंस्थिताः । दिव्यवर्षसहस्रेण तुष्टस्तेषां महेश्वरः ॥ १०९ ॥",
+      "transliteration": "ete dagdhāstu te sarve kusumeśvarasaṃsthitāḥ | divyavarṣasahasreṇa tuṣṭasteṣāṃ maheśvaraḥ || 109 ||",
+      "hash": "680505ebba3fe8e5b6734d52e4a8aa956e1e375e6e4768656238639accc1e6d9"
+    },
+    {
+      "verse": "110",
+      "verseId": "3.18.110",
+      "text": "उमया सहितो रुद्रस्तेषां तुष्टो वरप्रदः । विमोक्षयित्वा तान्सर्वान्नर्म्मदातटमास्थितान् ॥ ११० ॥",
+      "transliteration": "umayā sahito rudrasteṣāṃ tuṣṭo varapradaḥ | vimokṣayitvā tānsarvānnarmmadātaṭamāsthitān || 110 ||",
+      "hash": "a965e3e5701f521ed5013652e219bc16c17f31af12ab754e0e2012f5d5f8f44a"
+    },
+    {
+      "verse": "111",
+      "verseId": "3.18.111",
+      "text": "तस्य तीर्थप्रभावेण पुनर्देवत्वमागतः । त्वत्प्रसादान्महादेव तीर्थं च भवतूत्तमम् ॥ १११ ॥",
+      "transliteration": "tasya tīrthaprabhāveṇa punardevatvamāgataḥ | tvatprasādānmahādeva tīrthaṃ ca bhavatūttamam || 111 ||",
+      "hash": "54407f9cf8c2e0d5e159535209cbacd85d7e181e4994701b11d4ce55d5b53fee"
+    },
+    {
+      "verse": "112",
+      "verseId": "3.18.112",
+      "text": "अर्धयोजनविस्तीर्णं तीर्थं दिक्षु समंततः । तस्मिंस्तीर्थे नरः स्नात्वा उपवासपरायणः ॥ ११२ ॥",
+      "transliteration": "ardhayojanavistīrṇaṃ tīrthaṃ dikṣu samaṃtataḥ | tasmiṃstīrthe naraḥ snātvā upavāsaparāyaṇaḥ || 112 ||",
+      "hash": "3ea180f24885f69d34505cc6713734fcab02d95754f7b02e2960e1be8d1bcc05"
+    },
+    {
+      "verse": "113",
+      "verseId": "3.18.113",
+      "text": "कुसुमायुधरूपेण रुद्रलोके महीयते । वैश्वानरे यमेनैव कामदेवेन वायवे ॥ ११३ ॥",
+      "transliteration": "kusumāyudharūpeṇa rudraloke mahīyate | vaiśvānare yamenaiva kāmadevena vāyave || 113 ||",
+      "hash": "40ed28246652ce9c118e55da397c4923c268474bb33fa9eb4d78e9eac17523a2"
+    },
+    {
+      "verse": "114",
+      "verseId": "3.18.114",
+      "text": "तपस्तप्त्वा तु राजेंद्र तत्रैव च पुरागतैः । अंधोनस्य समीपे तु नातिदूरे तु तस्य वै ॥ ११४ ॥",
+      "transliteration": "tapastaptvā tu rājeṃdra tatraiva ca purāgataiḥ | aṃdhonasya samīpe tu nātidūre tu tasya vai || 114 ||",
+      "hash": "361fcd7214e55a71813aab383ab723dedb33f5eac949e5c28108d75c4699f103"
+    },
+    {
+      "verse": "115",
+      "verseId": "3.18.115",
+      "text": "स्नानं दानं च तत्रैव भोजनं पिंडपातनम् । अग्निवेशे जले वापि अथवापि अनाशने ॥ ११५ ॥",
+      "transliteration": "snānaṃ dānaṃ ca tatraiva bhojanaṃ piṃḍapātanam | agniveśe jale vāpi athavāpi anāśane || 115 ||",
+      "hash": "6298bf294737c3275e5994aa7cbb9b14a03ca1c0b3da5965f9564c55edc19cbd"
+    },
+    {
+      "verse": "116",
+      "verseId": "3.18.116",
+      "text": "अनिवर्तिका गतिस्तस्य मृतस्याप्यर्द्धयोजने । त्रैयंबकेण तोयेन स्नापयेन्नरपुंगवः ॥ ११६ ॥",
+      "transliteration": "anivartikā gatistasya mṛtasyāpyarddhayojane | traiyaṃbakeṇa toyena snāpayennarapuṃgavaḥ || 116 ||",
+      "hash": "e5db3cc22a210948bd2fba8d22a97acd0e8c1a9834a595fd9d7ec799fee7b6f4"
+    },
+    {
+      "verse": "117",
+      "verseId": "3.18.117",
+      "text": "अंधोनमूले दत्वा तु पिंडं चैव यथाविधि । पितरस्तस्य तृप्यंति यावच्चंद्र दिवाकरौ ॥ ११७ ॥",
+      "transliteration": "aṃdhonamūle datvā tu piṃḍaṃ caiva yathāvidhi | pitarastasya tṛpyaṃti yāvaccaṃdra divākarau || 117 ||",
+      "hash": "e76f1e1d4b827913a596c5a92473a307193ca449b0365dddf4acfdaded55fb26"
+    },
+    {
+      "verse": "118",
+      "verseId": "3.18.118",
+      "text": "उत्तरायणे तु संप्राप्ते तत्र स्नानं करोति यः । पुरुषो वापि स्त्री वापि वसेदायतने शुचिः ॥ ११८ ॥",
+      "transliteration": "uttarāyaṇe tu saṃprāpte tatra snānaṃ karoti yaḥ | puruṣo vāpi strī vāpi vasedāyatane śuciḥ || 118 ||",
+      "hash": "a205e537efecfcce54bf0123b02757e42081ad83a1f79d0e6a7b6ff1c5a501db"
+    },
+    {
+      "verse": "119",
+      "verseId": "3.18.119",
+      "text": "सिद्धेश्वरस्य देवस्य प्रभाते पूजनान्नरः । स तां गतिमवाप्नोति न तां सर्वैर्महामखैः ॥ ११९ ॥",
+      "transliteration": "siddheśvarasya devasya prabhāte pūjanānnaraḥ | sa tāṃ gatimavāpnoti na tāṃ sarvairmahāmakhaiḥ || 119 ||",
+      "hash": "73d092684d8c7ab891fe9a786a163d28f7e07f05c5a210ebb646bca7d37d7323"
+    },
+    {
+      "verse": "120",
+      "verseId": "3.18.120",
+      "text": "यदा च तीर्थकालेन रूपवान्सुभगो भवेत् । मर्त्ये भवति राजासावासमुद्रांतगोचरे ॥ १२० ॥",
+      "transliteration": "yadā ca tīrthakālena rūpavānsubhago bhavet | martye bhavati rājāsāvāsamudrāṃtagocare || 120 ||",
+      "hash": "ff629bd64ec2c707e9e344c3c412cf8d4cc75421cd6ce90a6084b22effef2bc0"
+    },
+    {
+      "verse": "121",
+      "verseId": "3.18.121",
+      "text": "क्षेत्रपालं न पश्येच्च दंडपालं महाबलम् । वृथा तस्य भवेद्यात्रा अदृष्ट्वा कर्णकुंडलम् ॥ १२१ ॥",
+      "transliteration": "kṣetrapālaṃ na paśyecca daṃḍapālaṃ mahābalam | vṛthā tasya bhavedyātrā adṛṣṭvā karṇakuṃḍalam || 121 ||",
+      "hash": "e2e87b6cef4fce53d6d78f3eb00e1120957f2ba8edf1b7a89f2d4645bc51a712"
+    },
+    {
+      "verse": "122",
+      "verseId": "3.18.122",
+      "text": "एतत्तीर्थफलं ज्ञात्वा सर्वेदेवाः समागताः । मुंचंति पुष्पवृष्टिं तु स्तुवंति कुसुमेश्वरम् ॥ १२२ ॥",
+      "transliteration": "etattīrthaphalaṃ jñātvā sarvedevāḥ samāgatāḥ | muṃcaṃti puṣpavṛṣṭiṃ tu stuvaṃti kusumeśvaram || 122 ||",
+      "hash": "d14d204f6fb0d6e8c0a1a85cd28ebe1820a9ea528cbb9e752475c04e64965f97"
+    }
+  ],
+  "colophon": "इति श्रीपाद्मे महापुराणे स्वर्गखण्डे अष्टादशोऽध्यायः ॥ १८ ॥"
+}

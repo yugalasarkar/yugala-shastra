@@ -1,0 +1,903 @@
+{
+  "khanda": 6,
+  "title": "युद्धकाण्डः",
+  "titleIast": "Yuddha-kāṇḍa · 128 Sargas · 5219 Ślokas",
+  "adhyayas": [
+    {
+      "adhyaya": 1,
+      "title": "युद्धकाण्डः · सर्गः १",
+      "titleIast": "Sarga 1 · Rama appreciates Hanuma and embraces him",
+      "totalVerses": 19,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये युद्धकाण्डे १ सर्गः ॥"
+    },
+    {
+      "adhyaya": 2,
+      "title": "युद्धकाण्डः · सर्गः २",
+      "titleIast": "Sarga 2 · Sugreeva comforts Rama",
+      "totalVerses": 24,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे द्वितीयः सर्गः"
+    },
+    {
+      "adhyaya": 3,
+      "title": "युद्धकाण्डः · सर्गः ३",
+      "titleIast": "Sarga 3 · Rama requests Hanuma to describe Lanka in detail",
+      "totalVerses": 30,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे तृतीयः सर्गः"
+    },
+    {
+      "adhyaya": 4,
+      "title": "युद्धकाण्डः · सर्गः ४",
+      "titleIast": "Sarga 4 · Rama fixes an auspicious hour for the departure",
+      "totalVerses": 107,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये युद्धकाण्डे ४ सर्गः ॥"
+    },
+    {
+      "adhyaya": 5,
+      "title": "युद्धकाण्डः · सर्गः ५",
+      "titleIast": "Sarga 5 · Sri Rama recollects the lotus-eyed Seetha",
+      "totalVerses": 23,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामयणे आदिकाव्ये युद्धकाण्डेपञ्चमः सर्गः"
+    },
+    {
+      "adhyaya": 6,
+      "title": "युद्धकाण्डः · सर्गः ६",
+      "titleIast": "Sarga 6 · Ravana calls a meetings of his ministers",
+      "totalVerses": 17,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे षष्ठः सर्गः"
+    },
+    {
+      "adhyaya": 7,
+      "title": "युद्धकाण्डः · सर्गः ७",
+      "titleIast": "Sarga 7 · The demons inspire Ravana",
+      "totalVerses": 19,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये सप्तमः सर्गः"
+    },
+    {
+      "adhyaya": 8,
+      "title": "युद्धकाण्डः · सर्गः ८",
+      "titleIast": "Sarga 8 · All demons eulogising their strengths",
+      "totalVerses": 22,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये अष्टमः सर्गः"
+    },
+    {
+      "adhyaya": 9,
+      "title": "युद्धकाण्डः · सर्गः ९",
+      "titleIast": "Sarga 9 · Vibhishana speak words of morality",
+      "totalVerses": 19,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामयणे आदिकाव्ये युद्धकाण्डे नवमः सर्गः"
+    },
+    {
+      "adhyaya": 10,
+      "title": "युद्धकाण्डः · सर्गः १०",
+      "titleIast": "Sarga 10 · Vibhishana advises Ravana to restore Seetha to Rama",
+      "totalVerses": 29,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे दशमः सर्गः"
+    },
+    {
+      "adhyaya": 11,
+      "title": "युद्धकाण्डः · सर्गः ११",
+      "titleIast": "Sarga 11 · Ravana goes again to the assembly hall",
+      "totalVerses": 29,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे एकादशः सर्गः"
+    },
+    {
+      "adhyaya": 12,
+      "title": "युद्धकाण्डः · सर्गः १२",
+      "titleIast": "Sarga 12 · Ravana instructs Prahasta to defend Lanka",
+      "totalVerses": 37,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे द्वादशः सर्गः"
+    },
+    {
+      "adhyaya": 13,
+      "title": "युद्धकाण्डः · सर्गः १३",
+      "titleIast": "Sarga 13 · Mahaparsva's advise to Ravana",
+      "totalVerses": 21,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे त्रयोदशः सर्गः"
+    },
+    {
+      "adhyaya": 14,
+      "title": "युद्धकाण्डः · सर्गः १४",
+      "titleIast": "Sarga 14 · Vibhishana informs about the power of Rama's arrow",
+      "totalVerses": 22,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे चतुर्दशः सर्गः"
+    },
+    {
+      "adhyaya": 15,
+      "title": "युद्धकाण्डः · सर्गः १५",
+      "titleIast": "Sarga 15 · Indrajit criticizes Vibhishana",
+      "totalVerses": 14,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे पञ्चदशः सर्गः"
+    },
+    {
+      "adhyaya": 16,
+      "title": "युद्धकाण्डः · सर्गः १६",
+      "titleIast": "Sarga 16 · Ravana refuses to hear the words of Vibhishana",
+      "totalVerses": 26,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे षोडशः सर्गः"
+    },
+    {
+      "adhyaya": 17,
+      "title": "युद्धकाण्डः · सर्गः १७",
+      "titleIast": "Sarga 17 · Vibhishana reaches Rama's places",
+      "totalVerses": 67,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये युद्धकाण्डे १७ सर्गः ॥"
+    },
+    {
+      "adhyaya": 18,
+      "title": "युद्धकाण्डः · सर्गः १८",
+      "titleIast": "Sarga 18 · Vibhishana joins as an associate in Rama's side",
+      "totalVerses": 37,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे अष्टादशः सर्गः"
+    },
+    {
+      "adhyaya": 19,
+      "title": "युद्धकाण्डः · सर्गः १९",
+      "titleIast": "Sarga 19 · Vibhishana seeks refuge at the feet of Rama",
+      "totalVerses": 39,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाम्डे एकोनविंशः सर्गः"
+    },
+    {
+      "adhyaya": 20,
+      "title": "युद्धकाण्डः · सर्गः २०",
+      "titleIast": "Sarga 20 · Ravana sends Shuka to Sugreeva as an ambassador",
+      "totalVerses": 33,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये उद्धकाण्डे विंशः सर्गः"
+    },
+    {
+      "adhyaya": 21,
+      "title": "युद्धकाण्डः · सर्गः २१",
+      "titleIast": "Sarga 21 · Rama becomes angry at the ocean",
+      "totalVerses": 30,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे एकविंशः सर्गः"
+    },
+    {
+      "adhyaya": 22,
+      "title": "युद्धकाण्डः · सर्गः २२",
+      "titleIast": "Sarga 22 · Sea-god advices Rama with joined palms to build a bridge",
+      "totalVerses": 73,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे द्वाविंशः सर्गः"
+    },
+    {
+      "adhyaya": 23,
+      "title": "युद्धकाण्डः · सर्गः २३",
+      "titleIast": "Sarga 23 · Rama explains to Lakshmana the various portents",
+      "totalVerses": 16,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे त्रयोविंशः सर्गः"
+    },
+    {
+      "adhyaya": 24,
+      "title": "युद्धकाण्डः · सर्गः २४",
+      "titleIast": "Sarga 24 · Rama orders for release of Suka",
+      "totalVerses": 42,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे चतुर्विंशः सर्गः"
+    },
+    {
+      "adhyaya": 25,
+      "title": "युद्धकाण्डः · सर्गः २५",
+      "titleIast": "Sarga 25 · Suka explains the strength of the enemy's army to Ravana",
+      "totalVerses": 27,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे पञ्चविंशः सर्गः"
+    },
+    {
+      "adhyaya": 26,
+      "title": "युद्धकाण्डः · सर्गः २६",
+      "titleIast": "Sarga 26 · Ravana enquires about the various monkey leaders",
+      "totalVerses": 28,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे षड्विंशः सर्गः"
+    },
+    {
+      "adhyaya": 27,
+      "title": "युद्धकाण्डः · सर्गः २७",
+      "titleIast": "Sarga 27 · Sharana describes the individual strength of the army",
+      "totalVerses": 26,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे सप्तविंशः सर्गः"
+    },
+    {
+      "adhyaya": 28,
+      "title": "युद्धकाण्डः · सर्गः २८",
+      "titleIast": "Sarga 28 · Shuka enumerates the enemies",
+      "totalVerses": 25,
+      "sourceClosing": "इत्यार्षे स्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे अष्टाविंशः सर्गः"
+    },
+    {
+      "adhyaya": 29,
+      "title": "युद्धकाण्डः · सर्गः २९",
+      "titleIast": "Sarga 29 · Ravana reprimands Shuka and Sarana",
+      "totalVerses": 25,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे एकोनत्रिंशः सर्गः"
+    },
+    {
+      "adhyaya": 30,
+      "title": "युद्धकाण्डः · सर्गः ३०",
+      "titleIast": "Sarga 30 · Ravana dispatches Sardula the demon-spy",
+      "totalVerses": 32,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे त्रिंशः सर्गः"
+    },
+    {
+      "adhyaya": 31,
+      "title": "युद्धकाण्डः · सर्गः ३१",
+      "titleIast": "Sarga 31 · Rama enters Lanka at Suvela Mountain",
+      "totalVerses": 42,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे एकत्रिंशः सर्गः"
+    },
+    {
+      "adhyaya": 32,
+      "title": "युद्धकाण्डः · सर्गः ३२",
+      "titleIast": "Sarga 32 · Seetha sees the illusory head and bow",
+      "totalVerses": 42,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे द्व्त्रिंशः सर्गः"
+    },
+    {
+      "adhyaya": 33,
+      "title": "युद्धकाण्डः · सर्गः ३३",
+      "titleIast": "Sarga 33 · Sarama restores confidence to Seetha",
+      "totalVerses": 31,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे त्रयस्त्रिंशः सर्गः"
+    },
+    {
+      "adhyaya": 34,
+      "title": "युद्धकाण्डः · सर्गः ३४",
+      "titleIast": "Sarga 34 · Sarama consoles Seetha",
+      "totalVerses": 28,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे चतुस्त्रिंशः सर्गः"
+    },
+    {
+      "adhyaya": 35,
+      "title": "युद्धकाण्डः · सर्गः ३५",
+      "titleIast": "Sarga 35 · Seetha asks Sarama about Ravana's decision",
+      "totalVerses": 33,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे पञ्चत्रिंशः सर्गः"
+    },
+    {
+      "adhyaya": 36,
+      "title": "युद्धकाण्डः · सर्गः ३६",
+      "titleIast": "Sarga 36 · Ravana abuses Malyavan",
+      "totalVerses": 21,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे सप्तत्रिंशः सर्गः"
+    },
+    {
+      "adhyaya": 37,
+      "title": "युद्धकाण्डः · सर्गः ३७",
+      "titleIast": "Sarga 37 · Vibhishana sends spies into Lanka",
+      "totalVerses": 29,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्ध कान्दे सप्तत्रिंशः सर्गः"
+    },
+    {
+      "adhyaya": 38,
+      "title": "युद्धकाण्डः · सर्गः ३८",
+      "titleIast": "Sarga 38 · Rama decides to stay on Suvela mountain",
+      "totalVerses": 14,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे अष्टात्रिंशः सर्गः"
+    },
+    {
+      "adhyaya": 39,
+      "title": "युद्धकाण्डः · सर्गः ३९",
+      "titleIast": "Sarga 39 · Rama and others see the charming garden on Suvela mountain",
+      "totalVerses": 19,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे एकोनचत्वारिंशः सर्गः"
+    },
+    {
+      "adhyaya": 40,
+      "title": "युद्धकाण्डः · सर्गः ४०",
+      "titleIast": "Sarga 40 · On seeing Ravana Sugreeva bounces on him",
+      "totalVerses": 22,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे चत्वारिंशः सर्गः"
+    },
+    {
+      "adhyaya": 41,
+      "title": "युद्धकाण्डः · सर्गः ४१",
+      "titleIast": "Sarga 41 · Rama sends Angada to Ravana",
+      "totalVerses": 86,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे एकचत्वारिंशः सर्गः"
+    },
+    {
+      "adhyaya": 42,
+      "title": "युद्धकाण्डः · सर्गः ४२",
+      "titleIast": "Sarga 42 · Ravana commands his army to commence combat",
+      "totalVerses": 44,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्येयुद्धकाण्डे द्विचत्वारिंशः"
+    },
+    {
+      "adhyaya": 43,
+      "title": "युद्धकाण्डः · सर्गः ४३",
+      "titleIast": "Sarga 43 · The duels arose between the monkeys and demons",
+      "totalVerses": 43,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्येयुद्धकाण्डे त्रिचत्वारिंशः सर्गः"
+    },
+    {
+      "adhyaya": 44,
+      "title": "युद्धकाण्डः · सर्गः ४४",
+      "titleIast": "Sarga 44 · Indrajit comes back in an invisible form",
+      "totalVerses": 36,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे चतुश्चत्वारिंशः सर्गः"
+    },
+    {
+      "adhyaya": 45,
+      "title": "युद्धकाण्डः · सर्गः ४५",
+      "titleIast": "Sarga 45 · Two scions of Raghu dynasty fall on the ground",
+      "totalVerses": 26,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे पञ्चचत्वारिंशः सर्गः"
+    },
+    {
+      "adhyaya": 46,
+      "title": "युद्धकाण्डः · सर्गः ४६",
+      "titleIast": "Sarga 46 · Ravana applauds his son for his daring act",
+      "totalVerses": 45,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे षट्चत्वारिंशः सर्गः"
+    },
+    {
+      "adhyaya": 47,
+      "title": "युद्धकाण्डः · सर्गः ४७",
+      "titleIast": "Sarga 47 · Seetha's anguish about Rama and Lakshmana",
+      "totalVerses": 19,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे सप्तचत्वारिंशः सर्गः"
+    },
+    {
+      "adhyaya": 48,
+      "title": "युद्धकाण्डः · सर्गः ४८",
+      "titleIast": "Sarga 48 · Trijata reassures Seetha",
+      "totalVerses": 37,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायने आदिकाव्ये युद्धकाण्डे अष्टचत्वारिंशः सर्गः"
+    },
+    {
+      "adhyaya": 49,
+      "title": "युद्धकाण्डः · सर्गः ४९",
+      "titleIast": "Sarga 49 · Vibhishana approaches Rama",
+      "totalVerses": 31,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे एकोनपञ्चाशः सर्गः"
+    },
+    {
+      "adhyaya": 50,
+      "title": "युद्धकाण्डः · सर्गः ५०",
+      "titleIast": "Sarga 50 · Garuda the King of Birds appears",
+      "totalVerses": 62,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये युद्धकाण्डे पञ्चशः सर्गः"
+    },
+    {
+      "adhyaya": 51,
+      "title": "युद्धकाण्डः · सर्गः ५१",
+      "titleIast": "Sarga 51 · Dhumraksha enters the battle field",
+      "totalVerses": 29,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे एकपञ्चशः सर्गः"
+    },
+    {
+      "adhyaya": 52,
+      "title": "युद्धकाण्डः · सर्गः ५२",
+      "titleIast": "Sarga 52 · Dhumraksha along with army attacks the monkeys",
+      "totalVerses": 37,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे द्विपञ्चशः सर्गः"
+    },
+    {
+      "adhyaya": 53,
+      "title": "युद्धकाण्डः · सर्गः ५३",
+      "titleIast": "Sarga 53 · Ravana sends Vajradamstra",
+      "totalVerses": 27,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्ध काण्डे त्रिपञ्चशः सर्गः"
+    },
+    {
+      "adhyaya": 54,
+      "title": "युद्धकाण्डः · सर्गः ५४",
+      "titleIast": "Sarga 54 · Vajradamstra shows terror among the monkeys",
+      "totalVerses": 35,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे चतुःपचाशः सर्गः"
+    },
+    {
+      "adhyaya": 55,
+      "title": "युद्धकाण्डः · सर्गः ५५",
+      "titleIast": "Sarga 55 · Ravana next sends Akampana",
+      "totalVerses": 31,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे पञ्चपञ्चशः सर्गः"
+    },
+    {
+      "adhyaya": 56,
+      "title": "युद्धकाण्डः · सर्गः ५६",
+      "titleIast": "Sarga 56 · Akampana enters the battle-field",
+      "totalVerses": 39,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे षट्पञ्चाशः सर्गः"
+    },
+    {
+      "adhyaya": 57,
+      "title": "युद्धकाण्डः · सर्गः ५७",
+      "titleIast": "Sarga 57 · Ravana asks Prahasta to go to the battle",
+      "totalVerses": 41,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे सप्तपञ्चाशः सर्गः"
+    },
+    {
+      "adhyaya": 58,
+      "title": "युद्धकाण्डः · सर्गः ५८",
+      "titleIast": "Sarga 58 · Vibhishana explains the prowess of Prahasta",
+      "totalVerses": 50,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे अष्टपञ्चाशः सर्गः"
+    },
+    {
+      "adhyaya": 59,
+      "title": "युद्धकाण्डः · सर्गः ५९",
+      "titleIast": "Sarga 59 · Ravana himself appears on the battle-front",
+      "totalVerses": 140,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे एकोनषष्टितमः सर्गः"
+    },
+    {
+      "adhyaya": 60,
+      "title": "युद्धकाण्डः · सर्गः ६०",
+      "titleIast": "Sarga 60 · Ravana sends demons to wake up Kumbhakarna",
+      "totalVerses": 93,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकांडे षष्टितमः सर्गः"
+    },
+    {
+      "adhyaya": 61,
+      "title": "युद्धकाण्डः · सर्गः ६१",
+      "titleIast": "Sarga 61 · Rama enquires about Kumbhakarna",
+      "totalVerses": 39,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे एकषष्टितमः सर्गः"
+    },
+    {
+      "adhyaya": 62,
+      "title": "युद्धकाण्डः · सर्गः ६२",
+      "titleIast": "Sarga 62 · Kumbhakarna enters the abode of Ravana",
+      "totalVerses": 22,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे द्विषष्टितमः सर्गः"
+    },
+    {
+      "adhyaya": 63,
+      "title": "युद्धकाण्डः · सर्गः ६३",
+      "titleIast": "Sarga 63 · Kumbhakarna reassures Ravana",
+      "totalVerses": 54,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे त्रिषष्टितमः सर्गः"
+    },
+    {
+      "adhyaya": 64,
+      "title": "युद्धकाण्डः · सर्गः ६४",
+      "titleIast": "Sarga 64 · He advises Kumbhakarna",
+      "totalVerses": 35,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे चतुःषष्तितमः सर्गः"
+    },
+    {
+      "adhyaya": 65,
+      "title": "युद्धकाण्डः · सर्गः ६५",
+      "titleIast": "Sarga 65 · Kumbhakarna rebukes Mahodara",
+      "totalVerses": 54,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे पञ्चषष्टितमः सर्गः"
+    },
+    {
+      "adhyaya": 66,
+      "title": "युद्धकाण्डः · सर्गः ६६",
+      "titleIast": "Sarga 66 · Angada reassures the monkeys to return to the battle",
+      "totalVerses": 33,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे षट्षष्टितमः सर्गः"
+    },
+    {
+      "adhyaya": 67,
+      "title": "युद्धकाण्डः · सर्गः ६७",
+      "titleIast": "Sarga 67 · Kumbhakarna was slain in battle",
+      "totalVerses": 172,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे सप्तषष्टितमः सर्गः"
+    },
+    {
+      "adhyaya": 68,
+      "title": "युद्धकाण्डः · सर्गः ६८",
+      "titleIast": "Sarga 68 · Ravana's grief over the deaths",
+      "totalVerses": 22,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे अष्टषष्टितमः सर्गः"
+    },
+    {
+      "adhyaya": 69,
+      "title": "युद्धकाण्डः · सर्गः ६९",
+      "titleIast": "Sarga 69 · Death of Narantaka",
+      "totalVerses": 91,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकांडे एकोनसप्ततितमः सर्गः"
+    },
+    {
+      "adhyaya": 70,
+      "title": "युद्धकाण्डः · सर्गः ७०",
+      "titleIast": "Sarga 70 · Hanuma kills Trishira",
+      "totalVerses": 62,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये श्रीमद्युद्धकाण्डे सप्ततितमः सर्गः ।। ७० ।।"
+    },
+    {
+      "adhyaya": 71,
+      "title": "युद्धकाण्डः · सर्गः ७१",
+      "titleIast": "Sarga 71 · Lakshmana kills Atikaya",
+      "totalVerses": 110,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे एकसप्ततितमः सर्गः"
+    },
+    {
+      "adhyaya": 72,
+      "title": "युद्धकाण्डः · सर्गः ७२",
+      "titleIast": "Sarga 72 · Ravana's grief over Atikaya's death",
+      "totalVerses": 12,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे द्विपप्ततितमः सर्गः"
+    },
+    {
+      "adhyaya": 73,
+      "title": "युद्धकाण्डः · सर्गः ७३",
+      "titleIast": "Sarga 73 · Rama and Lakshmana fell unconscious",
+      "totalVerses": 64,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकांडे त्रिसप्ततितमः सर्गः"
+    },
+    {
+      "adhyaya": 74,
+      "title": "युद्धकाण्डः · सर्गः ७४",
+      "titleIast": "Sarga 74 · Hanuma's journey to Himalayas",
+      "totalVerses": 70,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये चतुःसप्ततितमः सर्गः"
+    },
+    {
+      "adhyaya": 75,
+      "title": "युद्धकाण्डः · सर्गः ७५",
+      "titleIast": "Sarga 75 · The battle resumes",
+      "totalVerses": 59,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये युद्धकांडे पञ्चसप्ततितमः"
+    },
+    {
+      "adhyaya": 76,
+      "title": "युद्धकाण्डः · सर्गः ७६",
+      "titleIast": "Sarga 76 · Sugreeva kills Kumbha",
+      "totalVerses": 89,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये युद्धकांडे षट्सप्ततितमः सर्गः"
+    },
+    {
+      "adhyaya": 77,
+      "title": "युद्धकाण्डः · सर्गः ७७",
+      "titleIast": "Sarga 77 · Kumbha's brother, Nikumbha faces the battle",
+      "totalVerses": 23,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये युद्धकांडे सप्तसप्ततितमः सर्गः"
+    },
+    {
+      "adhyaya": 78,
+      "title": "युद्धकाण्डः · सर्गः ७८",
+      "titleIast": "Sarga 78 · Ravana orders Makaraksha",
+      "totalVerses": 20,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये युद्धकांडे अष्टसप्ततितमः"
+    },
+    {
+      "adhyaya": 79,
+      "title": "युद्धकाण्डः · सर्गः ७९",
+      "titleIast": "Sarga 79 · Makaraksha challenges Rama to fight with him",
+      "totalVerses": 40,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये युद्धकाण्डे नवसप्ततितमः सर्गः"
+    },
+    {
+      "adhyaya": 80,
+      "title": "युद्धकाण्डः · सर्गः ८०",
+      "titleIast": "Sarga 80 · Ravana instructs Indrajit to enter the battle field.",
+      "totalVerses": 42,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये युद्धकाण्डे अशीतितमः सर्गः"
+    },
+    {
+      "adhyaya": 81,
+      "title": "युद्धकाण्डः · सर्गः ८१",
+      "titleIast": "Sarga 81 · Indrajit places illusory live image of Seetha",
+      "totalVerses": 32,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वामीकीये आदिकाव्ये युद्धकाण्डे एकाशीतितमः सर्गः"
+    },
+    {
+      "adhyaya": 82,
+      "title": "युद्धकाण्डः · सर्गः ८२",
+      "titleIast": "Sarga 82 · Hanuma Leads the monkey army",
+      "totalVerses": 27,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये युद्धकाण्डे द्व्यशीतितमः"
+    },
+    {
+      "adhyaya": 83,
+      "title": "युद्धकाण्डः · सर्गः ८३",
+      "titleIast": "Sarga 83 · Seetha has been killed by Indrajit",
+      "totalVerses": 43,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे त्र्यशीतितमः सर्गः"
+    },
+    {
+      "adhyaya": 84,
+      "title": "युद्धकाण्डः · सर्गः ८४",
+      "titleIast": "Sarga 84 · Vibhishana tells the secret of conjuring trick",
+      "totalVerses": 21,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे चतुरशीतितमः सर्गः"
+    },
+    {
+      "adhyaya": 85,
+      "title": "युद्धकाण्डः · सर्गः ८५",
+      "titleIast": "Sarga 85 · Rama sends Lakshmana to kill Indrajit",
+      "totalVerses": 33,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे पञ्चाशीतितमः सर्गः"
+    },
+    {
+      "adhyaya": 86,
+      "title": "युद्धकाण्डः · सर्गः ८६",
+      "titleIast": "Sarga 86 · Indrajit enters the battle-filed again",
+      "totalVerses": 31,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे षड्शीतितमः सर्गः"
+    },
+    {
+      "adhyaya": 87,
+      "title": "युद्धकाण्डः · सर्गः ८७",
+      "titleIast": "Sarga 87 · Indrajit's harsh words to Vibhishana",
+      "totalVerses": 29,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे सप्ताशीरितमः सर्गः"
+    },
+    {
+      "adhyaya": 88,
+      "title": "युद्धकाण्डः · सर्गः ८८",
+      "titleIast": "Sarga 88 · A fierce battle starts between Lakshmana and Indrajit",
+      "totalVerses": 75,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये युद्धकाण्डे ८८ सर्गः ॥"
+    },
+    {
+      "adhyaya": 89,
+      "title": "युद्धकाण्डः · सर्गः ८९",
+      "titleIast": "Sarga 89 · Vibhishana destroys many demons",
+      "totalVerses": 44,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे एकोननवतितमः सर्गः"
+    },
+    {
+      "adhyaya": 90,
+      "title": "युद्धकाण्डः · सर्गः ९०",
+      "titleIast": "Sarga 90 · Indrajit's horse was killed",
+      "totalVerses": 90,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे नवतितमः सर्गः"
+    },
+    {
+      "adhyaya": 91,
+      "title": "युद्धकाण्डः · सर्गः ९१",
+      "titleIast": "Sarga 91 · Lakshmana and others were treated by Sushena",
+      "totalVerses": 23,
+      "sourceClosing": "इत्यार्षे श्र्रिमद्रामायणे आदिकाव्ये युद्धकाण्डे एकनवतितमः सर्गः"
+    },
+    {
+      "adhyaya": 92,
+      "title": "युद्धकाण्डः · सर्गः ९२",
+      "titleIast": "Sarga 92 · Ravana feels distressed over his son's death",
+      "totalVerses": 61,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे द्विनवतितमः सर्गः"
+    },
+    {
+      "adhyaya": 93,
+      "title": "युद्धकाण्डः · सर्गः ९३",
+      "titleIast": "Sarga 93 · Rama destroys the troops of demons",
+      "totalVerses": 33,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे त्रिनवतितमः सर्गः"
+    },
+    {
+      "adhyaya": 94,
+      "title": "युद्धकाण्डः · सर्गः ९४",
+      "titleIast": "Sarga 94 · The female-demons lament over the death of their kith and kin",
+      "totalVerses": 37,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे चतुर्नवतितमः सर्गः"
+    },
+    {
+      "adhyaya": 95,
+      "title": "युद्धकाण्डः · सर्गः ९५",
+      "titleIast": "Sarga 95 · Ravana fights fiercely with monkeys",
+      "totalVerses": 45,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे पज्ञ्चनवतितमः सर्गः"
+    },
+    {
+      "adhyaya": 96,
+      "title": "युद्धकाण्डः · सर्गः ९६",
+      "titleIast": "Sarga 96 · Sugreeva kills Virupaksha",
+      "totalVerses": 32,
+      "sourceClosing": "इत्यार्षे स्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे षण्णवतितमः सर्गः"
+    },
+    {
+      "adhyaya": 97,
+      "title": "युद्धकाण्डः · सर्गः ९७",
+      "titleIast": "Sarga 97 · Sugreeva kills Mahodara",
+      "totalVerses": 37,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये सप्तनवतितमः सर्गः"
+    },
+    {
+      "adhyaya": 98,
+      "title": "युद्धकाण्डः · सर्गः ९८",
+      "titleIast": "Sarga 98 · Angada kills Mahaparsva",
+      "totalVerses": 23,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे अष्टनवतितमः सर्गः"
+    },
+    {
+      "adhyaya": 99,
+      "title": "युद्धकाण्डः · सर्गः ९९",
+      "titleIast": "Sarga 99 · The battle between Rama and Ravana",
+      "totalVerses": 43,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे एकोनशततमः सर्गः"
+    },
+    {
+      "adhyaya": 100,
+      "title": "युद्धकाण्डः · सर्गः १००",
+      "titleIast": "Sarga 100 · Ravana runs away from the battle-field",
+      "totalVerses": 58,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे शततमः सर्गः"
+    },
+    {
+      "adhyaya": 101,
+      "title": "युद्धकाण्डः · सर्गः १०१",
+      "titleIast": "Sarga 101 · Hanuma brings mountain with life giving herbs",
+      "totalVerses": 53,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे एकाधिकशततमः सर्गः"
+    },
+    {
+      "adhyaya": 102,
+      "title": "युद्धकाण्डः · सर्गः १०२",
+      "titleIast": "Sarga 102 · Ravana gets severely hurt",
+      "totalVerses": 63,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे द्व्यधिकशततमः सर्गः"
+    },
+    {
+      "adhyaya": 103,
+      "title": "युद्धकाण्डः · सर्गः १०३",
+      "titleIast": "Sarga 103 · Ravana's charioteer carries away Ravana in the chariot",
+      "totalVerses": 30,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे त्र्यधिकशततमः सर्गः"
+    },
+    {
+      "adhyaya": 104,
+      "title": "युद्धकाण्डः · सर्गः १०४",
+      "titleIast": "Sarga 104 · Ravana re-approached the battle-field",
+      "totalVerses": 26,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये युद्धकाण्डे १०४ सर्गः ॥"
+    },
+    {
+      "adhyaya": 105,
+      "title": "युद्धकाण्डः · सर्गः १०५",
+      "titleIast": "Sarga 105 · Sage Agastya's advice",
+      "totalVerses": 28,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे पञ्चोत्तरशततमः सर्गः"
+    },
+    {
+      "adhyaya": 106,
+      "title": "युद्धकाण्डः · सर्गः १०६",
+      "titleIast": "Sarga 106 · Rama spoke to Matali",
+      "totalVerses": 30,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे षडुत्तरशततमः सर्गः"
+    },
+    {
+      "adhyaya": 107,
+      "title": "युद्धकाण्डः · सर्गः १०७",
+      "titleIast": "Sarga 107 · Rama and Ravana perform a fierce battle",
+      "totalVerses": 59,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे सप्तोत्तरशततमः सर्गः"
+    },
+    {
+      "adhyaya": 108,
+      "title": "युद्धकाण्डः · सर्गः १०८",
+      "titleIast": "Sarga 108 · Rama kills Ravana",
+      "totalVerses": 32,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे अष्टोत्तरशरतमः सर्गः"
+    },
+    {
+      "adhyaya": 109,
+      "title": "युद्धकाण्डः · सर्गः १०९",
+      "titleIast": "Sarga 109 · Rama directs Vibhishana to perform the obsequies to Ravana",
+      "totalVerses": 24,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे नवाधिकशततमः सर्गः"
+    },
+    {
+      "adhyaya": 110,
+      "title": "युद्धकाण्डः · सर्गः ११०",
+      "titleIast": "Sarga 110 · All the consorts of Ravana lament",
+      "totalVerses": 23,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे दशाधिकशततमः सर्गः"
+    },
+    {
+      "adhyaya": 111,
+      "title": "युद्धकाण्डः · सर्गः १११",
+      "titleIast": "Sarga 111 · Madodari laments on Ravana's death",
+      "totalVerses": 102,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे एकादशाधिकशततमः सर्गः"
+    },
+    {
+      "adhyaya": 112,
+      "title": "युद्धकाण्डः · सर्गः ११२",
+      "titleIast": "Sarga 112 · Vibhishana's installation",
+      "totalVerses": 23,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे द्वादशाधिकशततमः सर्गः"
+    },
+    {
+      "adhyaya": 113,
+      "title": "युद्धकाण्डः · सर्गः ११३",
+      "titleIast": "Sarga 113 · Hanuma informs Seetha about Rama's victory",
+      "totalVerses": 46,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे त्रयोदशाधिकशततमः सर्गः"
+    },
+    {
+      "adhyaya": 114,
+      "title": "युद्धकाण्डः · सर्गः ११४",
+      "titleIast": "Sarga 114 · Vibhishana brings Seetha to Rama",
+      "totalVerses": 35,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे चतुर्दशाधिकशततमः सर्गः"
+    },
+    {
+      "adhyaya": 115,
+      "title": "युद्धकाण्डः · सर्गः ११५",
+      "titleIast": "Sarga 115 · Rama disowns her and asks her to seek shelter elsewhere.",
+      "totalVerses": 24,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे पञ्चदशाधिकशततमः सर्गः"
+    },
+    {
+      "adhyaya": 116,
+      "title": "युद्धकाण्डः · सर्गः ११६",
+      "titleIast": "Sarga 116 · Seetha's taunting reply to Rama",
+      "totalVerses": 36,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे षोडशाधिकशततमः सर्गः"
+    },
+    {
+      "adhyaya": 117,
+      "title": "युद्धकाण्डः · सर्गः ११७",
+      "titleIast": "Sarga 117 · Gods reach Lanka and approach Rama",
+      "totalVerses": 29,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे सप्तदशाधिकश्ततमः सर्गः"
+    },
+    {
+      "adhyaya": 118,
+      "title": "युद्धकाण्डः · सर्गः ११८",
+      "titleIast": "Sarga 118 · The fire-god appears in person from the burning pyre",
+      "totalVerses": 21,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे अष्टादशाधिक शततमः सर्गः"
+    },
+    {
+      "adhyaya": 119,
+      "title": "युद्धकाण्डः · सर्गः ११९",
+      "titleIast": "Sarga 119 · Lord Shiva informs Rama about his father",
+      "totalVerses": 36,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे एकोनविंशत्यधिकशततमः सर्गः"
+    },
+    {
+      "adhyaya": 120,
+      "title": "युद्धकाण्डः · सर्गः १२०",
+      "titleIast": "Sarga 120 · Indra's boon to Rama",
+      "totalVerses": 23,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे विंशत्यधिकशततमः सर्गः"
+    },
+    {
+      "adhyaya": 121,
+      "title": "युद्धकाण्डः · सर्गः १२१",
+      "titleIast": "Sarga 121 · Rama prepares to leave for Ayodhya",
+      "totalVerses": 22,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे एकविंशत्यधिकशततमः सर्गः"
+    },
+    {
+      "adhyaya": 122,
+      "title": "युद्धकाण्डः · सर्गः १२२",
+      "titleIast": "Sarga 122 · Rama along with Lakshmana and Seetha ascend the aerial car",
+      "totalVerses": 27,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे द्वाविंशत्यधिकशततमः सर्गः"
+    },
+    {
+      "adhyaya": 123,
+      "title": "युद्धकाण्डः · सर्गः १२३",
+      "titleIast": "Sarga 123 · Rama shows to Seetha the places",
+      "totalVerses": 49,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे त्रयोविंशत्यधिकशततमः सर्गः"
+    },
+    {
+      "adhyaya": 124,
+      "title": "युद्धकाण्डः · सर्गः १२४",
+      "titleIast": "Sarga 124 · Rama lands at Sage Bharadwaja hermitage",
+      "totalVerses": 15,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायने आदिकाव्ये युद्धकाण्डे चतुर्विंशत्यधिक शततमः सर्गः"
+    },
+    {
+      "adhyaya": 125,
+      "title": "युद्धकाण्डः · सर्गः १२५",
+      "titleIast": "Sarga 125 · Hanuma informs Bharata about Ramaâ€™s return",
+      "totalVerses": 38,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे पञ्चविंशत्यधिकशततमः सर्गः"
+    },
+    {
+      "adhyaya": 126,
+      "title": "युद्धकाण्डः · सर्गः १२६",
+      "titleIast": "Sarga 126 · Hanuma recounts to Bharata about Rama in the forest",
+      "totalVerses": 46,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे षड्विंशत्यधिकशततमः सर्गः"
+    },
+    {
+      "adhyaya": 127,
+      "title": "युद्धकाण्डः · सर्गः १२७",
+      "titleIast": "Sarga 127 · Bharata commands for the reception of Rama in the City of Ayodhya",
+      "totalVerses": 53,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायने आदिकाव्ये युद्धकाण्डे सप्तविंशत्यधिकशततमः सर्गः"
+    },
+    {
+      "adhyaya": 128,
+      "title": "युद्धकाण्डः · सर्गः १२८",
+      "titleIast": "Sarga 128 · Sri Rama pattabhishekam",
+      "totalVerses": 106,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे आदिकाव्ये युद्धकाण्डे अष्टाविंशत्यधिक शततमः सर्गः"
+    }
+  ]
+}

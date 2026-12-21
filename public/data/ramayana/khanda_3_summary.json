@@ -1,0 +1,532 @@
+{
+  "khanda": 3,
+  "title": "अरण्यकाण्डः",
+  "titleIast": "Araṇya-kāṇḍa · 75 Sargas · 2225 Ślokas",
+  "adhyayas": [
+    {
+      "adhyaya": 1,
+      "title": "अरण्यकाण्डः · सर्गः १",
+      "titleIast": "Sarga 1 · Entering Dandaka Forest",
+      "totalVerses": 21,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अरण्यकाण्डे १ सर्गः ॥"
+    },
+    {
+      "adhyaya": 2,
+      "title": "अरण्यकाण्डः · सर्गः २",
+      "titleIast": "Sarga 2 · Confrontation with Viraadha",
+      "totalVerses": 23,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अरण्यकाण्डे २ सर्गः ॥"
+    },
+    {
+      "adhyaya": 3,
+      "title": "अरण्यकाण्डः · सर्गः ३",
+      "titleIast": "Sarga 3 · Viradha attacks Sri Rama and Lakshmana",
+      "totalVerses": 26,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अरण्यकाण्डे ३ सर्गः ॥"
+    },
+    {
+      "adhyaya": 4,
+      "title": "अरण्यकाण्डः · सर्गः ४",
+      "titleIast": "Sarga 4 · Curse of Viradha",
+      "totalVerses": 31,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अरण्यकाण्डे ४ सर्गः ॥"
+    },
+    {
+      "adhyaya": 5,
+      "title": "अरण्यकाण्डः · सर्गः ५",
+      "titleIast": "Sarga 5 · Hermitage of Sage Sharabhanga",
+      "totalVerses": 36,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अरण्यकाण्डे ५ सर्गः ॥"
+    },
+    {
+      "adhyaya": 6,
+      "title": "अरण्यकाण्डः · सर्गः ६",
+      "titleIast": "Sarga 6 · Approach of Sages and Hermits",
+      "totalVerses": 25,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अरण्यकाण्डे ६ सर्गः ॥"
+    },
+    {
+      "adhyaya": 7,
+      "title": "अरण्यकाण्डः · सर्गः ७",
+      "titleIast": "Sarga 7 · Hermitage of Sage Suteekshna",
+      "totalVerses": 22,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अरण्यकाण्डे ७ सर्गः ॥"
+    },
+    {
+      "adhyaya": 8,
+      "title": "अरण्यकाण्डः · सर्गः ८",
+      "titleIast": "Sarga 8 · Dialogue with Sage Suteekshna",
+      "totalVerses": 16,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अरण्यकाण्डे ८ सर्गः ॥"
+    },
+    {
+      "adhyaya": 9,
+      "title": "अरण्यकाण्डः · सर्गः ९",
+      "titleIast": "Sarga 9 · Seetha concerned about Sri Rama's vow to kill demons",
+      "totalVerses": 31,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अरण्यकाण्डे ९ सर्गः ॥"
+    },
+    {
+      "adhyaya": 10,
+      "title": "अरण्यकाण्डः · सर्गः १०",
+      "titleIast": "Sarga 10 · Sri Rama's reply to Seetha",
+      "totalVerses": 21,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अरण्यकाण्डे १० सर्गः ॥"
+    },
+    {
+      "adhyaya": 11,
+      "title": "अरण्यकाण्डः · सर्गः ११",
+      "titleIast": "Sarga 11 · Stories of Sages Mandakarani and Agastya",
+      "totalVerses": 87,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अरण्यकाण्डे ११ सर्गः ॥"
+    },
+    {
+      "adhyaya": 12,
+      "title": "अरण्यकाण्डः · सर्गः १२",
+      "titleIast": "Sarga 12 · Entering the hermitage of Sage Agastya",
+      "totalVerses": 32,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अरण्यकाण्डे १२ सर्गः ॥"
+    },
+    {
+      "adhyaya": 13,
+      "title": "अरण्यकाण्डः · सर्गः १३",
+      "titleIast": "Sarga 13 · Sage Agastya directs Sri Rama to Panchavati",
+      "totalVerses": 24,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अरण्यकाण्डे १३ सर्गः ॥"
+    },
+    {
+      "adhyaya": 14,
+      "title": "अरण्यकाण्डः · सर्गः १४",
+      "titleIast": "Sarga 14 · Sri Rama's Contact with Jatayu",
+      "totalVerses": 32,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अरण्यकाण्डे १४ सर्गः ॥"
+    },
+    {
+      "adhyaya": 15,
+      "title": "अरण्यकाण्डः · सर्गः १५",
+      "titleIast": "Sarga 15 · The Panchavati",
+      "totalVerses": 25,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अरण्यकाण्डे १५ सर्गः ॥"
+    },
+    {
+      "adhyaya": 16,
+      "title": "अरण्यकाण्डः · सर्गः १६",
+      "titleIast": "Sarga 16 · Lakshmana's description of vasanta season",
+      "totalVerses": 42,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अरण्यकाण्डे १६ सर्गः ॥"
+    },
+    {
+      "adhyaya": 17,
+      "title": "अरण्यकाण्डः · सर्गः १७",
+      "titleIast": "Sarga 17 · Surpanakha's entry into legend",
+      "totalVerses": 23,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अरण्यकाण्डे १७ सर्गः ॥"
+    },
+    {
+      "adhyaya": 18,
+      "title": "अरण्यकाण्डः · सर्गः १८",
+      "titleIast": "Sarga 18 · Lakshmana punishes Surpanakha",
+      "totalVerses": 25,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अरण्यकाण्डे १८ सर्गः ॥"
+    },
+    {
+      "adhyaya": 19,
+      "title": "अरण्यकाण्डः · सर्गः १९",
+      "titleIast": "Sarga 19 · Surpanakha's reporting to her brother Khara",
+      "totalVerses": 26,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अरण्यकाण्डे १९ सर्गः ॥"
+    },
+    {
+      "adhyaya": 20,
+      "title": "अरण्यकाण्डः · सर्गः २०",
+      "titleIast": "Sarga 20 · Rama eliminates Khara's demons",
+      "totalVerses": 23,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अरण्यकाण्डे २० सर्गः ॥"
+    },
+    {
+      "adhyaya": 21,
+      "title": "अरण्यकाण्डः · सर्गः २१",
+      "titleIast": "Sarga 21 · Surpanakha reports demons death to Khara",
+      "totalVerses": 19,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अरण्यकाण्डे २१ सर्गः ॥"
+    },
+    {
+      "adhyaya": 22,
+      "title": "अरण्यकाण्डः · सर्गः २२",
+      "titleIast": "Sarga 22 · Khara's army marches to Rama.",
+      "totalVerses": 20,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अरण्यकाण्डे २२ सर्गः ॥"
+    },
+    {
+      "adhyaya": 23,
+      "title": "अरण्यकाण्डः · सर्गः २३",
+      "titleIast": "Sarga 23 · Khara's army face bad-omens",
+      "totalVerses": 31,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अरण्यकाण्डे २३ सर्गः ॥"
+    },
+    {
+      "adhyaya": 24,
+      "title": "अरण्यकाण्डः · सर्गः २४",
+      "titleIast": "Sarga 24 · Rama's readiness to war with Khara",
+      "totalVerses": 32,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अरण्यकाण्डे २४ सर्गः ॥"
+    },
+    {
+      "adhyaya": 25,
+      "title": "अरण्यकाण्डः · सर्गः २५",
+      "titleIast": "Sarga 25 · Rama's war with Khara's demons",
+      "totalVerses": 40,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अरण्यकाण्डे २५ सर्गः ॥"
+    },
+    {
+      "adhyaya": 26,
+      "title": "अरण्यकाण्डः · सर्गः २६",
+      "titleIast": "Sarga 26 · Rama eliminates Dushana and his army",
+      "totalVerses": 31,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अरण्यकाण्डे २६ सर्गः ॥"
+    },
+    {
+      "adhyaya": 27,
+      "title": "अरण्यकाण्डः · सर्गः २७",
+      "titleIast": "Sarga 27 · Elimination of Trishira",
+      "totalVerses": 20,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अरण्यकाण्डे २७ सर्गः ॥"
+    },
+    {
+      "adhyaya": 28,
+      "title": "अरण्यकाण्डः · सर्गः २८",
+      "titleIast": "Sarga 28 · Khara's war with Rama",
+      "totalVerses": 29,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अरण्यकाण्डे २८ सर्गः ॥"
+    },
+    {
+      "adhyaya": 29,
+      "title": "अरण्यकाण्डः · सर्गः २९",
+      "titleIast": "Sarga 29 · Khara's fight with Rama",
+      "totalVerses": 28,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अरण्यकाण्डे २९ सर्गः ॥"
+    },
+    {
+      "adhyaya": 30,
+      "title": "अरण्यकाण्डः · सर्गः ३०",
+      "titleIast": "Sarga 30 · Elimination of Khara",
+      "totalVerses": 39,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अरण्यकाण्डे ३० सर्गः ॥"
+    },
+    {
+      "adhyaya": 31,
+      "title": "अरण्यकाण्डः · सर्गः ३१",
+      "titleIast": "Sarga 31 · Akampana's repot to Ravana",
+      "totalVerses": 48,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अरण्यकाण्डे ३१ सर्गः ॥"
+    },
+    {
+      "adhyaya": 32,
+      "title": "अरण्यकाण्डः · सर्गः ३२",
+      "titleIast": "Sarga 32 · Ravana's pomp and pride",
+      "totalVerses": 23,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अरण्यकाण्डे ३२ सर्गः ॥"
+    },
+    {
+      "adhyaya": 33,
+      "title": "अरण्यकाण्डः · सर्गः ३३",
+      "titleIast": "Sarga 33 · Shurpanakha accuses Ravana",
+      "totalVerses": 24,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अरण्यकाण्डे ३३ सर्गः ॥"
+    },
+    {
+      "adhyaya": 34,
+      "title": "अरण्यकाण्डः · सर्गः ३४",
+      "titleIast": "Sarga 34 · Surpanakha allures Ravana to marry Seetha",
+      "totalVerses": 24,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अरण्यकाण्डे ३४ सर्गः ॥"
+    },
+    {
+      "adhyaya": 35,
+      "title": "अरण्यकाण्डः · सर्गः ३५",
+      "titleIast": "Sarga 35 · Ravana proceeds to Mareecha",
+      "totalVerses": 35,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अरण्यकाण्डे ३५ सर्गः ॥"
+    },
+    {
+      "adhyaya": 36,
+      "title": "अरण्यकाण्डः · सर्गः ३६",
+      "titleIast": "Sarga 36 · Ravana seeks Mareecha's help",
+      "totalVerses": 20,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अरण्यकाण्डे ३६ सर्गः ॥"
+    },
+    {
+      "adhyaya": 37,
+      "title": "अरण्यकाण्डः · सर्गः ३७",
+      "titleIast": "Sarga 37 · Maareecha's advise to Ravana",
+      "totalVerses": 22,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अरण्यकाण्डे ३७ सर्गः ॥"
+    },
+    {
+      "adhyaya": 38,
+      "title": "अरण्यकाण्डः · सर्गः ३८",
+      "titleIast": "Sarga 38 · Maareecha's good word to Ravana",
+      "totalVerses": 30,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अरण्यकाण्डे ३८ सर्गः ॥"
+    },
+    {
+      "adhyaya": 39,
+      "title": "अरण्यकाण्डः · सर्गः ३९",
+      "titleIast": "Sarga 39 · Maareecha further advises Ravana",
+      "totalVerses": 23,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अरण्यकाण्डे ३९ सर्गः ॥"
+    },
+    {
+      "adhyaya": 40,
+      "title": "अरण्यकाण्डः · सर्गः ४०",
+      "titleIast": "Sarga 40 · Ravana rebuts Maareecha",
+      "totalVerses": 26,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अरण्यकाण्डे ४० सर्गः ॥"
+    },
+    {
+      "adhyaya": 41,
+      "title": "अरण्यकाण्डः · सर्गः ४१",
+      "titleIast": "Sarga 41 · Maareecha dissuades Ravana",
+      "totalVerses": 20,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अरण्यकाण्डे ४१ सर्गः ॥"
+    },
+    {
+      "adhyaya": 42,
+      "title": "अरण्यकाण्डः · सर्गः ४२",
+      "titleIast": "Sarga 42 · Maareecha turns into Golden Deer",
+      "totalVerses": 34,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अरण्यकाण्डे ४२ सर्गः ॥"
+    },
+    {
+      "adhyaya": 43,
+      "title": "अरण्यकाण्डः · सर्गः ४३",
+      "titleIast": "Sarga 43 · Lure of the Golden Deer",
+      "totalVerses": 47,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अरण्यकाण्डे ४३ सर्गः ॥"
+    },
+    {
+      "adhyaya": 44,
+      "title": "अरण्यकाण्डः · सर्गः ४४",
+      "titleIast": "Sarga 44 · Rama eliminates Maareecha",
+      "totalVerses": 20,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अरण्यकाण्डे ४४ सर्गः ॥"
+    },
+    {
+      "adhyaya": 45,
+      "title": "अरण्यकाण्डः · सर्गः ४५",
+      "titleIast": "Sarga 45 · Seetha rebukes Lakshmana",
+      "totalVerses": 37,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अरण्यकाण्डे ४५ सर्गः ॥"
+    },
+    {
+      "adhyaya": 46,
+      "title": "अरण्यकाण्डः · सर्गः ४६",
+      "titleIast": "Sarga 46 · Ravana praises Seetha's beauty",
+      "totalVerses": 33,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अरण्यकाण्डे ४६ सर्गः ॥"
+    },
+    {
+      "adhyaya": 47,
+      "title": "अरण्यकाण्डः · सर्गः ४७",
+      "titleIast": "Sarga 47 · The debate of Seetha and Ravana is started,",
+      "totalVerses": 48,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अरण्यकाण्डे ४७ सर्गः ॥"
+    },
+    {
+      "adhyaya": 48,
+      "title": "अरण्यकाण्डः · सर्गः ४८",
+      "titleIast": "Sarga 48 · Ravana tempts Seetha",
+      "totalVerses": 24,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अरण्यकाण्डे ४८ सर्गः ॥"
+    },
+    {
+      "adhyaya": 49,
+      "title": "अरण्यकाण्डः · सर्गः ४९",
+      "titleIast": "Sarga 49 · Seetha's abduction takes place now",
+      "totalVerses": 37,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अरण्यकाण्डे ४९ सर्गः ॥"
+    },
+    {
+      "adhyaya": 50,
+      "title": "अरण्यकाण्डः · सर्गः ५०",
+      "titleIast": "Sarga 50 · Jataayu's confrontation with Ravana",
+      "totalVerses": 26,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अरण्यकाण्डे ५० सर्गः ॥"
+    },
+    {
+      "adhyaya": 51,
+      "title": "अरण्यकाण्डः · सर्गः ५१",
+      "titleIast": "Sarga 51 · The combat of Jataayu and Ravana",
+      "totalVerses": 45,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अरण्यकाण्डे ५१ सर्गः ॥"
+    },
+    {
+      "adhyaya": 52,
+      "title": "अरण्यकाण्डः · सर्गः ५२",
+      "titleIast": "Sarga 52 · The combat of Jataayu and Ravana",
+      "totalVerses": 39,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अरण्यकाण्डे ५२ सर्गः ॥"
+    },
+    {
+      "adhyaya": 53,
+      "title": "अरण्यकाण्डः · सर्गः ५३",
+      "titleIast": "Sarga 53 · Seetha denounces Ravana's misdeeds",
+      "totalVerses": 25,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अरण्यकाण्डे ५३ सर्गः ॥"
+    },
+    {
+      "adhyaya": 54,
+      "title": "अरण्यकाण्डः · सर्गः ५४",
+      "titleIast": "Sarga 54 · Seetha drops jewellery at Sugreeva",
+      "totalVerses": 29,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अरण्यकाण्डे ५४ सर्गः ॥"
+    },
+    {
+      "adhyaya": 55,
+      "title": "अरण्यकाण्डः · सर्गः ५५",
+      "titleIast": "Sarga 55 · Ravana entices Seetha to marry him",
+      "totalVerses": 32,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अरण्यकाण्डे ५५ सर्गः ॥"
+    },
+    {
+      "adhyaya": 56,
+      "title": "अरण्यकाण्डः · सर्गः ५६",
+      "titleIast": "Sarga 56 · Seetha reprimands Ravana",
+      "totalVerses": 34,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अरण्यकाण्डे ५६ सर्गः ॥"
+    },
+    {
+      "adhyaya": 57,
+      "title": "अरण्यकाण्डः · सर्गः ५७",
+      "titleIast": "Sarga 57 · Rama meets Lakshmana",
+      "totalVerses": 19,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अरण्यकाण्डे ५७ सर्गः ॥"
+    },
+    {
+      "adhyaya": 58,
+      "title": "अरण्यकाण्डः · सर्गः ५८",
+      "titleIast": "Sarga 58 · Rama anguishes for Seetha's aloneness",
+      "totalVerses": 19,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अरण्यकाण्डे ५८ सर्गः ॥"
+    },
+    {
+      "adhyaya": 59,
+      "title": "अरण्यकाण्डः · सर्गः ५९",
+      "titleIast": "Sarga 59 · Rama reprimands Lakshmana",
+      "totalVerses": 26,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अरण्यकाण्डे ५९ सर्गः ॥"
+    },
+    {
+      "adhyaya": 60,
+      "title": "अरण्यकाण्डः · सर्गः ६०",
+      "titleIast": "Sarga 60 · Rama laments for Seetha's separation",
+      "totalVerses": 35,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अरण्यकाण्डे ६० सर्गः ॥"
+    },
+    {
+      "adhyaya": 61,
+      "title": "अरण्यकाण्डः · सर्गः ६१",
+      "titleIast": "Sarga 61 · Rama laments for Seetha [contd.]",
+      "totalVerses": 26,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अरण्यकाण्डे ६१ सर्गः ॥"
+    },
+    {
+      "adhyaya": 62,
+      "title": "अरण्यकाण्डः · सर्गः ६२",
+      "titleIast": "Sarga 62 · Rama laments for Seetha [contd.]",
+      "totalVerses": 19,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अरण्यकाण्डे ६२ सर्गः ॥"
+    },
+    {
+      "adhyaya": 63,
+      "title": "अरण्यकाण्डः · सर्गः ६३",
+      "titleIast": "Sarga 63 · Rama laments for Seetha [contd.]",
+      "totalVerses": 20,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अरण्यकाण्डे ६३ सर्गः ॥"
+    },
+    {
+      "adhyaya": 64,
+      "title": "अरण्यकाण्डः · सर्गः ६४",
+      "titleIast": "Sarga 64 · Rama finds Seetha's flowers and jewelry",
+      "totalVerses": 66,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अरण्यकाण्डे ६४ सर्गः ॥"
+    },
+    {
+      "adhyaya": 65,
+      "title": "अरण्यकाण्डः · सर्गः ६५",
+      "titleIast": "Sarga 65 · Lakshmana pacifies Rama's fury",
+      "totalVerses": 14,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अरण्यकाण्डे ६५ सर्गः ॥"
+    },
+    {
+      "adhyaya": 66,
+      "title": "अरण्यकाण्डः · सर्गः ६६",
+      "titleIast": "Sarga 66 · Lakshmana's advisory words to Rama",
+      "totalVerses": 20,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अरण्यकाण्डे ६६ सर्गः ॥"
+    },
+    {
+      "adhyaya": 67,
+      "title": "अरण्यकाण्डः · सर्गः ६७",
+      "titleIast": "Sarga 67 · Rama spots wing clipped Jataayu.",
+      "totalVerses": 26,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अरण्यकाण्डे ६७ सर्गः ॥"
+    },
+    {
+      "adhyaya": 68,
+      "title": "अरण्यकाण्डः · सर्गः ६८",
+      "titleIast": "Sarga 68 · Jataayu infoms about Ravana and dies.",
+      "totalVerses": 37,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अरण्यकाण्डे ६८ सर्गः ॥"
+    },
+    {
+      "adhyaya": 69,
+      "title": "अरण्यकाण्डः · सर्गः ६९",
+      "titleIast": "Sarga 69 · Kabandha captures Rama, Lakshmana",
+      "totalVerses": 43,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अरण्यकाण्डे ६९ सर्गः ॥"
+    },
+    {
+      "adhyaya": 70,
+      "title": "अरण्यकाण्डः · सर्गः ७०",
+      "titleIast": "Sarga 70 · Kabandha's overlong arms are cut off",
+      "totalVerses": 19,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अरण्यकाण्डे ७० सर्गः ॥"
+    },
+    {
+      "adhyaya": 71,
+      "title": "अरण्यकाण्डः · सर्गः ७१",
+      "titleIast": "Sarga 71 · Kabandha requestes for incineration",
+      "totalVerses": 33,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अरण्यकाण्डे ७१ सर्गः ॥"
+    },
+    {
+      "adhyaya": 72,
+      "title": "अरण्यकाण्डः · सर्गः ७२",
+      "titleIast": "Sarga 72 · Kabandha advises Rama to meet Sugreeva",
+      "totalVerses": 25,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अरण्यकाण्डे ७२ सर्गः ॥"
+    },
+    {
+      "adhyaya": 73,
+      "title": "अरण्यकाण्डः · सर्गः ७३",
+      "titleIast": "Sarga 73 · Kabandha extols Pampa Lake",
+      "totalVerses": 37,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अरण्यकाण्डे ७३ सर्गः ॥"
+    },
+    {
+      "adhyaya": 74,
+      "title": "अरण्यकाण्डः · सर्गः ७४",
+      "titleIast": "Sarga 74 · Shabari gets salvation",
+      "totalVerses": 32,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अरण्यकाण्डे ७४ सर्गः ॥"
+    },
+    {
+      "adhyaya": 75,
+      "title": "अरण्यकाण्डः · सर्गः ७५",
+      "titleIast": "Sarga 75 · Rama and Lakshmana arrive at Pampa Lake",
+      "totalVerses": 24,
+      "sourceClosing": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अरण्यकाण्डे ७५ सर्गः ॥"
+    }
+  ]
+}

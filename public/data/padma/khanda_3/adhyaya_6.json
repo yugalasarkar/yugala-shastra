@@ -1,0 +1,469 @@
+{
+  "khanda": 3,
+  "khandaName": "स्वर्गखण्डः",
+  "khandaIast": "Svarga-khaṇḍa",
+  "adhyaya": 6,
+  "title": "विस्तरेण भारतवर्षवर्णनम्",
+  "titleIast": "vistareṇa bhāratavarṣavarṇanam",
+  "totalVerses": 65,
+  "verses": [
+    {
+      "verse": "1",
+      "verseId": "3.6.1",
+      "text": "ऋषय ऊचुः ॥\nयदिदं भारतं वर्षं पुण्यं पुण्यविधायकम् तत्सर्वं नः समाचक्ष्व त्वं हि नो बुद्धिमान्मतः ॥ १ ॥",
+      "transliteration": "ṛṣaya ūcuḥ ||\nyadidaṃ bhārataṃ varṣaṃ puṇyaṃ puṇyavidhāyakam tatsarvaṃ naḥ samācakṣva tvaṃ hi no buddhimānmataḥ || 1 ||",
+      "hash": "f424bbaffcc46aa99734b751cdcd4671326983d293cf2c97137d31390afb0afc",
+      "speaker": "ऋषय ऊचुः"
+    },
+    {
+      "verse": "2",
+      "verseId": "3.6.2",
+      "text": "सूत उवाच ॥\nअत्र ते कीर्त्तयिष्यामि वर्षं भारतमुत्तमम् प्रिय मित्रस्य देवस्य मनोर्वैवस्वतस्य च ॥ २ ॥",
+      "transliteration": "sūta uvāca ||\natra te kīrttayiṣyāmi varṣaṃ bhāratamuttamam priya mitrasya devasya manorvaivasvatasya ca || 2 ||",
+      "hash": "df0ce1b64e06b1e2cc2c0001d1b013f6e36ca261e8278edf0a8cccfd50fec411",
+      "speaker": "सूत उवाच"
+    },
+    {
+      "verse": "3",
+      "verseId": "3.6.3",
+      "text": "पृथोश्च प्राज्ञ वै न्यस्य तथैक्ष्वाकोर्महात्मनः ययातेरम्बरीषस्य मान्धातुर्नहुषस्य च ॥ ३ ॥",
+      "transliteration": "pṛthośca prājña vai nyasya tathaikṣvākormahātmanaḥ yayāterambarīṣasya māndhāturnahuṣasya ca || 3 ||",
+      "hash": "957b95689b3d18845c46ba0b6f59893b12243f098ae2e60120e33c25348874ff"
+    },
+    {
+      "verse": "4",
+      "verseId": "3.6.4",
+      "text": "तथैव मुचुकुन्दस्य कुबेरोशीनरस्य च ऋषभस्य तथैलस्य नृगस्य नृपतेस्तथा ॥ ४ ॥",
+      "transliteration": "tathaiva mucukundasya kuberośīnarasya ca ṛṣabhasya tathailasya nṛgasya nṛpatestathā || 4 ||",
+      "hash": "d418af19fdd7b45791c47da07b362510413352d6bd3c3de1c1bb50248f5282c3"
+    },
+    {
+      "verse": "5",
+      "verseId": "3.6.5",
+      "text": "कुशिकस्यैव राजर्षेर्गाधेश्चैव महात्मनः सोमस्य चैव राजर्षेर्दिलीपस्य तथैव च ॥ ५ ॥",
+      "transliteration": "kuśikasyaiva rājarṣergādheścaiva mahātmanaḥ somasya caiva rājarṣerdilīpasya tathaiva ca || 5 ||",
+      "hash": "ef01aab8dc340ba7410ce222a2b6acbbe99fe1562053f9ee15e3ddfbe557664a"
+    },
+    {
+      "verse": "6",
+      "verseId": "3.6.6",
+      "text": "अन्येषां च महाभागाः क्षत्रियाणां बलीयसाम् सर्वेषामेव भूतानां प्रियं भारतमुत्तमम् ॥ ६ ॥",
+      "transliteration": "anyeṣāṃ ca mahābhāgāḥ kṣatriyāṇāṃ balīyasām sarveṣāmeva bhūtānāṃ priyaṃ bhāratamuttamam || 6 ||",
+      "hash": "4a9dd24430010d9433fa23779402c3740e34937071f33bbe1c7f10f140507b53"
+    },
+    {
+      "verse": "7",
+      "verseId": "3.6.7",
+      "text": "ततो वर्षं प्रवक्ष्यामि यथाश्रुतमहो द्विजाः महेन्द्रो मलयःसह्यः शुक्तिमानृक्षवानपि ॥ ७ ॥",
+      "transliteration": "tato varṣaṃ pravakṣyāmi yathāśrutamaho dvijāḥ mahendro malayaḥsahyaḥ śuktimānṛkṣavānapi || 7 ||",
+      "hash": "695280687217c320b84be69d5ae79afd9627aeb0c46c70cdc1bd53459a698899"
+    },
+    {
+      "verse": "8",
+      "verseId": "3.6.8",
+      "text": "विन्ध्यश्च पारियात्रश्च सप्तैते कुलपर्वताः तेषां सहस्रशो विप्रा पर्वतास्ते समीपतः ॥ ८ ॥",
+      "transliteration": "vindhyaśca pāriyātraśca saptaite kulaparvatāḥ teṣāṃ sahasraśo viprā parvatāste samīpataḥ || 8 ||",
+      "hash": "5d0f859ae80ff6fe00c88988b4b26f85d6d7fbb409aeaa60d07cac289aa06835"
+    },
+    {
+      "verse": "9",
+      "verseId": "3.6.9",
+      "text": "अविज्ञाताः सारवन्तो विपुलाश्चित्रसानवः अन्ये तु ये परिज्ञाता ह्रस्वा ह्रस्वोपजीविनः ॥ ९ ॥",
+      "transliteration": "avijñātāḥ sāravanto vipulāścitrasānavaḥ anye tu ye parijñātā hrasvā hrasvopajīvinaḥ || 9 ||",
+      "hash": "1ebd01d47fc37adda95dfdda8db617a7c20eec49d91e2eaa3571e49c75efff32"
+    },
+    {
+      "verse": "10",
+      "verseId": "3.6.10",
+      "text": "आर्यम्लेच्छसधर्माणस्ते मिश्राः पुरुषा द्विजाः नदीं पिबन्ति विमलां गङ्गां सिन्धुंसरस्वतीम् ॥ १० ॥",
+      "transliteration": "āryamlecchasadharmāṇaste miśrāḥ puruṣā dvijāḥ nadīṃ pibanti vimalāṃ gaṅgāṃ sindhuṃsarasvatīm || 10 ||",
+      "hash": "8d80834dae82b01633a4be2ef600e0156d2c77760b1acecbdb1e99d500c8830e"
+    },
+    {
+      "verse": "11",
+      "verseId": "3.6.11",
+      "text": "गोदावरीं नर्मदां च बहूदां च महानदीम् शतद्रुं चन्द्रभागां च यमुनां च महानदीम् ॥ ११ ॥",
+      "transliteration": "godāvarīṃ narmadāṃ ca bahūdāṃ ca mahānadīm śatadruṃ candrabhāgāṃ ca yamunāṃ ca mahānadīm || 11 ||",
+      "hash": "ef1684a727ae4cdf239497dc1f5dee6648bd96d16c3b0bf956c3eeddea858544"
+    },
+    {
+      "verse": "12",
+      "verseId": "3.6.12",
+      "text": "दृषद्वतीं वितस्तां च विपापां स्वच्छवालुकाम् नदीं वेत्रवतीं चैव कृष्णां वेणीं च निम्नगाम् ॥ १२ ॥",
+      "transliteration": "dṛṣadvatīṃ vitastāṃ ca vipāpāṃ svacchavālukām nadīṃ vetravatīṃ caiva kṛṣṇāṃ veṇīṃ ca nimnagām || 12 ||",
+      "hash": "1e167b1c5e1d9991a82181fe2fd527b50552462b4e9a2122168c5565060e2c9a"
+    },
+    {
+      "verse": "13",
+      "verseId": "3.6.13",
+      "text": "इरावतीं वितस्तां च पयोष्णीं देविकामपि वेदस्मृतिं वेदशिरां त्रिदिवां सिन्धुला कृमिम् ॥ १३ ॥",
+      "transliteration": "irāvatīṃ vitastāṃ ca payoṣṇīṃ devikāmapi vedasmṛtiṃ vedaśirāṃ tridivāṃ sindhulā kṛmim || 13 ||",
+      "hash": "55c907acf0da401d663d65c7e119dd707600840868b3fa21c7f910c7ba8d8b31"
+    },
+    {
+      "verse": "14",
+      "verseId": "3.6.14",
+      "text": "करीषिणीं चित्रवहां त्रिसेनां चैव निम्नगाम् गोमतीं धूतपापां च चन्दनां च महानदीम् ॥ १४ ॥",
+      "transliteration": "karīṣiṇīṃ citravahāṃ trisenāṃ caiva nimnagām gomatīṃ dhūtapāpāṃ ca candanāṃ ca mahānadīm || 14 ||",
+      "hash": "4d553eb2144818007d3264f33251993f7f61de607ca4fb3eae000a11a4b0bf31"
+    },
+    {
+      "verse": "15",
+      "verseId": "3.6.15",
+      "text": "कौशिकीं त्रिदिवां हृद्यां नाचितां रोहितारणीम् रहस्यां शतकुम्भां च सरयूं च द्विजोत्तमाः ॥ १५ ॥",
+      "transliteration": "kauśikīṃ tridivāṃ hṛdyāṃ nācitāṃ rohitāraṇīm rahasyāṃ śatakumbhāṃ ca sarayūṃ ca dvijottamāḥ || 15 ||",
+      "hash": "b00f6eb46d3923060d5956028d6aeaf9031fc3c69e90e637e6c7c398caad381e"
+    },
+    {
+      "verse": "16",
+      "verseId": "3.6.16",
+      "text": "चर्मण्वतीं वेत्रवतीं हस्तिसोमां दिशं तथा शरावतीं पयोष्णीं च भीमां भीमरथीमपि ॥ १६ ॥",
+      "transliteration": "carmaṇvatīṃ vetravatīṃ hastisomāṃ diśaṃ tathā śarāvatīṃ payoṣṇīṃ ca bhīmāṃ bhīmarathīmapi || 16 ||",
+      "hash": "9a6eccd4f971f98a23cf3395425b67ac24e6640bfd33e46a17447fbf1cef46f4"
+    },
+    {
+      "verse": "17",
+      "verseId": "3.6.17",
+      "text": "कावेरीं चुलुकां चापि तापीं शतमलामपि नीवारां महितां चापि सुप्रयोगां तथा नदीम् ॥ १७ ॥",
+      "transliteration": "kāverīṃ culukāṃ cāpi tāpīṃ śatamalāmapi nīvārāṃ mahitāṃ cāpi suprayogāṃ tathā nadīm || 17 ||",
+      "hash": "3cf5e7dc41f90a81bd0692257961bba0801bbec647c36c708b66f06a78165ee4"
+    },
+    {
+      "verse": "18",
+      "verseId": "3.6.18",
+      "text": "पवित्रां कृष्णलां सिन्धुं वाजिनीं पुरमालिनीम् पूर्वाभिरामां वीरां च भीमां मालावतीं तथा ॥ १८ ॥",
+      "transliteration": "pavitrāṃ kṛṣṇalāṃ sindhuṃ vājinīṃ puramālinīm pūrvābhirāmāṃ vīrāṃ ca bhīmāṃ mālāvatīṃ tathā || 18 ||",
+      "hash": "ea53f603fd69854c359cfe3b02c864e9bd900c4cf6d3078b6a5753908e8937bd"
+    },
+    {
+      "verse": "19",
+      "verseId": "3.6.19",
+      "text": "पलाशिनीं पापहरां महेन्द्रां पटलावतीम् करीषिणीमसिक्नीं च कुशचीरीं महानदीम् ॥ १९ ॥",
+      "transliteration": "palāśinīṃ pāpaharāṃ mahendrāṃ paṭalāvatīm karīṣiṇīmasiknīṃ ca kuśacīrīṃ mahānadīm || 19 ||",
+      "hash": "9644daf21f4a471910ef4e5e395a39c05f64e5a6e318ea04c7129c3853acad07"
+    },
+    {
+      "verse": "20",
+      "verseId": "3.6.20",
+      "text": "मरुतां प्रवरां मेनां हेमां घृतवतीं तथा अनावतीमनुष्णां च सेव्यां कापीं च सत्तमाः ॥ २० ॥",
+      "transliteration": "marutāṃ pravarāṃ menāṃ hemāṃ ghṛtavatīṃ tathā anāvatīmanuṣṇāṃ ca sevyāṃ kāpīṃ ca sattamāḥ || 20 ||",
+      "hash": "2ceb29163861d0459c151d501ee37dacf5932c649156b917f06902f63be0c0bc"
+    },
+    {
+      "verse": "21",
+      "verseId": "3.6.21",
+      "text": "सदावीरामधृष्यां च कुशचीरां महानदीम् रथचित्रां ज्योतिरथां विश्वामित्रां कपिञ्जलाम् ॥ २१ ॥",
+      "transliteration": "sadāvīrāmadhṛṣyāṃ ca kuśacīrāṃ mahānadīm rathacitrāṃ jyotirathāṃ viśvāmitrāṃ kapiñjalām || 21 ||",
+      "hash": "325a6bb7a12a1c9f1702b95924249a7ae9e099a3549340959429fce2655b3170"
+    },
+    {
+      "verse": "22",
+      "verseId": "3.6.22",
+      "text": "चन्द्रावहफलद्यं चैव कुचीरामम्बुवाहिनीम् वैनदीं पिङ्गलां वेणां तुङ्गवेगां महानदीम् ॥ २२ ॥",
+      "transliteration": "candrāvahaphaladyaṃ caiva kucīrāmambuvāhinīm vainadīṃ piṅgalāṃ veṇāṃ tuṅgavegāṃ mahānadīm || 22 ||",
+      "hash": "56f11c266d8fceebee78f7e59dd8128299c58e1a9739f5ab19c8ca8c80a41db4"
+    },
+    {
+      "verse": "23",
+      "verseId": "3.6.23",
+      "text": "विदिशां कृष्णवेणां च ताम्रां च कपिलामपि धेनुं सकामां वेदस्वां हविःस्रावां महापथाम् ॥ २३ ॥",
+      "transliteration": "vidiśāṃ kṛṣṇaveṇāṃ ca tāmrāṃ ca kapilāmapi dhenuṃ sakāmāṃ vedasvāṃ haviḥsrāvāṃ mahāpathām || 23 ||",
+      "hash": "e8b6b0cd65884d3f14f58ccd3f4dd239da8426967748e9e80c312c84c7c658ca"
+    },
+    {
+      "verse": "24",
+      "verseId": "3.6.24",
+      "text": "शिप्रां च पिच्छलां चैव भारद्वाजीं च निम्नगाम् कौर्णिकीं निम्नगां शोणां बाहुदामथ चन्द्रमाम् ॥ २४ ॥",
+      "transliteration": "śiprāṃ ca picchalāṃ caiva bhāradvājīṃ ca nimnagām kaurṇikīṃ nimnagāṃ śoṇāṃ bāhudāmatha candramām || 24 ||",
+      "hash": "c52503800d2346c0a0fbeb1b9f9e03c3d7eb3bdf3bdb15b565f666e057cd3087"
+    },
+    {
+      "verse": "25",
+      "verseId": "3.6.25",
+      "text": "दुर्गामन्तः शिलां चैव ब्रह्ममेध्यां दृषद्वतीम् परोक्षामथ रोहीं च तथा जम्बूनदीमपि ॥ २५ ॥",
+      "transliteration": "durgāmantaḥ śilāṃ caiva brahmamedhyāṃ dṛṣadvatīm parokṣāmatha rohīṃ ca tathā jambūnadīmapi || 25 ||",
+      "hash": "caaf590fabe713abb9e6b30f611f5abca3e0226eb291a1937d18054d4d948bc8"
+    },
+    {
+      "verse": "26",
+      "verseId": "3.6.26",
+      "text": "सुनासां तमसां दासीं सामान्यां वरणामसिम् नीलां धृतिकरीं चैव पर्णाशां च महानदीम् ॥ २६ ॥",
+      "transliteration": "sunāsāṃ tamasāṃ dāsīṃ sāmānyāṃ varaṇāmasim nīlāṃ dhṛtikarīṃ caiva parṇāśāṃ ca mahānadīm || 26 ||",
+      "hash": "d480a30f1dae6c31b51a45ef1ccb7de24022d6f24e6401c2ad74a7dfb22f1700"
+    },
+    {
+      "verse": "27",
+      "verseId": "3.6.27",
+      "text": "मानवीं वृषभां भासां ब्रह्ममेध्यां दृषद्वतीम् एताश्चान्याश्च बहुला महानद्यो द्विजर्षभाः ॥ २७ ॥",
+      "transliteration": "mānavīṃ vṛṣabhāṃ bhāsāṃ brahmamedhyāṃ dṛṣadvatīm etāścānyāśca bahulā mahānadyo dvijarṣabhāḥ || 27 ||",
+      "hash": "f7898a92fce77f0a6f3b08890a58d0ec56d2661d06bb362d37b8145f4eefa91d"
+    },
+    {
+      "verse": "28",
+      "verseId": "3.6.28",
+      "text": "सदा निरामयां कृष्णां मन्दगां मन्दवाहिनीम् ब्राह्मणीं च महागौरीं दुर्गामपि च सत्तमाः ॥ २८ ॥",
+      "transliteration": "sadā nirāmayāṃ kṛṣṇāṃ mandagāṃ mandavāhinīm brāhmaṇīṃ ca mahāgaurīṃ durgāmapi ca sattamāḥ || 28 ||",
+      "hash": "425bca8b203a062c6f171ba4baa5779beab0f8122171affd4232a995c0882498"
+    },
+    {
+      "verse": "29",
+      "verseId": "3.6.29",
+      "text": "चित्रोत्पलां चित्ररथामतुलां रोहिणीं तथा मन्दाकिनीं वैतरणीं कोकां चापि महानदीम् ॥ २९ ॥",
+      "transliteration": "citrotpalāṃ citrarathāmatulāṃ rohiṇīṃ tathā mandākinīṃ vaitaraṇīṃ kokāṃ cāpi mahānadīm || 29 ||",
+      "hash": "50554799384d5868bc3916747298de59be2c211137ac87f291d6fab2e5ade3aa"
+    },
+    {
+      "verse": "30",
+      "verseId": "3.6.30",
+      "text": "शुक्तिमतीमनङ्गां च तथैव वृषसाह्वयाम् लोहित्यां करतोयां च तथैव वृषकात्वयाम् ॥ ३० ॥",
+      "transliteration": "śuktimatīmanaṅgāṃ ca tathaiva vṛṣasāhvayām lohityāṃ karatoyāṃ ca tathaiva vṛṣakātvayām || 30 ||",
+      "hash": "46cb9ac1f3948a2505188ca34053eb2a5a66472b1bb752a24efd7dd47115463b"
+    },
+    {
+      "verse": "31",
+      "verseId": "3.6.31",
+      "text": "कुमारीमृषितुल्यां च मारिषां च सरस्वतीम् मन्दाकिनीं सुपुण्यां च सर्वां गङ्गां च सत्तमाः ॥ ३१ ॥",
+      "transliteration": "kumārīmṛṣitulyāṃ ca māriṣāṃ ca sarasvatīm mandākinīṃ supuṇyāṃ ca sarvāṃ gaṅgāṃ ca sattamāḥ || 31 ||",
+      "hash": "1f8c25ffff27b199a26af3ce2c408a1b5cd87f945ae337e01a6b97144f5ed143"
+    },
+    {
+      "verse": "32",
+      "verseId": "3.6.32",
+      "text": "विश्वस्य मातरः सर्वाः सर्वाश्चैव महाफलाः तथा नद्यः सुप्रकाशाः शतशोथ सहस्रशः ॥ ३२ ॥",
+      "transliteration": "viśvasya mātaraḥ sarvāḥ sarvāścaiva mahāphalāḥ tathā nadyaḥ suprakāśāḥ śataśotha sahasraśaḥ || 32 ||",
+      "hash": "f4a535d8715121adca5395a373d24e8b053d81b01ce05e2d0b2e6a6c46a52a38"
+    },
+    {
+      "verse": "33",
+      "verseId": "3.6.33",
+      "text": "इत्येता सरितो विप्राः समाख्याता यथास्मृति अतऊर्द्ध्वं जनपदान्निबोध गदतो मम ॥ ३३ ॥",
+      "transliteration": "ityetā sarito viprāḥ samākhyātā yathāsmṛti ataūrddhvaṃ janapadānnibodha gadato mama || 33 ||",
+      "hash": "0f9e04e171766ae759ec08e9700113cc8dc8081c221b5725feb178bd2538dde4"
+    },
+    {
+      "verse": "34",
+      "verseId": "3.6.34",
+      "text": "तत्रेमे कुरुपाञ्चालाः शाल्वमात्रेय जाङ्गलाः शूरसेनाः पुलिन्दाश्च बौधामालास्तथैव च ॥ ३४ ॥",
+      "transliteration": "tatreme kurupāñcālāḥ śālvamātreya jāṅgalāḥ śūrasenāḥ pulindāśca baudhāmālāstathaiva ca || 34 ||",
+      "hash": "fc0b3691728e74dee4efe8aa59d47e23337e2e24e3bf3ac6518455de83b8f965"
+    },
+    {
+      "verse": "35",
+      "verseId": "3.6.35",
+      "text": "मत्स्याः कुशट्टाः सौगन्ध्याः कुत्सपाः काशिकोशलाः चेदिमत्स्यकरूषाश्च भोजाः सिन्धुपुलिन्दकाः ॥ ३५ ॥",
+      "transliteration": "matsyāḥ kuśaṭṭāḥ saugandhyāḥ kutsapāḥ kāśikośalāḥ cedimatsyakarūṣāśca bhojāḥ sindhupulindakāḥ || 35 ||",
+      "hash": "4075edf9ebdb83970d145ab8c567558a6635dced529b47e6b54ea275fd198956"
+    },
+    {
+      "verse": "36",
+      "verseId": "3.6.36",
+      "text": "उत्तमाश्च दशार्णाश्च मेकलाश्चोत्कलैः सह पञ्चालाः कोशलाश्चैव नैकपृष्ठयुगन्धराः ॥ ३६ ॥",
+      "transliteration": "uttamāśca daśārṇāśca mekalāścotkalaiḥ saha pañcālāḥ kośalāścaiva naikapṛṣṭhayugandharāḥ || 36 ||",
+      "hash": "9d3e8bf952041e53f6921b4a04efcd1d1ce3d1b4e48b11135dd7e8a2135a2cac"
+    },
+    {
+      "verse": "37",
+      "verseId": "3.6.37",
+      "text": "बोधा मद्राः कलिङ्गाश्च काशयो परकाशयः जठराः कुकुराश्चैव सुदशार्णाः सुसत्तमाः ॥ ३७ ॥",
+      "transliteration": "bodhā madrāḥ kaliṅgāśca kāśayo parakāśayaḥ jaṭharāḥ kukurāścaiva sudaśārṇāḥ susattamāḥ || 37 ||",
+      "hash": "e690f92bfa6215fad2b88a1bdb1816dbde05b6b52d337859c06440dd902bf60a"
+    },
+    {
+      "verse": "38",
+      "verseId": "3.6.38",
+      "text": "कुन्तयोऽवन्तयश्चैव तथैवापरकुन्तयः गोमन्ता मल्लकाः पुण्ड्राः विदर्भा नृपवाहिकाः ॥ ३८ ॥",
+      "transliteration": "kuntayo'vantayaścaiva tathaivāparakuntayaḥ gomantā mallakāḥ puṇḍrāḥ vidarbhā nṛpavāhikāḥ || 38 ||",
+      "hash": "217009ddc5acf5db7370274b7afd5ca1b3b2fcc3af6e9dcf1c9fd2d9a889bb7f"
+    },
+    {
+      "verse": "39",
+      "verseId": "3.6.39",
+      "text": "अश्मकाः सोत्तराश्चैव गोपराष्ट्राः कनीयसः अधिराज्यकुशट्टाश्च मल्लराष्ट्राश्च केरलाः ॥ ३९ ॥",
+      "transliteration": "aśmakāḥ sottarāścaiva goparāṣṭrāḥ kanīyasaḥ adhirājyakuśaṭṭāśca mallarāṣṭrāśca keralāḥ || 39 ||",
+      "hash": "d086e7c38fc001570bffbb5e1e35baf215ede814285c724c5c6906dee996143c"
+    },
+    {
+      "verse": "40",
+      "verseId": "3.6.40",
+      "text": "मालवाश्चोपवास्याश्च चक्रावक्रालयाः शकाः विदेहा मगधाः सद्मा मलजा विजयास्तथा ॥ ४० ॥",
+      "transliteration": "mālavāścopavāsyāśca cakrāvakrālayāḥ śakāḥ videhā magadhāḥ sadmā malajā vijayāstathā || 40 ||",
+      "hash": "3567b5f9645765c85b9c4a62d8638f1e2db937451a6f806b202df3c34c8bcb83"
+    },
+    {
+      "verse": "41",
+      "verseId": "3.6.41",
+      "text": "अङ्गा वङ्गाः कलिङ्गाश्च यकृल्लोमान एव च मल्लाः सुदेष्णाः प्रह्लादा महिषाः शशकास्तथा ॥ ४१ ॥",
+      "transliteration": "aṅgā vaṅgāḥ kaliṅgāśca yakṛllomāna eva ca mallāḥ sudeṣṇāḥ prahlādā mahiṣāḥ śaśakāstathā || 41 ||",
+      "hash": "d8b7e0dc4d6b45086bd86cc021a1ceba0a1e9c9cb2c313b4f6b0591f640bd6ba"
+    },
+    {
+      "verse": "42",
+      "verseId": "3.6.42",
+      "text": "बाह्लिका वाटधानाश्च आभीराः कालतोयकाः अपरान्ताः परान्ताश्च पङ्कलाश्चर्मचण्डिकाः ॥ ४२ ॥",
+      "transliteration": "bāhlikā vāṭadhānāśca ābhīrāḥ kālatoyakāḥ aparāntāḥ parāntāśca paṅkalāścarmacaṇḍikāḥ || 42 ||",
+      "hash": "b7d6951638bacf2c2c4041b4f033c20aaae8bdd9d9f62d0691d2a74e9d79e53e"
+    },
+    {
+      "verse": "43",
+      "verseId": "3.6.43",
+      "text": "अटवीशेखराश्चैव मेरुभूताश्च सत्तमाः उपावृतानुपावृताः सुराष्ट्राः केकयास्तथा ॥ ४३ ॥",
+      "transliteration": "aṭavīśekharāścaiva merubhūtāśca sattamāḥ upāvṛtānupāvṛtāḥ surāṣṭrāḥ kekayāstathā || 43 ||",
+      "hash": "d5d52b885ed45174763f23448477389c18d17f21b956ad0a625ad18ea4033a1f"
+    },
+    {
+      "verse": "44",
+      "verseId": "3.6.44",
+      "text": "कुट्टापरान्ता माहेयाः कक्षाः सामुद्र निष्कुटाः अन्धाश्च बहवो विप्रा अन्तर्गिर्यस्तथैव च ॥ ४४ ॥",
+      "transliteration": "kuṭṭāparāntā māheyāḥ kakṣāḥ sāmudra niṣkuṭāḥ andhāśca bahavo viprā antargiryastathaiva ca || 44 ||",
+      "hash": "d3cbded8c1fb5d9ee3c81c38bdeaf9750e777fdec3484232deab0c2670dfddda"
+    },
+    {
+      "verse": "45",
+      "verseId": "3.6.45",
+      "text": "बहिर्गिर्य्योङ्गमलदा मगधा मालवार्घटाः सत्त्वतराः प्रावृषेयाः भार्गवाश्च द्विजर्षभाः ॥ ४५ ॥",
+      "transliteration": "bahirgiryyoṅgamaladā magadhā mālavārghaṭāḥ sattvatarāḥ prāvṛṣeyāḥ bhārgavāśca dvijarṣabhāḥ || 45 ||",
+      "hash": "fe84d4067b797b399dbf570cffe8b35649baf485a1b69863c5e053fd689693ad"
+    },
+    {
+      "verse": "46",
+      "verseId": "3.6.46",
+      "text": "पुण्ड्रा भार्गाः किराताश्च सुदेष्णा भासुरास्तथा शका निषादा निषधास्तथैवानर्त नैऋताः ॥ ४६ ॥",
+      "transliteration": "puṇḍrā bhārgāḥ kirātāśca sudeṣṇā bhāsurāstathā śakā niṣādā niṣadhāstathaivānarta naiṛtāḥ || 46 ||",
+      "hash": "fcb13b8f3d282b300e00383a3bd547f4b08218443fef3ef55863d0302076e25e"
+    },
+    {
+      "verse": "47",
+      "verseId": "3.6.47",
+      "text": "पूर्णलाः पूतिमत्स्याश्च कुन्तला कुशकास्तथा तरिग्रहाश्शूरसेना ईजिकाः कल्पकारणाः ॥ ४७ ॥",
+      "transliteration": "pūrṇalāḥ pūtimatsyāśca kuntalā kuśakāstathā tarigrahāśśūrasenā ījikāḥ kalpakāraṇāḥ || 47 ||",
+      "hash": "4ca252fd86b4512a7aa064714d0cd5e4a2dd82de26f3fa44a2086187de78cc82"
+    },
+    {
+      "verse": "48",
+      "verseId": "3.6.48",
+      "text": "तिलभागामसाराश्च मधुमत्ताः ककुन्दकाः काश्मीराः सिन्धुसौवीरा गान्धारा दर्शकास्तथा ॥ ४८ ॥",
+      "transliteration": "tilabhāgāmasārāśca madhumattāḥ kakundakāḥ kāśmīrāḥ sindhusauvīrā gāndhārā darśakāstathā || 48 ||",
+      "hash": "11095a6366538e9229b00f2f5ab87fde96ca8809479d7ebfa49009412a05060b"
+    },
+    {
+      "verse": "49",
+      "verseId": "3.6.49",
+      "text": "अभीसाराः कुद्रुताश्च सौरिला बाह्लिकास्तथा दर्वी च मालवा दर्वा वातजामरथोरगाः ॥ ४९ ॥",
+      "transliteration": "abhīsārāḥ kudrutāśca saurilā bāhlikāstathā darvī ca mālavā darvā vātajāmarathoragāḥ || 49 ||",
+      "hash": "88b0b4a7fe8c2464263005a27c1667f04de3e1cd1527dac8be12ec1a9a417695"
+    },
+    {
+      "verse": "50",
+      "verseId": "3.6.50",
+      "text": "बलरट्टास्तथा विप्राः सुदामानः मुमल्लिकाः बन्धाकरीकषाश्चैव कुलिन्दा गन्धिकास्तथा ॥ ५० ॥",
+      "transliteration": "balaraṭṭāstathā viprāḥ sudāmānaḥ mumallikāḥ bandhākarīkaṣāścaiva kulindā gandhikāstathā || 50 ||",
+      "hash": "067ed619e317962d9ea1e76eaf6549b62f2c12394e19ef5d7a6daa428b0b1a97"
+    },
+    {
+      "verse": "51",
+      "verseId": "3.6.51",
+      "text": "वनायवोदशाः पार्श्वरोमाणः कुशबिन्दवः काच्छा गोपालकच्छाश्च जाङ्गलाः कुरुवर्णकाः ॥ ५१ ॥",
+      "transliteration": "vanāyavodaśāḥ pārśvaromāṇaḥ kuśabindavaḥ kācchā gopālakacchāśca jāṅgalāḥ kuruvarṇakāḥ || 51 ||",
+      "hash": "82d9711d14303cddbd2817c47efe1502acd7c7063c0a949433d976cfa0232d95"
+    },
+    {
+      "verse": "52",
+      "verseId": "3.6.52",
+      "text": "किराताबर्बराः सिद्धा वैदेहास्ताम्रलिप्तिकाः औड्रम्लेच्छाः ससैरिन्द्राः पार्वतीयाश्च सत्तमाः ॥ ५२ ॥",
+      "transliteration": "kirātābarbarāḥ siddhā vaidehāstāmraliptikāḥ auḍramlecchāḥ sasairindrāḥ pārvatīyāśca sattamāḥ || 52 ||",
+      "hash": "50de52e5b172ffab8235272e022d7e22a04680a6b651791f2553f835ed607647"
+    },
+    {
+      "verse": "53",
+      "verseId": "3.6.53",
+      "text": "अथापरे जनपदा दक्षिणा मुनिपुङ्गवाः द्रविडाः केरलाः प्राच्या मूषिका बालमूषिकाः ॥ ५३ ॥",
+      "transliteration": "athāpare janapadā dakṣiṇā munipuṅgavāḥ draviḍāḥ keralāḥ prācyā mūṣikā bālamūṣikāḥ || 53 ||",
+      "hash": "bc1f1f8f540650d04e29fa0fce4c0db3a51fa4eb6bf5317a61d1ff25db10d833"
+    },
+    {
+      "verse": "54",
+      "verseId": "3.6.54",
+      "text": "कर्णाटका माहिषका विकन्धा मूषिकास्तथा झल्लिकाः कुन्तलाश्चैव सौहृदानलकाननाः ॥ ५४ ॥",
+      "transliteration": "karṇāṭakā māhiṣakā vikandhā mūṣikāstathā jhallikāḥ kuntalāścaiva sauhṛdānalakānanāḥ || 54 ||",
+      "hash": "2f0afa6c4a81a3021fdb717e72e1ad4f366a74fa33566fe5ee9b0bb852d01aff"
+    },
+    {
+      "verse": "55",
+      "verseId": "3.6.55",
+      "text": "कौक्कुटकास्तथा बोलाः कोकणा मणिवालकाः समङ्गा कनकाश्चैव कुङ्कुराङ्गारमारिषाः ॥ ५५ ॥",
+      "transliteration": "kaukkuṭakāstathā bolāḥ kokaṇā maṇivālakāḥ samaṅgā kanakāścaiva kuṅkurāṅgāramāriṣāḥ || 55 ||",
+      "hash": "b8a54343f0eaea9403d1412e66c7c253b05b0bffa3274f786017617bc7ea4acd"
+    },
+    {
+      "verse": "56",
+      "verseId": "3.6.56",
+      "text": "ध्वजिन्युत्सवसङ्केतास्त्रिवर्गा माल्यसेनयः व्यूढकाः कोरकाः प्रोष्टाः सङ्गवेगधरास्तथा ॥ ५६ ॥",
+      "transliteration": "dhvajinyutsavasaṅketāstrivargā mālyasenayaḥ vyūḍhakāḥ korakāḥ proṣṭāḥ saṅgavegadharāstathā || 56 ||",
+      "hash": "448b41a34971fcd3a2fc7e5daca32a4b954b5b298dfe7c16bad3b33fccd5c7ed"
+    },
+    {
+      "verse": "57",
+      "verseId": "3.6.57",
+      "text": "तथैव विन्द्यरुलिकाः पुलिन्दा बल्वलैः सह मालवा मलराश्चैव तथैवापरवर्तकाः ॥ ५७ ॥",
+      "transliteration": "tathaiva vindyarulikāḥ pulindā balvalaiḥ saha mālavā malarāścaiva tathaivāparavartakāḥ || 57 ||",
+      "hash": "5586565f2122366a0cd5dc544c4c24581ed7e1eea90d04a2f88a55c42f4c7011"
+    },
+    {
+      "verse": "58",
+      "verseId": "3.6.58",
+      "text": "कुलिन्दाः कालदाश्चैव चण्डकाः कुरटास्तथा मुशलास्तनवालाश्च सतीर्था पूतिसृञ्जयाः ॥ ५८ ॥",
+      "transliteration": "kulindāḥ kāladāścaiva caṇḍakāḥ kuraṭāstathā muśalāstanavālāśca satīrthā pūtisṛñjayāḥ || 58 ||",
+      "hash": "323e9e3f566dff169a6dfa5eefee04a3e6c3ba71d5fe094bda6889ecf5d9812a"
+    },
+    {
+      "verse": "59",
+      "verseId": "3.6.59",
+      "text": "अनिदायाः शिवाटाश्च तपनाः सूतपास्तथा ऋषिकाश्च विदर्भाश्च स्तङ्गना परतङ्गकाः ॥ ५९ ॥",
+      "transliteration": "anidāyāḥ śivāṭāśca tapanāḥ sūtapāstathā ṛṣikāśca vidarbhāśca staṅganā parataṅgakāḥ || 59 ||",
+      "hash": "17d24f5720e0ee6af863a5b874329940db10dcf5c49d2395373a38e062b8826a"
+    },
+    {
+      "verse": "60",
+      "verseId": "3.6.60",
+      "text": "उत्तराश्चापरेम्लेच्छा जना हि मुनिपुङ्गवाः जवनाश्च सकाम्बोजा दारुणा म्लेच्छजातयः ॥ ६० ॥",
+      "transliteration": "uttarāścāparemlecchā janā hi munipuṅgavāḥ javanāśca sakāmbojā dāruṇā mlecchajātayaḥ || 60 ||",
+      "hash": "1ad234d0303acfe04a9be6ed6aa29f02b64a5217d9a69946d6dc5b27d9c42c45"
+    },
+    {
+      "verse": "61",
+      "verseId": "3.6.61",
+      "text": "सकृघृहाः कुलट्याश्च हूणा पारसिकैः सह तथैव रमणाश्चान्यास्तथा च दशमालिकाः ॥ ६१ ॥",
+      "transliteration": "sakṛghṛhāḥ kulaṭyāśca hūṇā pārasikaiḥ saha tathaiva ramaṇāścānyāstathā ca daśamālikāḥ || 61 ||",
+      "hash": "359e95cb14512bd0fa7e7e3f55dca2dcf4162652474a7bcedac53ad6d1e87e9e"
+    },
+    {
+      "verse": "62",
+      "verseId": "3.6.62",
+      "text": "क्षत्रियोपनिवेशाश्च वैश्यशूद्र कुलानि च शूराभीराश्च दरदाः काश्मीराः पशुभिः सह ॥ ६२ ॥",
+      "transliteration": "kṣatriyopaniveśāśca vaiśyaśūdra kulāni ca śūrābhīrāśca daradāḥ kāśmīrāḥ paśubhiḥ saha || 62 ||",
+      "hash": "c868b06d880a1296f215dbe1300283764670c3573acb43f2f14bb65e6eccdc77"
+    },
+    {
+      "verse": "63",
+      "verseId": "3.6.63",
+      "text": "खाण्डीकाश्च तुषाराश्च पद्मगा गिरिगह्वराः आद्रेयाः सभिरादाजास्तथैव स्तनपोषकाः ॥ ६३ ॥",
+      "transliteration": "khāṇḍīkāśca tuṣārāśca padmagā girigahvarāḥ ādreyāḥ sabhirādājāstathaiva stanapoṣakāḥ || 63 ||",
+      "hash": "0d280cd2f7ce0981e5c690def7d1430e864039ab9288aefea688a1f86014c99f"
+    },
+    {
+      "verse": "64",
+      "verseId": "3.6.64",
+      "text": "द्रोषकाश्च कलिङ्गाश्च किरातानां च जातयः तोमरा हन्यमानाश्च तथैव करभञ्जकाः ॥ ६४ ॥",
+      "transliteration": "droṣakāśca kaliṅgāśca kirātānāṃ ca jātayaḥ tomarā hanyamānāśca tathaiva karabhañjakāḥ || 64 ||",
+      "hash": "d4a37e1d70742c394fa4dba61b4342ee3ae4e0e1d916c85678ca125922a6cf2c"
+    },
+    {
+      "verse": "65",
+      "verseId": "3.6.65",
+      "text": "एते चान्ये जनपदाः प्राच्योदीच्यास्तथैव च उद्देशमात्रेण मया देशाः सङ्कीर्तिता द्विजाः यथागुणबलं चापि त्रिवर्गस्य महाफलम् ॥ ६५ ॥",
+      "transliteration": "ete cānye janapadāḥ prācyodīcyāstathaiva ca uddeśamātreṇa mayā deśāḥ saṅkīrtitā dvijāḥ yathāguṇabalaṃ cāpi trivargasya mahāphalam || 65 ||",
+      "hash": "de22e5c663ca6ba50ed8ac9e9d6c21e428c8bda04c1b9b89d23a3660eee918c6"
+    }
+  ],
+  "colophon": "इति श्रीपाद्मे महापुराणे स्वर्गखण्डे षष्ठोऽध्यायः ६ ॥"
+}

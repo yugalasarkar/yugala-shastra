@@ -1,0 +1,884 @@
+{
+  "khanda": 1,
+  "khandaName": "पूर्वभागः (चतुष्पादः)",
+  "khandaIast": "Pūrvabhāga (4 Pādas)",
+  "totalAdhyayas": 125,
+  "totalVerses": 13181,
+  "adhyayas": [
+    {
+      "adhyaya": 1,
+      "title": "सूतर्षिसंवादो",
+      "titleIast": "sūtarṣisaṃvādo",
+      "totalVerses": 80,
+      "summary": "sūtarṣisaṃvādo • 80 ślokas"
+    },
+    {
+      "adhyaya": 2,
+      "title": "अध्यायः २",
+      "titleIast": "adhyāyaḥ 2",
+      "totalVerses": 57,
+      "summary": "adhyāyaḥ 2 • 57 ślokas"
+    },
+    {
+      "adhyaya": 3,
+      "title": "वर्णनं",
+      "titleIast": "varṇanaṃ",
+      "totalVerses": 83,
+      "summary": "varṇanaṃ • 83 ślokas"
+    },
+    {
+      "adhyaya": 4,
+      "title": "मार्कण्डेयचरितारम्भो",
+      "titleIast": "mārkaṇḍeyacaritārambho",
+      "totalVerses": 99,
+      "summary": "mārkaṇḍeyacaritārambho • 99 ślokas"
+    },
+    {
+      "adhyaya": 5,
+      "title": "मार्कण्डेयवर्णनं",
+      "titleIast": "mārkaṇḍeyavarṇanaṃ",
+      "totalVerses": 83,
+      "summary": "mārkaṇḍeyavarṇanaṃ • 83 ślokas"
+    },
+    {
+      "adhyaya": 6,
+      "title": "गङ्गामाहात्म्यं",
+      "titleIast": "gaṅgāmāhātmyaṃ",
+      "totalVerses": 70,
+      "summary": "gaṅgāmāhātmyaṃ • 70 ślokas"
+    },
+    {
+      "adhyaya": 7,
+      "title": "गङ्गामाहात्म्यं",
+      "titleIast": "gaṅgāmāhātmyaṃ",
+      "totalVerses": 76,
+      "summary": "gaṅgāmāhātmyaṃ • 76 ślokas"
+    },
+    {
+      "adhyaya": 8,
+      "title": "गङ्गामाहात्म्यं",
+      "titleIast": "gaṅgāmāhātmyaṃ",
+      "totalVerses": 139,
+      "summary": "gaṅgāmāhātmyaṃ • 139 ślokas"
+    },
+    {
+      "adhyaya": 9,
+      "title": "अध्यायः ९",
+      "titleIast": "adhyāyaḥ 9",
+      "totalVerses": 149,
+      "summary": "adhyāyaḥ 9 • 149 ślokas"
+    },
+    {
+      "adhyaya": 10,
+      "title": "अध्यायः १०",
+      "titleIast": "adhyāyaḥ 10",
+      "totalVerses": 52,
+      "summary": "adhyāyaḥ 10 • 52 ślokas"
+    },
+    {
+      "adhyaya": 11,
+      "title": "गङ्गोत्पत्तिर्गङ्गामाहात्म्यं",
+      "titleIast": "gaṅgotpattirgaṅgāmāhātmyaṃ",
+      "totalVerses": 197,
+      "summary": "gaṅgotpattirgaṅgāmāhātmyaṃ • 197 ślokas"
+    },
+    {
+      "adhyaya": 12,
+      "title": "अध्यायः १२",
+      "titleIast": "adhyāyaḥ 12",
+      "totalVerses": 97,
+      "summary": "adhyāyaḥ 12 • 97 ślokas"
+    },
+    {
+      "adhyaya": 13,
+      "title": "धर्मानुकथनं",
+      "titleIast": "dharmānukathanaṃ",
+      "totalVerses": 153,
+      "summary": "dharmānukathanaṃ • 153 ślokas"
+    },
+    {
+      "adhyaya": 14,
+      "title": "धर्मशान्तिनिर्देशो",
+      "titleIast": "dharmaśāntinirdeśo",
+      "totalVerses": 94,
+      "summary": "dharmaśāntinirdeśo • 94 ślokas"
+    },
+    {
+      "adhyaya": 15,
+      "title": "गङ्गानयनोद्यमवर्णनं",
+      "titleIast": "gaṅgānayanodyamavarṇanaṃ",
+      "totalVerses": 169,
+      "summary": "gaṅgānayanodyamavarṇanaṃ • 169 ślokas"
+    },
+    {
+      "adhyaya": 16,
+      "title": "भगीरथगङ्गानयनं",
+      "titleIast": "bhagīrathagaṅgānayanaṃ",
+      "totalVerses": 116,
+      "summary": "bhagīrathagaṅgānayanaṃ • 116 ślokas"
+    },
+    {
+      "adhyaya": 17,
+      "title": "मार्गशीर्षशुक्लद्वादशीव्रतकथनं",
+      "titleIast": "mārgaśīrṣaśukladvādaśīvratakathanaṃ",
+      "totalVerses": 113,
+      "summary": "mārgaśīrṣaśukladvādaśīvratakathanaṃ • 113 ślokas"
+    },
+    {
+      "adhyaya": 18,
+      "title": "लक्षघ्मीनारायणव्रतं",
+      "titleIast": "lakṣaghmīnārāyaṇavrataṃ",
+      "totalVerses": 32,
+      "summary": "lakṣaghmīnārāyaṇavrataṃ • 32 ślokas"
+    },
+    {
+      "adhyaya": 19,
+      "title": "अध्यायः १९",
+      "titleIast": "adhyāyaḥ 19",
+      "totalVerses": 47,
+      "summary": "adhyāyaḥ 19 • 47 ślokas"
+    },
+    {
+      "adhyaya": 20,
+      "title": "सुमतिभूपकथावर्णनं",
+      "titleIast": "sumatibhūpakathāvarṇanaṃ",
+      "totalVerses": 86,
+      "summary": "sumatibhūpakathāvarṇanaṃ • 86 ślokas"
+    },
+    {
+      "adhyaya": 21,
+      "title": "पञ्चरात्रिव्रतं",
+      "titleIast": "pañcarātrivrataṃ",
+      "totalVerses": 28,
+      "summary": "pañcarātrivrataṃ • 28 ślokas"
+    },
+    {
+      "adhyaya": 22,
+      "title": "मासोपवासवर्णनं",
+      "titleIast": "māsopavāsavarṇanaṃ",
+      "totalVerses": 28,
+      "summary": "māsopavāsavarṇanaṃ • 28 ślokas"
+    },
+    {
+      "adhyaya": 23,
+      "title": "एकादशीव्रतमहिमानुवर्णनं",
+      "titleIast": "ekādaśīvratamahimānuvarṇanaṃ",
+      "totalVerses": 99,
+      "summary": "ekādaśīvratamahimānuvarṇanaṃ • 99 ślokas"
+    },
+    {
+      "adhyaya": 24,
+      "title": "सदाचारो",
+      "titleIast": "sadācāro",
+      "totalVerses": 35,
+      "summary": "sadācāro • 35 ślokas"
+    },
+    {
+      "adhyaya": 25,
+      "title": "वर्णाश्रमधर्मेष्वध्ययनादिधर्मनिरुपणं",
+      "titleIast": "varṇāśramadharmeṣvadhyayanādidharmanirupaṇaṃ",
+      "totalVerses": 65,
+      "summary": "varṇāśramadharmeṣvadhyayanādidharmanirupaṇaṃ • 65 ślokas"
+    },
+    {
+      "adhyaya": 26,
+      "title": "निरुपणं",
+      "titleIast": "nirupaṇaṃ",
+      "totalVerses": 46,
+      "summary": "nirupaṇaṃ • 46 ślokas"
+    },
+    {
+      "adhyaya": 27,
+      "title": "गृहस्थावानप्रस्थयतिधर्मनिरुपणं",
+      "titleIast": "gṛhasthāvānaprasthayatidharmanirupaṇaṃ",
+      "totalVerses": 106,
+      "summary": "gṛhasthāvānaprasthayatidharmanirupaṇaṃ • 106 ślokas"
+    },
+    {
+      "adhyaya": 28,
+      "title": "श्राद्धक्रियावर्णनं",
+      "titleIast": "śrāddhakriyāvarṇanaṃ",
+      "totalVerses": 90,
+      "summary": "śrāddhakriyāvarṇanaṃ • 90 ślokas"
+    },
+    {
+      "adhyaya": 29,
+      "title": "तिथ्यादिनिर्णयो",
+      "titleIast": "tithyādinirṇayo",
+      "totalVerses": 63,
+      "summary": "tithyādinirṇayo • 63 ślokas"
+    },
+    {
+      "adhyaya": 30,
+      "title": "अध्यायः ३०",
+      "titleIast": "adhyāyaḥ 30",
+      "totalVerses": 114,
+      "summary": "adhyāyaḥ 30 • 114 ślokas"
+    },
+    {
+      "adhyaya": 31,
+      "title": "यमदूतकृत्यनिरुपणं",
+      "titleIast": "yamadūtakṛtyanirupaṇaṃ",
+      "totalVerses": 71,
+      "summary": "yamadūtakṛtyanirupaṇaṃ • 71 ślokas"
+    },
+    {
+      "adhyaya": 32,
+      "title": "भवाटवीनिरुपणं",
+      "titleIast": "bhavāṭavīnirupaṇaṃ",
+      "totalVerses": 51,
+      "summary": "bhavāṭavīnirupaṇaṃ • 51 ślokas"
+    },
+    {
+      "adhyaya": 33,
+      "title": "योगनिरुपणं",
+      "titleIast": "yoganirupaṇaṃ",
+      "totalVerses": 162,
+      "summary": "yoganirupaṇaṃ • 162 ślokas"
+    },
+    {
+      "adhyaya": 34,
+      "title": "हरिभक्तिलक्षणं",
+      "titleIast": "haribhaktilakṣaṇaṃ",
+      "totalVerses": 77,
+      "summary": "haribhaktilakṣaṇaṃ • 77 ślokas"
+    },
+    {
+      "adhyaya": 35,
+      "title": "ज्ञाननिरूपण",
+      "titleIast": "jñānanirūpaṇa",
+      "totalVerses": 73,
+      "summary": "jñānanirūpaṇa • 73 ślokas"
+    },
+    {
+      "adhyaya": 36,
+      "title": "विष्णुसेवाप्रभावो",
+      "titleIast": "viṣṇusevāprabhāvo",
+      "totalVerses": 62,
+      "summary": "viṣṇusevāprabhāvo • 62 ślokas"
+    },
+    {
+      "adhyaya": 37,
+      "title": "अध्यायः ३७",
+      "titleIast": "adhyāyaḥ 37",
+      "totalVerses": 69,
+      "summary": "adhyāyaḥ 37 • 69 ślokas"
+    },
+    {
+      "adhyaya": 38,
+      "title": "विष्णुमाहात्म्यं",
+      "titleIast": "viṣṇumāhātmyaṃ",
+      "totalVerses": 59,
+      "summary": "viṣṇumāhātmyaṃ • 59 ślokas"
+    },
+    {
+      "adhyaya": 39,
+      "title": "विष्णुमाहात्म्यं",
+      "titleIast": "viṣṇumāhātmyaṃ",
+      "totalVerses": 72,
+      "summary": "viṣṇumāhātmyaṃ • 72 ślokas"
+    },
+    {
+      "adhyaya": 40,
+      "title": "अध्यायः ४०",
+      "titleIast": "adhyāyaḥ 40",
+      "totalVerses": 59,
+      "summary": "adhyāyaḥ 40 • 59 ślokas"
+    },
+    {
+      "adhyaya": 41,
+      "title": "प्रथमपादे",
+      "titleIast": "prathamapāde",
+      "totalVerses": 123,
+      "summary": "prathamapāde • 123 ślokas"
+    },
+    {
+      "adhyaya": 42,
+      "title": "जगदुत्पत्तिवर्णनं",
+      "titleIast": "jagadutpattivarṇanaṃ",
+      "totalVerses": 113,
+      "summary": "jagadutpattivarṇanaṃ • 113 ślokas"
+    },
+    {
+      "adhyaya": 43,
+      "title": "ब्राह्मणाचारनिरूपणं",
+      "titleIast": "brāhmaṇācāranirūpaṇaṃ",
+      "totalVerses": 127,
+      "summary": "brāhmaṇācāranirūpaṇaṃ • 127 ślokas"
+    },
+    {
+      "adhyaya": 44,
+      "title": "अध्यायः ४४",
+      "titleIast": "adhyāyaḥ 44",
+      "totalVerses": 107,
+      "summary": "adhyāyaḥ 44 • 107 ślokas"
+    },
+    {
+      "adhyaya": 45,
+      "title": "अध्यायः ४५",
+      "titleIast": "adhyāyaḥ 45",
+      "totalVerses": 87,
+      "summary": "adhyāyaḥ 45 • 87 ślokas"
+    },
+    {
+      "adhyaya": 46,
+      "title": "अध्यायः ४६",
+      "titleIast": "adhyāyaḥ 46",
+      "totalVerses": 103,
+      "summary": "adhyāyaḥ 46 • 103 ślokas"
+    },
+    {
+      "adhyaya": 47,
+      "title": "अध्यायः ४७",
+      "titleIast": "adhyāyaḥ 47",
+      "totalVerses": 82,
+      "summary": "adhyāyaḥ 47 • 82 ślokas"
+    },
+    {
+      "adhyaya": 48,
+      "title": "अध्यायः ४८",
+      "titleIast": "adhyāyaḥ 48",
+      "totalVerses": 95,
+      "summary": "adhyāyaḥ 48 • 95 ślokas"
+    },
+    {
+      "adhyaya": 49,
+      "title": "अध्यायः ४९",
+      "titleIast": "adhyāyaḥ 49",
+      "totalVerses": 94,
+      "summary": "adhyāyaḥ 49 • 94 ślokas"
+    },
+    {
+      "adhyaya": 50,
+      "title": "अध्यायः ५०",
+      "titleIast": "adhyāyaḥ 50",
+      "totalVerses": 240,
+      "summary": "adhyāyaḥ 50 • 240 ślokas"
+    },
+    {
+      "adhyaya": 51,
+      "title": "अध्यायः ५१",
+      "titleIast": "adhyāyaḥ 51",
+      "totalVerses": 158,
+      "summary": "adhyāyaḥ 51 • 158 ślokas"
+    },
+    {
+      "adhyaya": 52,
+      "title": "व्याकरणनिरूपणं",
+      "titleIast": "vyākaraṇanirūpaṇaṃ",
+      "totalVerses": 96,
+      "summary": "vyākaraṇanirūpaṇaṃ • 96 ślokas"
+    },
+    {
+      "adhyaya": 53,
+      "title": "निरुक्तलक्षणनिरूपणं",
+      "titleIast": "niruktalakṣaṇanirūpaṇaṃ",
+      "totalVerses": 88,
+      "summary": "niruktalakṣaṇanirūpaṇaṃ • 88 ślokas"
+    },
+    {
+      "adhyaya": 54,
+      "title": "ज्योतिषवर्णनं",
+      "titleIast": "jyotiṣavarṇanaṃ",
+      "totalVerses": 187,
+      "summary": "jyotiṣavarṇanaṃ • 187 ślokas"
+    },
+    {
+      "adhyaya": 55,
+      "title": "अध्यायः ५५",
+      "titleIast": "adhyāyaḥ 55",
+      "totalVerses": 366,
+      "summary": "adhyāyaḥ 55 • 366 ślokas"
+    },
+    {
+      "adhyaya": 56,
+      "title": "अध्यायः ५६",
+      "titleIast": "adhyāyaḥ 56",
+      "totalVerses": 758,
+      "summary": "adhyāyaḥ 56 • 758 ślokas"
+    },
+    {
+      "adhyaya": 57,
+      "title": "सङ्क्षिप्तच्छन्दोवर्णनं",
+      "titleIast": "saṅkṣiptacchandovarṇanaṃ",
+      "totalVerses": 21,
+      "summary": "saṅkṣiptacchandovarṇanaṃ • 21 ślokas"
+    },
+    {
+      "adhyaya": 58,
+      "title": "शुकप्रलोभनं",
+      "titleIast": "śukapralobhanaṃ",
+      "totalVerses": 72,
+      "summary": "śukapralobhanaṃ • 72 ślokas"
+    },
+    {
+      "adhyaya": 59,
+      "title": "अध्यायः ५९",
+      "titleIast": "adhyāyaḥ 59",
+      "totalVerses": 55,
+      "summary": "adhyāyaḥ 59 • 55 ślokas"
+    },
+    {
+      "adhyaya": 60,
+      "title": "अध्यायः ६०",
+      "titleIast": "adhyāyaḥ 60",
+      "totalVerses": 94,
+      "summary": "adhyāyaḥ 60 • 94 ślokas"
+    },
+    {
+      "adhyaya": 61,
+      "title": "अध्यायः ६१",
+      "titleIast": "adhyāyaḥ 61",
+      "totalVerses": 78,
+      "summary": "adhyāyaḥ 61 • 78 ślokas"
+    },
+    {
+      "adhyaya": 62,
+      "title": "मोक्षधर्म्मनिरूपणं",
+      "titleIast": "mokṣadharmmanirūpaṇaṃ",
+      "totalVerses": 80,
+      "summary": "mokṣadharmmanirūpaṇaṃ • 80 ślokas"
+    },
+    {
+      "adhyaya": 63,
+      "title": "अध्यायः ६३",
+      "titleIast": "adhyāyaḥ 63",
+      "totalVerses": 124,
+      "summary": "adhyāyaḥ 63 • 124 ślokas"
+    },
+    {
+      "adhyaya": 64,
+      "title": "अध्यायः ६४",
+      "titleIast": "adhyāyaḥ 64",
+      "totalVerses": 70,
+      "summary": "adhyāyaḥ 64 • 70 ślokas"
+    },
+    {
+      "adhyaya": 65,
+      "title": "अध्यायः ६५",
+      "titleIast": "adhyāyaḥ 65",
+      "totalVerses": 97,
+      "summary": "adhyāyaḥ 65 • 97 ślokas"
+    },
+    {
+      "adhyaya": 66,
+      "title": "अध्यायः ६६",
+      "titleIast": "adhyāyaḥ 66",
+      "totalVerses": 151,
+      "summary": "adhyāyaḥ 66 • 151 ślokas"
+    },
+    {
+      "adhyaya": 67,
+      "title": "देवपूजानिरूपणं",
+      "titleIast": "devapūjānirūpaṇaṃ",
+      "totalVerses": 140,
+      "summary": "devapūjānirūpaṇaṃ • 140 ślokas"
+    },
+    {
+      "adhyaya": 68,
+      "title": "गणेशमन्त्रविधाननिरूपणं",
+      "titleIast": "gaṇeśamantravidhānanirūpaṇaṃ",
+      "totalVerses": 94,
+      "summary": "gaṇeśamantravidhānanirūpaṇaṃ • 94 ślokas"
+    },
+    {
+      "adhyaya": 69,
+      "title": "मन्त्रविधाननिरूपणं",
+      "titleIast": "mantravidhānanirūpaṇaṃ",
+      "totalVerses": 141,
+      "summary": "mantravidhānanirūpaṇaṃ • 141 ślokas"
+    },
+    {
+      "adhyaya": 70,
+      "title": "अध्यायः ७०",
+      "titleIast": "adhyāyaḥ 70",
+      "totalVerses": 202,
+      "summary": "adhyāyaḥ 70 • 202 ślokas"
+    },
+    {
+      "adhyaya": 71,
+      "title": "नृसिंहोपासनामन्त्रगायत्र्यादिनिरूपणं",
+      "titleIast": "nṛsiṃhopāsanāmantragāyatryādinirūpaṇaṃ",
+      "totalVerses": 228,
+      "summary": "nṛsiṃhopāsanāmantragāyatryādinirūpaṇaṃ • 228 ślokas"
+    },
+    {
+      "adhyaya": 72,
+      "title": "हयग्रीवोपासनानिरूपणं",
+      "titleIast": "hayagrīvopāsanānirūpaṇaṃ",
+      "totalVerses": 54,
+      "summary": "hayagrīvopāsanānirūpaṇaṃ • 54 ślokas"
+    },
+    {
+      "adhyaya": 73,
+      "title": "रामाद्युपासनावर्णनं",
+      "titleIast": "rāmādyupāsanāvarṇanaṃ",
+      "totalVerses": 177,
+      "summary": "rāmādyupāsanāvarṇanaṃ • 177 ślokas"
+    },
+    {
+      "adhyaya": 74,
+      "title": "अध्यायः ७४",
+      "titleIast": "adhyāyaḥ 74",
+      "totalVerses": 202,
+      "summary": "adhyāyaḥ 74 • 202 ślokas"
+    },
+    {
+      "adhyaya": 75,
+      "title": "दीपविधिनिरूपणं",
+      "titleIast": "dīpavidhinirūpaṇaṃ",
+      "totalVerses": 106,
+      "summary": "dīpavidhinirūpaṇaṃ • 106 ślokas"
+    },
+    {
+      "adhyaya": 76,
+      "title": "कार्तवीर्यमाहात्म्यमन्त्रदीपकथनं",
+      "titleIast": "kārtavīryamāhātmyamantradīpakathanaṃ",
+      "totalVerses": 116,
+      "summary": "kārtavīryamāhātmyamantradīpakathanaṃ • 116 ślokas"
+    },
+    {
+      "adhyaya": 77,
+      "title": "कार्तवीर्यकवचकथनं",
+      "titleIast": "kārtavīryakavacakathanaṃ",
+      "totalVerses": 137,
+      "summary": "kārtavīryakavacakathanaṃ • 137 ślokas"
+    },
+    {
+      "adhyaya": 78,
+      "title": "हनुमत्कवचनिरूपणं",
+      "titleIast": "hanumatkavacanirūpaṇaṃ",
+      "totalVerses": 52,
+      "summary": "hanumatkavacanirūpaṇaṃ • 52 ślokas"
+    },
+    {
+      "adhyaya": 79,
+      "title": "हनुमच्चरित्रं",
+      "titleIast": "hanumaccaritraṃ",
+      "totalVerses": 358,
+      "summary": "hanumaccaritraṃ • 358 ślokas"
+    },
+    {
+      "adhyaya": 80,
+      "title": "कृष्णमन्त्रनिरूपणं",
+      "titleIast": "kṛṣṇamantranirūpaṇaṃ",
+      "totalVerses": 297,
+      "summary": "kṛṣṇamantranirūpaṇaṃ • 297 ślokas"
+    },
+    {
+      "adhyaya": 81,
+      "title": "कृष्णादिमन्त्रभेदनिरूपणं",
+      "titleIast": "kṛṣṇādimantrabhedanirūpaṇaṃ",
+      "totalVerses": 152,
+      "summary": "kṛṣṇādimantrabhedanirūpaṇaṃ • 152 ślokas"
+    },
+    {
+      "adhyaya": 82,
+      "title": "सहस्रनामकथनं",
+      "titleIast": "sahasranāmakathanaṃ",
+      "totalVerses": 215,
+      "summary": "sahasranāmakathanaṃ • 215 ślokas"
+    },
+    {
+      "adhyaya": 83,
+      "title": "पञ्चप्रकृतिमन्त्रादिनिरूपणं",
+      "titleIast": "pañcaprakṛtimantrādinirūpaṇaṃ",
+      "totalVerses": 168,
+      "summary": "pañcaprakṛtimantrādinirūpaṇaṃ • 168 ślokas"
+    },
+    {
+      "adhyaya": 84,
+      "title": "देवीमन्त्रनिरूपणं",
+      "titleIast": "devīmantranirūpaṇaṃ",
+      "totalVerses": 110,
+      "summary": "devīmantranirūpaṇaṃ • 110 ślokas"
+    },
+    {
+      "adhyaya": 85,
+      "title": "यक्षिणीमन्त्रभेदनिरूपणं",
+      "titleIast": "yakṣiṇīmantrabhedanirūpaṇaṃ",
+      "totalVerses": 144,
+      "summary": "yakṣiṇīmantrabhedanirūpaṇaṃ • 144 ślokas"
+    },
+    {
+      "adhyaya": 86,
+      "title": "यक्षिणीमन्त्रसाधननिरूपणं",
+      "titleIast": "yakṣiṇīmantrasādhananirūpaṇaṃ",
+      "totalVerses": 115,
+      "summary": "yakṣiṇīmantrasādhananirūpaṇaṃ • 115 ślokas"
+    },
+    {
+      "adhyaya": 87,
+      "title": "दुर्गामन्त्रचतुष्टयवर्णनं",
+      "titleIast": "durgāmantracatuṣṭayavarṇanaṃ",
+      "totalVerses": 169,
+      "summary": "durgāmantracatuṣṭayavarṇanaṃ • 169 ślokas"
+    },
+    {
+      "adhyaya": 88,
+      "title": "राधादिमन्त्रनिरूपणं",
+      "titleIast": "rādhādimantranirūpaṇaṃ",
+      "totalVerses": 258,
+      "summary": "rādhādimantranirūpaṇaṃ • 258 ślokas"
+    },
+    {
+      "adhyaya": 89,
+      "title": "कवचसहस्रनामकथनं",
+      "titleIast": "kavacasahasranāmakathanaṃ",
+      "totalVerses": 178,
+      "summary": "kavacasahasranāmakathanaṃ • 178 ślokas"
+    },
+    {
+      "adhyaya": 90,
+      "title": "नित्यापटलकथनं",
+      "titleIast": "nityāpaṭalakathanaṃ",
+      "totalVerses": 238,
+      "summary": "nityāpaṭalakathanaṃ • 238 ślokas"
+    },
+    {
+      "adhyaya": 91,
+      "title": "महेशमन्त्रकथनं",
+      "titleIast": "maheśamantrakathanaṃ",
+      "totalVerses": 235,
+      "summary": "maheśamantrakathanaṃ • 235 ślokas"
+    },
+    {
+      "adhyaya": 92,
+      "title": "ब्राह्मपुराणेतिहासकथनं",
+      "titleIast": "brāhmapurāṇetihāsakathanaṃ",
+      "totalVerses": 48,
+      "summary": "brāhmapurāṇetihāsakathanaṃ • 48 ślokas"
+    },
+    {
+      "adhyaya": 93,
+      "title": "पद्मपुराणानुक्रमणिकावर्णनं",
+      "titleIast": "padmapurāṇānukramaṇikāvarṇanaṃ",
+      "totalVerses": 40,
+      "summary": "padmapurāṇānukramaṇikāvarṇanaṃ • 40 ślokas"
+    },
+    {
+      "adhyaya": 94,
+      "title": "विष्णुपुराणानुक्रमणीनिरूपणं",
+      "titleIast": "viṣṇupurāṇānukramaṇīnirūpaṇaṃ",
+      "totalVerses": 24,
+      "summary": "viṣṇupurāṇānukramaṇīnirūpaṇaṃ • 24 ślokas"
+    },
+    {
+      "adhyaya": 95,
+      "title": "वायुपुराणानुक्रमणीनिरूपणं",
+      "titleIast": "vāyupurāṇānukramaṇīnirūpaṇaṃ",
+      "totalVerses": 20,
+      "summary": "vāyupurāṇānukramaṇīnirūpaṇaṃ • 20 ślokas"
+    },
+    {
+      "adhyaya": 96,
+      "title": "श्रीमद्भागवतानुक्रमणीनिरूपणं",
+      "titleIast": "śrīmadbhāgavatānukramaṇīnirūpaṇaṃ",
+      "totalVerses": 24,
+      "summary": "śrīmadbhāgavatānukramaṇīnirūpaṇaṃ • 24 ślokas"
+    },
+    {
+      "adhyaya": 97,
+      "title": "नारदीयपुराणानुक्रमणीकथनं",
+      "titleIast": "nāradīyapurāṇānukramaṇīkathanaṃ",
+      "totalVerses": 21,
+      "summary": "nāradīyapurāṇānukramaṇīkathanaṃ • 21 ślokas"
+    },
+    {
+      "adhyaya": 98,
+      "title": "मार्कण्डेयपुराणानुक्रमणीनिरूपणं",
+      "titleIast": "mārkaṇḍeyapurāṇānukramaṇīnirūpaṇaṃ",
+      "totalVerses": 19,
+      "summary": "mārkaṇḍeyapurāṇānukramaṇīnirūpaṇaṃ • 19 ślokas"
+    },
+    {
+      "adhyaya": 99,
+      "title": "चतुर्थपादेऽग्निपुराणानुक्रमणीनिरूपणं",
+      "titleIast": "caturthapāde'gnipurāṇānukramaṇīnirūpaṇaṃ",
+      "totalVerses": 25,
+      "summary": "caturthapāde'gnipurāṇānukramaṇīnirūpaṇaṃ • 25 ślokas"
+    },
+    {
+      "adhyaya": 100,
+      "title": "निरूपणं",
+      "titleIast": "nirūpaṇaṃ",
+      "totalVerses": 19,
+      "summary": "nirūpaṇaṃ • 19 ślokas"
+    },
+    {
+      "adhyaya": 101,
+      "title": "ब्रह्मवैवर्तपुराणानुक्रमणीनिरूपणं",
+      "titleIast": "brahmavaivartapurāṇānukramaṇīnirūpaṇaṃ",
+      "totalVerses": 24,
+      "summary": "brahmavaivartapurāṇānukramaṇīnirūpaṇaṃ • 24 ślokas"
+    },
+    {
+      "adhyaya": 102,
+      "title": "लिङ्गपुराणानुक्रमणीनिरूपणं",
+      "titleIast": "liṅgapurāṇānukramaṇīnirūpaṇaṃ",
+      "totalVerses": 21,
+      "summary": "liṅgapurāṇānukramaṇīnirūpaṇaṃ • 21 ślokas"
+    },
+    {
+      "adhyaya": 103,
+      "title": "वाराहपुराणानुक्रमणीवर्णनं",
+      "titleIast": "vārāhapurāṇānukramaṇīvarṇanaṃ",
+      "totalVerses": 17,
+      "summary": "vārāhapurāṇānukramaṇīvarṇanaṃ • 17 ślokas"
+    },
+    {
+      "adhyaya": 104,
+      "title": "स्कन्दपुराणानुक्रमणीवर्णनं",
+      "titleIast": "skandapurāṇānukramaṇīvarṇanaṃ",
+      "totalVerses": 213,
+      "summary": "skandapurāṇānukramaṇīvarṇanaṃ • 213 ślokas"
+    },
+    {
+      "adhyaya": 105,
+      "title": "वामनपुराणानुक्रमणीवर्णनं",
+      "titleIast": "vāmanapurāṇānukramaṇīvarṇanaṃ",
+      "totalVerses": 22,
+      "summary": "vāmanapurāṇānukramaṇīvarṇanaṃ • 22 ślokas"
+    },
+    {
+      "adhyaya": 106,
+      "title": "कूर्मपुराणानुक्रमणीकथनं",
+      "titleIast": "kūrmapurāṇānukramaṇīkathanaṃ",
+      "totalVerses": 24,
+      "summary": "kūrmapurāṇānukramaṇīkathanaṃ • 24 ślokas"
+    },
+    {
+      "adhyaya": 107,
+      "title": "मत्स्यपुराणानुक्रमणीकथनं",
+      "titleIast": "matsyapurāṇānukramaṇīkathanaṃ",
+      "totalVerses": 31,
+      "summary": "matsyapurāṇānukramaṇīkathanaṃ • 31 ślokas"
+    },
+    {
+      "adhyaya": 108,
+      "title": "गारुडानुक्रमणीवर्णनं",
+      "titleIast": "gāruḍānukramaṇīvarṇanaṃ",
+      "totalVerses": 34,
+      "summary": "gāruḍānukramaṇīvarṇanaṃ • 34 ślokas"
+    },
+    {
+      "adhyaya": 109,
+      "title": "ब्रह्माण्डपुराणानुक्रमणीनिरूपणं",
+      "titleIast": "brahmāṇḍapurāṇānukramaṇīnirūpaṇaṃ",
+      "totalVerses": 42,
+      "summary": "brahmāṇḍapurāṇānukramaṇīnirūpaṇaṃ • 42 ślokas"
+    },
+    {
+      "adhyaya": 110,
+      "title": "द्वादशमासप्रतिपद्व्रतनिरूपणं",
+      "titleIast": "dvādaśamāsapratipadvratanirūpaṇaṃ",
+      "totalVerses": 48,
+      "summary": "dvādaśamāsapratipadvratanirūpaṇaṃ • 48 ślokas"
+    },
+    {
+      "adhyaya": 111,
+      "title": "द्वादशमासद्वितीयाव्रतनिरूपणं",
+      "titleIast": "dvādaśamāsadvitīyāvratanirūpaṇaṃ",
+      "totalVerses": 34,
+      "summary": "dvādaśamāsadvitīyāvratanirūpaṇaṃ • 34 ślokas"
+    },
+    {
+      "adhyaya": 112,
+      "title": "द्वादशमासतृतीयाव्रतकथनं",
+      "titleIast": "dvādaśamāsatṛtīyāvratakathanaṃ",
+      "totalVerses": 63,
+      "summary": "dvādaśamāsatṛtīyāvratakathanaṃ • 63 ślokas"
+    },
+    {
+      "adhyaya": 113,
+      "title": "चतुर्थीव्रतनिरूपणं",
+      "titleIast": "caturthīvratanirūpaṇaṃ",
+      "totalVerses": 91,
+      "summary": "caturthīvratanirūpaṇaṃ • 91 ślokas"
+    },
+    {
+      "adhyaya": 114,
+      "title": "द्वादशमासस्थपञ्चमीव्रतनिरूपणं",
+      "titleIast": "dvādaśamāsasthapañcamīvratanirūpaṇaṃ",
+      "totalVerses": 61,
+      "summary": "dvādaśamāsasthapañcamīvratanirūpaṇaṃ • 61 ślokas"
+    },
+    {
+      "adhyaya": 115,
+      "title": "द्वादशमासस्थितषष्ठीव्रतनिरूपणं",
+      "titleIast": "dvādaśamāsasthitaṣaṣṭhīvratanirūpaṇaṃ",
+      "totalVerses": 54,
+      "summary": "dvādaśamāsasthitaṣaṣṭhīvratanirūpaṇaṃ • 54 ślokas"
+    },
+    {
+      "adhyaya": 116,
+      "title": "द्वादशमासस्थितसप्तमीव्रतनिरूपणं",
+      "titleIast": "dvādaśamāsasthitasaptamīvratanirūpaṇaṃ",
+      "totalVerses": 72,
+      "summary": "dvādaśamāsasthitasaptamīvratanirūpaṇaṃ • 72 ślokas"
+    },
+    {
+      "adhyaya": 117,
+      "title": "द्वादशमासस्थिताष्टमीव्रतकथनं",
+      "titleIast": "dvādaśamāsasthitāṣṭamīvratakathanaṃ",
+      "totalVerses": 99,
+      "summary": "dvādaśamāsasthitāṣṭamīvratakathanaṃ • 99 ślokas"
+    },
+    {
+      "adhyaya": 118,
+      "title": "द्वादशमासस्थितनवमीव्रतकथनं",
+      "titleIast": "dvādaśamāsasthitanavamīvratakathanaṃ",
+      "totalVerses": 33,
+      "summary": "dvādaśamāsasthitanavamīvratakathanaṃ • 33 ślokas"
+    },
+    {
+      "adhyaya": 119,
+      "title": "द्वादशमासस्थितदशमीव्रतनिरूपणं",
+      "titleIast": "dvādaśamāsasthitadaśamīvratanirūpaṇaṃ",
+      "totalVerses": 66,
+      "summary": "dvādaśamāsasthitadaśamīvratanirūpaṇaṃ • 66 ślokas"
+    },
+    {
+      "adhyaya": 120,
+      "title": "द्वादशमासस्तितैकादशीव्रतकथनं",
+      "titleIast": "dvādaśamāsastitaikādaśīvratakathanaṃ",
+      "totalVerses": 92,
+      "summary": "dvādaśamāsastitaikādaśīvratakathanaṃ • 92 ślokas"
+    },
+    {
+      "adhyaya": 121,
+      "title": "द्वादशीव्रतनिरूपणं",
+      "titleIast": "dvādaśīvratanirūpaṇaṃ",
+      "totalVerses": 117,
+      "summary": "dvādaśīvratanirūpaṇaṃ • 117 ślokas"
+    },
+    {
+      "adhyaya": 122,
+      "title": "द्वादशमासस्थितत्रयोदशीव्रतकथनं",
+      "titleIast": "dvādaśamāsasthitatrayodaśīvratakathanaṃ",
+      "totalVerses": 85,
+      "summary": "dvādaśamāsasthitatrayodaśīvratakathanaṃ • 85 ślokas"
+    },
+    {
+      "adhyaya": 123,
+      "title": "द्वादशमासस्थितचतुर्दशीव्रतवर्णनं",
+      "titleIast": "dvādaśamāsasthitacaturdaśīvratavarṇanaṃ",
+      "totalVerses": 79,
+      "summary": "dvādaśamāsasthitacaturdaśīvratavarṇanaṃ • 79 ślokas"
+    },
+    {
+      "adhyaya": 124,
+      "title": "मावास्याव्रतकथनं",
+      "titleIast": "māvāsyāvratakathanaṃ",
+      "totalVerses": 96,
+      "summary": "māvāsyāvratakathanaṃ • 96 ślokas"
+    },
+    {
+      "adhyaya": 125,
+      "title": "पुराणमहिमावर्णनं",
+      "titleIast": "purāṇamahimāvarṇanaṃ",
+      "totalVerses": 50,
+      "summary": "purāṇamahimāvarṇanaṃ • 50 ślokas"
+    }
+  ]
+}

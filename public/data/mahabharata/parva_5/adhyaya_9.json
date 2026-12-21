@@ -1,0 +1,632 @@
+{
+  "parva_number": 5,
+  "parva_name_sa": "उद्योगपर्व",
+  "parva_name_iast": "Udyogaparva",
+  "adhyaya_number": 9,
+  "adhyaya_title": "अध्यायः ००९",
+  "topic": "शल्येन इन्द्रस्यापि दुःखानुभवे कथिते युधिष्ठिरपृच्छया तेन\nविस्तरेण तत्कथनोपक्रमः ॥ 1 ॥ इन्द्रजिघांसया त्वष्ट्रा सृष्टस्य त्रिशिरसो\nविश्वरूपस्य तपोभङ्गाय इन्द्रेण अप्सरसां प्रेषणम् ॥ 2 ॥\nअप्सरोभिस्तस्याधर्षणीयत्वे ज्ञाते इन्द्रेण वज्रपातनात्तस्य हननम् ॥ 3 ॥\nहतेपि तस्मिन् जीवतीव दृश्यमाने भयादिन्द्रप्रार्थनया यदृच्छया आगतेन तक्ष्णा\nतच्छिरश्छेदनम् ॥ 4 ॥ विश्वरूपहननकुपितेन त्वष्ट्रा पुनरिन्द्रवधाय\nवृत्रस्योत्पादनम् ॥ 5 ॥ वृत्रेणेन्द्रे पराजिते सेन्द्राणां देवानां विष्णुं\nप्रति गमनम् ॥ 6 ॥",
+  "verse_count": 69,
+  "verses": [
+    {
+      "parva_number": 5,
+      "chapter_number": 9,
+      "verse_number": 1,
+      "sanskrit": "युधिष्ठिर उवाच ।",
+      "transliteration": "yudhiṣṭhira uvāca |",
+      "citation": "5.9.1",
+      "hash": "74022838e2ac4cc5fa8f7dd626eb2ef99ea53d63eadc56fba1e0536c4c67ac7c"
+    },
+    {
+      "parva_number": 5,
+      "chapter_number": 9,
+      "verse_number": 2,
+      "sanskrit": "कथमिन्द्रेण राजेन्द्र सभार्येण महात्मना ।\nदुःखं प्राप्तं परं घोरमेतदिच्छामि वेदितुम् ॥\nशल्य उवाच ।",
+      "transliteration": "kathamindreṇa rājendra sabhāryeṇa mahātmanā |\nduḥkhaṃ prāptaṃ paraṃ ghorametadicchāmi veditum ||\nśalya uvāca |",
+      "citation": "5.9.2",
+      "hash": "4fc37a4b37b2ec0d1d0eac3fcd6622d058a76eabd2354b9541930880bd9fc882"
+    },
+    {
+      "parva_number": 5,
+      "chapter_number": 9,
+      "verse_number": 3,
+      "sanskrit": "शृणु राजन्पुरावृत्तमितिहासं पुरातनम् ।\nसभार्येण यथा प्राप्तं दुःखमिन्द्रेण भारत ॥",
+      "transliteration": "śṛṇu rājanpurāvṛttamitihāsaṃ purātanam |\nsabhāryeṇa yathā prāptaṃ duḥkhamindreṇa bhārata ||",
+      "citation": "5.9.3",
+      "hash": "ae534909c3ad306362bbd5f55f68e603ccccd57b727657f076cb714ee512ed1d"
+    },
+    {
+      "parva_number": 5,
+      "chapter_number": 9,
+      "verse_number": 4,
+      "sanskrit": "त्वष्टा प्रजापतिर्ह्यासीद्देवश्रेष्ठो महातपाः ।\nस पुत्रं वै त्रिशिरसमिन्द्रद्रोहात्किलासृजत् ॥",
+      "transliteration": "tvaṣṭā prajāpatirhyāsīddevaśreṣṭho mahātapāḥ |\nsa putraṃ vai triśirasamindradrohātkilāsṛjat ||",
+      "citation": "5.9.4",
+      "hash": "63cf25a1204a7bf548a6beb7d74abfeb5c5aae518c07bca09764dd9d1ab3b67b"
+    },
+    {
+      "parva_number": 5,
+      "chapter_number": 9,
+      "verse_number": 5,
+      "sanskrit": "ऐन्द्रं स प्रार्थयत्स्थानं विश्वरूपो महाद्युतिः ।\nतैस्त्रिभिर्वदनैर्घोरैः सूर्येन्दुज्वलनोपमैः ॥",
+      "transliteration": "aindraṃ sa prārthayatsthānaṃ viśvarūpo mahādyutiḥ |\ntaistribhirvadanairghoraiḥ sūryendujvalanopamaiḥ ||",
+      "citation": "5.9.5",
+      "hash": "b2d377cb896308b8735d9658cae22e8d75799d3e9e32270e8c4b2ed0e70fa059"
+    },
+    {
+      "parva_number": 5,
+      "chapter_number": 9,
+      "verse_number": 6,
+      "sanskrit": "वेदानेकेन सोऽधीते सुरामेकेन चापिबत् ।\nएकेन च दिशः सर्वाः पिबन्निव निरीक्षते ॥",
+      "transliteration": "vedānekena so'dhīte surāmekena cāpibat |\nekena ca diśaḥ sarvāḥ pibanniva nirīkṣate ||",
+      "citation": "5.9.6",
+      "hash": "af746e204d5a062ea040d5d8663ea7ef2494fc29b348c892b101b750fb4e3f19"
+    },
+    {
+      "parva_number": 5,
+      "chapter_number": 9,
+      "verse_number": 7,
+      "sanskrit": "स तपस्वी मुदुर्दान्तो धर्मे तपसि चोद्यतः ।\nतपस्तस्य महत्तीव्रं सुदुश्चरमरिन्दम ॥",
+      "transliteration": "sa tapasvī mudurdānto dharme tapasi codyataḥ |\ntapastasya mahattīvraṃ suduścaramarindama ||",
+      "citation": "5.9.7",
+      "hash": "ffb9984e6a1c4d3fd2abf095eacb91cb01eee03fba6741ea334cbc434099b8bb"
+    },
+    {
+      "parva_number": 5,
+      "chapter_number": 9,
+      "verse_number": 8,
+      "sanskrit": "तस्य दृष्ट्वा तपोवीर्यं सत्यं चामिततेजसः ।\nविषादमगमच्छक्र इन्द्रोऽयं मा भवेदिति ॥",
+      "transliteration": "tasya dṛṣṭvā tapovīryaṃ satyaṃ cāmitatejasaḥ |\nviṣādamagamacchakra indro'yaṃ mā bhavediti ||",
+      "citation": "5.9.8",
+      "hash": "51be386a9e4434a96da26b105bd2012501036b61651face524132698482ba63f"
+    },
+    {
+      "parva_number": 5,
+      "chapter_number": 9,
+      "verse_number": 9,
+      "sanskrit": "कथं सज्जेच्च भोगेषु न च तप्येन्महत्तपः ।\nविवर्धमानस्त्रिशिराः सर्वं हि भुवनं ग्रसेत् ॥",
+      "transliteration": "kathaṃ sajjecca bhogeṣu na ca tapyenmahattapaḥ |\nvivardhamānastriśirāḥ sarvaṃ hi bhuvanaṃ graset ||",
+      "citation": "5.9.9",
+      "hash": "2d2249ccf1f3169dc10396989fe9a819b3d6cb9cc46b6c7d789b17b81f07bcf5"
+    },
+    {
+      "parva_number": 5,
+      "chapter_number": 9,
+      "verse_number": 10,
+      "sanskrit": "इति संचिन्त्य बहुधा बुद्धिमान्भरतर्षभ ।\nआज्ञापयत्सोऽप्सरसस्त्वष्टृपुत्रप्रलोभने ॥",
+      "transliteration": "iti saṃcintya bahudhā buddhimānbharatarṣabha |\nājñāpayatso'psarasastvaṣṭṛputrapralobhane ||",
+      "citation": "5.9.10",
+      "hash": "a060ea5b417cab48d045dd51276151daf86c490e81ad30ca5e82f72b73080a86"
+    },
+    {
+      "parva_number": 5,
+      "chapter_number": 9,
+      "verse_number": 11,
+      "sanskrit": "यथा स सज्जेत्रिशिराः कामभोगेषु वै भृशम् ।\nक्षिप्रं कुरुत गच्छध्वं प्रलोभयत माचिरम् ॥",
+      "transliteration": "yathā sa sajjetriśirāḥ kāmabhogeṣu vai bhṛśam |\nkṣipraṃ kuruta gacchadhvaṃ pralobhayata māciram ||",
+      "citation": "5.9.11",
+      "hash": "de55b1c1a264d6884b465a11cf6118d7884ae4338299c0f450c53bd4a427e205"
+    },
+    {
+      "parva_number": 5,
+      "chapter_number": 9,
+      "verse_number": 12,
+      "sanskrit": "शृङ्गारवेषाः सुश्रोण्यो हारैर्युक्ता मनोहरैः ।\nहावभावसमायुक्ताः सर्वाः सौन्दर्यशोभिताः ॥",
+      "transliteration": "śṛṅgāraveṣāḥ suśroṇyo hārairyuktā manoharaiḥ |\nhāvabhāvasamāyuktāḥ sarvāḥ saundaryaśobhitāḥ ||",
+      "citation": "5.9.12",
+      "hash": "3d23e903eb07eee59df07612f1d9f31183b0f95ad663f25d45b8644eb146c62b"
+    },
+    {
+      "parva_number": 5,
+      "chapter_number": 9,
+      "verse_number": 13,
+      "sanskrit": "प्रलोभयत भद्रं वः शमयध्वं भयं मम ।\nअस्वस्थं ह्यात्मनात्मानं लक्षयामि वराङ्गनाः ॥",
+      "transliteration": "pralobhayata bhadraṃ vaḥ śamayadhvaṃ bhayaṃ mama |\nasvasthaṃ hyātmanātmānaṃ lakṣayāmi varāṅganāḥ ||",
+      "citation": "5.9.13",
+      "hash": "25c717c605d41c3724ff0b09a4962bd7f2ec9e03c8af7853b1c82e37dfd60190"
+    },
+    {
+      "parva_number": 5,
+      "chapter_number": 9,
+      "verse_number": 14,
+      "sanskrit": "भयं तन्मे महाघोरं क्षिप्रं नाशयताबलाः ।\nअप्सरस ऊचुः ।\nतथा यत्नं करिष्यामः शक्र तस्य प्रलोभने ।\nयथा नावाप्स्यसि भयं तस्माद्बलनिषूदन ॥",
+      "transliteration": "bhayaṃ tanme mahāghoraṃ kṣipraṃ nāśayatābalāḥ |\napsarasa ūcuḥ |\ntathā yatnaṃ kariṣyāmaḥ śakra tasya pralobhane |\nyathā nāvāpsyasi bhayaṃ tasmādbalaniṣūdana ||",
+      "citation": "5.9.14",
+      "hash": "4336f6da6f4952dd15c3363969b2632382ce9195d845651e96d0b78e6e7dd208"
+    },
+    {
+      "parva_number": 5,
+      "chapter_number": 9,
+      "verse_number": 15,
+      "sanskrit": "निर्दहन्निव चक्षुर्भ्यां योऽसावास्ते तपोनिधिः ।\nतं प्रलोयितुं देव गच्छामः सहिता वयम् ॥",
+      "transliteration": "nirdahanniva cakṣurbhyāṃ yo'sāvāste taponidhiḥ |\ntaṃ praloyituṃ deva gacchāmaḥ sahitā vayam ||",
+      "citation": "5.9.15",
+      "hash": "3aab432f17c7ba9e8018783261d41e38f5084b9596bea69e710fd89b2df40112"
+    },
+    {
+      "parva_number": 5,
+      "chapter_number": 9,
+      "verse_number": 16,
+      "sanskrit": "यतिष्यामो वशे कर्तुं व्यपनेतुं च ते भयम् ।\nशल्य उवाच ।\nइन्द्रेण तास्त्वनुज्ञाता जग्मुस्त्रिशिरसोऽन्तिकम् ।\nतत्र ता विविधैर्भावैर्लोभयन्त्यो वराङ्गनाः ॥",
+      "transliteration": "yatiṣyāmo vaśe kartuṃ vyapanetuṃ ca te bhayam |\nśalya uvāca |\nindreṇa tāstvanujñātā jagmustriśiraso'ntikam |\ntatra tā vividhairbhāvairlobhayantyo varāṅganāḥ ||",
+      "citation": "5.9.16",
+      "hash": "d2b745d217c9646ac1ba365444b7701aa36cc7e0688bc04e0ffbd74c8e3a1cfb"
+    },
+    {
+      "parva_number": 5,
+      "chapter_number": 9,
+      "verse_number": 17,
+      "sanskrit": "नृत्तं संदर्शयामासुस्तथैवाङ्गेषु सौष्ठवम् ।\nनाभ्यगच्छत्प्रहर्षं ताः स पश्यन्सुमहातपाः ॥",
+      "transliteration": "nṛttaṃ saṃdarśayāmāsustathaivāṅgeṣu sauṣṭhavam |\nnābhyagacchatpraharṣaṃ tāḥ sa paśyansumahātapāḥ ||",
+      "citation": "5.9.17",
+      "hash": "012a1799de97ea19d29e68cb1f621727fd9973e4667d70309f2e29c880ed4ae6"
+    },
+    {
+      "parva_number": 5,
+      "chapter_number": 9,
+      "verse_number": 18,
+      "sanskrit": "इन्द्रियाणि वशे कृत्वा पूर्णसागरसन्निभः ।\nतास्तु यत्नं परं कृत्वा पुनः शक्रमुपस्थिताः ॥",
+      "transliteration": "indriyāṇi vaśe kṛtvā pūrṇasāgarasannibhaḥ |\ntāstu yatnaṃ paraṃ kṛtvā punaḥ śakramupasthitāḥ ||",
+      "citation": "5.9.18",
+      "hash": "2391768af2a7a83bb1502eea6f7b62e66ba6cfc1da9df6742a4bbc724c1d8cbb"
+    },
+    {
+      "parva_number": 5,
+      "chapter_number": 9,
+      "verse_number": 19,
+      "sanskrit": "कृताञ्जलिपुटाः सर्वा देवराजमथाब्रुवन् ।\nन स शक्यः सुदुर्धर्षो धैर्याच्चालयितुं प्रभो ॥",
+      "transliteration": "kṛtāñjalipuṭāḥ sarvā devarājamathābruvan |\nna sa śakyaḥ sudurdharṣo dhairyāccālayituṃ prabho ||",
+      "citation": "5.9.19",
+      "hash": "621868c71bf4082d8f1dc8adde2ba4c58d9c74cdd4f6a620dafd5344a80b39c2"
+    },
+    {
+      "parva_number": 5,
+      "chapter_number": 9,
+      "verse_number": 20,
+      "sanskrit": "यत्ते कार्यं महाभाग क्रियतां तदनन्तरम् ।\nसंपूज्याप्सरसः शक्रो विसृज्य च महामतिः ॥",
+      "transliteration": "yatte kāryaṃ mahābhāga kriyatāṃ tadanantaram |\nsaṃpūjyāpsarasaḥ śakro visṛjya ca mahāmatiḥ ||",
+      "citation": "5.9.20",
+      "hash": "3b41cf4ac9d2db0f854f45d62879f46575668a0ad6cbbe09f48827b9d10033b3"
+    },
+    {
+      "parva_number": 5,
+      "chapter_number": 9,
+      "verse_number": 21,
+      "sanskrit": "चिन्तयामास तस्यैव वधोपायं युधिष्ठिर ।\nस तूष्णीं चिन्तयन्वीरो देवराजः प्रतापवान् ॥",
+      "transliteration": "cintayāmāsa tasyaiva vadhopāyaṃ yudhiṣṭhira |\nsa tūṣṇīṃ cintayanvīro devarājaḥ pratāpavān ||",
+      "citation": "5.9.21",
+      "hash": "f27aea394394b49a825c8a8e4be8a6aaf57ce32ec3ff9d0f49f3deeedc5bb16a"
+    },
+    {
+      "parva_number": 5,
+      "chapter_number": 9,
+      "verse_number": 22,
+      "sanskrit": "विनिश्चितमतिर्धीमान्वधे त्रिशिरसोऽभवत् ।\nवज्रमस्य क्षिपाम्यद्य स क्षिप्रं नभविष्यति ॥",
+      "transliteration": "viniścitamatirdhīmānvadhe triśiraso'bhavat |\nvajramasya kṣipāmyadya sa kṣipraṃ nabhaviṣyati ||",
+      "citation": "5.9.22",
+      "hash": "17f35eb0b979d86cedaec1db0e71c8ab5012b578e0be10257c28f5602378b058"
+    },
+    {
+      "parva_number": 5,
+      "chapter_number": 9,
+      "verse_number": 23,
+      "sanskrit": "शत्रुः प्रवृद्धो नोपेक्ष्यो दुर्बलोऽपि बलीयसा ।\nशास्त्रबुद्ध्या विनिश्चित्य कृत्वा बुद्धिं वधे दृढाम् ॥",
+      "transliteration": "śatruḥ pravṛddho nopekṣyo durbalo'pi balīyasā |\nśāstrabuddhyā viniścitya kṛtvā buddhiṃ vadhe dṛḍhām ||",
+      "citation": "5.9.23",
+      "hash": "529034cf619b8fc35914b4a074431a2d8de295d61676b7767578bdc9f1f1cac5"
+    },
+    {
+      "parva_number": 5,
+      "chapter_number": 9,
+      "verse_number": 24,
+      "sanskrit": "अथ वैश्वानरनिभं घोररूपं भयावहम् ।\nमुमोच वज्रं संक्रुद्धः शक्रस्त्रिशिरसं प्रति ॥",
+      "transliteration": "atha vaiśvānaranibhaṃ ghorarūpaṃ bhayāvaham |\nmumoca vajraṃ saṃkruddhaḥ śakrastriśirasaṃ prati ||",
+      "citation": "5.9.24",
+      "hash": "6dd1e7bb18247c890e3fb61e14ccaaa030e121f29d51731e2c2ec69012525aee"
+    },
+    {
+      "parva_number": 5,
+      "chapter_number": 9,
+      "verse_number": 25,
+      "sanskrit": "स पपात हतस्तेन वज्रेण दृढमाहतः ।\nपर्वतस्येव शिखरं प्रणुन्नं मेदिनीतले ॥",
+      "transliteration": "sa papāta hatastena vajreṇa dṛḍhamāhataḥ |\nparvatasyeva śikharaṃ praṇunnaṃ medinītale ||",
+      "citation": "5.9.25",
+      "hash": "d74deda0e4e24ebc443861f476aa8a4e3788421a5c68be645f0edc2b94d13b8a"
+    },
+    {
+      "parva_number": 5,
+      "chapter_number": 9,
+      "verse_number": 26,
+      "sanskrit": "तं तु वज्रहतं दृष्ट्वा शयानमचलोपमम् ।\nन शर्म लेभे देवेन्द्रो दीपिततस्तस्य तेजसा ॥",
+      "transliteration": "taṃ tu vajrahataṃ dṛṣṭvā śayānamacalopamam |\nna śarma lebhe devendro dīpitatastasya tejasā ||",
+      "citation": "5.9.26",
+      "hash": "c17e92f91c3d9b61ee0db56fdb99342cf0c10e8deaa70dc6dc7c22c9c8828024"
+    },
+    {
+      "parva_number": 5,
+      "chapter_number": 9,
+      "verse_number": 27,
+      "sanskrit": "हतोऽपि दीप्ततेजाः स जीवन्निव हि दृश्यते ।\nघातितस्य शिरांस्याजौ जीवन्तीवाद्भुतानि वै ॥",
+      "transliteration": "hato'pi dīptatejāḥ sa jīvanniva hi dṛśyate |\nghātitasya śirāṃsyājau jīvantīvādbhutāni vai ||",
+      "citation": "5.9.27",
+      "hash": "1f874498cafaf9a2b2ba40d2d5ed8fc9013a3e37700da8ab9012739b097e38ca"
+    },
+    {
+      "parva_number": 5,
+      "chapter_number": 9,
+      "verse_number": 28,
+      "sanskrit": "शिरांसि तस्याजायन्त त्रीण्येव शकुनास्त्रयः ।\nतित्तिरिः कलविङ्कश्च तथैव च कपिञ्जलः ।\nविश्वरूपशिरांस्येव जायन्ते तानि भारत ॥",
+      "transliteration": "śirāṃsi tasyājāyanta trīṇyeva śakunāstrayaḥ |\ntittiriḥ kalaviṅkaśca tathaiva ca kapiñjalaḥ |\nviśvarūpaśirāṃsyeva jāyante tāni bhārata ||",
+      "citation": "5.9.28",
+      "hash": "abeace9dd6adcecec51624fd1e74bd2ac1fcc54492472167fde3398c602f3fd3"
+    },
+    {
+      "parva_number": 5,
+      "chapter_number": 9,
+      "verse_number": 29,
+      "sanskrit": "ततोऽतिभीतगात्रस्तु शक्र आस्ते विचारयन् ।\nअथाजगाम परशुं स्कन्धेनादाय वर्धकिः ॥",
+      "transliteration": "tato'tibhītagātrastu śakra āste vicārayan |\nathājagāma paraśuṃ skandhenādāya vardhakiḥ ||",
+      "citation": "5.9.29",
+      "hash": "5284606b74a58dc6b5bcd2f9b3f4d1d075c09fee102eb38ef40af98a823dbba6"
+    },
+    {
+      "parva_number": 5,
+      "chapter_number": 9,
+      "verse_number": 30,
+      "sanskrit": "तदरण्यं महाराज यत्रास्तेऽसौ निपातितः ।\nस भीतस्तत्र तक्षाणं घटमानं शचीपतिः ॥",
+      "transliteration": "tadaraṇyaṃ mahārāja yatrāste'sau nipātitaḥ |\nsa bhītastatra takṣāṇaṃ ghaṭamānaṃ śacīpatiḥ ||",
+      "citation": "5.9.30",
+      "hash": "1030c2567d6630b88ecd478eef40ee64b22762287a13250f6e8df0bcaf473cf7"
+    },
+    {
+      "parva_number": 5,
+      "chapter_number": 9,
+      "verse_number": 31,
+      "sanskrit": "अपश्यदब्रवीच्चैनं सत्वरं पाकशासनः ।\nक्षिप्रं छिन्धि शिरांस्यस्य कुरुष्व वचनं मम ॥\nतक्षोवाच ।",
+      "transliteration": "apaśyadabravīccainaṃ satvaraṃ pākaśāsanaḥ |\nkṣipraṃ chindhi śirāṃsyasya kuruṣva vacanaṃ mama ||\ntakṣovāca |",
+      "citation": "5.9.31",
+      "hash": "d152d503da5714acb88c14b688c965282509ce3c0b023a49bc81349acdf408fb"
+    },
+    {
+      "parva_number": 5,
+      "chapter_number": 9,
+      "verse_number": 32,
+      "sanskrit": "महास्कन्धो भृशं ह्येष परशुर्नभविष्यति ।\nकर्तुं चाहं न शक्ष्यामि कर्म राद्भिर्विगर्हितम् ॥\nइन्द्र उवाच ।",
+      "transliteration": "mahāskandho bhṛśaṃ hyeṣa paraśurnabhaviṣyati |\nkartuṃ cāhaṃ na śakṣyāmi karma rādbhirvigarhitam ||\nindra uvāca |",
+      "citation": "5.9.32",
+      "hash": "3235c98b98b78c1b7bc3d1a8f10a28d909311c0d7266c801efa4ed2f2435d4ca"
+    },
+    {
+      "parva_number": 5,
+      "chapter_number": 9,
+      "verse_number": 33,
+      "sanskrit": "मा भैस्त्वं शीघ्रमेतद्वै कुरुष्व वचनं मम ।\nमत्प्रसादाद्धि ते शस्त्रं वज्रकल्पं भविष्यति ॥\nतक्षोवाच ।",
+      "transliteration": "mā bhaistvaṃ śīghrametadvai kuruṣva vacanaṃ mama |\nmatprasādāddhi te śastraṃ vajrakalpaṃ bhaviṣyati ||\ntakṣovāca |",
+      "citation": "5.9.33",
+      "hash": "2596871898c017529fd99927e5d4a6a9ad2e55e131867e3b66b7b78b57f81792"
+    },
+    {
+      "parva_number": 5,
+      "chapter_number": 9,
+      "verse_number": 34,
+      "sanskrit": "कं भवन्तमहं विद्यां घोरकर्माणमद्य वै ।\nएतदिच्छाम्यहं श्रोतुं तत्त्वेन कथयस्व मे ॥\nइन्द्र उवाच ।",
+      "transliteration": "kaṃ bhavantamahaṃ vidyāṃ ghorakarmāṇamadya vai |\netadicchāmyahaṃ śrotuṃ tattvena kathayasva me ||\nindra uvāca |",
+      "citation": "5.9.34",
+      "hash": "b3a79fd854f5b5574e6ac7e0429cc2ddee65ff962a8ad323ee90ce00ba1f356b"
+    },
+    {
+      "parva_number": 5,
+      "chapter_number": 9,
+      "verse_number": 35,
+      "sanskrit": "अहमिन्द्रो देवराजस्तक्षन्विदितमस्तु ते ।\nकुरुष्वैतद्यथोक्तं मे तक्षन्माऽत्र विचारय ॥",
+      "transliteration": "ahamindro devarājastakṣanviditamastu te |\nkuruṣvaitadyathoktaṃ me takṣanmā'tra vicāraya ||",
+      "citation": "5.9.35",
+      "hash": "74eeea553c6190e101fa54ac7c526b507a4d36eb3890d6f8e27c6d4ba44279d5"
+    },
+    {
+      "parva_number": 5,
+      "chapter_number": 9,
+      "verse_number": 36,
+      "sanskrit": "मया हि निहतः शेते त्रिशिरास्त्वं च विद्वि वै ।\nवैशंपायन उवाच ।\nस प्रह्वः प्राञ्जलिर्भूत्वा इदं वचनमब्रवीत् ॥",
+      "transliteration": "mayā hi nihataḥ śete triśirāstvaṃ ca vidvi vai |\nvaiśaṃpāyana uvāca |\nsa prahvaḥ prāñjalirbhūtvā idaṃ vacanamabravīt ||",
+      "citation": "5.9.36",
+      "hash": "a4df352cbd8082a9717c19f56e817bb25ff9d8c00e4eff81599e0ce3c811723a"
+    },
+    {
+      "parva_number": 5,
+      "chapter_number": 9,
+      "verse_number": 37,
+      "sanskrit": "क्रूरेण नापत्रपसे कथं शक्रेह कर्मणा ।\nऋषिपुत्रमिमं हत्वा ब्रह्महत्याभयं न ते ॥\nशक्र उवाच ।",
+      "transliteration": "krūreṇa nāpatrapase kathaṃ śakreha karmaṇā |\nṛṣiputramimaṃ hatvā brahmahatyābhayaṃ na te ||\nśakra uvāca |",
+      "citation": "5.9.37",
+      "hash": "21fa532d8a91d2c6e601130a23106bea947a6ae93625a1b029dcc94a49a92593"
+    },
+    {
+      "parva_number": 5,
+      "chapter_number": 9,
+      "verse_number": 38,
+      "sanskrit": "पश्चाद्धर्मं चरिष्यामि पावनार्थ सुदुश्चरम् ।\nशत्रुरेष महावीर्यो वज्रेण निहतो मया ॥",
+      "transliteration": "paścāddharmaṃ cariṣyāmi pāvanārtha suduścaram |\nśatrureṣa mahāvīryo vajreṇa nihato mayā ||",
+      "citation": "5.9.38",
+      "hash": "53af2a609ada815d5056ee9faa5fb4b067f126fc482fb81bbee293e6596c6d20"
+    },
+    {
+      "parva_number": 5,
+      "chapter_number": 9,
+      "verse_number": 39,
+      "sanskrit": "अद्यापि चाहमुद्विग्नस्तक्षन्नस्माद्बिभेमि वै ।\nक्षिप्रं छिन्धि शिरांसि त्वं करिष्येऽनुग्रहं तव ॥",
+      "transliteration": "adyāpi cāhamudvignastakṣannasmādbibhemi vai |\nkṣipraṃ chindhi śirāṃsi tvaṃ kariṣye'nugrahaṃ tava ||",
+      "citation": "5.9.39",
+      "hash": "7c036f4489365abccabd2344dc25ae63e880b541b1e04fab65705720f417d162"
+    },
+    {
+      "parva_number": 5,
+      "chapter_number": 9,
+      "verse_number": 40,
+      "sanskrit": "शिरः पशोस्ते दास्यन्ति भागं यज्ञेषु मानवाः ।\nएष तेऽनुग्रहस्तक्षन्क्षिप्रं कुरु मम प्रियम् ॥\nशल्य उवाच ।",
+      "transliteration": "śiraḥ paśoste dāsyanti bhāgaṃ yajñeṣu mānavāḥ |\neṣa te'nugrahastakṣankṣipraṃ kuru mama priyam ||\nśalya uvāca |",
+      "citation": "5.9.40",
+      "hash": "daab8144e329736b084ea3b891a12beb40f94908a893c7f656b0f4302c4a4603"
+    },
+    {
+      "parva_number": 5,
+      "chapter_number": 9,
+      "verse_number": 41,
+      "sanskrit": "एतच्छ्रुत्वा तु तक्षा स महेन्द्रवचनात्तदा ।\nशिरांस्यथ त्रिशिरसः कुठारेणाच्छिनत्तदा ॥",
+      "transliteration": "etacchrutvā tu takṣā sa mahendravacanāttadā |\nśirāṃsyatha triśirasaḥ kuṭhāreṇācchinattadā ||",
+      "citation": "5.9.41",
+      "hash": "3ca16c1a53c8ff4c4e8c2cc812f0887b91e7c6b96c01a1427726d8b97ce2dc3c"
+    },
+    {
+      "parva_number": 5,
+      "chapter_number": 9,
+      "verse_number": 42,
+      "sanskrit": "निकृत्तेषु ततस्तेषु निष्क्रामन्नण्डजास्त्वथ ।\nकपिञ्जलास्तित्तिराश्च कलविङ्काश्च सर्वशः ॥",
+      "transliteration": "nikṛtteṣu tatasteṣu niṣkrāmannaṇḍajāstvatha |\nkapiñjalāstittirāśca kalaviṅkāśca sarvaśaḥ ||",
+      "citation": "5.9.42",
+      "hash": "df0db9db1a201df43531aed1d4a402360137fd51c82ba131c15b4ba844a30340"
+    },
+    {
+      "parva_number": 5,
+      "chapter_number": 9,
+      "verse_number": 43,
+      "sanskrit": "येन वेदानधीते स्म पिबते सोममेव च ।\nतस्माद्वक्रार्द्विनिश्चेरुः क्षिप्रं तस्य कपिञ्जलाः ॥",
+      "transliteration": "yena vedānadhīte sma pibate somameva ca |\ntasmādvakrārdviniśceruḥ kṣipraṃ tasya kapiñjalāḥ ||",
+      "citation": "5.9.43",
+      "hash": "e456a61e242c39e0a3d6f7ca65d63f305b5c3063e9184f8a38d2ed5a4235fa1b"
+    },
+    {
+      "parva_number": 5,
+      "chapter_number": 9,
+      "verse_number": 44,
+      "sanskrit": "येन सर्वा दिशो राजन्पिबन्निव नीरीक्षते ।\nतस्माद्वक्राद्विनिश्चेरुस्तित्तिरास्तस्य पाण्डव ॥",
+      "transliteration": "yena sarvā diśo rājanpibanniva nīrīkṣate |\ntasmādvakrādviniścerustittirāstasya pāṇḍava ||",
+      "citation": "5.9.44",
+      "hash": "dbb89eb332bdee4448dccd55c82e7f054755f3bf03484248cc498ca20b0aa495"
+    },
+    {
+      "parva_number": 5,
+      "chapter_number": 9,
+      "verse_number": 45,
+      "sanskrit": "यत्सुरापं तु तस्यासीद्वक्रं त्रिशिरसस्तदा ।\nकलविङ्काः समुत्पेतुः श्येनाश्च भरतर्षभ ॥",
+      "transliteration": "yatsurāpaṃ tu tasyāsīdvakraṃ triśirasastadā |\nkalaviṅkāḥ samutpetuḥ śyenāśca bharatarṣabha ||",
+      "citation": "5.9.45",
+      "hash": "b30ef5c98cb3a7dd9e5ebb6267a4beb10047833d00a3f6122cef79de4bb26f19"
+    },
+    {
+      "parva_number": 5,
+      "chapter_number": 9,
+      "verse_number": 46,
+      "sanskrit": "ततस्तेषु निकृत्तेषु विज्वरो मघवानथ ।\nतक्ष्णे तथा वरं दत्त्वा प्रहृष्टस्त्रिदशेश्वरः ॥",
+      "transliteration": "tatasteṣu nikṛtteṣu vijvaro maghavānatha |\ntakṣṇe tathā varaṃ dattvā prahṛṣṭastridaśeśvaraḥ ||",
+      "citation": "5.9.46",
+      "hash": "e2ac6f19ad4e3d2ffcab36bbbeac89936bd3b7772da0b43f971f299706e8fe13"
+    },
+    {
+      "parva_number": 5,
+      "chapter_number": 9,
+      "verse_number": 47,
+      "sanskrit": "जगाम त्रिदिवं देवस्तक्षाऽपि स्वगृहान्ययौ ।\nमेने कृतार्थमात्मानं हत्वा शत्रुं सुरारिहा ॥",
+      "transliteration": "jagāma tridivaṃ devastakṣā'pi svagṛhānyayau |\nmene kṛtārthamātmānaṃ hatvā śatruṃ surārihā ||",
+      "citation": "5.9.47",
+      "hash": "3ec7a215d788a356164f64ef0b479adbfc9cca8ff9ce51f99f823dd90d854685"
+    },
+    {
+      "parva_number": 5,
+      "chapter_number": 9,
+      "verse_number": 48,
+      "sanskrit": "तक्षापि स्वगृहं गत्वा नैव शंसति कस्यचित् ।\nअथैनं नाभिजानन्ति वर्षमेकं तथागतम् ॥",
+      "transliteration": "takṣāpi svagṛhaṃ gatvā naiva śaṃsati kasyacit |\nathainaṃ nābhijānanti varṣamekaṃ tathāgatam ||",
+      "citation": "5.9.48",
+      "hash": "259c5daa13f0480bbf357b0bdf64b5925ff75f51504aeadfe6f97406e8a8dc9e"
+    },
+    {
+      "parva_number": 5,
+      "chapter_number": 9,
+      "verse_number": 49,
+      "sanskrit": "अथ संवत्सरे पूर्णे भूताः पशुपतेः प्रभो ।\nतमाक्रोशन्त मघवान्नः प्रभुर्ब्रह्महा इति ।",
+      "transliteration": "atha saṃvatsare pūrṇe bhūtāḥ paśupateḥ prabho |\ntamākrośanta maghavānnaḥ prabhurbrahmahā iti |",
+      "citation": "5.9.49",
+      "hash": "bfe88520584653063fd360a8917e376cb982b8168b9446472c12b9741b8986c7"
+    },
+    {
+      "parva_number": 5,
+      "chapter_number": 9,
+      "verse_number": 50,
+      "sanskrit": "तत इन्द्रो व्रतं घोरमाचरत्पाकशासनः ।\nतपसा च सुसंयुक्तः सह देवैर्मरुद्गणैः ॥",
+      "transliteration": "tata indro vrataṃ ghoramācaratpākaśāsanaḥ |\ntapasā ca susaṃyuktaḥ saha devairmarudgaṇaiḥ ||",
+      "citation": "5.9.50",
+      "hash": "b8820d4d2f1cf3b7b145e009b38d09a55f369cb884296b09beb396d1eedf5fc0"
+    },
+    {
+      "parva_number": 5,
+      "chapter_number": 9,
+      "verse_number": 51,
+      "sanskrit": "समुद्रेषु पृथिव्यां च वनस्पतिषु स्त्रीषु च ।\nविभज्य ब्रह्महत्यां च तान्वरैरप्ययोजयत् ॥",
+      "transliteration": "samudreṣu pṛthivyāṃ ca vanaspatiṣu strīṣu ca |\nvibhajya brahmahatyāṃ ca tānvarairapyayojayat ||",
+      "citation": "5.9.51",
+      "hash": "488a8059992ab7eae23bff8dddcbf9fd5f17329086dac80d789ffefb3bad7362"
+    },
+    {
+      "parva_number": 5,
+      "chapter_number": 9,
+      "verse_number": 52,
+      "sanskrit": "वरदस्तु वरं दत्त्वा पृथिव्यै सागराय च ।\nवनस्पतिभ्यः स्त्रीभ्यश्च ब्रह्महत्यां नुनोद ताम् ॥",
+      "transliteration": "varadastu varaṃ dattvā pṛthivyai sāgarāya ca |\nvanaspatibhyaḥ strībhyaśca brahmahatyāṃ nunoda tām ||",
+      "citation": "5.9.52",
+      "hash": "f4c3986399d56cb9abd971102275b1a93765fe5d8a0c35369b9332cf64022bcc"
+    },
+    {
+      "parva_number": 5,
+      "chapter_number": 9,
+      "verse_number": 53,
+      "sanskrit": "ततस्तु शुद्धो भगवान्देवैर्लोकैश्च पूजितः ।\nइन्द्रस्थानमुपातिष्ठत्पूज्यमानो महर्षिभिः ॥",
+      "transliteration": "tatastu śuddho bhagavāndevairlokaiśca pūjitaḥ |\nindrasthānamupātiṣṭhatpūjyamāno maharṣibhiḥ ||",
+      "citation": "5.9.53",
+      "hash": "ab96d9c27ef8d1df823e3842c892d93c2235232636b54164fb5a87112059c165"
+    },
+    {
+      "parva_number": 5,
+      "chapter_number": 9,
+      "verse_number": 54,
+      "sanskrit": "त्वष्टा प्रजापतिः श्रुत्वा शक्रेणाथ हतं सुतम् ।\nक्रोधसंरक्तनयन इदं वचनमब्रवीत् ॥\nत्वष्टोवाच ।",
+      "transliteration": "tvaṣṭā prajāpatiḥ śrutvā śakreṇātha hataṃ sutam |\nkrodhasaṃraktanayana idaṃ vacanamabravīt ||\ntvaṣṭovāca |",
+      "citation": "5.9.54",
+      "hash": "e00a5fa48846be1655d6938b2397063877f3d51554d4c32ee34d00d51d631828"
+    },
+    {
+      "parva_number": 5,
+      "chapter_number": 9,
+      "verse_number": 55,
+      "sanskrit": "तप्यमानं तपो नित्यं क्षान्तं दान्तं जितेन्द्रियम् ।\nविनाऽपराधेन यतः पुत्रं हिंसितवान्मम ॥",
+      "transliteration": "tapyamānaṃ tapo nityaṃ kṣāntaṃ dāntaṃ jitendriyam |\nvinā'parādhena yataḥ putraṃ hiṃsitavānmama ||",
+      "citation": "5.9.55",
+      "hash": "e1155e6c568a93ebd2d275483f228a96198cd848a41a8b10c1b86affc51d68e1"
+    },
+    {
+      "parva_number": 5,
+      "chapter_number": 9,
+      "verse_number": 56,
+      "sanskrit": "तस्माच्छक्रविनाशाय वृत्रमुत्पादयाम्यहम् ।\nलोकाः पश्यन्तु मे वीर्यं तपसश्च बलं महम् ।\nस च पश्यतु देवेन्द्रो दुरात्मा पापचेतनः ॥",
+      "transliteration": "tasmācchakravināśāya vṛtramutpādayāmyaham |\nlokāḥ paśyantu me vīryaṃ tapasaśca balaṃ maham |\nsa ca paśyatu devendro durātmā pāpacetanaḥ ||",
+      "citation": "5.9.56",
+      "hash": "0cab159dda3c41e0863b906658c2858f6b1e699d134969243feb85d4d2fdbe01"
+    },
+    {
+      "parva_number": 5,
+      "chapter_number": 9,
+      "verse_number": 57,
+      "sanskrit": "उपस्पृश्य ततः क्रुद्धस्तपस्वी सुमहायशाः ।\nअग्नौ हुत्वा समुत्पाद्य घोरं वृत्रमुवाच ह ॥",
+      "transliteration": "upaspṛśya tataḥ kruddhastapasvī sumahāyaśāḥ |\nagnau hutvā samutpādya ghoraṃ vṛtramuvāca ha ||",
+      "citation": "5.9.57",
+      "hash": "13595a4415079ba919430ce85835950f88c406d15215ccc16a1027786fee5498"
+    },
+    {
+      "parva_number": 5,
+      "chapter_number": 9,
+      "verse_number": 58,
+      "sanskrit": "इन्द्रशत्रो विवर्धस्व प्रभावात्तपसो मम ।\nसोऽवर्घत दिवं स्तब्ध्वा सूर्यवैश्वानरोपमः ॥",
+      "transliteration": "indraśatro vivardhasva prabhāvāttapaso mama |\nso'varghata divaṃ stabdhvā sūryavaiśvānaropamaḥ ||",
+      "citation": "5.9.58",
+      "hash": "4edba0d5c622896016c03a3bfd0f0d672bce7fe16293bf865106234e435fa1b4"
+    },
+    {
+      "parva_number": 5,
+      "chapter_number": 9,
+      "verse_number": 59,
+      "sanskrit": "किं करोमीति चोवाच कालसूर्य इवोदितः ।\nशक्रं जहीति चाप्युक्तो जगाम त्रिदिवं ततः ॥",
+      "transliteration": "kiṃ karomīti covāca kālasūrya ivoditaḥ |\nśakraṃ jahīti cāpyukto jagāma tridivaṃ tataḥ ||",
+      "citation": "5.9.59",
+      "hash": "3d0da9fb09761dd66a805959973f59338aa3fd2c440a73d431f4533a450b8b66"
+    },
+    {
+      "parva_number": 5,
+      "chapter_number": 9,
+      "verse_number": 60,
+      "sanskrit": "ततो युद्धं समभवद्वृत्रवासवयोर्महत् ।\nसंक्रुद्धयोर्महाघोरं प्रसक्तं कुरुसत्तम ॥",
+      "transliteration": "tato yuddhaṃ samabhavadvṛtravāsavayormahat |\nsaṃkruddhayormahāghoraṃ prasaktaṃ kurusattama ||",
+      "citation": "5.9.60",
+      "hash": "03375d7f188f0bd4117fd7c9ee5472d31fd8390b49c596406cb774e182e61eb5"
+    },
+    {
+      "parva_number": 5,
+      "chapter_number": 9,
+      "verse_number": 61,
+      "sanskrit": "ततो जग्राह देवेन्द्रं वृत्रो वीरः शतक्रतुम् ।\nअपावृत्याक्षिपद्वक्रे शक्रं कोपसमन्वितः ॥",
+      "transliteration": "tato jagrāha devendraṃ vṛtro vīraḥ śatakratum |\napāvṛtyākṣipadvakre śakraṃ kopasamanvitaḥ ||",
+      "citation": "5.9.61",
+      "hash": "2c1bd4473e51f0cdb9bc4368b0d06f837d553a043f56306b62f41c22debb52e2"
+    },
+    {
+      "parva_number": 5,
+      "chapter_number": 9,
+      "verse_number": 62,
+      "sanskrit": "ग्रस्ते वृत्रेण शक्रे तु संभ्रान्तास्त्रिदिवेश्वराः ।\nअसृजंस्ते महासत्वा जृम्भिकां वृत्रनाशिनीम् ॥",
+      "transliteration": "graste vṛtreṇa śakre tu saṃbhrāntāstridiveśvarāḥ |\nasṛjaṃste mahāsatvā jṛmbhikāṃ vṛtranāśinīm ||",
+      "citation": "5.9.62",
+      "hash": "ee7d81a1779119ae1b67d27a594912641634212a8e22349f305a36b6badc2480"
+    },
+    {
+      "parva_number": 5,
+      "chapter_number": 9,
+      "verse_number": 63,
+      "sanskrit": "विजृम्भमाणस्य ततो वृत्रस्यास्यादपावृतात् ।\nस्वान्यङ्गान्यभिसंक्षिप्य निष्क्रान्तो बलनाशनः ॥",
+      "transliteration": "vijṛmbhamāṇasya tato vṛtrasyāsyādapāvṛtāt |\nsvānyaṅgānyabhisaṃkṣipya niṣkrānto balanāśanaḥ ||",
+      "citation": "5.9.63",
+      "hash": "d91f85867928611d53a48b3716779e08e534ba4269757b2bd2e420432b1ab5d6"
+    },
+    {
+      "parva_number": 5,
+      "chapter_number": 9,
+      "verse_number": 64,
+      "sanskrit": "ततः प्रभृति लोकस्य जृम्भिका प्राणिसंश्रिता ।\nजहृषुश्च सुराः सर्वे शक्रं दृष्ट्वा विनिःसृतम् ॥",
+      "transliteration": "tataḥ prabhṛti lokasya jṛmbhikā prāṇisaṃśritā |\njahṛṣuśca surāḥ sarve śakraṃ dṛṣṭvā viniḥsṛtam ||",
+      "citation": "5.9.64",
+      "hash": "98896ffe9f49a19d07dfd93843c799153b51b64aab18d14fff473ad2faa1c903"
+    },
+    {
+      "parva_number": 5,
+      "chapter_number": 9,
+      "verse_number": 65,
+      "sanskrit": "ततः प्रववृते युद्धं वृत्रवासवयोः पुनः ।\nसंरब्धयोस्तदा घोरं सुचिरं भरतर्षभ ॥",
+      "transliteration": "tataḥ pravavṛte yuddhaṃ vṛtravāsavayoḥ punaḥ |\nsaṃrabdhayostadā ghoraṃ suciraṃ bharatarṣabha ||",
+      "citation": "5.9.65",
+      "hash": "b77cd1105a757442313c9d8d4188a6ceba79394a5c04f12e82706809dc32d253"
+    },
+    {
+      "parva_number": 5,
+      "chapter_number": 9,
+      "verse_number": 66,
+      "sanskrit": "यदा व्यवर्धत रणे वृत्रो बलसमन्वितः ।\nत्वष्टुस्तेजोबलाविद्धस्तदा शक्रो न्यवर्तत ।",
+      "transliteration": "yadā vyavardhata raṇe vṛtro balasamanvitaḥ |\ntvaṣṭustejobalāviddhastadā śakro nyavartata |",
+      "citation": "5.9.66",
+      "hash": "1658ab46a78233a6c1de73081cdb1c90b1d111f0b4a102bd7af1c7d4e82b81cb"
+    },
+    {
+      "parva_number": 5,
+      "chapter_number": 9,
+      "verse_number": 67,
+      "sanskrit": "निवृत्ते च तदा देवा विषादमगमन्परम् ।\nसमेत्य सह शक्रेण त्वष्टुस्तेजोविमोहिताः ॥",
+      "transliteration": "nivṛtte ca tadā devā viṣādamagamanparam |\nsametya saha śakreṇa tvaṣṭustejovimohitāḥ ||",
+      "citation": "5.9.67",
+      "hash": "49dc4cfa77824238ffc187f18096f3788d267373b239e74e51a584ff6444c544"
+    },
+    {
+      "parva_number": 5,
+      "chapter_number": 9,
+      "verse_number": 68,
+      "sanskrit": "अमन्त्रयन्त ते सर्वे मुनिभिः सह भारत ।\nकिं कार्यमिति वै राजन्विचिन्त्य भयमोहिताः ॥",
+      "transliteration": "amantrayanta te sarve munibhiḥ saha bhārata |\nkiṃ kāryamiti vai rājanvicintya bhayamohitāḥ ||",
+      "citation": "5.9.68",
+      "hash": "16d7b9584d05386469a7f254c809bf70b2982f064a0ea211392d4cd30bee6214"
+    },
+    {
+      "parva_number": 5,
+      "chapter_number": 9,
+      "verse_number": 69,
+      "sanskrit": "जग्मुः सर्वे महात्मानं मनोभिर्विष्णुमव्ययम् ।\nउपविष्टा मन्दराग्रे सर्वे वृत्रवधेप्सवः ॥",
+      "transliteration": "jagmuḥ sarve mahātmānaṃ manobhirviṣṇumavyayam |\nupaviṣṭā mandarāgre sarve vṛtravadhepsavaḥ ||",
+      "citation": "5.9.69",
+      "hash": "fbb41f4383111c9739997aa87899e4dbafd1ea65ac1d645e2cca899b52f40e25"
+    }
+  ]
+}

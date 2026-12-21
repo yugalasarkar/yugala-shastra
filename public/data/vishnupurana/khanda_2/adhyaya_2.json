@@ -1,0 +1,406 @@
+{
+  "khanda": 2,
+  "khandaName": "पूर्वभागः — द्वितीयांशः",
+  "khandaIast": "Pūrvabhāga · Dvitīyāṃśa",
+  "adhyaya": 2,
+  "title": "द्वितीयोऽध्यायः",
+  "titleIast": "dvitīyo'dhyāyaḥ",
+  "totalVerses": 56,
+  "verses": [
+    {
+      "verse": "1",
+      "verseId": "2.2.1",
+      "text": "श्रीमैत्रेय उवाच ॥\nकथितो भवता ब्रह्मन्सर्गः स्वायम्भुवश्च मे । श्रोतुमिच्छाम्यहं त्वत्तः सकलं मण्डलं भुवः ॥ १ ॥",
+      "transliteration": "śrīmaitreya uvāca ||\nkathito bhavatā brahmansargaḥ svāyambhuvaśca me | śrotumicchāmyahaṃ tvattaḥ sakalaṃ maṇḍalaṃ bhuvaḥ || 1 ||",
+      "hash": "070d4026900a649059e03894c230f3176f7853c382e57e58b465aa2c14cba3ea",
+      "speaker": "श्रीमैत्रेय उवाच"
+    },
+    {
+      "verse": "2",
+      "verseId": "2.2.2",
+      "text": "यावन्तः सागरा द्वीपास्तथा वर्षाणि पर्वताः । वनानि सरितः पुर्यो देवादीनां तथा मुने ॥ २ ॥",
+      "transliteration": "yāvantaḥ sāgarā dvīpāstathā varṣāṇi parvatāḥ | vanāni saritaḥ puryo devādīnāṃ tathā mune || 2 ||",
+      "hash": "d33b5ef91e3c191863c05c7adccd5e71a6cf04f7542ad0a259be6c488ca9204f"
+    },
+    {
+      "verse": "3",
+      "verseId": "2.2.3",
+      "text": "यत्प्रमाणमिदं सर्वं यदाधारं यदात्मकम् । संस्थानमस्य च मुने यथावद्वक्तुमर्हसि ॥ ३ ॥",
+      "transliteration": "yatpramāṇamidaṃ sarvaṃ yadādhāraṃ yadātmakam | saṃsthānamasya ca mune yathāvadvaktumarhasi || 3 ||",
+      "hash": "7d9929f0d8efda51fedae15131426d8f8752e8c5c89223512fc0e0c12adfb068"
+    },
+    {
+      "verse": "4",
+      "verseId": "2.2.4",
+      "text": "श्रीपराशर उवाच ॥\nमैत्रेय श्रूयतामेतत्सङ्क्षेपाद् गदतो मम । नास्य वर्षशतेनापि वक्तुं शक्यो हि विस्तरः ॥ ४ ॥",
+      "transliteration": "śrīparāśara uvāca ||\nmaitreya śrūyatāmetatsaṅkṣepād gadato mama | nāsya varṣaśatenāpi vaktuṃ śakyo hi vistaraḥ || 4 ||",
+      "hash": "c6bc574a29ae6364e713cc3124be3df93763c21d1d00fee70bfd52f904a503e9",
+      "speaker": "श्रीपराशर उवाच"
+    },
+    {
+      "verse": "5",
+      "verseId": "2.2.5",
+      "text": "जम्बूप्लक्षाह्वयौ द्वीपौ शाल्मलश्चापरो द्विज । कुशः क्रौञ्चस्तथा शाकः पुष्करश्चैव सप्तमः ॥ ५ ॥",
+      "transliteration": "jambūplakṣāhvayau dvīpau śālmalaścāparo dvija | kuśaḥ krauñcastathā śākaḥ puṣkaraścaiva saptamaḥ || 5 ||",
+      "hash": "186f135e84d102446672b42fc945b672f0a9c322d488ecca44eae580615eb86b"
+    },
+    {
+      "verse": "6",
+      "verseId": "2.2.6",
+      "text": "एते द्वीपाः समुद्रैस्तु सप्त सप्तभिरावृताः । लवणेक्षुसुरासर्पिर्दधिदुग्धजलैः समम् ॥ ६ ॥",
+      "transliteration": "ete dvīpāḥ samudraistu sapta saptabhirāvṛtāḥ | lavaṇekṣusurāsarpirdadhidugdhajalaiḥ samam || 6 ||",
+      "hash": "a8318d5476b03a5b10bb7debd3041b00cced0810be5d44553a6c77b8e2c99054"
+    },
+    {
+      "verse": "7",
+      "verseId": "2.2.7",
+      "text": "जम्बूद्वीपः समस्तानामेतेषां मध्यसंस्थितः । तस्यापि मेरुर्मैत्रेय मध्ये कनकपर्वतः ॥ ७ ॥",
+      "transliteration": "jambūdvīpaḥ samastānāmeteṣāṃ madhyasaṃsthitaḥ | tasyāpi merurmaitreya madhye kanakaparvataḥ || 7 ||",
+      "hash": "397b9e93e33a104c9e78c9d7ef8bdeaeeda8f832be1d437d9381d4ced0897fdf"
+    },
+    {
+      "verse": "8",
+      "verseId": "2.2.8",
+      "text": "चतुराशीतिसाहस्रो योजनैरस्य चोच्छ्रयः ॥ ८ ॥",
+      "transliteration": "caturāśītisāhasro yojanairasya cocchrayaḥ || 8 ||",
+      "hash": "844d53e2e6520a7ee57095c82785e1a12aafdf0ebf4f3f90dccbb1fc245e220f"
+    },
+    {
+      "verse": "9",
+      "verseId": "2.2.9",
+      "text": "प्रविष्टः षोडशाधस्ताद्द्वात्रिंशन्मूर्ध्निविस्तृतः । मूले षोडशसाहस्रो विस्तारस्तस्य सर्वशः ॥ ९ ॥",
+      "transliteration": "praviṣṭaḥ ṣoḍaśādhastāddvātriṃśanmūrdhnivistṛtaḥ | mūle ṣoḍaśasāhasro vistārastasya sarvaśaḥ || 9 ||",
+      "hash": "2016b2b6cdf55064d2e5e86aac3d724803d274f2f190e499fb2f731cd18dc541"
+    },
+    {
+      "verse": "10",
+      "verseId": "2.2.10",
+      "text": "भूपद्मस्यास्य शैलोऽसौ कर्णिकाकारसंस्थितः ॥ १० ॥",
+      "transliteration": "bhūpadmasyāsya śailo'sau karṇikākārasaṃsthitaḥ || 10 ||",
+      "hash": "569668fe245071c40f2e5157efe75c3aac47d7097291ca7075aff96eecf015e2"
+    },
+    {
+      "verse": "11",
+      "verseId": "2.2.11",
+      "text": "हिमवान्हेमकूटश्च निषधश्चास्य दक्षिणे । नीलः श्वेतश्च शृङ्गी च उत्तरे वर्षपर्वताः ॥ ११ ॥",
+      "transliteration": "himavānhemakūṭaśca niṣadhaścāsya dakṣiṇe | nīlaḥ śvetaśca śṛṅgī ca uttare varṣaparvatāḥ || 11 ||",
+      "hash": "959705bcaaf0f3981ada96b8217005937dc0106d70edd056706d6be4f55bd4a4"
+    },
+    {
+      "verse": "12",
+      "verseId": "2.2.12",
+      "text": "लक्षप्रमाणौ द्वौ मध्यौ दशहीनास्तथापरे । सहस्रद्वितयोच्छ्रायास्तावद्विस्तारिणश्च ते ॥ १२ ॥",
+      "transliteration": "lakṣapramāṇau dvau madhyau daśahīnāstathāpare | sahasradvitayocchrāyāstāvadvistāriṇaśca te || 12 ||",
+      "hash": "8bd1086513d5ba1423beebfcaee661ef3f89eeea53cf2a8d0bf38fc4275b01cf"
+    },
+    {
+      "verse": "13",
+      "verseId": "2.2.13",
+      "text": "भारतं प्रथमं वर्षं ततः किम्पुरुषं स्मृतम् । हरिवर्षं तथैवान्यन्मेरोर्दक्षिणतो द्विज ॥ १३ ॥",
+      "transliteration": "bhārataṃ prathamaṃ varṣaṃ tataḥ kimpuruṣaṃ smṛtam | harivarṣaṃ tathaivānyanmerordakṣiṇato dvija || 13 ||",
+      "hash": "cae6c44868d4207642be74f1f804adc9c2422970ab0b1959b5ae28a6dd10b084"
+    },
+    {
+      "verse": "14",
+      "verseId": "2.2.14",
+      "text": "रम्यकं चोत्तरं वर्षं तस्यैवानु हिरण्मयम् । उत्तराः कुरवश्चैव यथा वै भारतं तथा ॥ १४ ॥",
+      "transliteration": "ramyakaṃ cottaraṃ varṣaṃ tasyaivānu hiraṇmayam | uttarāḥ kuravaścaiva yathā vai bhārataṃ tathā || 14 ||",
+      "hash": "055da424dfe90e2379591280b953f1290a867d4d2cca5f3317e78085b0f15129"
+    },
+    {
+      "verse": "15",
+      "verseId": "2.2.15",
+      "text": "नवसाहस्रमेकैकमेतेषां द्विजसत्तम । इलावृतं च तन्मध्ये सौवर्णो मेरुरुच्छ्रितः ॥ १५ ॥",
+      "transliteration": "navasāhasramekaikameteṣāṃ dvijasattama | ilāvṛtaṃ ca tanmadhye sauvarṇo merurucchritaḥ || 15 ||",
+      "hash": "44b283c9f82ae18355d9b47f573a603be03eb4862cd838fac8b707625f5370e0"
+    },
+    {
+      "verse": "16",
+      "verseId": "2.2.16",
+      "text": "मेरोश्चतुर्दिशं तत्तु नवसाहस्रविस्तृतम् । इलावृतं महाभाग चत्वारश्चात्र पर्वताः ॥ १६ ॥",
+      "transliteration": "meroścaturdiśaṃ tattu navasāhasravistṛtam | ilāvṛtaṃ mahābhāga catvāraścātra parvatāḥ || 16 ||",
+      "hash": "4d318021a06474e35855b4cb3306dbf157dff80f503efbfedfaf6804155c41da"
+    },
+    {
+      "verse": "17",
+      "verseId": "2.2.17",
+      "text": "विष्कम्भा रचिता मेरोर्योजनायुतमुच्छ्रिताः ॥ १७ ॥",
+      "transliteration": "viṣkambhā racitā meroryojanāyutamucchritāḥ || 17 ||",
+      "hash": "a67090b81c8ba634aa5e4652550f8f249a51c6fa3e7698b90b738da6d1c0b95f"
+    },
+    {
+      "verse": "18",
+      "verseId": "2.2.18",
+      "text": "पूर्वेण मन्दरो नाम दक्षिणे गन्धमादनः । विपुलः पश्चिमे पार्श्वे सुपार्श्वश्चोत्तरे स्मृतः ॥ १८ ॥",
+      "transliteration": "pūrveṇa mandaro nāma dakṣiṇe gandhamādanaḥ | vipulaḥ paścime pārśve supārśvaścottare smṛtaḥ || 18 ||",
+      "hash": "f0d646e81a9606b06ea0c614b6a36a37184391f4b0ad151a96b5c1099d3d04d1"
+    },
+    {
+      "verse": "19",
+      "verseId": "2.2.19",
+      "text": "कदम्बस्तेषु जम्बूश्च पिप्पलो वट एव च । एकादशशतायामाः पादपा गिरिकेतवः ॥ १९ ॥",
+      "transliteration": "kadambasteṣu jambūśca pippalo vaṭa eva ca | ekādaśaśatāyāmāḥ pādapā giriketavaḥ || 19 ||",
+      "hash": "94c3d0a25c589bdfe03ef741af0e99bd323d0aed7faadaa9b6ffb8fd780b7b16"
+    },
+    {
+      "verse": "20",
+      "verseId": "2.2.20",
+      "text": "जम्बूद्वीपस्य सा जम्बूर्नामहेतुर्महामुने । महागजप्रमाणानि जम्ब्वास्तस्याः फलानि वै । पतन्ति भूभृतः पृष्ठे शीर्यमाणानि सर्वतः ॥ २० ॥",
+      "transliteration": "jambūdvīpasya sā jambūrnāmaheturmahāmune | mahāgajapramāṇāni jambvāstasyāḥ phalāni vai | patanti bhūbhṛtaḥ pṛṣṭhe śīryamāṇāni sarvataḥ || 20 ||",
+      "hash": "4130f5711ce2140790ec7f34edd575411b3017388485cb160a13402c95f8eb3d"
+    },
+    {
+      "verse": "21",
+      "verseId": "2.2.21",
+      "text": "रसेन तेषां प्रख्याता तत्र जाम्बूनदीति वै । सरित्प्रवर्त्तते चापि पीयते तन्निवासिभिः ॥ २१ ॥",
+      "transliteration": "rasena teṣāṃ prakhyātā tatra jāmbūnadīti vai | saritpravarttate cāpi pīyate tannivāsibhiḥ || 21 ||",
+      "hash": "ae9f930449a834ee66e80362be6494539daea6af4f7396b07f1d2ad648648ede"
+    },
+    {
+      "verse": "22",
+      "verseId": "2.2.22",
+      "text": "न स्वेदो न च दौर्गन्ध्यं न जरा नेन्द्रियक्षयः । तत्पानात्स्वच्छमनसां जनानां तत्र जायते ॥ २२ ॥",
+      "transliteration": "na svedo na ca daurgandhyaṃ na jarā nendriyakṣayaḥ | tatpānātsvacchamanasāṃ janānāṃ tatra jāyate || 22 ||",
+      "hash": "c1cacac3020fdefbe5fbc9cf7812d173136fd84c1c0c50fe1298d13d86ed317f"
+    },
+    {
+      "verse": "23",
+      "verseId": "2.2.23",
+      "text": "तीरमृत्तद्रसं प्राप्य सुखवायुविशोषिता । जाम्बूनदाख्यं भवति सुवर्णं सिद्धभूषणम् ॥ २३ ॥",
+      "transliteration": "tīramṛttadrasaṃ prāpya sukhavāyuviśoṣitā | jāmbūnadākhyaṃ bhavati suvarṇaṃ siddhabhūṣaṇam || 23 ||",
+      "hash": "9edad6010f2c1b33daa62df2c43394b8a21b27d2744fcb6eb3c215a6fe465efd"
+    },
+    {
+      "verse": "24",
+      "verseId": "2.2.24",
+      "text": "भद्राश्वं पूर्वतो मेरोः केतुमालं च पश्चिमे । वर्षे द्वे तु मुनिश्रेष्ठ तयोर्मध्यमिलावृतः ॥ २४ ॥",
+      "transliteration": "bhadrāśvaṃ pūrvato meroḥ ketumālaṃ ca paścime | varṣe dve tu muniśreṣṭha tayormadhyamilāvṛtaḥ || 24 ||",
+      "hash": "6a30889392479730f2ff8f4aeb988e2392e75b54ea9fb274206f0e585e79a596"
+    },
+    {
+      "verse": "25",
+      "verseId": "2.2.25",
+      "text": "वनं चैत्ररथं पूर्वे दक्षिणे गन्धमादनम् । वैभ्राजं पश्चिमे तद्वदुत्तरे नन्दनं स्मृतम् ॥ २५ ॥",
+      "transliteration": "vanaṃ caitrarathaṃ pūrve dakṣiṇe gandhamādanam | vaibhrājaṃ paścime tadvaduttare nandanaṃ smṛtam || 25 ||",
+      "hash": "ee5651846cc50c9ccb71ddfad4bf7420740cbf6527b9be490984d1e92379342f"
+    },
+    {
+      "verse": "26",
+      "verseId": "2.2.26",
+      "text": "अरुणोदं महाभद्रमसितोदं समानसम् । सरांस्येतानि चत्वारि देवभोग्यानि सर्वदा ॥ २६ ॥",
+      "transliteration": "aruṇodaṃ mahābhadramasitodaṃ samānasam | sarāṃsyetāni catvāri devabhogyāni sarvadā || 26 ||",
+      "hash": "ba50e4fe4775924418c8d152b6ebad7050e9094322328700f9f85d6aff34136f"
+    },
+    {
+      "verse": "27",
+      "verseId": "2.2.27",
+      "text": "शीताम्भश्च कुमुन्दश्च कुररी माल्यवांस्तथा । वैकङ्कप्रमुखा मेरोः पूर्वतः केसराचलाः ॥ २७ ॥",
+      "transliteration": "śītāmbhaśca kumundaśca kurarī mālyavāṃstathā | vaikaṅkapramukhā meroḥ pūrvataḥ kesarācalāḥ || 27 ||",
+      "hash": "c5733290f2d00b29162c8d254e7e6f6b60ffac6ef62b44854c0e582488099a61"
+    },
+    {
+      "verse": "28",
+      "verseId": "2.2.28",
+      "text": "त्रिकूटः शिशिरश्चैव पतङ्गो रुचकस्तथा । निषदाद्या दक्षिणतस्तस्य केसरपर्वताः ॥ २८ ॥",
+      "transliteration": "trikūṭaḥ śiśiraścaiva pataṅgo rucakastathā | niṣadādyā dakṣiṇatastasya kesaraparvatāḥ || 28 ||",
+      "hash": "39d1ac06a54f28b2c09e3fd5e728fd3b33a588c7687e66af393552ebfc79f5ae"
+    },
+    {
+      "verse": "29",
+      "verseId": "2.2.29",
+      "text": "शिखिवासाः सवैडूर्यः कपिलो गन्धमादनः । जारुधिप्रमुखास्तद्वत्पश्चिमे केसराचलाः ॥ २९ ॥",
+      "transliteration": "śikhivāsāḥ savaiḍūryaḥ kapilo gandhamādanaḥ | jārudhipramukhāstadvatpaścime kesarācalāḥ || 29 ||",
+      "hash": "50755e072476c7db29b8cd0dfa888e9ed90090bda3630da9cf9d4ab703fcdf87"
+    },
+    {
+      "verse": "30",
+      "verseId": "2.2.30",
+      "text": "मेरोरनन्तराङ्गेषु जठरादिष्ववस्थिताः । शङ्खकूटोऽथ ऋषभो हंसो नागस्तथापरः । कालञ्जाद्याश्च तथा उत्तरे केसराचलाः ॥ ३० ॥",
+      "transliteration": "meroranantarāṅgeṣu jaṭharādiṣvavasthitāḥ | śaṅkhakūṭo'tha ṛṣabho haṃso nāgastathāparaḥ | kālañjādyāśca tathā uttare kesarācalāḥ || 30 ||",
+      "hash": "3c4dff129c279c92ee72a6e24769a29b7bb7e1a900394d993d7cc11b692a9f03"
+    },
+    {
+      "verse": "31",
+      "verseId": "2.2.31",
+      "text": "चतुर्दशसहस्राणि योजनानां महापुरी । मेरोरुपरि मैत्रेय ब्रह्मणः प्रथिता दिवि ॥ ३१ ॥",
+      "transliteration": "caturdaśasahasrāṇi yojanānāṃ mahāpurī | merorupari maitreya brahmaṇaḥ prathitā divi || 31 ||",
+      "hash": "330a806aeb7a6710b07d715f33d1daecbdea177967685b9b58f98f98f3e5b32d"
+    },
+    {
+      "verse": "32",
+      "verseId": "2.2.32",
+      "text": "तस्यास्समन्ततश्चाष्टौ दिशासु विदिशासु च । इन्द्रादिलोकपालानां प्रख्याताः प्रवराः पुरः ॥ ३२ ॥",
+      "transliteration": "tasyāssamantataścāṣṭau diśāsu vidiśāsu ca | indrādilokapālānāṃ prakhyātāḥ pravarāḥ puraḥ || 32 ||",
+      "hash": "6f7a5672007e38e13eefc7dd760cf549f1ccc75e7eda542047b618b166266eea"
+    },
+    {
+      "verse": "33",
+      "verseId": "2.2.33",
+      "text": "विष्णुपादविनिष्क्रान्ता प्लावयित्वेन्दुमण्डलम् । समन्ताद् ब्रह्मणः पुर्यां गङ्गा पतति वै दिवः ॥ ३३ ॥",
+      "transliteration": "viṣṇupādaviniṣkrāntā plāvayitvendumaṇḍalam | samantād brahmaṇaḥ puryāṃ gaṅgā patati vai divaḥ || 33 ||",
+      "hash": "10b6a3138477fbbfbcd1201c4200ffcf6508a96756f32001ea9c76e01c71a847"
+    },
+    {
+      "verse": "34",
+      "verseId": "2.2.34",
+      "text": "सा तत्र पतिता दिक्षु चतुर्द्धा प्रतिपद्यते । सीता चालकनन्दा च चक्षुर्भद्रा चवैक्रमात् ॥ ३४ ॥",
+      "transliteration": "sā tatra patitā dikṣu caturddhā pratipadyate | sītā cālakanandā ca cakṣurbhadrā cavaikramāt || 34 ||",
+      "hash": "b24efef1d95cb53e0efdb9f8228784fba951fca5b43230dcccb24eb6943fc94d"
+    },
+    {
+      "verse": "35",
+      "verseId": "2.2.35",
+      "text": "पूर्वेण शैलात्सीता तु शैलं यात्यन्तरिक्षगा । ततश्च पूर्ववर्षेण भद्राश्वेनैति सार्णवम् ॥ ३५ ॥",
+      "transliteration": "pūrveṇa śailātsītā tu śailaṃ yātyantarikṣagā | tataśca pūrvavarṣeṇa bhadrāśvenaiti sārṇavam || 35 ||",
+      "hash": "62c4bee5e846ff7cae82ea321febabf79958244b0fbd92bc62fe168b772d81b6"
+    },
+    {
+      "verse": "36",
+      "verseId": "2.2.36",
+      "text": "तथैवालकनन्दापि दक्षिणेनैत्य भारतम् । प्रयाति सागरं भूत्वा सप्तभेदा महामुने ॥ ३६ ॥",
+      "transliteration": "tathaivālakanandāpi dakṣiṇenaitya bhāratam | prayāti sāgaraṃ bhūtvā saptabhedā mahāmune || 36 ||",
+      "hash": "76ec11ec255c6e71ef5de956e94dc2cf44fa7d0b8172ee8b6b81ee1b46967a0b"
+    },
+    {
+      "verse": "37",
+      "verseId": "2.2.37",
+      "text": "चक्षुश्च पश्चिमगिरीनतीत्य सकलांस्ततः । पश्चिमं केतुमालाख्यं वर्षं गत्वैति सागरम् ॥ ३७ ॥",
+      "transliteration": "cakṣuśca paścimagirīnatītya sakalāṃstataḥ | paścimaṃ ketumālākhyaṃ varṣaṃ gatvaiti sāgaram || 37 ||",
+      "hash": "f67e57a63f1dd2ef8a8f20db9e8176db363907f9223bd73edec4878c54ead739"
+    },
+    {
+      "verse": "38",
+      "verseId": "2.2.38",
+      "text": "भद्रा तथोत्तरगिरीनुत्तरांश्च तथा कुरून् । अतीत्योत्तरमम्भोधिं समभ्येति महामुने ॥ ३८ ॥",
+      "transliteration": "bhadrā tathottaragirīnuttarāṃśca tathā kurūn | atītyottaramambhodhiṃ samabhyeti mahāmune || 38 ||",
+      "hash": "a2f3ec221ae0fd91c09611ee99b0e30f06cb77e4f12d33d13560afde494bee8e"
+    },
+    {
+      "verse": "39",
+      "verseId": "2.2.39",
+      "text": "आनीलनिषधायामौ माल्यवद्गन्धमादनौ । तयोर्मध्यगतो मेरुः कर्णिकाकारसंस्थितः ॥ ३९ ॥",
+      "transliteration": "ānīlaniṣadhāyāmau mālyavadgandhamādanau | tayormadhyagato meruḥ karṇikākārasaṃsthitaḥ || 39 ||",
+      "hash": "ff29ab83873545ae517bf34ea6354ddec3f28d77d8ca4671fde99c1ea39246b2"
+    },
+    {
+      "verse": "40",
+      "verseId": "2.2.40",
+      "text": "भारताः केतुमालाश्च भद्राश्वाः कुरवस्तथा । पत्राणि लोकपद्मस्य मर्यादाशैलबाह्यतः ॥ ४० ॥",
+      "transliteration": "bhāratāḥ ketumālāśca bhadrāśvāḥ kuravastathā | patrāṇi lokapadmasya maryādāśailabāhyataḥ || 40 ||",
+      "hash": "3c0ee5d7c1ec743cacb60c9015d12d1c7bd4342feba962e2ba60f6b101140d47"
+    },
+    {
+      "verse": "41",
+      "verseId": "2.2.41",
+      "text": "जठरो देवकूटश्च मर्यादापर्वतावुभौ । तौ दक्षिणोत्तरायामावानीलनिषधायतौ ॥ ४१ ॥",
+      "transliteration": "jaṭharo devakūṭaśca maryādāparvatāvubhau | tau dakṣiṇottarāyāmāvānīlaniṣadhāyatau || 41 ||",
+      "hash": "4b0fb6fa18b65dfd31f0e6ae8ffc511db81539c8b3585e779ff653539f98eccd"
+    },
+    {
+      "verse": "42",
+      "verseId": "2.2.42",
+      "text": "गन्धमादनकैलासौ पूर्वपश्चायतावुभौ । अशीतियोजनायामावर्णवान्तर्व्यवस्थितौ ॥ ४२ ॥",
+      "transliteration": "gandhamādanakailāsau pūrvapaścāyatāvubhau | aśītiyojanāyāmāvarṇavāntarvyavasthitau || 42 ||",
+      "hash": "977aebc3b49b82508ad934cab5d0092fda5da011195eeb933514c99d64691355"
+    },
+    {
+      "verse": "43",
+      "verseId": "2.2.43",
+      "text": "निषधः पारियात्रश्च मर्यादापर्वतावुभौ । मेरोः पश्चिमदिग्भागे यथा पूर्वे तथा स्थितौ ॥ ४३ ॥",
+      "transliteration": "niṣadhaḥ pāriyātraśca maryādāparvatāvubhau | meroḥ paścimadigbhāge yathā pūrve tathā sthitau || 43 ||",
+      "hash": "8363f4a0099751bdff10069405b71d0d26ef44d3df09bf389ea6a5957ff30724"
+    },
+    {
+      "verse": "44",
+      "verseId": "2.2.44",
+      "text": "त्रिशृङ्गो जारुधिश्चैव उत्तरौ वर्षपर्वतौ । पूर्वपश्चायतावेतावर्णवान्तर्व्यवस्थितौ ॥ ४४ ॥",
+      "transliteration": "triśṛṅgo jārudhiścaiva uttarau varṣaparvatau | pūrvapaścāyatāvetāvarṇavāntarvyavasthitau || 44 ||",
+      "hash": "67ab12d0769a28ab681b73f693f7cb20923b0dda5011343e6517d716da7a3fc9"
+    },
+    {
+      "verse": "45",
+      "verseId": "2.2.45",
+      "text": "इत्येते मुनिवर्योक्ता मर्यादापर्वतास्तव । जठराद्याः स्थिता मेरोस्तेषां द्वौ द्वौ चतुर्दिशम् ॥ ४५ ॥",
+      "transliteration": "ityete munivaryoktā maryādāparvatāstava | jaṭharādyāḥ sthitā merosteṣāṃ dvau dvau caturdiśam || 45 ||",
+      "hash": "47270f55e89bd1c7c45789341355240e7a3c74e1b7dbef62f1857b91f8edf5f1"
+    },
+    {
+      "verse": "46",
+      "verseId": "2.2.46",
+      "text": "मेरोश्चतुर्दिशं ये तु प्रोक्ताः केसरपर्वताः । शीतान्ताद्या मुने तेषामतीव हि मनोरमाः । शैलानामन्तरे द्रोण्यः सिद्धचारणसेविताः ॥ ४६ ॥",
+      "transliteration": "meroścaturdiśaṃ ye tu proktāḥ kesaraparvatāḥ | śītāntādyā mune teṣāmatīva hi manoramāḥ | śailānāmantare droṇyaḥ siddhacāraṇasevitāḥ || 46 ||",
+      "hash": "71183918c4a3242590ea12a35272604037d4c1047d0a8ea4096951cb93c47208"
+    },
+    {
+      "verse": "47",
+      "verseId": "2.2.47",
+      "text": "सुरम्याणि तथा तासु काननानि पुराणि च । लक्ष्मीविष्ण्वग्निसूर्यादिदेवानां मुनिसत्तम । तास्वायतनवर्याणि जुष्टानि वरकिन्नरैः ॥ ४७ ॥",
+      "transliteration": "suramyāṇi tathā tāsu kānanāni purāṇi ca | lakṣmīviṣṇvagnisūryādidevānāṃ munisattama | tāsvāyatanavaryāṇi juṣṭāni varakinnaraiḥ || 47 ||",
+      "hash": "bcca01849b33282fe4dacf94ccdc82b5b68e8588a78456931799aabf1a9d4612"
+    },
+    {
+      "verse": "48",
+      "verseId": "2.2.48",
+      "text": "गन्धर्वयक्षरक्षांसि तथा दैतेयदानवाः । क्रीडन्ति तासु रम्यासु शैलद्रोणीष्वहर्निशम् ॥ ४८ ॥",
+      "transliteration": "gandharvayakṣarakṣāṃsi tathā daiteyadānavāḥ | krīḍanti tāsu ramyāsu śailadroṇīṣvaharniśam || 48 ||",
+      "hash": "9fa8e8d49c1d66aa8e771c3c7ab01ef634fb0c728021c2dc8e61176aecbf19b5"
+    },
+    {
+      "verse": "49",
+      "verseId": "2.2.49",
+      "text": "भौमा ह्येते स्मृताः स्वर्गा धर्मिणामालया मुने । नैतेषु पापकर्माणो यान्ति जन्मशतैरपि ॥ ४९ ॥",
+      "transliteration": "bhaumā hyete smṛtāḥ svargā dharmiṇāmālayā mune | naiteṣu pāpakarmāṇo yānti janmaśatairapi || 49 ||",
+      "hash": "cb48a0062ff66342755b6d968db756f9a3368e4ab021d6a39679a5cb34667762"
+    },
+    {
+      "verse": "50",
+      "verseId": "2.2.50",
+      "text": "भद्राश्वे भगवान्विष्णुरास्ते हयशिरा द्विज । वराहः केतुमाले तु भारते कूर्मरूपधृक् ॥ ५० ॥",
+      "transliteration": "bhadrāśve bhagavānviṣṇurāste hayaśirā dvija | varāhaḥ ketumāle tu bhārate kūrmarūpadhṛk || 50 ||",
+      "hash": "bf7a3a3e42acf046247c36acb0fe8e3c177a0f1040c0deb6d948c3118b8716c6"
+    },
+    {
+      "verse": "51",
+      "verseId": "2.2.51",
+      "text": "मत्स्यरूपश्च गोविन्दः कुरुष्वास्ते जनार्दनः ॥ ५१ ॥",
+      "transliteration": "matsyarūpaśca govindaḥ kuruṣvāste janārdanaḥ || 51 ||",
+      "hash": "13b707c8222e3a28c562c2160034d5d0912c33afd4b87783de991c5678ea03ea"
+    },
+    {
+      "verse": "52",
+      "verseId": "2.2.52",
+      "text": "विश्वरूपेण सर्वत्र सर्वः सर्वत्रगो हरिः । सर्वस्याधारभूतोऽसौ मैत्रेयास्तेऽखिलात्मकः ॥ ५२ ॥",
+      "transliteration": "viśvarūpeṇa sarvatra sarvaḥ sarvatrago hariḥ | sarvasyādhārabhūto'sau maitreyāste'khilātmakaḥ || 52 ||",
+      "hash": "5ad7161a830585f35a9fa69bd0b20a97572dc5cfaf24152698cd6128d9b4fee0"
+    },
+    {
+      "verse": "53",
+      "verseId": "2.2.53",
+      "text": "यानि किम्पुरुषादीनि वर्षाण्यष्टौ महामुने । न तेषु शोको नायासो नोद्वेगः क्षुद्भयादिकम् ॥ ५३ ॥",
+      "transliteration": "yāni kimpuruṣādīni varṣāṇyaṣṭau mahāmune | na teṣu śoko nāyāso nodvegaḥ kṣudbhayādikam || 53 ||",
+      "hash": "13372a7bfab4a4ab5f8e51e9dd89c0b459fa3810e4a3176f8a2c1d8ab8278086"
+    },
+    {
+      "verse": "54",
+      "verseId": "2.2.54",
+      "text": "स्वस्थाः प्रजा निरातङ्कास्सर्वदुःखविवर्जिताः । दशद्वादशवर्षाणां सहस्राणि स्थिरायुषः ॥ ५४ ॥",
+      "transliteration": "svasthāḥ prajā nirātaṅkāssarvaduḥkhavivarjitāḥ | daśadvādaśavarṣāṇāṃ sahasrāṇi sthirāyuṣaḥ || 54 ||",
+      "hash": "e2dc280a5e2f0b732aed6363ff869db22d7083ca7eaa0997bdc6d368d12bf66c"
+    },
+    {
+      "verse": "55",
+      "verseId": "2.2.55",
+      "text": "न तेषु वर्षते देवो भौमान्यम्भांसि तेषु वै । कृतत्रेतादिकं नैव तेषु स्थानेषु कल्पना ॥ ५५ ॥",
+      "transliteration": "na teṣu varṣate devo bhaumānyambhāṃsi teṣu vai | kṛtatretādikaṃ naiva teṣu sthāneṣu kalpanā || 55 ||",
+      "hash": "25ae54c74eb6485806995b97b7716e42489027651a52a5c72c5844b57eb510b9"
+    },
+    {
+      "verse": "56",
+      "verseId": "2.2.56",
+      "text": "सर्वेष्वेतेषु वर्षेषु सप्त सप्त कुलाचलाः । नद्यश्च शतशस्तेभ्यः प्रसूता या द्विजोत्तम ॥ ५६ ॥",
+      "transliteration": "sarveṣveteṣu varṣeṣu sapta sapta kulācalāḥ | nadyaśca śataśastebhyaḥ prasūtā yā dvijottama || 56 ||",
+      "hash": "b05747e59d5440f098600d3da1c42bdec17e41075bd321f01f0653b7d29da05e"
+    }
+  ],
+  "colophon": "इति श्रीविष्णुपुराणे द्वितीयेंऽशे द्वितीयोऽध्यायः ॥ २ ॥"
+}

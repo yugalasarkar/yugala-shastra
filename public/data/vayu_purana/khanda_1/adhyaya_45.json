@@ -1,0 +1,901 @@
+{
+  "khanda": 1,
+  "khandaName": "पूर्वार्धः — श्रीवायुपुराणम् (११२ अध्यायाः)",
+  "khandaIast": "Pūrvārdha — Śrī Vāyu Purāṇam (112 Adhyāyas)",
+  "adhyaya": 45,
+  "title": "भुवनविन्यासो",
+  "titleIast": "bhuvanavinyāso",
+  "totalVerses": 148,
+  "verses": [
+    {
+      "verse": "1",
+      "verseId": "1.45.1",
+      "text": "शांशपायन (वैशंपायन) उवाच\nपूर्वापरौसमाख्यातौद्वौदेशौन्तस्त्वया प्रभो ।\nउत्तराणां च वर्षाणांदक्षिणानांचसर्वशः",
+      "transliteration": "śāṃśapāyana (vaiśaṃpāyana) uvāca\npūrvāparausamākhyātaudvaudeśauntastvayā prabho |\nuttarāṇāṃ ca varṣāṇāṃdakṣiṇānāṃcasarvaśaḥ"
+    },
+    {
+      "verse": "2",
+      "verseId": "1.45.2",
+      "text": "आचक्ष्व नो यथातथ्यं ये च पर्वतवासिनः ॥ १ ॥",
+      "transliteration": "ācakṣva no yathātathyaṃ ye ca parvatavāsinaḥ || 1 ||"
+    },
+    {
+      "verse": "3",
+      "verseId": "1.45.3",
+      "text": "सूत उवाच\nदक्षिणेन तु श्वेतस्य नीलस्यैवोत्तरेण तु ।\nवर्षं रमणकं नाम जायन्ते तत्र मानवाः",
+      "transliteration": "sūta uvāca\ndakṣiṇena tu śvetasya nīlasyaivottareṇa tu |\nvarṣaṃ ramaṇakaṃ nāma jāyante tatra mānavāḥ"
+    },
+    {
+      "verse": "4",
+      "verseId": "1.45.4",
+      "text": "सर्वर्तुकामदाः सत्त्वा जरादुर्गन्धवर्जिताः ।\nशुक्लाभिजनसंपन्नाः सर्वे च प्रियदर्शनाः",
+      "transliteration": "sarvartukāmadāḥ sattvā jarādurgandhavarjitāḥ |\nśuklābhijanasaṃpannāḥ sarve ca priyadarśanāḥ"
+    },
+    {
+      "verse": "5",
+      "verseId": "1.45.5",
+      "text": "तत्रापि सुमहान्दिव्यो न्यग्रोधो रोहिणो महान् ।\nतस्य पीत्वा फलरसं पिवन्तो वर्तयन्त्युत ॥ ४ ॥",
+      "transliteration": "tatrāpi sumahāndivyo nyagrodho rohiṇo mahān |\ntasya pītvā phalarasaṃ pivanto vartayantyuta || 4 ||"
+    },
+    {
+      "verse": "6",
+      "verseId": "1.45.6",
+      "text": "दश वर्षसहस्राणि शतानि दश पञ्च च ।\nजीवन्ति ते महाभागाः सदाहृष्टा नरोत्तमाः",
+      "transliteration": "daśa varṣasahasrāṇi śatāni daśa pañca ca |\njīvanti te mahābhāgāḥ sadāhṛṣṭā narottamāḥ"
+    },
+    {
+      "verse": "7",
+      "verseId": "1.45.7",
+      "text": "उत्तरेण तु श्वेतस्य शृङ्गसाहस्र्य दक्षिणे ।\nवर्षं हिरण्वतं नाम यत्र हैरण्वती नदी",
+      "transliteration": "uttareṇa tu śvetasya śṛṅgasāhasrya dakṣiṇe |\nvarṣaṃ hiraṇvataṃ nāma yatra hairaṇvatī nadī"
+    },
+    {
+      "verse": "8",
+      "verseId": "1.45.8",
+      "text": "महाबलाः सुतेजस्का जायन्ते तत्र मानवाः ।\nसर्वर्तुकामदाः सत्त्वाधनिनःप्रियदर्शनाः",
+      "transliteration": "mahābalāḥ sutejaskā jāyante tatra mānavāḥ |\nsarvartukāmadāḥ sattvādhaninaḥpriyadarśanāḥ"
+    },
+    {
+      "verse": "9",
+      "verseId": "1.45.9",
+      "text": "एकादश सहस्राणि वर्षाणां तेऽमितौजसः ।\nआयुष्प्रमाणं जीवन्ति शतानिदशपञ्चच",
+      "transliteration": "ekādaśa sahasrāṇi varṣāṇāṃ te 'mitaujasaḥ |\nāyuṣpramāṇaṃ jīvanti śatānidaśapañcaca"
+    },
+    {
+      "verse": "10",
+      "verseId": "1.45.10",
+      "text": "तस्मिन्वर्षे महावृक्षो लकुचः षड्रसाश्रयः ।\nतस्य पीत्वा फलरसं तत्रजीवन्तिमानवाः",
+      "transliteration": "tasminvarṣe mahāvṛkṣo lakucaḥ ṣaḍrasāśrayaḥ |\ntasya pītvā phalarasaṃ tatrajīvantimānavāḥ"
+    },
+    {
+      "verse": "11",
+      "verseId": "1.45.11",
+      "text": "त्रीणि शृङ्गवतः शृङ्गाण्युच्छ्रितानि महान्ति च ।\nएकं मणिमयंतेषामेकंचैबहिरण्ययम्",
+      "transliteration": "trīṇi śṛṅgavataḥ śṛṅgāṇyucchritāni mahānti ca |\nekaṃ maṇimayaṃteṣāmekaṃcaibahiraṇyayam"
+    },
+    {
+      "verse": "12",
+      "verseId": "1.45.12",
+      "text": "सर्वरत्नमयं चैकं भवनैरुपशोभितम् ॥ १० ॥",
+      "transliteration": "sarvaratnamayaṃ caikaṃ bhavanairupaśobhitam || 10 ||"
+    },
+    {
+      "verse": "13",
+      "verseId": "1.45.13",
+      "text": "उत्तरस्य समुद्रस्य समुद्रान्ते च दक्षिणे ।\nकुरवस्तत्र तद्वर्षं पुण्यं सिद्धनिषेवितम् ॥",
+      "transliteration": "uttarasya samudrasya samudrānte ca dakṣiṇe |\nkuravastatra tadvarṣaṃ puṇyaṃ siddhaniṣevitam ||"
+    },
+    {
+      "verse": "14",
+      "verseId": "1.45.14",
+      "text": "तत्र वृक्षा मधुफला नित्यं पुष्पफलोपगाः ।\nवस्त्राणि च प्रसूयन्ते फलेष्वाभरणानिच",
+      "transliteration": "tatra vṛkṣā madhuphalā nityaṃ puṣpaphalopagāḥ |\nvastrāṇi ca prasūyante phaleṣvābharaṇānica"
+    },
+    {
+      "verse": "15",
+      "verseId": "1.45.15",
+      "text": "सर्वकामफलास्तत्र केचिद्वृक्षा मनोरमाः ।\nगन्धवर्णरसोपेतं प्रक्षरन्ति मधूत्तमम् ॥",
+      "transliteration": "sarvakāmaphalāstatra kecidvṛkṣā manoramāḥ |\ngandhavarṇarasopetaṃ prakṣaranti madhūttamam ||"
+    },
+    {
+      "verse": "16",
+      "verseId": "1.45.16",
+      "text": "अपरे क्षीरिणो नाम वृक्षास्तत्र मनोरमाः ।\nये क्षरन्ति सदा क्षीरं षड्रसं ह्यमृतोपमम् ॥",
+      "transliteration": "apare kṣīriṇo nāma vṛkṣāstatra manoramāḥ |\nye kṣaranti sadā kṣīraṃ ṣaḍrasaṃ hyamṛtopamam ||"
+    },
+    {
+      "verse": "17",
+      "verseId": "1.45.17",
+      "text": "सर्वा मणिमयीभूमिःसूक्ष्मकाञ्चनवालुकाः ।\nसर्वतः सुखसंस्पर्शा निष्पङ्कानीरुजाशुभा",
+      "transliteration": "sarvā maṇimayībhūmiḥsūkṣmakāñcanavālukāḥ |\nsarvataḥ sukhasaṃsparśā niṣpaṅkānīrujāśubhā"
+    },
+    {
+      "verse": "18",
+      "verseId": "1.45.18",
+      "text": "देवलोकाच्च्युतास्तत्र जायन्तेमानवाःशुभाः ।\nशुक्लाभिजनसंपन्नाःसर्वेचस्थिरयौवनाः",
+      "transliteration": "devalokāccyutāstatra jāyantemānavāḥśubhāḥ |\nśuklābhijanasaṃpannāḥsarvecasthirayauvanāḥ"
+    },
+    {
+      "verse": "19",
+      "verseId": "1.45.19",
+      "text": "मिथुनानि प्रसूयन्ते स्त्रियश्चातिमनोहराः ।\nते च तं क्षीरिणं वृक्षंपिबन्तिह्यमृतोपमम्",
+      "transliteration": "mithunāni prasūyante striyaścātimanoharāḥ |\nte ca taṃ kṣīriṇaṃ vṛkṣaṃpibantihyamṛtopamam"
+    },
+    {
+      "verse": "20",
+      "verseId": "1.45.20",
+      "text": "मिथुनं जायते सद्यः समं चैव विवर्धते ।\nसमं शीलं च रूपं च म्रियन्ते चैव ते समम्",
+      "transliteration": "mithunaṃ jāyate sadyaḥ samaṃ caiva vivardhate |\nsamaṃ śīlaṃ ca rūpaṃ ca mriyante caiva te samam"
+    },
+    {
+      "verse": "21",
+      "verseId": "1.45.21",
+      "text": "अन्योन्यमनुरक्ताश्च चक्रवाकसधर्मिणः ।\nअनामया ह्यशोकाश्च नित्यं सुखनिषेविणः",
+      "transliteration": "anyonyamanuraktāśca cakravākasadharmiṇaḥ |\nanāmayā hyaśokāśca nityaṃ sukhaniṣeviṇaḥ"
+    },
+    {
+      "verse": "22",
+      "verseId": "1.45.22",
+      "text": "त्रयोदश सहस्राणि शतानिदशपञ्च च ।\nजीवन्ति ते महावीर्या न चान्यस्त्रीनिषेविणः",
+      "transliteration": "trayodaśa sahasrāṇi śatānidaśapañca ca |\njīvanti te mahāvīryā na cānyastrīniṣeviṇaḥ"
+    },
+    {
+      "verse": "23",
+      "verseId": "1.45.23",
+      "text": "कुरूणामपि चैतेषां शृणुध्वं विस्तरेण तु ।\nजारुधेः शैलराजस्याप्युत्तरेणोत्तरस्य हि",
+      "transliteration": "kurūṇāmapi caiteṣāṃ śṛṇudhvaṃ vistareṇa tu |\njārudheḥ śailarājasyāpyuttareṇottarasya hi"
+    },
+    {
+      "verse": "24",
+      "verseId": "1.45.24",
+      "text": "दिक्षु सर्वासु यद्यत्र कीर्त्यमानं निबोधत ॥ २१ ॥",
+      "transliteration": "dikṣu sarvāsu yadyatra kīrtyamānaṃ nibodhata || 21 ||"
+    },
+    {
+      "verse": "25",
+      "verseId": "1.45.25",
+      "text": "अनेककन्दरदरीगुहानिर्झरमण्डितौ ।\nनैकवृक्षवनोपेतौ चित्रधातुविभूषितौ ॥ २२ ॥",
+      "transliteration": "anekakandaradarīguhānirjharamaṇḍitau |\nnaikavṛkṣavanopetau citradhātuvibhūṣitau || 22 ||"
+    },
+    {
+      "verse": "26",
+      "verseId": "1.45.26",
+      "text": "अनेकधातुकलिलौ सर्वधातुविभूषितौ ।\nपुष्पमूलफलोपेतौ सिद्धचारणसेवितौ ॥",
+      "transliteration": "anekadhātukalilau sarvadhātuvibhūṣitau |\npuṣpamūlaphalopetau siddhacāraṇasevitau ||"
+    },
+    {
+      "verse": "27",
+      "verseId": "1.45.27",
+      "text": "द्वावप्येतौ सुमहान्तावुच्छ्रितौ कुलपर्वतौ ।\nताभ्यां कूटशतैर्नैकैस्तदुद्वीपमुपसेवितम्",
+      "transliteration": "dvāvapyetau sumahāntāvucchritau kulaparvatau |\ntābhyāṃ kūṭaśatairnaikaistadudvīpamupasevitam"
+    },
+    {
+      "verse": "28",
+      "verseId": "1.45.28",
+      "text": "चन्द्रकान्तश्च शैलश्च सूर्यकान्तश्च सानुमान् ।\nययोर्मध्येन सा याताभद्रसीमामहानदी",
+      "transliteration": "candrakāntaśca śailaśca sūryakāntaśca sānumān |\nyayormadhyena sā yātābhadrasīmāmahānadī"
+    },
+    {
+      "verse": "29",
+      "verseId": "1.45.29",
+      "text": "सहस्रशश्च नद्योऽन्याः प्रसन्नसुरसोदकाः ।\nपर्याप्तोदाः कुरूणां हि स्नानपानावगाहनैः",
+      "transliteration": "sahasraśaśca nadyo 'nyāḥ prasannasurasodakāḥ |\nparyāptodāḥ kurūṇāṃ hi snānapānāvagāhanaiḥ"
+    },
+    {
+      "verse": "30",
+      "verseId": "1.45.30",
+      "text": "तथाऽन्याः क्षीरवाहिन्यो महानद्यः सहस्रशः ।\nमधुमैरेयवाहिन्यो घृतवाहिन्य एव च",
+      "transliteration": "tathā 'nyāḥ kṣīravāhinyo mahānadyaḥ sahasraśaḥ |\nmadhumaireyavāhinyo ghṛtavāhinya eva ca"
+    },
+    {
+      "verse": "31",
+      "verseId": "1.45.31",
+      "text": "दध्नः शतह्रदाश्चान्यास्ततः स्वाद्वन्नपर्वताः ।\nअमृतस्वादुकल्पानिफलानिविविधानिच",
+      "transliteration": "dadhnaḥ śatahradāścānyāstataḥ svādvannaparvatāḥ |\namṛtasvādukalpāniphalānivividhānica"
+    },
+    {
+      "verse": "32",
+      "verseId": "1.45.32",
+      "text": "गन्धवर्णरसाढ्यानि मूलानि च फलानि च ।\nपञ्चयोजनमानानि महागन्धानिसर्वशः",
+      "transliteration": "gandhavarṇarasāḍhyāni mūlāni ca phalāni ca |\npañcayojanamānāni mahāgandhānisarvaśaḥ"
+    },
+    {
+      "verse": "33",
+      "verseId": "1.45.33",
+      "text": "नानावर्णप्रकाराणि पुष्पाणि च सहस्रशः ।\nउपभोगसहस्राणि भद्राणिचमहानिच",
+      "transliteration": "nānāvarṇaprakārāṇi puṣpāṇi ca sahasraśaḥ |\nupabhogasahasrāṇi bhadrāṇicamahānica"
+    },
+    {
+      "verse": "34",
+      "verseId": "1.45.34",
+      "text": "गन्धवर्णरसाढ्यानि स्पर्शोपेतानि सर्वशः ।\nतमालागुरुगन्धानां चन्दनानां वनानि च",
+      "transliteration": "gandhavarṇarasāḍhyāni sparśopetāni sarvaśaḥ |\ntamālāgurugandhānāṃ candanānāṃ vanāni ca"
+    },
+    {
+      "verse": "35",
+      "verseId": "1.45.35",
+      "text": "भ्रमरैरुपगीतानि प्रफुल्लानि सदैव च ।\nवृक्षगुल्मलताढ्यानि वनानि सुसुखानि च ॥",
+      "transliteration": "bhramarairupagītāni praphullāni sadaiva ca |\nvṛkṣagulmalatāḍhyāni vanāni susukhāni ca ||"
+    },
+    {
+      "verse": "36",
+      "verseId": "1.45.36",
+      "text": "षट्पदैरुपगीतानि द्विजैश्चान्यैर्द्विजोत्तमाः ।\nपद्मोत्पलवनाढ्यानि सरांसि च सहस्रशः",
+      "transliteration": "ṣaṭpadairupagītāni dvijaiścānyairdvijottamāḥ |\npadmotpalavanāḍhyāni sarāṃsi ca sahasraśaḥ"
+    },
+    {
+      "verse": "37",
+      "verseId": "1.45.37",
+      "text": "भक्ष्यमाल्यसमृद्धांश्च बहुमाल्यानुलेपनाः ।\nमनोहरसुखैश्चित्रैः पक्षिसंघैर्निकूजिताः",
+      "transliteration": "bhakṣyamālyasamṛddhāṃśca bahumālyānulepanāḥ |\nmanoharasukhaiścitraiḥ pakṣisaṃghairnikūjitāḥ"
+    },
+    {
+      "verse": "38",
+      "verseId": "1.45.38",
+      "text": "शयनासनोपभोगाश्च अनेकगुणविस्तराः ।\nविहारभूमयो रम्याः सर्वर्तुषु सुखप्रदाः",
+      "transliteration": "śayanāsanopabhogāśca anekaguṇavistarāḥ |\nvihārabhūmayo ramyāḥ sarvartuṣu sukhapradāḥ"
+    },
+    {
+      "verse": "39",
+      "verseId": "1.45.39",
+      "text": "आक्रीडाः सर्वतः स्फीतामणिहेमपरिष्कृताः ।\nशिलागृहावृक्षगृहावरेण्याःकदलीगृहाः",
+      "transliteration": "ākrīḍāḥ sarvataḥ sphītāmaṇihemapariṣkṛtāḥ |\nśilāgṛhāvṛkṣagṛhāvareṇyāḥkadalīgṛhāḥ"
+    },
+    {
+      "verse": "40",
+      "verseId": "1.45.40",
+      "text": "लतागृहसहस्राणि सुसुखानि समन्ततः ।\nशुद्धशङ्खदलाभानि भूमिवेश्मशतानिच",
+      "transliteration": "latāgṛhasahasrāṇi susukhāni samantataḥ |\nśuddhaśaṅkhadalābhāni bhūmiveśmaśatānica"
+    },
+    {
+      "verse": "41",
+      "verseId": "1.45.41",
+      "text": "तपनीयगवाक्षाणि मणिजालान्तराणि च ।\nसुवर्णमणिचित्राणि सर्वत्र विपुर्यानिच",
+      "transliteration": "tapanīyagavākṣāṇi maṇijālāntarāṇi ca |\nsuvarṇamaṇicitrāṇi sarvatra vipuryānica"
+    },
+    {
+      "verse": "42",
+      "verseId": "1.45.42",
+      "text": "महावृक्षसहस्राणि वरेण्यानि च सर्वशः ।\nनानाकाराणि वासांसि सूक्ष्माणि सुसुखानि च ॥ ३९ ॥",
+      "transliteration": "mahāvṛkṣasahasrāṇi vareṇyāni ca sarvaśaḥ |\nnānākārāṇi vāsāṃsi sūkṣmāṇi susukhāni ca || 39 ||"
+    },
+    {
+      "verse": "43",
+      "verseId": "1.45.43",
+      "text": "मृदङ्गवेणुपणववीणाचा बहुविस्तराः ।\nफलन्ति कल्पवृक्षाणां सहस्राणि शतानिच",
+      "transliteration": "mṛdaṅgaveṇupaṇavavīṇācā bahuvistarāḥ |\nphalanti kalpavṛkṣāṇāṃ sahasrāṇi śatānica"
+    },
+    {
+      "verse": "44",
+      "verseId": "1.45.44",
+      "text": "सर्वत्रैव तथोद्यानं सर्वत्रैव हि तत्पुरम् ।\nसर्वद्वीपसमुदितं नरनारीसमाकुलम्",
+      "transliteration": "sarvatraiva tathodyānaṃ sarvatraiva hi tatpuram |\nsarvadvīpasamuditaṃ naranārīsamākulam"
+    },
+    {
+      "verse": "45",
+      "verseId": "1.45.45",
+      "text": "प्रवाति चानिलस्तत्र नानापुष्पाधिवासितः ॥ ४१ ॥",
+      "transliteration": "pravāti cānilastatra nānāpuṣpādhivāsitaḥ || 41 ||"
+    },
+    {
+      "verse": "46",
+      "verseId": "1.45.46",
+      "text": "नित्यमङ्गुसुखाह्लादस्तस्मिन्द्वीपे श्रमापहे ।\nतत्र स्वर्गपरिभ्रष्टा जायन्ते हि नराःसदा",
+      "transliteration": "nityamaṅgusukhāhlādastasmindvīpe śramāpahe |\ntatra svargaparibhraṣṭā jāyante hi narāḥsadā"
+    },
+    {
+      "verse": "47",
+      "verseId": "1.45.47",
+      "text": "भौमं तदपि हि स्वर्गं तत्रापि च गुणोत्तमम् ॥ ४२ ॥",
+      "transliteration": "bhaumaṃ tadapi hi svargaṃ tatrāpi ca guṇottamam || 42 ||"
+    },
+    {
+      "verse": "48",
+      "verseId": "1.45.48",
+      "text": "चन्द्रकान्ता नरवराः श्यामाङ्गाः पूर्वकूलजाः ।\nश्यामावदाताः सुखिनः सूर्यकान्ता धराः प्रजाः ॥ ४३ ॥",
+      "transliteration": "candrakāntā naravarāḥ śyāmāṅgāḥ pūrvakūlajāḥ |\nśyāmāvadātāḥ sukhinaḥ sūryakāntā dharāḥ prajāḥ || 43 ||"
+    },
+    {
+      "verse": "49",
+      "verseId": "1.45.49",
+      "text": "तस्मिन्देशे नराः श्रेष्ठा देवसत्त्वपराक्रमाः ।\nसदाधिहारिणः सर्वे कामवृत्त्यानुवर्चसः",
+      "transliteration": "tasmindeśe narāḥ śreṣṭhā devasattvaparākramāḥ |\nsadādhihāriṇaḥ sarve kāmavṛttyānuvarcasaḥ"
+    },
+    {
+      "verse": "50",
+      "verseId": "1.45.50",
+      "text": "वलयाङ्गदकेयूरहारकुण्डलभूषिताः ।\nस्रग्विणश्चित्रमुकुटाश्चित्राच्छादनवाससः",
+      "transliteration": "valayāṅgadakeyūrahārakuṇḍalabhūṣitāḥ |\nsragviṇaścitramukuṭāścitrācchādanavāsasaḥ"
+    },
+    {
+      "verse": "51",
+      "verseId": "1.45.51",
+      "text": "अजीर्णयौवनधराः प्रियाः सुप्रियदर्शनाः ।\nप्रजावर्षसहस्राणि जीवन्ति सुखवबहून्युत",
+      "transliteration": "ajīrṇayauvanadharāḥ priyāḥ supriyadarśanāḥ |\nprajāvarṣasahasrāṇi jīvanti sukhavabahūnyuta"
+    },
+    {
+      "verse": "52",
+      "verseId": "1.45.52",
+      "text": "न ताः प्रसवधर्मिण्यो न वंशप्रक्षयो विधिः ।\nमिथुनं जायते वृक्षादुपक्ष्ममनीदृशम्",
+      "transliteration": "na tāḥ prasavadharmiṇyo na vaṃśaprakṣayo vidhiḥ |\nmithunaṃ jāyate vṛkṣādupakṣmamanīdṛśam"
+    },
+    {
+      "verse": "53",
+      "verseId": "1.45.53",
+      "text": "सामान्यविभवाः सर्वे ममत्वपरिवर्जिताः ।\nन तत्र विद्यते धर्मो नाधर्मः संप्रवर्तते",
+      "transliteration": "sāmānyavibhavāḥ sarve mamatvaparivarjitāḥ |\nna tatra vidyate dharmo nādharmaḥ saṃpravartate"
+    },
+    {
+      "verse": "54",
+      "verseId": "1.45.54",
+      "text": "न व्याधिर्न जरा तत्र न दुर्मेधा न च क्लमः ।\nपूर्णे काले विनश्यन्ति जलबुद्बुदवच्चते",
+      "transliteration": "na vyādhirna jarā tatra na durmedhā na ca klamaḥ |\npūrṇe kāle vinaśyanti jalabudbudavaccate"
+    },
+    {
+      "verse": "55",
+      "verseId": "1.45.55",
+      "text": "एवमत्यन्तसुखिनः सर्वदुःखविवर्जिताः ।\nरक्ता धर्मं न पश्यन्ति दुःखाद्धर्मोऽभिजायते",
+      "transliteration": "evamatyantasukhinaḥ sarvaduḥkhavivarjitāḥ |\nraktā dharmaṃ na paśyanti duḥkhāddharmo 'bhijāyate"
+    },
+    {
+      "verse": "56",
+      "verseId": "1.45.56",
+      "text": "उत्तराणां कुरूणां तु पार्श्वे ज्ञेयं तु दक्षिणे ।\nसमुद्रमूर्मिमालाढ्यं नानास्तरविभूषितम्",
+      "transliteration": "uttarāṇāṃ kurūṇāṃ tu pārśve jñeyaṃ tu dakṣiṇe |\nsamudramūrmimālāḍhyaṃ nānāstaravibhūṣitam"
+    },
+    {
+      "verse": "57",
+      "verseId": "1.45.57",
+      "text": "पञ्चयोजनसाहस्रमतिक्रम्य सुरालयम् ।\nचन्द्रद्वीपमिति ख्यातं चन्द्रमण्डलसंस्थितम्",
+      "transliteration": "pañcayojanasāhasramatikramya surālayam |\ncandradvīpamiti khyātaṃ candramaṇḍalasaṃsthitam"
+    },
+    {
+      "verse": "58",
+      "verseId": "1.45.58",
+      "text": "सहस्रयोजनानां तु सर्वतःपरिमण्डलम् ।\nनानापुष्पफलोपेतं समृद्ध्या परयायुतम् ॥",
+      "transliteration": "sahasrayojanānāṃ tu sarvataḥparimaṇḍalam |\nnānāpuṣpaphalopetaṃ samṛddhyā parayāyutam ||"
+    },
+    {
+      "verse": "59",
+      "verseId": "1.45.59",
+      "text": "शतयोजनविस्तीर्णमुच्छ्रितं तावदेव तु ॥ ५३ ॥",
+      "transliteration": "śatayojanavistīrṇamucchritaṃ tāvadeva tu || 53 ||"
+    },
+    {
+      "verse": "60",
+      "verseId": "1.45.60",
+      "text": "तस्य मध्ये गिरिवरः सिद्धचारणसेवितः ।\nचन्द्रतुल्यप्रभैः कान्तैश्चन्द्राकारैः सुलक्षणैः",
+      "transliteration": "tasya madhye girivaraḥ siddhacāraṇasevitaḥ |\ncandratulyaprabhaiḥ kāntaiścandrākāraiḥ sulakṣaṇaiḥ"
+    },
+    {
+      "verse": "61",
+      "verseId": "1.45.61",
+      "text": "श्वेतवैदूर्यकुमुदैश्चित्रोऽसौ कुमुदप्रभः ।\nअनेकचित्रकोद्यानो नैकनिर्झरकन्दरः ॥",
+      "transliteration": "śvetavaidūryakumudaiścitro 'sau kumudaprabhaḥ |\nanekacitrakodyāno naikanirjharakandaraḥ ||"
+    },
+    {
+      "verse": "62",
+      "verseId": "1.45.62",
+      "text": "महासानुदरीकुञ्जैर्विविधैः समलंकृतः ॥ ५५ ॥",
+      "transliteration": "mahāsānudarīkuñjairvividhaiḥ samalaṃkṛtaḥ || 55 ||"
+    },
+    {
+      "verse": "63",
+      "verseId": "1.45.63",
+      "text": "तस्माच्छैलात्महापुण्या चन्द्रांशु विमलोदका ।\nप्रवहत्युत्तमनदी चन्द्रावर्ता तरङ्गिणी ॥ ५६ ॥",
+      "transliteration": "tasmācchailātmahāpuṇyā candrāṃśu vimalodakā |\npravahatyuttamanadī candrāvartā taraṅgiṇī || 56 ||"
+    },
+    {
+      "verse": "64",
+      "verseId": "1.45.64",
+      "text": "तत्र चन्द्रमसः स्थानं नक्षत्राधिपतेर्वरम् ।\nसदाऽवतरते तत्र चन्द्रमा ग्रहनायकः ॥",
+      "transliteration": "tatra candramasaḥ sthānaṃ nakṣatrādhipatervaram |\nsadā 'vatarate tatra candramā grahanāyakaḥ ||"
+    },
+    {
+      "verse": "65",
+      "verseId": "1.45.65",
+      "text": "तत्र चन्द्रमसो नाम्ना शैलः स तु परिश्रुतः ।\nचन्द्रद्वीपं महाद्वीपं प्रकाशं दिवि चेह च",
+      "transliteration": "tatra candramaso nāmnā śailaḥ sa tu pariśrutaḥ |\ncandradvīpaṃ mahādvīpaṃ prakāśaṃ divi ceha ca"
+    },
+    {
+      "verse": "66",
+      "verseId": "1.45.66",
+      "text": "तत्र चन्द्रप्रतीकाशाः पूर्णचन्द्रनिभाननाः ।\nचन्द्रकान्ताः प्रजाःसर्वाविमलाश्चन्द्रदैवताः",
+      "transliteration": "tatra candrapratīkāśāḥ pūrṇacandranibhānanāḥ |\ncandrakāntāḥ prajāḥsarvāvimalāścandradaivatāḥ"
+    },
+    {
+      "verse": "67",
+      "verseId": "1.45.67",
+      "text": "अत्यन्तधार्मिकाः सौम्याः सत्यसंधाःसुतेजसः ।\nप्रजास्तत्र सदाचारादशवर्षशतायुषः",
+      "transliteration": "atyantadhārmikāḥ saumyāḥ satyasaṃdhāḥsutejasaḥ |\nprajāstatra sadācārādaśavarṣaśatāyuṣaḥ"
+    },
+    {
+      "verse": "68",
+      "verseId": "1.45.68",
+      "text": "पश्चिमेन तु द्वीपस्य पश्चिमस्य प्रकीर्तितम् ।\nचतुर्योजनसाहस्रं समतीत्य महोदधिम्",
+      "transliteration": "paścimena tu dvīpasya paścimasya prakīrtitam |\ncaturyojanasāhasraṃ samatītya mahodadhim"
+    },
+    {
+      "verse": "69",
+      "verseId": "1.45.69",
+      "text": "दशायोजनसाहस्रं समन्तात्परिमण्डलम् ।\nद्वीपं भद्राकरं नाम नानापुष्पोपशोभितम् ॥",
+      "transliteration": "daśāyojanasāhasraṃ samantātparimaṇḍalam |\ndvīpaṃ bhadrākaraṃ nāma nānāpuṣpopaśobhitam ||"
+    },
+    {
+      "verse": "70",
+      "verseId": "1.45.70",
+      "text": "प्रभूतधनधान्याढ्यमनेकनृपपालितम् ।\nनित्यं प्रमुदितं स्फीतं महाशैलैश्च शोभितम् ॥",
+      "transliteration": "prabhūtadhanadhānyāḍhyamanekanṛpapālitam |\nnityaṃ pramuditaṃ sphītaṃ mahāśailaiśca śobhitam ||"
+    },
+    {
+      "verse": "71",
+      "verseId": "1.45.71",
+      "text": "तत्र भद्रासनं वायोर्नानारत्नैश्च मण्डितम् ।\nतत्र विग्रहवान्वायुः सदा पर्वसु पूज्यते",
+      "transliteration": "tatra bhadrāsanaṃ vāyornānāratnaiśca maṇḍitam |\ntatra vigrahavānvāyuḥ sadā parvasu pūjyate"
+    },
+    {
+      "verse": "72",
+      "verseId": "1.45.72",
+      "text": "तपनीयसुवर्णाभास्तपनीयविभूषिताः ।\nविराजन्तेऽमरप्रख्यास्तत्र चित्राम्बरस्रजः ॥",
+      "transliteration": "tapanīyasuvarṇābhāstapanīyavibhūṣitāḥ |\nvirājante 'maraprakhyāstatra citrāmbarasrajaḥ ||"
+    },
+    {
+      "verse": "73",
+      "verseId": "1.45.73",
+      "text": "वीर्यवन्तो महाभागाःपञ्चवर्षशतायुषः ।\nसत्यसन्धा मुदा युक्ताःप्रजास्तावायुदैवताः",
+      "transliteration": "vīryavanto mahābhāgāḥpañcavarṣaśatāyuṣaḥ |\nsatyasandhā mudā yuktāḥprajāstāvāyudaivatāḥ"
+    },
+    {
+      "verse": "74",
+      "verseId": "1.45.74",
+      "text": "सूत उवाच\nएवमेव निसर्गोऽयं वर्षाणां भारते युगे ।\nदृष्टः परमतत्त्वज्ञैर्भूयः किं कीर्तयामि ते ॥",
+      "transliteration": "sūta uvāca\nevameva nisargo 'yaṃ varṣāṇāṃ bhārate yuge |\ndṛṣṭaḥ paramatattvajñairbhūyaḥ kiṃ kīrtayāmi te ||"
+    },
+    {
+      "verse": "75",
+      "verseId": "1.45.75",
+      "text": "आख्याते त्वेवमृषयः सूतपुत्रेण धीमता ।\nउत्तरश्रवणे भूयः पप्रच्छुस्तदनन्तरम् ॥ ६८ ॥",
+      "transliteration": "ākhyāte tvevamṛṣayaḥ sūtaputreṇa dhīmatā |\nuttaraśravaṇe bhūyaḥ papracchustadanantaram || 68 ||"
+    },
+    {
+      "verse": "76",
+      "verseId": "1.45.76",
+      "text": "ऋषय ऊचुः\nइदं भारतं वर्षं यस्मिन्स्वायम्भुवादयः ।\nचतुर्दशैते मनवः प्रजासर्गे भवन्त्युत ॥",
+      "transliteration": "ṛṣaya ūcuḥ\nidaṃ bhārataṃ varṣaṃ yasminsvāyambhuvādayaḥ |\ncaturdaśaite manavaḥ prajāsarge bhavantyuta ||"
+    },
+    {
+      "verse": "77",
+      "verseId": "1.45.77",
+      "text": "तद्वेदितुमिच्छामस्तन्नो निगद सत्तम ।\nएतच्छ्रुत्वा वचस्तेषामब्रवील्लोमहर्षणः ॥",
+      "transliteration": "tadveditumicchāmastanno nigada sattama |\netacchrutvā vacasteṣāmabravīllomaharṣaṇaḥ ||"
+    },
+    {
+      "verse": "78",
+      "verseId": "1.45.78",
+      "text": "पौराणिकस्तदा सूत ऋषीणां भावित्मनाम् ।\nएतद्विस्तरतो भूयस्तानुवाच समाहितः",
+      "transliteration": "paurāṇikastadā sūta ṛṣīṇāṃ bhāvitmanām |\netadvistarato bhūyastānuvāca samāhitaḥ"
+    },
+    {
+      "verse": "79",
+      "verseId": "1.45.79",
+      "text": "सूत उवाच\nनिसर्ग एष विख्यातः कुरूणां तु यथार्थवत् ।\nभारतस्य तु वक्ष्यामि निसर्गं तं निबोधत ॥ ७२ ॥",
+      "transliteration": "sūta uvāca\nnisarga eṣa vikhyātaḥ kurūṇāṃ tu yathārthavat |\nbhāratasya tu vakṣyāmi nisargaṃ taṃ nibodhata || 72 ||"
+    },
+    {
+      "verse": "80",
+      "verseId": "1.45.80",
+      "text": "पुण्यतीर्थे हिमवतो दक्षिणस्याततस्य हि ।\nपूर्वपश्चायतस्यास्य दक्षिणेन द्विजोत्तमाः",
+      "transliteration": "puṇyatīrthe himavato dakṣiṇasyātatasya hi |\npūrvapaścāyatasyāsya dakṣiṇena dvijottamāḥ"
+    },
+    {
+      "verse": "81",
+      "verseId": "1.45.81",
+      "text": "तथा जनपदानां च विस्तरं श्रोतुमर्हथ ।\nअत्र वो वर्णयिष्यामि वर्षेऽस्मिन्भारतेप्रजाः",
+      "transliteration": "tathā janapadānāṃ ca vistaraṃ śrotumarhatha |\natra vo varṇayiṣyāmi varṣe 'sminbhārateprajāḥ"
+    },
+    {
+      "verse": "82",
+      "verseId": "1.45.82",
+      "text": "इदं तु मध्यमं चित्रं शुभाशुभफलोदयम् ।\nउत्तरं यत्समुद्रस्य हिमवद्दक्षिणं च यत्",
+      "transliteration": "idaṃ tu madhyamaṃ citraṃ śubhāśubhaphalodayam |\nuttaraṃ yatsamudrasya himavaddakṣiṇaṃ ca yat"
+    },
+    {
+      "verse": "83",
+      "verseId": "1.45.83",
+      "text": "वर्षं यद्भारतं नाम यत्रेयं भारती प्रजा ।\nभरणाच्च प्रजानां वै मनुर्भरत उच्यते",
+      "transliteration": "varṣaṃ yadbhārataṃ nāma yatreyaṃ bhāratī prajā |\nbharaṇācca prajānāṃ vai manurbharata ucyate"
+    },
+    {
+      "verse": "84",
+      "verseId": "1.45.84",
+      "text": "निरुक्तवचनाच्चैव वर्षं तद्भारतं स्मृतम् ॥ ७६ ॥",
+      "transliteration": "niruktavacanāccaiva varṣaṃ tadbhārataṃ smṛtam || 76 ||"
+    },
+    {
+      "verse": "85",
+      "verseId": "1.45.85",
+      "text": "ततः स्वर्गश्च मोक्षश्च मध्यश्चान्तश्च गम्यते ।\nन खल्वन्यत्र मर्त्यानां भूमौ कर्मविधीयते",
+      "transliteration": "tataḥ svargaśca mokṣaśca madhyaścāntaśca gamyate |\nna khalvanyatra martyānāṃ bhūmau karmavidhīyate"
+    },
+    {
+      "verse": "86",
+      "verseId": "1.45.86",
+      "text": "भारतस्यास्य वर्षस्य नवभेदाः प्रकीर्तिताः ।\nसमुद्रान्तरिता ज्ञेयास्ते त्वगम्याः परस्परम्",
+      "transliteration": "bhāratasyāsya varṣasya navabhedāḥ prakīrtitāḥ |\nsamudrāntaritā jñeyāste tvagamyāḥ parasparam"
+    },
+    {
+      "verse": "87",
+      "verseId": "1.45.87",
+      "text": "इन्द्रद्वीपः कसेरुश्च ताम्रवर्णी गभस्तिमान् ।\nनागद्वीपस्तथा सौम्यो गन्धर्वस्त्वथवारुणः",
+      "transliteration": "indradvīpaḥ kaseruśca tāmravarṇī gabhastimān |\nnāgadvīpastathā saumyo gandharvastvathavāruṇaḥ"
+    },
+    {
+      "verse": "88",
+      "verseId": "1.45.88",
+      "text": "अयं तु नवमस्तेषां द्वीपः सागरसंवृतः ।\nयोजनानां सहस्रं तु द्वीपोऽयंदक्षिणोत्तरम्",
+      "transliteration": "ayaṃ tu navamasteṣāṃ dvīpaḥ sāgarasaṃvṛtaḥ |\nyojanānāṃ sahasraṃ tu dvīpo 'yaṃdakṣiṇottaram"
+    },
+    {
+      "verse": "89",
+      "verseId": "1.45.89",
+      "text": "आयतो ह्याकुमारिकादागङ्गाप्रभवाच्च वै ।\nतिर्यगुत्तरविस्तीर्णः सहस्राणि नवैवतु",
+      "transliteration": "āyato hyākumārikādāgaṅgāprabhavācca vai |\ntiryaguttaravistīrṇaḥ sahasrāṇi navaivatu"
+    },
+    {
+      "verse": "90",
+      "verseId": "1.45.90",
+      "text": "द्वीपो ह्युपनिविष्टोऽयं म्लेच्छैरन्तेषु नित्यशः ।\nपूर्वे किराता ह्यस्यान्ते पश्चिमे यवनाः स्मृताः ॥ ८२ ॥",
+      "transliteration": "dvīpo hyupaniviṣṭo 'yaṃ mlecchairanteṣu nityaśaḥ |\npūrve kirātā hyasyānte paścime yavanāḥ smṛtāḥ || 82 ||"
+    },
+    {
+      "verse": "91",
+      "verseId": "1.45.91",
+      "text": "ब्राह्मणाः क्षत्रिया वैश्या मध्ये शूद्राश्च भागशः ।\nइज्यायुद्धवणिज्याभिर्वर्तयन्तो व्यवस्थिताः ॥ ८३ ॥",
+      "transliteration": "brāhmaṇāḥ kṣatriyā vaiśyā madhye śūdrāśca bhāgaśaḥ |\nijyāyuddhavaṇijyābhirvartayanto vyavasthitāḥ || 83 ||"
+    },
+    {
+      "verse": "92",
+      "verseId": "1.45.92",
+      "text": "तेषां संव्यवहारोऽयं वर्तते तु परस्परम् ।\nधर्मार्थकामसंयुक्तो वर्णानां तु स्वकर्म",
+      "transliteration": "teṣāṃ saṃvyavahāro 'yaṃ vartate tu parasparam |\ndharmārthakāmasaṃyukto varṇānāṃ tu svakarma"
+    },
+    {
+      "verse": "93",
+      "verseId": "1.45.93",
+      "text": "संकल्पपञ्चमानां तु आश्रमाणां यथाविधि ।\nइह स्वर्गापवर्गार्थं प्रवृत्तिर्येषु मानुषी",
+      "transliteration": "saṃkalpapañcamānāṃ tu āśramāṇāṃ yathāvidhi |\niha svargāpavargārthaṃ pravṛttiryeṣu mānuṣī"
+    },
+    {
+      "verse": "94",
+      "verseId": "1.45.94",
+      "text": "यस्त्वयं नवमो द्वीपस्तिर्यगायत उच्यते ।\nकृत्स्नं जयति यो ह्येनं स सम्राडिहकीर्त्यते",
+      "transliteration": "yastvayaṃ navamo dvīpastiryagāyata ucyate |\nkṛtsnaṃ jayati yo hyenaṃ sa samrāḍihakīrtyate"
+    },
+    {
+      "verse": "95",
+      "verseId": "1.45.95",
+      "text": "अयं लोकस्तु वै सम्राडन्तरीक्षो विराट् स्मृतः ।\nस्वराडन्यः स्मृतो लोकः पुनर्वक्ष्यामि विस्तरम् ॥ ८७ ॥",
+      "transliteration": "ayaṃ lokastu vai samrāḍantarīkṣo virāṭ smṛtaḥ |\nsvarāḍanyaḥ smṛto lokaḥ punarvakṣyāmi vistaram || 87 ||"
+    },
+    {
+      "verse": "96",
+      "verseId": "1.45.96",
+      "text": "सप्त चास्मिन्सुपर्वाणो विश्रुताः कुलपर्वताः ।\nमहेन्द्रो मलयः सह्यः शुक्तिमानृक्षपर्वतः",
+      "transliteration": "sapta cāsminsuparvāṇo viśrutāḥ kulaparvatāḥ |\nmahendro malayaḥ sahyaḥ śuktimānṛkṣaparvataḥ"
+    },
+    {
+      "verse": "97",
+      "verseId": "1.45.97",
+      "text": "विन्ध्यश्च पारियात्रश्च सप्तैते कुलपर्वताः ॥ ८८ ॥",
+      "transliteration": "vindhyaśca pāriyātraśca saptaite kulaparvatāḥ || 88 ||"
+    },
+    {
+      "verse": "98",
+      "verseId": "1.45.98",
+      "text": "तेषां सहस्रशश्चान्ये पर्वतास्तु समीपगाः ।\nअभिजाताः सर्वगुणा विपुलाश्चित्रसानवः",
+      "transliteration": "teṣāṃ sahasraśaścānye parvatāstu samīpagāḥ |\nabhijātāḥ sarvaguṇā vipulāścitrasānavaḥ"
+    },
+    {
+      "verse": "99",
+      "verseId": "1.45.99",
+      "text": "मन्दरः पर्वतश्रेष्ठो वैहारो दर्दुरस्तथा ।\nकोलाहलः ससुरसो मैनाको वैद्युतस्तथा ॥",
+      "transliteration": "mandaraḥ parvataśreṣṭho vaihāro dardurastathā |\nkolāhalaḥ sasuraso maināko vaidyutastathā ||"
+    },
+    {
+      "verse": "100",
+      "verseId": "1.45.100",
+      "text": "पातंधमोनाम गिरिस्तथा पाण्डुरपर्वतः ।\nगन्तुप्रस्थः कृष्णगिरिर्गोन्धनो गिरिरेव च",
+      "transliteration": "pātaṃdhamonāma giristathā pāṇḍuraparvataḥ |\ngantuprasthaḥ kṛṣṇagirirgondhano girireva ca"
+    },
+    {
+      "verse": "101",
+      "verseId": "1.45.101",
+      "text": "पुष्पगिर्युज्जयन्तौ च शैलौ रैवतकस्तथा ।\nश्रीपर्वतश्च कारुश्च कूटशैलो गिरिस्तथा",
+      "transliteration": "puṣpagiryujjayantau ca śailau raivatakastathā |\nśrīparvataśca kāruśca kūṭaśailo giristathā"
+    },
+    {
+      "verse": "102",
+      "verseId": "1.45.102",
+      "text": "अन्ये तेभ्यः परिज्ञाता ह्रस्वाः स्वल्पोपजीविनः ।\nतैर्विमिश्रा जनपदा आर्याम्लेच्छाश्च नित्यशः ॥ ९३ ॥",
+      "transliteration": "anye tebhyaḥ parijñātā hrasvāḥ svalpopajīvinaḥ |\ntairvimiśrā janapadā āryāmlecchāśca nityaśaḥ || 93 ||"
+    },
+    {
+      "verse": "103",
+      "verseId": "1.45.103",
+      "text": "पीयन्ते यैरिमा नद्यो गङ्गा सिन्धुसरस्वती ।\nशतद्रुश्चन्द्रभागा च यमुना सरयूस्तथा",
+      "transliteration": "pīyante yairimā nadyo gaṅgā sindhusarasvatī |\nśatadruścandrabhāgā ca yamunā sarayūstathā"
+    },
+    {
+      "verse": "104",
+      "verseId": "1.45.104",
+      "text": "इरावती वितस्ता च विपाशा देविका कुहूः ।\nगोमती धूतपापा च बाहुदा च दृषद्वती",
+      "transliteration": "irāvatī vitastā ca vipāśā devikā kuhūḥ |\ngomatī dhūtapāpā ca bāhudā ca dṛṣadvatī"
+    },
+    {
+      "verse": "105",
+      "verseId": "1.45.105",
+      "text": "कौशिकी च तृतीया तु निश्चीरागण्डकीतथा ।\nइक्षुर्लोहितइत्येताहिमवत्पादनिःसृताः",
+      "transliteration": "kauśikī ca tṛtīyā tu niścīrāgaṇḍakītathā |\nikṣurlohitaityetāhimavatpādaniḥsṛtāḥ"
+    },
+    {
+      "verse": "106",
+      "verseId": "1.45.106",
+      "text": "परा चर्मण्वती चैव विदिशा वेत्रवत्यपि ।\nशिप्राह्यवन्ती च तथा पारियात्राश्रयाः स्मृताः",
+      "transliteration": "parā carmaṇvatī caiva vidiśā vetravatyapi |\nśiprāhyavantī ca tathā pāriyātrāśrayāḥ smṛtāḥ"
+    },
+    {
+      "verse": "107",
+      "verseId": "1.45.107",
+      "text": "शोणो महानदश्चैव नर्मदा सुमहाद्रुमा ।\nमन्दाकिनी दशार्णा च चित्रकूटा तथैव च",
+      "transliteration": "śoṇo mahānadaścaiva narmadā sumahādrumā |\nmandākinī daśārṇā ca citrakūṭā tathaiva ca"
+    },
+    {
+      "verse": "108",
+      "verseId": "1.45.108",
+      "text": "तमसा पिप्पला श्रोणी करतोया पिशाचिका ।\nनीलोत्पला विपाशा च जम्बुल्ला वालुवाहिनी ॥ १०० ॥",
+      "transliteration": "tamasā pippalā śroṇī karatoyā piśācikā |\nnīlotpalā vipāśā ca jambullā vāluvāhinī || 100 ||"
+    },
+    {
+      "verse": "109",
+      "verseId": "1.45.109",
+      "text": "सितेरजा शुक्तिमती मकुणा त्रिदिवा क्रमात् ।\nऋक्षपादात्प्रसूतास्तानद्योमणिनिभोदकाः",
+      "transliteration": "siterajā śuktimatī makuṇā tridivā kramāt |\nṛkṣapādātprasūtāstānadyomaṇinibhodakāḥ"
+    },
+    {
+      "verse": "110",
+      "verseId": "1.45.110",
+      "text": "तापी पयोष्णी निर्विन्ध्या मद्रा च निषधा नदी ।\nवेन्वा वैतरणी चैव शितिबाहुः कुमुद्वती",
+      "transliteration": "tāpī payoṣṇī nirvindhyā madrā ca niṣadhā nadī |\nvenvā vaitaraṇī caiva śitibāhuḥ kumudvatī"
+    },
+    {
+      "verse": "111",
+      "verseId": "1.45.111",
+      "text": "तोया चैव महागौरी दुर्गा चान्तःशिला तथा ।\nविन्ध्यपादप्रसूताश्च नद्यः पुण्यजलाः शुभाः",
+      "transliteration": "toyā caiva mahāgaurī durgā cāntaḥśilā tathā |\nvindhyapādaprasūtāśca nadyaḥ puṇyajalāḥ śubhāḥ"
+    },
+    {
+      "verse": "112",
+      "verseId": "1.45.112",
+      "text": "गोदावरी भीमरथी कृष्णा वैण्यथ वञ्जुला ।\nतुङ्गभद्रा सुप्रयोगा कावेरी च तथाऽऽपगा ॥",
+      "transliteration": "godāvarī bhīmarathī kṛṣṇā vaiṇyatha vañjulā |\ntuṅgabhadrā suprayogā kāverī ca tathā ' 'pagā ||"
+    },
+    {
+      "verse": "113",
+      "verseId": "1.45.113",
+      "text": "दक्षिणापथनद्यस्तु सह्यपादाद्विनिःसृताः ॥ १०४ ॥",
+      "transliteration": "dakṣiṇāpathanadyastu sahyapādādviniḥsṛtāḥ || 104 ||"
+    },
+    {
+      "verse": "114",
+      "verseId": "1.45.114",
+      "text": "कृतमाला ताम्रवर्णी पुष्पजात्युत्पलावती ।\nमलयाभिजातास्ता नद्यः सर्वाः शीतजलाः शुभाः ॥ १०५ ॥",
+      "transliteration": "kṛtamālā tāmravarṇī puṣpajātyutpalāvatī |\nmalayābhijātāstā nadyaḥ sarvāḥ śītajalāḥ śubhāḥ || 105 ||"
+    },
+    {
+      "verse": "115",
+      "verseId": "1.45.115",
+      "text": "त्रिसामा ऋतुकुल्या च इक्षुला त्रिदिवा च या ।\nलाङ्गूलिनी वंशधरा महेन्द्रतनयाः स्मृताः",
+      "transliteration": "trisāmā ṛtukulyā ca ikṣulā tridivā ca yā |\nlāṅgūlinī vaṃśadharā mahendratanayāḥ smṛtāḥ"
+    },
+    {
+      "verse": "116",
+      "verseId": "1.45.116",
+      "text": "ऋषीका सुकुमारी च मन्दगामन्दवाहिनी ।\nकृपा पलाशिनी चैव शुक्तिमत्प्रभवाः स्मृताः",
+      "transliteration": "ṛṣīkā sukumārī ca mandagāmandavāhinī |\nkṛpā palāśinī caiva śuktimatprabhavāḥ smṛtāḥ"
+    },
+    {
+      "verse": "117",
+      "verseId": "1.45.117",
+      "text": "सर्वाः पुण्याः सरस्वत्यः सर्वा गङ्गाः समुद्रगाः ।\nविश्वस्य मातरः सर्वा जगत्पापहराः स्मृताः ॥ १०८ ॥",
+      "transliteration": "sarvāḥ puṇyāḥ sarasvatyaḥ sarvā gaṅgāḥ samudragāḥ |\nviśvasya mātaraḥ sarvā jagatpāpaharāḥ smṛtāḥ || 108 ||"
+    },
+    {
+      "verse": "118",
+      "verseId": "1.45.118",
+      "text": "तासांनद्युपनद्योपि शतशोऽथ सहस्रशः ।\nतास्विमे कुरुपाञ्चालाः शाल्वाश्चैव सजाङ्गलाः",
+      "transliteration": "tāsāṃnadyupanadyopi śataśo 'tha sahasraśaḥ |\ntāsvime kurupāñcālāḥ śālvāścaiva sajāṅgalāḥ"
+    },
+    {
+      "verse": "119",
+      "verseId": "1.45.119",
+      "text": "शूरसेना भद्रकारा बोधाः शतपथेश्वरैः ।\nवत्साः किसष्णाः कुल्याश्च कुन्तलाः काशिकोशलाः ॥ ११० ॥",
+      "transliteration": "śūrasenā bhadrakārā bodhāḥ śatapatheśvaraiḥ |\nvatsāḥ kisaṣṇāḥ kulyāśca kuntalāḥ kāśikośalāḥ || 110 ||"
+    },
+    {
+      "verse": "120",
+      "verseId": "1.45.120",
+      "text": "अर्थपाश्च तिलङ्गाश्च मगधाश्च वृकैः सह ।\nमध्यदेशा जनपदाः प्रायशोऽमी प्रकीर्तिताः",
+      "transliteration": "arthapāśca tilaṅgāśca magadhāśca vṛkaiḥ saha |\nmadhyadeśā janapadāḥ prāyaśo 'mī prakīrtitāḥ"
+    },
+    {
+      "verse": "121",
+      "verseId": "1.45.121",
+      "text": "सह्यस्य चोत्तरार्धे तु यत्र गोदावरी नदी ।\nपृथिव्यामिह कृत्स्नायां स प्रदेशो मनोरमः",
+      "transliteration": "sahyasya cottarārdhe tu yatra godāvarī nadī |\npṛthivyāmiha kṛtsnāyāṃ sa pradeśo manoramaḥ"
+    },
+    {
+      "verse": "122",
+      "verseId": "1.45.122",
+      "text": "तत्र गोवर्धनो नाम सुरराजेन निर्मितः ।\nरामप्रियार्थं स्वर्गोऽयं वृक्षा ओषधयस्तथा",
+      "transliteration": "tatra govardhano nāma surarājena nirmitaḥ |\nrāmapriyārthaṃ svargo 'yaṃ vṛkṣā oṣadhayastathā"
+    },
+    {
+      "verse": "123",
+      "verseId": "1.45.123",
+      "text": "भरद्वाजेन मुनिना तत्प्रियार्थेऽवतारिताः ।\nअन्तःपुरवनोद्देशस्तेन जज्ञे मनोरमः",
+      "transliteration": "bharadvājena muninā tatpriyārthe 'vatāritāḥ |\nantaḥpuravanoddeśastena jajñe manoramaḥ"
+    },
+    {
+      "verse": "124",
+      "verseId": "1.45.124",
+      "text": "वाहीका वाटधानाश्च आभीराः कालतोयकाः ।\nअपरीताश्च शूद्राश्च पह्लवाश्चर्मखण्डिकाः",
+      "transliteration": "vāhīkā vāṭadhānāśca ābhīrāḥ kālatoyakāḥ |\naparītāśca śūdrāśca pahlavāścarmakhaṇḍikāḥ"
+    },
+    {
+      "verse": "125",
+      "verseId": "1.45.125",
+      "text": "गान्धारा यवनाश्चैव सिन्धुसौवीरमद्रकाः ।\nशका ह्रदाः कुलिन्दाश्च परिताहारपूरिकाः",
+      "transliteration": "gāndhārā yavanāścaiva sindhusauvīramadrakāḥ |\nśakā hradāḥ kulindāśca paritāhārapūrikāḥ"
+    },
+    {
+      "verse": "126",
+      "verseId": "1.45.126",
+      "text": "रमटा रद्धकटका केकया दशमानिकाः ।\nक्षत्रियोपनिवेशाश्च वैश्यशूद्रकुलानिच",
+      "transliteration": "ramaṭā raddhakaṭakā kekayā daśamānikāḥ |\nkṣatriyopaniveśāśca vaiśyaśūdrakulānica"
+    },
+    {
+      "verse": "127",
+      "verseId": "1.45.127",
+      "text": "काम्बोजा दरदाश्चैव वर्बराः प्रियलौकिकाः ।\nपीनाश्चैव तुषाराश्च पह्लवा बाह्यतोदराः",
+      "transliteration": "kāmbojā daradāścaiva varbarāḥ priyalaukikāḥ |\npīnāścaiva tuṣārāśca pahlavā bāhyatodarāḥ"
+    },
+    {
+      "verse": "128",
+      "verseId": "1.45.128",
+      "text": "आत्रेयाश्च भरद्वाजाः प्रस्थलाश्च कसेरुकाः ।\nलम्पकाः स्तनपाश्चैव पीडिका जुहुडैःसह",
+      "transliteration": "ātreyāśca bharadvājāḥ prasthalāśca kaserukāḥ |\nlampakāḥ stanapāścaiva pīḍikā juhuḍaiḥsaha"
+    },
+    {
+      "verse": "129",
+      "verseId": "1.45.129",
+      "text": "अपगाश्चालिमद्राश्च किरातानां च जातयः ।\nतोमरा हंसमार्गाश्च काश्मीरास्तङ्गणास्तथा",
+      "transliteration": "apagāścālimadrāśca kirātānāṃ ca jātayaḥ |\ntomarā haṃsamārgāśca kāśmīrāstaṅgaṇāstathā"
+    },
+    {
+      "verse": "130",
+      "verseId": "1.45.130",
+      "text": "चूलिकाश्चाहुकाश्चैव पूर्वदर्वास्तथैव च ।\nएते देशा ह्युदीच्याश्च प्राच्यान्देशान्निबोधत",
+      "transliteration": "cūlikāścāhukāścaiva pūrvadarvāstathaiva ca |\nete deśā hyudīcyāśca prācyāndeśānnibodhata"
+    },
+    {
+      "verse": "131",
+      "verseId": "1.45.131",
+      "text": "अन्ध्रवाकाः सुजरका अन्तर्गिरिबहिर्गिराः ।\nतथा प्रवङ्गज्ञेया मालदा मालवर्तिनः",
+      "transliteration": "andhravākāḥ sujarakā antargiribahirgirāḥ |\ntathā pravaṅgajñeyā māladā mālavartinaḥ"
+    },
+    {
+      "verse": "132",
+      "verseId": "1.45.132",
+      "text": "ब्रह्मोत्तराः प्रविजया मार्गवा गेयमर्थकाः ।\nप्राग्ज्योतिषाश्च मुण्डाश्च विदेहास्ताम्रलिप्तकाः",
+      "transliteration": "brahmottarāḥ pravijayā mārgavā geyamarthakāḥ |\nprāgjyotiṣāśca muṇḍāśca videhāstāmraliptakāḥ"
+    },
+    {
+      "verse": "133",
+      "verseId": "1.45.133",
+      "text": "माला मगधगोविन्दाः प्राच्यां जनपदाः स्मृताः ॥ १२३ ॥",
+      "transliteration": "mālā magadhagovindāḥ prācyāṃ janapadāḥ smṛtāḥ || 123 ||"
+    },
+    {
+      "verse": "134",
+      "verseId": "1.45.134",
+      "text": "अथापरे जनपदा दक्षिणापथवासिनः ।\nपाण्ड्याश्च केरलाश्चैव चौल्याः कुल्यास्तथैवच",
+      "transliteration": "athāpare janapadā dakṣiṇāpathavāsinaḥ |\npāṇḍyāśca keralāścaiva caulyāḥ kulyāstathaivaca"
+    },
+    {
+      "verse": "135",
+      "verseId": "1.45.135",
+      "text": "सेतुका मूषिकाश्चैव कुमना वनवासिकाः ।\nमहाराष्ट्रा माहिषिकाः कलिङ्गाश्चैव सर्वशः",
+      "transliteration": "setukā mūṣikāścaiva kumanā vanavāsikāḥ |\nmahārāṣṭrā māhiṣikāḥ kaliṅgāścaiva sarvaśaḥ"
+    },
+    {
+      "verse": "136",
+      "verseId": "1.45.136",
+      "text": "अ(आ)भीराः सहचैषीका आटव्याश्च वराश्च ये ।\nपुलिन्दा विन्ध्यमूलीका वैदर्भा दण्डकैः सह ॥ १२६ ॥",
+      "transliteration": "a(ā)bhīrāḥ sahacaiṣīkā āṭavyāśca varāśca ye |\npulindā vindhyamūlīkā vaidarbhā daṇḍakaiḥ saha || 126 ||"
+    },
+    {
+      "verse": "137",
+      "verseId": "1.45.137",
+      "text": "यौनिका मौनिकाश्चैव अस्मका भोगवर्धनाः ।\nनैर्णिकाः कुन्तला अन्ध्रा उद्भिदा नलकालिकाः ॥ १२७ ॥",
+      "transliteration": "yaunikā maunikāścaiva asmakā bhogavardhanāḥ |\nnairṇikāḥ kuntalā andhrā udbhidā nalakālikāḥ || 127 ||"
+    },
+    {
+      "verse": "138",
+      "verseId": "1.45.138",
+      "text": "दाक्षिणात्याश्च वै देशा अपरान्तान्निबोधत ।\nसूर्पकाराः कोलवना दुर्गाः कालीतकैः सह",
+      "transliteration": "dākṣiṇātyāśca vai deśā aparāntānnibodhata |\nsūrpakārāḥ kolavanā durgāḥ kālītakaiḥ saha"
+    },
+    {
+      "verse": "139",
+      "verseId": "1.45.139",
+      "text": "पुलेयाश्च सुरालाश्च रूपसास्तापसैः सह ।\nतथा तुरसिताश्चैव सर्वे चैव परक्षराः ॥",
+      "transliteration": "puleyāśca surālāśca rūpasāstāpasaiḥ saha |\ntathā turasitāścaiva sarve caiva parakṣarāḥ ||"
+    },
+    {
+      "verse": "140",
+      "verseId": "1.45.140",
+      "text": "नासिकाद्याश्च ये चान्ये ये वै चान्तरनर्मदाः ।\nभानुकच्छाः समाहेयाः सहसा साश्वतैरपि ॥ १३० ॥",
+      "transliteration": "nāsikādyāśca ye cānye ye vai cāntaranarmadāḥ |\nbhānukacchāḥ samāheyāḥ sahasā sāśvatairapi || 130 ||"
+    },
+    {
+      "verse": "141",
+      "verseId": "1.45.141",
+      "text": "कच्छीयाश्च सुराष्ट्राश्च आनर्ताश्चार्बुदैः सह ।\nइत्येते संपरिताश्च शृणुध्वं विन्ध्यवासिनः",
+      "transliteration": "kacchīyāśca surāṣṭrāśca ānartāścārbudaiḥ saha |\nityete saṃparitāśca śṛṇudhvaṃ vindhyavāsinaḥ"
+    },
+    {
+      "verse": "142",
+      "verseId": "1.45.142",
+      "text": "मालवाश्च करूषाश्च रोकलाश्चोत्कलैः सह ।\nउत्तमार्णा दशार्णाश्च भोजाः किष्किन्धकैः सह ॥ १३२ ॥",
+      "transliteration": "mālavāśca karūṣāśca rokalāścotkalaiḥ saha |\nuttamārṇā daśārṇāśca bhojāḥ kiṣkindhakaiḥ saha || 132 ||"
+    },
+    {
+      "verse": "143",
+      "verseId": "1.45.143",
+      "text": "तोसलाः कोसलाश्चैव त्रैपुरा वैदिकास्तथा ।\nतुमुरास्तुम्बुराश्चैव षट्सुरानिषधैः सह",
+      "transliteration": "tosalāḥ kosalāścaiva traipurā vaidikāstathā |\ntumurāstumburāścaiva ṣaṭsurāniṣadhaiḥ saha"
+    },
+    {
+      "verse": "144",
+      "verseId": "1.45.144",
+      "text": "अनूपास्तुण्डिकेराश्च वीतिहोत्रा ह्यवन्तयः ।\nएते जनपदाः सर्वे विन्ध्यपृष्ठनिवासिनः",
+      "transliteration": "anūpāstuṇḍikerāśca vītihotrā hyavantayaḥ |\nete janapadāḥ sarve vindhyapṛṣṭhanivāsinaḥ"
+    },
+    {
+      "verse": "145",
+      "verseId": "1.45.145",
+      "text": "अतो देशान्प्रवक्ष्यामि पर्वताश्रयिणश्च ये ।\nनिगर्हरा हंसमार्गाः क्षुपणास्तङ्गणाः खसाः",
+      "transliteration": "ato deśānpravakṣyāmi parvatāśrayiṇaśca ye |\nnigarharā haṃsamārgāḥ kṣupaṇāstaṅgaṇāḥ khasāḥ"
+    },
+    {
+      "verse": "146",
+      "verseId": "1.45.146",
+      "text": "कुशप्रावरणाश्चैव हूणा दर्वाः सहूदकाः ।\nत्रिगर्ता मालवाश्चैव किरातास्तामसैः सह",
+      "transliteration": "kuśaprāvaraṇāścaiva hūṇā darvāḥ sahūdakāḥ |\ntrigartā mālavāścaiva kirātāstāmasaiḥ saha"
+    },
+    {
+      "verse": "147",
+      "verseId": "1.45.147",
+      "text": "चत्वारि भारते वर्षे युगानि कवयो विदुः ।\nकृतं त्रेता द्वापरं च कलिश्चेति चतुष्टयम्",
+      "transliteration": "catvāri bhārate varṣe yugāni kavayo viduḥ |\nkṛtaṃ tretā dvāparaṃ ca kaliśceti catuṣṭayam"
+    },
+    {
+      "verse": "148",
+      "verseId": "1.45.148",
+      "text": "तेषां निसर्गं वक्ष्यामि उपरिष्टान्निबोधत ॥ १३७ ॥",
+      "transliteration": "teṣāṃ nisargaṃ vakṣyāmi upariṣṭānnibodhata || 137 ||"
+    }
+  ],
+  "colophon": "इति श्रीमहापुराणे वायुप्रोक्ते उपोद्घातपादे भुवनविन्यासो नाम पञ्चचत्वारिंशोऽध्यायः ॥ ४५ ॥",
+  "sourceHeading": "पञ्चचत्वारिंशोऽध्यायः\nउत्तरदक्षिणवर्षाणांम्वर्णनम्"
+}

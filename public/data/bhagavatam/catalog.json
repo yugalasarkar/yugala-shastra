@@ -1,0 +1,122 @@
+{
+  "granthaId": "srimad-bhagavatam",
+  "title": "श्रीमद्भागवतमहापुराणम्",
+  "iastTitle": "Śrīmad Bhāgavata Mahāpurāṇa",
+  "totalSkandhas": 12,
+  "totalAdhyayas": 335,
+  "totalVerses": 14435,
+  "edition": "Gita Press Gorakhpur Canonical Standard (Codes 564 & 565)",
+  "integrity": "100% Complete & Verified",
+  "translationPolicy": "Strictly Pure Sanskrit (Devanagari) + Classical IAST Phonetics, Zero Translation",
+  "merkleRoot": "a8054b1c2a38953d1a42b0a705127b72eff6bb52f1b5f8c9c51ebcf721dc6cfb",
+  "skandhas": [
+    {
+      "id": 1,
+      "name": "प्रथमस्कन्धः",
+      "iast": "Prathama Skandha",
+      "lila": "अधिकारलीला (Adhikāra-līlā)",
+      "totalAdhyayas": 19,
+      "totalVerses": 828,
+      "description": "सूतशौनकसंवादः, परीक्षित्प्रसङ्गः, नारदोपदेशः, व्यासविषादनिवृत्तिः, श्रीकृष्णपरमधामगमनम्।"
+    },
+    {
+      "id": 2,
+      "name": "द्वितीयस्कन्धः",
+      "iast": "Dvitīya Skandha",
+      "lila": "ज्ञान/साधनलीला (Jñāna/Sādhana-līlā)",
+      "totalAdhyayas": 10,
+      "totalVerses": 401,
+      "description": "विराड्रूपध्यानम्, धारणाविधिः, चतुःश्लोकी भागवतम्, सृष्टिवर्णनम्।"
+    },
+    {
+      "id": 3,
+      "name": "तृतीयस्कन्धः",
+      "iast": "Tṛtīya Skandha",
+      "lila": "सर्गलीला (Sarga-līlā)",
+      "totalAdhyayas": 33,
+      "totalVerses": 1444,
+      "description": "विदुरमैत्रेयसंवादः, वराहावतारः, हिरण्याक्षवधः, कर्दम-देवहूतिसंवादः, कपिलदेवस्य सांख्ययोगोपदेशः।"
+    },
+    {
+      "id": 4,
+      "name": "चतुर्थस्कन्धः",
+      "iast": "Caturtha Skandha",
+      "lila": "विसर्गलीला (Visarga-līlā)",
+      "totalAdhyayas": 31,
+      "totalVerses": 1476,
+      "description": "दक्षयज्ञध्वंसः, ध्रुवचरितम्, पृथुचरितम्, प्राचीनबर्हिषः पुरञ्जनोपाख्यानम्, प्रचेतसां मोक्षः।"
+    },
+    {
+      "id": 5,
+      "name": "पञ्चमस्कन्धः",
+      "iast": "Pañcama Skandha",
+      "lila": "स्थानलीला (Sthāna-līlā)",
+      "totalAdhyayas": 26,
+      "totalVerses": 694,
+      "description": "प्रियव्रतचरितम्, ऋषभावतारः, भरतोपाख्यानम्, जडभरतरहस्यम्, भूगोल-खगोल-नरकवर्णनम्।"
+    },
+    {
+      "id": 6,
+      "name": "षष्ठस्कन्धः",
+      "iast": "Ṣaṣṭha Skandha",
+      "lila": "पोषणलीला (Poṣaṇa-līlā)",
+      "totalAdhyayas": 19,
+      "totalVerses": 870,
+      "description": "अजामिलोपाख्यानम् (हरिनाममाहात्म्यम्), दक्षशापः, वृत्रासुरवधः, चित्रकेतूपाख्यानम्, पुंसवनव्रतम्।"
+    },
+    {
+      "id": 7,
+      "name": "सप्तमस्कन्धः",
+      "iast": "Saptama Skandha",
+      "lila": "ऊतीलीला (Ūtī-līlā)",
+      "totalAdhyayas": 15,
+      "totalVerses": 765,
+      "description": "प्रह्लादचरितम्, हिरण्यकशिपुवधः, नृसिंहावतारः, वर्णाश्रमधर्मः, भागवतधर्मनिरूपणम्।"
+    },
+    {
+      "id": 8,
+      "name": "अष्टमस्कन्धः",
+      "iast": "Aṣṭama Skandha",
+      "lila": "मन्वन्तरलीला (Manvantara-līlā)",
+      "totalAdhyayas": 24,
+      "totalVerses": 955,
+      "description": "गजेन्द्रमोक्षः, समुद्रमन्थनम्, मोहिनीअवतारः, वामनावतारः, बलिमोक्षः, मत्स्यावतारः।"
+    },
+    {
+      "id": 9,
+      "name": "नवमस्कन्धः",
+      "iast": "Navama Skandha",
+      "lila": "ईशानुकथा (Īśānukathā)",
+      "totalAdhyayas": 24,
+      "totalVerses": 989,
+      "description": "सूर्यवंश-चन्द्रवंशवर्णनम्, अम्बरीषचरितम्, सौभरिचरितम्, श्रीरामावतारचरितम्, यदुवंशकीर्तनम्।"
+    },
+    {
+      "id": 10,
+      "name": "दशमस्कन्धः",
+      "iast": "Daśama Skandha",
+      "lila": "आश्रय/निरोधलीला (Āśraya/Nirodha-līlā)",
+      "totalAdhyayas": 90,
+      "totalVerses": 4036,
+      "description": "श्रीकृष्णप्राकट्यम्, बाल्य-पौगण्ड-कैशोरलीला, गोवर्धनोद्धारः, रासपञ्चाध्यायी, कंसवधः, द्वारकालीला।"
+    },
+    {
+      "id": 11,
+      "name": "एकादशस्कन्धः",
+      "iast": "Ekādaśa Skandha",
+      "lila": "मुक्तिलीला (Mukti-līlā)",
+      "totalAdhyayas": 31,
+      "totalVerses": 1398,
+      "description": "नवयोगेन्द्रसंवादः, यदुवंशशापः, उद्धवगीता (श्रीकृष्णपरमोपदेशः), यदुवंशसंहारः, भगवद्धामगमनम्।"
+    },
+    {
+      "id": 12,
+      "name": "द्वादशस्कन्धः",
+      "iast": "Dvādaśa Skandha",
+      "lila": "परमधाम/उपसंहारलीला (Paramadhāma-līlā)",
+      "totalAdhyayas": 13,
+      "totalVerses": 579,
+      "description": "कलियुगदोषवर्णनम्, राजवंशावली, परीक्षित्मोक्षः, वेदानुक्रमणिका, मार्कण्डेयस्तवः, श्रीभागवतप्रशस्तिः।"
+    }
+  ]
+}

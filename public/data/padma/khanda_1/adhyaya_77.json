@@ -1,0 +1,752 @@
+{
+  "khanda": 1,
+  "khandaName": "सृष्टिखण्डः",
+  "khandaIast": "Sṛṣṭi-khaṇḍa",
+  "adhyaya": 77,
+  "title": "सूर्यमाहात्म्यवर्णनम्",
+  "titleIast": "sūryamāhātmyavarṇanam",
+  "totalVerses": 105,
+  "verses": [
+    {
+      "verse": "1",
+      "verseId": "1.77.1",
+      "text": "वैशम्पायन उवाच ॥\nप्रभवत्ययमाकाशे नित्यं द्विजवर प्रभो कोऽयं को वा प्रभावोस्य कुत्र जातो घृणीश्वरः ॥ १ ॥",
+      "transliteration": "vaiśampāyana uvāca ||\nprabhavatyayamākāśe nityaṃ dvijavara prabho ko'yaṃ ko vā prabhāvosya kutra jāto ghṛṇīśvaraḥ || 1 ||",
+      "hash": "b6d81140fe917eef2cc4b3e14096e47f78420b874e363918879fc90cfcd30059",
+      "speaker": "वैशम्पायन उवाच"
+    },
+    {
+      "verse": "2",
+      "verseId": "1.77.2",
+      "text": "किं करोति हि कार्यं वै यतो रश्मिमयो भृशम् देवैर्मुनिवरैस्सिद्धैश्चारणैर्दैत्यराक्षसैः ॥ २ ॥",
+      "transliteration": "kiṃ karoti hi kāryaṃ vai yato raśmimayo bhṛśam devairmunivaraissiddhaiścāraṇairdaityarākṣasaiḥ || 2 ||",
+      "hash": "0c552915bcda6ee15cf06c87b74a36a1f0621b76a3199ac4d7d9c63247145c3f"
+    },
+    {
+      "verse": "3",
+      "verseId": "1.77.3",
+      "text": "व्यास उवाच ॥\nनिखिलैर्मानुषैः पूज्यः सदैव ब्राह्मणादिभिः परमं ब्रह्मणस्तेजो ब्रह्मदेहाद्विनिस्सृतम् ॥ ३ ॥",
+      "transliteration": "vyāsa uvāca ||\nnikhilairmānuṣaiḥ pūjyaḥ sadaiva brāhmaṇādibhiḥ paramaṃ brahmaṇastejo brahmadehādvinissṛtam || 3 ||",
+      "hash": "e0cacac482e7762884abced497b878ac080de4044c6f15b474deb0aaf0572aaa",
+      "speaker": "व्यास उवाच"
+    },
+    {
+      "verse": "4",
+      "verseId": "1.77.4",
+      "text": "साक्षाद्ब्रह्ममयं विद्धि धर्मकामार्थमोक्षदम् मयूखैर्निर्मलैः कूटमतिचण्डं सुदुःसहम् ॥ ४ ॥",
+      "transliteration": "sākṣādbrahmamayaṃ viddhi dharmakāmārthamokṣadam mayūkhairnirmalaiḥ kūṭamaticaṇḍaṃ suduḥsaham || 4 ||",
+      "hash": "38d0ea5564d77552062a9f94242170f7e8e6d479b5f544eec3fe2fad7d513426"
+    },
+    {
+      "verse": "5",
+      "verseId": "1.77.5",
+      "text": "दृष्ट्वा प्रदुद्रुवुर्लोकाः करैश्चण्डैः प्रपीडिताः ततश्च सागराः सर्वे वरनद्यो नदादयः ॥ ५ ॥",
+      "transliteration": "dṛṣṭvā pradudruvurlokāḥ karaiścaṇḍaiḥ prapīḍitāḥ tataśca sāgarāḥ sarve varanadyo nadādayaḥ || 5 ||",
+      "hash": "49edcfa2462190f7316189edbdb3af6cd6a21f462f1335bdb81f3d89d6997bf0"
+    },
+    {
+      "verse": "6",
+      "verseId": "1.77.6",
+      "text": "शुष्यन्ति जन्तवस्तत्र म्रियन्ते चातुरा जनाः अथ शक्रादयो देवा ब्रह्माणं समुपागताः ॥ ६ ॥",
+      "transliteration": "śuṣyanti jantavastatra mriyante cāturā janāḥ atha śakrādayo devā brahmāṇaṃ samupāgatāḥ || 6 ||",
+      "hash": "05b17542cd4e9b6fcc3b3ceda20a9586423c5227ec51bd7ed79e4b0c9ffb9b9a"
+    },
+    {
+      "verse": "7",
+      "verseId": "1.77.7",
+      "text": "इममर्थं तदा प्रोचुर्देवांश्च विधिरब्रवीत् आदिर्ब्रह्मतनोर्देवाः सत्त्वगो जनकः प्रभुः ॥ ७ ॥",
+      "transliteration": "imamarthaṃ tadā procurdevāṃśca vidhirabravīt ādirbrahmatanordevāḥ sattvago janakaḥ prabhuḥ || 7 ||",
+      "hash": "43329f46492606d2f0bfdbdc63202b8b69263aec904223eab3aef27fbfc4821e"
+    },
+    {
+      "verse": "8",
+      "verseId": "1.77.8",
+      "text": "अयं रजोमयः साक्षात्सुधांशुस्तनुमध्यगः एताभ्यां पालिता लोकास्त्रैलोक्ये सचराचराः ॥ ८ ॥",
+      "transliteration": "ayaṃ rajomayaḥ sākṣātsudhāṃśustanumadhyagaḥ etābhyāṃ pālitā lokāstrailokye sacarācarāḥ || 8 ||",
+      "hash": "3efa0c33f230890a5f39937e2701eb7c9a2abdd97871e67446da10f7dea2dfea"
+    },
+    {
+      "verse": "9",
+      "verseId": "1.77.9",
+      "text": "दिव्योपपादका देवा ये वात्रैव जरायुजाः अण्डजाः स्वेदजाश्चैव ये वात्रैवोद्भिज्जादयः ॥ ९ ॥",
+      "transliteration": "divyopapādakā devā ye vātraiva jarāyujāḥ aṇḍajāḥ svedajāścaiva ye vātraivodbhijjādayaḥ || 9 ||",
+      "hash": "6d57ecad4c6ef2b56858ecab979c887fdd3adcef5311ce656c7dcdffe626359a"
+    },
+    {
+      "verse": "10",
+      "verseId": "1.77.10",
+      "text": "सूर्यस्यास्य प्रभावं तु वक्तुमेव न शक्नुमः अनेन रक्षिता लोका जनिताः पालिता ध्रुवम् ॥ १० ॥",
+      "transliteration": "sūryasyāsya prabhāvaṃ tu vaktumeva na śaknumaḥ anena rakṣitā lokā janitāḥ pālitā dhruvam || 10 ||",
+      "hash": "5bd9b67f74e157cd3cdbbfeec2ac2030455862087e0b0d309a1aeaa9822dff2f"
+    },
+    {
+      "verse": "11",
+      "verseId": "1.77.11",
+      "text": "अस्यैव सदृशो नास्ति सर्वेषां परिरक्षणात् यं च दृष्ट्वाप्युषःकाले पापराशिः प्रलीयते ॥ ११ ॥",
+      "transliteration": "asyaiva sadṛśo nāsti sarveṣāṃ parirakṣaṇāt yaṃ ca dṛṣṭvāpyuṣaḥkāle pāparāśiḥ pralīyate || 11 ||",
+      "hash": "1ee29bc194181b5cce6446c14e12dc77ef5af31f5c19f24e0195c407034f2f18"
+    },
+    {
+      "verse": "12",
+      "verseId": "1.77.12",
+      "text": "तमाराध्य जना मोक्षं साधयन्ति द्विजातयः सन्ध्योपासनकाले तु विप्रा ब्रह्मविदः किल ॥ १२ ॥",
+      "transliteration": "tamārādhya janā mokṣaṃ sādhayanti dvijātayaḥ sandhyopāsanakāle tu viprā brahmavidaḥ kila || 12 ||",
+      "hash": "f36baed088deedf48b928a096ca131e9900ffe7bfe69bb1c50d65a4f39c110df"
+    },
+    {
+      "verse": "13",
+      "verseId": "1.77.13",
+      "text": "उद्बाहवो भवन्त्येव ते च देवप्रपूजिताः अस्यैव मण्डलस्थां च देवीं सन्ध्यास्वरूपिणीं ॥ १३ ॥",
+      "transliteration": "udbāhavo bhavantyeva te ca devaprapūjitāḥ asyaiva maṇḍalasthāṃ ca devīṃ sandhyāsvarūpiṇīṃ || 13 ||",
+      "hash": "b04b6a93c5956c94cafa48ff4487ca3696d29f90b5f6c10e616891284562c4a8"
+    },
+    {
+      "verse": "14",
+      "verseId": "1.77.14",
+      "text": "समुपास्य द्विजास्सर्वे लभन्ते स्वर्गमोक्षकौ धरायां पतितोच्छिष्टाः पूतास्ते चास्य रश्मिभिः ॥ १४ ॥",
+      "transliteration": "samupāsya dvijāssarve labhante svargamokṣakau dharāyāṃ patitocchiṣṭāḥ pūtāste cāsya raśmibhiḥ || 14 ||",
+      "hash": "27c44a31c391a1ec289627af8b20a11e221c423d0ef415994645d686f60a791e"
+    },
+    {
+      "verse": "15",
+      "verseId": "1.77.15",
+      "text": "सन्ध्योपासनमात्रेण कल्मषात्पूततां व्रजेत् दृष्ट्वा चाण्डालकं गोघ्नं पतितं कुष्ठसङ्गतम् ॥ १५ ॥",
+      "transliteration": "sandhyopāsanamātreṇa kalmaṣātpūtatāṃ vrajet dṛṣṭvā cāṇḍālakaṃ goghnaṃ patitaṃ kuṣṭhasaṅgatam || 15 ||",
+      "hash": "f5a1fd77341b325ac1bbd9cc2a88f57f588a0bc468de4cd5811a5887ed7d09e1"
+    },
+    {
+      "verse": "16",
+      "verseId": "1.77.16",
+      "text": "महापातकसङ्कीर्णमुपपातकसंवृतम् पश्यन्ति ये नरास्सूरं ते पूता गुरुकिल्बिषात् ॥ १६ ॥",
+      "transliteration": "mahāpātakasaṅkīrṇamupapātakasaṃvṛtam paśyanti ye narāssūraṃ te pūtā gurukilbiṣāt || 16 ||",
+      "hash": "2905b839566911d65036b93f892e300a5f9ba5f78a24d86e5aef27f465b0d42f"
+    },
+    {
+      "verse": "17",
+      "verseId": "1.77.17",
+      "text": "अस्योपासनमात्रेण सर्वरोगात्प्रमुच्यते नान्धत्वं न च दारिद्र्यं दुःखं न च शोच्यताम् ॥ १७ ॥",
+      "transliteration": "asyopāsanamātreṇa sarvarogātpramucyate nāndhatvaṃ na ca dāridryaṃ duḥkhaṃ na ca śocyatām || 17 ||",
+      "hash": "d70553993f26279c811e3913724fd7b72150639c4e49c7a69c23e0ae581889f5"
+    },
+    {
+      "verse": "18",
+      "verseId": "1.77.18",
+      "text": "लभते च इहामुत्र समुपास्य विरोचनम् अदृष्टा नैव लोकैश्च देवा हरिहरादयः ॥ १८ ॥",
+      "transliteration": "labhate ca ihāmutra samupāsya virocanam adṛṣṭā naiva lokaiśca devā hariharādayaḥ || 18 ||",
+      "hash": "22cb995f4e6d10bcd70b4d400e1455a5961afad7a480da6e5aa0a9053000bc21"
+    },
+    {
+      "verse": "19",
+      "verseId": "1.77.19",
+      "text": "देवा ऊचुः ॥\nध्यानरूपप्रगम्यास्ते दृष्टो देवो ह्ययं स्मृतः अस्तु प्रसादनाराध्यश्चास्तूपासनपूजनम् ॥ १९ ॥",
+      "transliteration": "devā ūcuḥ ||\ndhyānarūpapragamyāste dṛṣṭo devo hyayaṃ smṛtaḥ astu prasādanārādhyaścāstūpāsanapūjanam || 19 ||",
+      "hash": "4bbd26e0a7041678a9f8c18d63e53b667554af1c235bb82701dbbc36f9eb9efe",
+      "speaker": "देवा ऊचुः"
+    },
+    {
+      "verse": "20",
+      "verseId": "1.77.20",
+      "text": "अस्यैव दर्शनं ब्रह्मन्प्रलयानलसम्मितम् सर्वे नरादयस्सत्वा मृतावस्थां गता भुवि ॥ २० ॥",
+      "transliteration": "asyaiva darśanaṃ brahmanpralayānalasammitam sarve narādayassatvā mṛtāvasthāṃ gatā bhuvi || 20 ||",
+      "hash": "a690f5b05dd67882e27883e22521d1fdc9ed4bf2aa6d3d5a06ecb144d971b200"
+    },
+    {
+      "verse": "21",
+      "verseId": "1.77.21",
+      "text": "अस्य तेजःप्रभावेण प्रणष्टास्सागरादयः न समर्था वयं सोढुं कथमन्ये पृथग्जनाः ॥ २१ ॥",
+      "transliteration": "asya tejaḥprabhāveṇa praṇaṣṭāssāgarādayaḥ na samarthā vayaṃ soḍhuṃ kathamanye pṛthagjanāḥ || 21 ||",
+      "hash": "3f9b97140550ab2026e072a19ea56b27401735f93c40f4cf8e75311e9704d973"
+    },
+    {
+      "verse": "22",
+      "verseId": "1.77.22",
+      "text": "तस्मात्तवप्रसादाच्च पूजयामो यथा रविम् यजन्ति च नरा भक्त्या तदुपायो विधीयताम् ॥ २२ ॥",
+      "transliteration": "tasmāttavaprasādācca pūjayāmo yathā ravim yajanti ca narā bhaktyā tadupāyo vidhīyatām || 22 ||",
+      "hash": "ad142263f87d68e1b3a6de6f9a71b53d04a755c4a5fcc41d61e32429217d8f9d"
+    },
+    {
+      "verse": "23",
+      "verseId": "1.77.23",
+      "text": "देवानां वचनं श्रुत्वा गतो ब्रह्मखगेश्वरम् गत्वा स्तोतुं समारेभे सर्वलोकहिताय वै ॥ २३ ॥",
+      "transliteration": "devānāṃ vacanaṃ śrutvā gato brahmakhageśvaram gatvā stotuṃ samārebhe sarvalokahitāya vai || 23 ||",
+      "hash": "15e5fc8f8e6f10072347041ae2a6f2e1c90c29da8b1769e0ed3a7fd65f4a1ec2"
+    },
+    {
+      "verse": "24",
+      "verseId": "1.77.24",
+      "text": "देवत्वं सर्वलोकस्य चक्षुर्भूतो निरामयः ब्रह्मरूपधरः साक्षाद्दुष्प्रेक्ष्यः प्रलयानलः ॥ २४ ॥",
+      "transliteration": "devatvaṃ sarvalokasya cakṣurbhūto nirāmayaḥ brahmarūpadharaḥ sākṣādduṣprekṣyaḥ pralayānalaḥ || 24 ||",
+      "hash": "26db20f15a72fe2cc9e11b66a8c5919688041c80737e2de06a084e6097fe28fa"
+    },
+    {
+      "verse": "25",
+      "verseId": "1.77.25",
+      "text": "सर्वदेवस्थितस्त्वं हि सदा वायुसखस्तनौ अन्नादिपाचनं त्वत्तो जीवनं च भवेद्ध्रुवम् ॥ २५ ॥",
+      "transliteration": "sarvadevasthitastvaṃ hi sadā vāyusakhastanau annādipācanaṃ tvatto jīvanaṃ ca bhaveddhruvam || 25 ||",
+      "hash": "ff5bf9bf3884860ad969e5ee6b9ca25f8b7deb38c42e5c7424bfc958079ae7e8"
+    },
+    {
+      "verse": "26",
+      "verseId": "1.77.26",
+      "text": "उत्पत्तिप्रलयौ देव त्वमेको भुवनेश्वरः त्वदृते सर्वलोकानां दिनैकं नास्ति जीवनम् ॥ २६ ॥",
+      "transliteration": "utpattipralayau deva tvameko bhuvaneśvaraḥ tvadṛte sarvalokānāṃ dinaikaṃ nāsti jīvanam || 26 ||",
+      "hash": "62cc8a7ddf8b03b81b39b80aa4fba060691b91f532a15dfe51e0bffcbc51f3a8"
+    },
+    {
+      "verse": "27",
+      "verseId": "1.77.27",
+      "text": "प्रभुस्त्वं सर्वलोकानां त्राता गोप्ता पिता प्रसूः चराचराणां सर्वेषां त्वत्प्रसादाद्धृतं जगत् ॥ २७ ॥",
+      "transliteration": "prabhustvaṃ sarvalokānāṃ trātā goptā pitā prasūḥ carācarāṇāṃ sarveṣāṃ tvatprasādāddhṛtaṃ jagat || 27 ||",
+      "hash": "8a11c3df48158671d972a03d88d238995d771632fad5b3b9def95caa759b8873"
+    },
+    {
+      "verse": "28",
+      "verseId": "1.77.28",
+      "text": "देवेषु त्वत्समो नास्ति भगवंस्त्वखिलेषु च सर्वत्र तेऽस्ति सद्भावस्त्वयैव धारितं जगत् ॥ २८ ॥",
+      "transliteration": "deveṣu tvatsamo nāsti bhagavaṃstvakhileṣu ca sarvatra te'sti sadbhāvastvayaiva dhāritaṃ jagat || 28 ||",
+      "hash": "4fabdd3a243e07c7646479ee9691a696151ff6744973dd1e66adb040bfc8947a"
+    },
+    {
+      "verse": "29",
+      "verseId": "1.77.29",
+      "text": "रूपगन्धादिकारी त्वं रसानां स्वादुता त्वया एवं विश्वेश्वरः सूरो निखिलस्थितिकारकः ॥ २९ ॥",
+      "transliteration": "rūpagandhādikārī tvaṃ rasānāṃ svādutā tvayā evaṃ viśveśvaraḥ sūro nikhilasthitikārakaḥ || 29 ||",
+      "hash": "7e97012df20a6b7ae8aecb4cb1510e814f1f622c30527db4c6b5829f4866d15e"
+    },
+    {
+      "verse": "30",
+      "verseId": "1.77.30",
+      "text": "तीर्थानां पुण्यक्षेत्राणां मखानां जगतः प्रभो त्वमेकः प्रयतो हेतुस्सर्वसाक्षी गुणाकरः ॥ ३० ॥",
+      "transliteration": "tīrthānāṃ puṇyakṣetrāṇāṃ makhānāṃ jagataḥ prabho tvamekaḥ prayato hetussarvasākṣī guṇākaraḥ || 30 ||",
+      "hash": "30bb22485b7ef46fdf30f17be7abc478ee4574bcd2f8aab28e6b8204dcb01f39"
+    },
+    {
+      "verse": "31",
+      "verseId": "1.77.31",
+      "text": "सर्वज्ञः सर्वकर्ता च हर्ता पाता सदोत्सुकः ध्वान्तपङ्कामयघ्नश्च दारिद्र्यदुःखनाशनः ॥ ३१ ॥",
+      "transliteration": "sarvajñaḥ sarvakartā ca hartā pātā sadotsukaḥ dhvāntapaṅkāmayaghnaśca dāridryaduḥkhanāśanaḥ || 31 ||",
+      "hash": "458b5cffdf4622ea76af1a86eefb47635329e47dd0424bae133bc10412854ff9"
+    },
+    {
+      "verse": "32",
+      "verseId": "1.77.32",
+      "text": "प्रेत्येह च परो बन्धुः सर्वज्ञः सर्वलोचनः त्वदृते सर्वलोकानामुपकारी न विद्यते ॥ ३२ ॥",
+      "transliteration": "pretyeha ca paro bandhuḥ sarvajñaḥ sarvalocanaḥ tvadṛte sarvalokānāmupakārī na vidyate || 32 ||",
+      "hash": "f1d23535c68a524f76e1536db54af6629b424bb6be1a7ada01adaf41205f0c02"
+    },
+    {
+      "verse": "33",
+      "verseId": "1.77.33",
+      "text": "आदित्य उवाच ॥\nपितामह महाप्राज्ञ विश्वेन्द्र विश्वभावक ब्रूहि शीघ्रं परं यत्ते करिष्यामि मतं विधे ॥ ३३ ॥",
+      "transliteration": "āditya uvāca ||\npitāmaha mahāprājña viśvendra viśvabhāvaka brūhi śīghraṃ paraṃ yatte kariṣyāmi mataṃ vidhe || 33 ||",
+      "hash": "b4075d42a39b6edd93d9d8c3635ab56a70511a17f73d8ea1209845978e5ffbcc",
+      "speaker": "आदित्य उवाच"
+    },
+    {
+      "verse": "34",
+      "verseId": "1.77.34",
+      "text": "ब्रह्मोवाच मयूखस्त्वतिचण्डश्च लोकानामतिदुःसहः यथैव मृदुतामेति तथा कुरु सुरेश्वर ॥ ३४ ॥",
+      "transliteration": "brahmovāca mayūkhastvaticaṇḍaśca lokānāmatiduḥsahaḥ yathaiva mṛdutāmeti tathā kuru sureśvara || 34 ||",
+      "hash": "0eef30350b7f0bccaed7628fb85a4111e94e56bde0eadab8849cd4fb30c1d875"
+    },
+    {
+      "verse": "35",
+      "verseId": "1.77.35",
+      "text": "आदित्य उवाच ॥\nकिरणाः कोटिकोटिर्मे लोकनाशकराः पराः न चाभीष्टकरा लोके प्रयोगाच्छिन्धि तान्प्रभो ॥ ३५ ॥",
+      "transliteration": "āditya uvāca ||\nkiraṇāḥ koṭikoṭirme lokanāśakarāḥ parāḥ na cābhīṣṭakarā loke prayogācchindhi tānprabho || 35 ||",
+      "hash": "a1afb7cec92beac20d02276a2d2f5a7da35d5dfbc92943aa71fa927dd57a6b37",
+      "speaker": "आदित्य उवाच"
+    },
+    {
+      "verse": "36",
+      "verseId": "1.77.36",
+      "text": "ततो विरिञ्चिना तूर्णं रविवाक्यवशाद्ध्रुवं आहूय विश्वकर्माणं कृत्वा वज्रमयीं भ्रमि ॥ ३६ ॥",
+      "transliteration": "tato viriñcinā tūrṇaṃ ravivākyavaśāddhruvaṃ āhūya viśvakarmāṇaṃ kṛtvā vajramayīṃ bhrami || 36 ||",
+      "hash": "da0b9336feb442b0c863e7e52d4e38e54caa30b361c90f9c079b6ffffaa71810"
+    },
+    {
+      "verse": "37",
+      "verseId": "1.77.37",
+      "text": "चिच्छेद च रवेर्भानून्प्रलयानलसन्निभान् तैरेव रचितं तत्र विष्णोश्चक्रं सुदर्शनम् ॥ ३७ ॥",
+      "transliteration": "ciccheda ca raverbhānūnpralayānalasannibhān taireva racitaṃ tatra viṣṇoścakraṃ sudarśanam || 37 ||",
+      "hash": "1b094fa1bd2661adeb636a8b58ce20c9e02a7eaeb72bc38a77415294ef651da3"
+    },
+    {
+      "verse": "38",
+      "verseId": "1.77.38",
+      "text": "अमोघं यमदण्डं च शूलं पशुपतेस्तथा कालस्य च परः खड्गश्शक्तिर्गुरुप्रमोदिनी ॥ ३८ ॥",
+      "transliteration": "amoghaṃ yamadaṇḍaṃ ca śūlaṃ paśupatestathā kālasya ca paraḥ khaḍgaśśaktirgurupramodinī || 38 ||",
+      "hash": "5f7719f12a37fe2c05cb4346dc592aaac0a68eab751b1727a0583765e35daaee"
+    },
+    {
+      "verse": "39",
+      "verseId": "1.77.39",
+      "text": "चण्डिकायाः परं शस्त्रं विचित्रं शूलकं तथा चक्रे ब्रह्माज्ञया शीघ्रं तेनैव विश्वकर्मणा ॥ ३९ ॥",
+      "transliteration": "caṇḍikāyāḥ paraṃ śastraṃ vicitraṃ śūlakaṃ tathā cakre brahmājñayā śīghraṃ tenaiva viśvakarmaṇā || 39 ||",
+      "hash": "070fd94030ccdfb100bf9e77732a4bc4581249e04c60437f1a0e48f6e7206758"
+    },
+    {
+      "verse": "40",
+      "verseId": "1.77.40",
+      "text": "सहस्रकिरणं शिष्टमन्यच्चैव प्रशातितम् अजनोपायभावेन पुनश्च कश्यपान्मुने ॥ ४० ॥",
+      "transliteration": "sahasrakiraṇaṃ śiṣṭamanyaccaiva praśātitam ajanopāyabhāvena punaśca kaśyapānmune || 40 ||",
+      "hash": "b5141f60e4642e5c7d83e0c69f13f24ab8fc6afc5381305834d01b0f428e2e18"
+    },
+    {
+      "verse": "41",
+      "verseId": "1.77.41",
+      "text": "अदितेर्गर्भसञ्जात आदित्य इति वै स्मृतः अयं चरति विश्वान्ते मेरुशृङ्गं भ्रमत्यपि ॥ ४१ ॥",
+      "transliteration": "aditergarbhasañjāta āditya iti vai smṛtaḥ ayaṃ carati viśvānte meruśṛṅgaṃ bhramatyapi || 41 ||",
+      "hash": "399d29321b81a97a9c087ddb10ca1b593a4acf6115fcc42b319cc8a1e6b0b804"
+    },
+    {
+      "verse": "42",
+      "verseId": "1.77.42",
+      "text": "सदोर्ध्वं दिनरात्रं च धरण्या लक्षयोजने ग्रहाश्चन्द्रादयस्तत्र चरन्ति विधिनोदिताः ॥ ४२ ॥",
+      "transliteration": "sadordhvaṃ dinarātraṃ ca dharaṇyā lakṣayojane grahāścandrādayastatra caranti vidhinoditāḥ || 42 ||",
+      "hash": "fd0bd812a7b96803fe209885d8564826134ae1d31e12ca7136cb0456a4bbcd88"
+    },
+    {
+      "verse": "43",
+      "verseId": "1.77.43",
+      "text": "सूरः सञ्चरते मासान्द्वादशद्वादशात्मकः सङ्क्रमादस्य सङ्क्रान्तिः सर्वैरेव प्रतीयते ॥ ४३ ॥",
+      "transliteration": "sūraḥ sañcarate māsāndvādaśadvādaśātmakaḥ saṅkramādasya saṅkrāntiḥ sarvaireva pratīyate || 43 ||",
+      "hash": "7ef2cb8786ae6dbdc7a6f89fbb93cb47e6224f39298d2b1fbc58d5a7188f9e0a"
+    },
+    {
+      "verse": "44",
+      "verseId": "1.77.44",
+      "text": "तासु यद्वा फलं ब्रूमो लोकानां निखिलं मुने धनुर्मिथुनमीनेषु कन्यायां षडशीतयः ॥ ४४ ॥",
+      "transliteration": "tāsu yadvā phalaṃ brūmo lokānāṃ nikhilaṃ mune dhanurmithunamīneṣu kanyāyāṃ ṣaḍaśītayaḥ || 44 ||",
+      "hash": "d3b3e4318f5ae61289279d1ec91c13d52f76e111f0cc69c0d0f2ac83cf86d02e"
+    },
+    {
+      "verse": "45",
+      "verseId": "1.77.45",
+      "text": "वृषवृश्चिककुम्भेषु सिंहे विष्णुपदी स्मृता तर्पणं चाक्षयं विद्धि दानं देवार्चनं तथा ॥ ४५ ॥",
+      "transliteration": "vṛṣavṛścikakumbheṣu siṃhe viṣṇupadī smṛtā tarpaṇaṃ cākṣayaṃ viddhi dānaṃ devārcanaṃ tathā || 45 ||",
+      "hash": "33a55e26633e1bbed435704284ae86b2e1ecd5426f6f3a1fa3bf01ca22a38678"
+    },
+    {
+      "verse": "46",
+      "verseId": "1.77.46",
+      "text": "षडशीतिसहस्राणि षडशीतौ फलं भवेत् विष्णुपद्यां तु लक्षं तु अयने कोटिकोटकं ॥ ४६ ॥",
+      "transliteration": "ṣaḍaśītisahasrāṇi ṣaḍaśītau phalaṃ bhavet viṣṇupadyāṃ tu lakṣaṃ tu ayane koṭikoṭakaṃ || 46 ||",
+      "hash": "15cc0bd0b161f42f820aa86043fc704426901509f898f895ccdf7482997f6d57"
+    },
+    {
+      "verse": "47",
+      "verseId": "1.77.47",
+      "text": "विष्णुपद्यां तु यद्दानमक्षयं परिकीर्तितं दातुर्वदामि सान्निध्यं सदा जन्मनिजन्मनि ॥ ४७ ॥",
+      "transliteration": "viṣṇupadyāṃ tu yaddānamakṣayaṃ parikīrtitaṃ dāturvadāmi sānnidhyaṃ sadā janmanijanmani || 47 ||",
+      "hash": "89d549f865105814381979ed859306cf4476c61950230a25f82135c02f6b75cc"
+    },
+    {
+      "verse": "48",
+      "verseId": "1.77.48",
+      "text": "शीते तूलपटीदानान्न दुःखं जायते तनौ तुलादाने तल्पदाने द्वयोरेवाक्षयं फलं ॥ ४८ ॥",
+      "transliteration": "śīte tūlapaṭīdānānna duḥkhaṃ jāyate tanau tulādāne talpadāne dvayorevākṣayaṃ phalaṃ || 48 ||",
+      "hash": "2974677ca4597a4f88b1cc67f97f75b17e89026365b5ae5c9960d585b19701cc"
+    },
+    {
+      "verse": "49",
+      "verseId": "1.77.49",
+      "text": "सर्वोपकरणां शय्यां यो ददाति विमत्सरः वर्णमुख्याय विप्राय स राजपदवीं लभेत् ॥ ४९ ॥",
+      "transliteration": "sarvopakaraṇāṃ śayyāṃ yo dadāti vimatsaraḥ varṇamukhyāya viprāya sa rājapadavīṃ labhet || 49 ||",
+      "hash": "2fb15369822809a00719174ff38d7e22442562ac4b06d5e551e6fdb3ce3be608"
+    },
+    {
+      "verse": "50",
+      "verseId": "1.77.50",
+      "text": "तथैवाग्निं जलं दत्वा नदीतीरे पथिप्रगे दत्वा च तैलताम्बूलमूर्व्या अधिपतिर्भवेत् ॥ ५० ॥",
+      "transliteration": "tathaivāgniṃ jalaṃ datvā nadītīre pathiprage datvā ca tailatāmbūlamūrvyā adhipatirbhavet || 50 ||",
+      "hash": "10dbde7e8905f41a20d171efc8ada3aed732bcc021d6aeaa302d7cb2739ff02a"
+    },
+    {
+      "verse": "51",
+      "verseId": "1.77.51",
+      "text": "सत्यभावाद्द्विजं नत्वा धनी चाक्षयतां व्रजेत् माघे मास्यसिते पक्षे पञ्चदश्यामहर्मुखे ॥ ५१ ॥",
+      "transliteration": "satyabhāvāddvijaṃ natvā dhanī cākṣayatāṃ vrajet māghe māsyasite pakṣe pañcadaśyāmaharmukhe || 51 ||",
+      "hash": "b0151256e0b66b6b84988695bc46877dd9a941cae2b54f128c97e185454ae564"
+    },
+    {
+      "verse": "52",
+      "verseId": "1.77.52",
+      "text": "पितॄंस्तिलजलैरेव तर्पयित्वाक्षयो दिवि सुलक्षणां च गां दत्वा हेमशृङ्गां मणिप्रभाम् ॥ ५२ ॥",
+      "transliteration": "pitṝṃstilajalaireva tarpayitvākṣayo divi sulakṣaṇāṃ ca gāṃ datvā hemaśṛṅgāṃ maṇiprabhām || 52 ||",
+      "hash": "43a7154bcfa2c83b2c70805dc8e917655d40415c465ea60ca90e57fa75e3b346"
+    },
+    {
+      "verse": "53",
+      "verseId": "1.77.53",
+      "text": "रौप्यखुरप्रदेशां च तथा कांस्यसुदोहनाम् एतां दत्वा द्विजाग्र्याय सार्वभौमो भवेन्नृपः ॥ ५३ ॥",
+      "transliteration": "raupyakhurapradeśāṃ ca tathā kāṃsyasudohanām etāṃ datvā dvijāgryāya sārvabhaumo bhavennṛpaḥ || 53 ||",
+      "hash": "ac12f85e239533a8df47228e5e8ad74404ac75854a45db59b4c872c0c805c3cb"
+    },
+    {
+      "verse": "54",
+      "verseId": "1.77.54",
+      "text": "दत्वान्नाभरणं राजा मण्डलेशो धनीश्वरः तिलधेनुं तु यो दद्यात्सर्वोपस्करणान्विताम् ॥ ५४ ॥",
+      "transliteration": "datvānnābharaṇaṃ rājā maṇḍaleśo dhanīśvaraḥ tiladhenuṃ tu yo dadyātsarvopaskaraṇānvitām || 54 ||",
+      "hash": "1e5f87fbfdd599b850b6963e75a88eee1fcae4b0564d0592f1f2bc6c0d242d1c"
+    },
+    {
+      "verse": "55",
+      "verseId": "1.77.55",
+      "text": "सप्तजन्मार्जितात्पापान्मुक्तो नाकेऽक्षयो भवेत् भोज्यान्नं ब्राह्मणे दत्वा अक्षयं स्वर्गमश्नुते ॥ ५५ ॥",
+      "transliteration": "saptajanmārjitātpāpānmukto nāke'kṣayo bhavet bhojyānnaṃ brāhmaṇe datvā akṣayaṃ svargamaśnute || 55 ||",
+      "hash": "87d73309c8d43092e39d5a5893af4e94e4f2c2afb6342935b95a3e9784412de7"
+    },
+    {
+      "verse": "56",
+      "verseId": "1.77.56",
+      "text": "धान्यं वस्त्रं तथा भृत्यं गृहपीठादिकं च यत् यो ददाति द्विजाग्र्याय तं च लक्ष्मीर्न मुञ्चति ॥ ५६ ॥",
+      "transliteration": "dhānyaṃ vastraṃ tathā bhṛtyaṃ gṛhapīṭhādikaṃ ca yat yo dadāti dvijāgryāya taṃ ca lakṣmīrna muñcati || 56 ||",
+      "hash": "89e6f8ebd446f2e7b456fb504c10438f23ca39498c697f7b4d82b66b661500d4"
+    },
+    {
+      "verse": "57",
+      "verseId": "1.77.57",
+      "text": "यत्किञ्चिद्दीयते दानं स्वल्पं वा यदि वा बहु अक्षयं परलोकेषु युगाद्यासु तथैव च ॥ ५७ ॥",
+      "transliteration": "yatkiñciddīyate dānaṃ svalpaṃ vā yadi vā bahu akṣayaṃ paralokeṣu yugādyāsu tathaiva ca || 57 ||",
+      "hash": "9d2907fb0fa11b48ce2a4b29ac09ec274a07c9b1ee4bc6bfe122213c2dfeba26"
+    },
+    {
+      "verse": "58",
+      "verseId": "1.77.58",
+      "text": "यद्वा देवार्चनं स्तोत्रं धर्माख्यानप्रतिश्रवः पुनाति सर्वपापेभ्यो दिवि पूज्यो भवत्यसौ ॥ ५८ ॥",
+      "transliteration": "yadvā devārcanaṃ stotraṃ dharmākhyānapratiśravaḥ punāti sarvapāpebhyo divi pūjyo bhavatyasau || 58 ||",
+      "hash": "93fee3f7d8f777a56428418c39567d45dac7b8f9289cac84af338b1de5eb4ac6"
+    },
+    {
+      "verse": "59",
+      "verseId": "1.77.59",
+      "text": "तृतीया माघमासस्य सिता मन्वन्तरा स्मृता तस्यां यद्दीयते दानं सर्वमक्षयमुच्यते ॥ ५९ ॥",
+      "transliteration": "tṛtīyā māghamāsasya sitā manvantarā smṛtā tasyāṃ yaddīyate dānaṃ sarvamakṣayamucyate || 59 ||",
+      "hash": "afe10cf6f62114cc261745261cf3292a337d8f5599f414007ffe5d8c0a6f585a"
+    },
+    {
+      "verse": "60",
+      "verseId": "1.77.60",
+      "text": "धनं भोग्यं तथा राज्यं नाकं कल्पान्तरस्थितम् तस्माद्दानं सतां पूजा प्रेत्यानन्तफलप्रदा ॥ ६० ॥",
+      "transliteration": "dhanaṃ bhogyaṃ tathā rājyaṃ nākaṃ kalpāntarasthitam tasmāddānaṃ satāṃ pūjā pretyānantaphalapradā || 60 ||",
+      "hash": "ef3d31a80eb465ef6ce7e5fb40242a39212a9c95dbf6a72170d6ad8a95f07f77"
+    },
+    {
+      "verse": "61",
+      "verseId": "1.77.61",
+      "text": "मन्वन्तरा तु माघे स्यात्सप्तमी या शितीतरा तिथिः पुण्यतमा प्रोक्ता पुराणैरभिरक्षिता ॥ ६१ ॥",
+      "transliteration": "manvantarā tu māghe syātsaptamī yā śitītarā tithiḥ puṇyatamā proktā purāṇairabhirakṣitā || 61 ||",
+      "hash": "4b9e027ba8e93472d5e016d3a89f70b845301d566b1539635173586c7acfb066"
+    },
+    {
+      "verse": "62",
+      "verseId": "1.77.62",
+      "text": "माघमासे सिते पक्षे सप्तमी कोटिभास्करा तामुपोष्य नरः पुण्यां मुच्यते नात्र संशयः ॥ ६२ ॥",
+      "transliteration": "māghamāse site pakṣe saptamī koṭibhāskarā tāmupoṣya naraḥ puṇyāṃ mucyate nātra saṃśayaḥ || 62 ||",
+      "hash": "829a39ce60d1322b8ee33a48c1426d965fd280b115ea173c6de9129a71f68129"
+    },
+    {
+      "verse": "63",
+      "verseId": "1.77.63",
+      "text": "सूर्यग्रहणतुल्या हि शुक्ला माघस्य सप्तमी अरुणोदयवेलायां तस्यां स्नानं महाफलम् ॥ ६३ ॥",
+      "transliteration": "sūryagrahaṇatulyā hi śuklā māghasya saptamī aruṇodayavelāyāṃ tasyāṃ snānaṃ mahāphalam || 63 ||",
+      "hash": "0a1798b7d27e7baf03ae2e5c69080b3437b8bf4835a34a48ac9e44bf5ac7f637"
+    },
+    {
+      "verse": "64",
+      "verseId": "1.77.64",
+      "text": "यच्च तत्र कृतं पापं मया सप्तसु जन्मसु तन्मे रोगं च शोकं च भास्करी हन्तु सप्तमी ॥ ६४ ॥",
+      "transliteration": "yacca tatra kṛtaṃ pāpaṃ mayā saptasu janmasu tanme rogaṃ ca śokaṃ ca bhāskarī hantu saptamī || 64 ||",
+      "hash": "4b91c1ed6ba06eff7395b43fd9fb460b61d8b183c0fcf46c61dcc1f7dd8fadb9"
+    },
+    {
+      "verse": "65",
+      "verseId": "1.77.65",
+      "text": "जननी सर्वभूतानां सप्तमी सप्तसप्तिके सप्तम्यामुदिते देवि नमस्ते रविमण्डले ॥ ६५ ॥",
+      "transliteration": "jananī sarvabhūtānāṃ saptamī saptasaptike saptamyāmudite devi namaste ravimaṇḍale || 65 ||",
+      "hash": "cbcb5bfe5b3945cb19313029aad80d4f6de82c9fdd98ef89e89eb3d79f22fba5"
+    },
+    {
+      "verse": "66",
+      "verseId": "1.77.66",
+      "text": "अर्कपत्रं यवाः पुष्पं सुगन्धं बदरीफलम् तत्पत्रे ताम्रपात्रे वा युक्तमानीय तण्डुलम् ॥ ६६ ॥",
+      "transliteration": "arkapatraṃ yavāḥ puṣpaṃ sugandhaṃ badarīphalam tatpatre tāmrapātre vā yuktamānīya taṇḍulam || 66 ||",
+      "hash": "7ae6576d0a74056a6bb5aef964578c22827c1c7da99dfe59bbabd19ec95bee9e"
+    },
+    {
+      "verse": "67",
+      "verseId": "1.77.67",
+      "text": "यज्ञसूत्रं ससिन्दूरं दत्वा चार्घं सुशोभनम् सर्वपापं क्षयं याति सप्तजन्मकृतं च यत् ॥ ६७ ॥",
+      "transliteration": "yajñasūtraṃ sasindūraṃ datvā cārghaṃ suśobhanam sarvapāpaṃ kṣayaṃ yāti saptajanmakṛtaṃ ca yat || 67 ||",
+      "hash": "916300281d0e7dcd7768f616d905bcdb768bb1303e212b2cf1ba3cc55c7d1291"
+    },
+    {
+      "verse": "68",
+      "verseId": "1.77.68",
+      "text": "नरकैः पीड्यते तावद्रोगैः पापैश्च दुःखदैः हविष्यं भोजयेदन्नं शुद्धमातपतण्डुलैः ॥ ६८ ॥",
+      "transliteration": "narakaiḥ pīḍyate tāvadrogaiḥ pāpaiśca duḥkhadaiḥ haviṣyaṃ bhojayedannaṃ śuddhamātapataṇḍulaiḥ || 68 ||",
+      "hash": "9000c5b7bc1145d77b69ef6a0cf0d066f5c44df239810df4373a0e9f8f59cc7d"
+    },
+    {
+      "verse": "69",
+      "verseId": "1.77.69",
+      "text": "वर्जयेच्च शिलाघृष्टं शृङ्गबेरं तु शाककम् कोरदूषकपत्रं च रम्भाच्छागीघृतं तथा ॥ ६९ ॥",
+      "transliteration": "varjayecca śilāghṛṣṭaṃ śṛṅgaberaṃ tu śākakam koradūṣakapatraṃ ca rambhācchāgīghṛtaṃ tathā || 69 ||",
+      "hash": "282f84f57011813b7bae4ed1f568f37959d741f570a779ec0d098c9c112e607b"
+    },
+    {
+      "verse": "70",
+      "verseId": "1.77.70",
+      "text": "केशकीटादिकं वर्ज्यमुष्णोदस्नानमेव च अल्पबीजादिकं सर्वं व्रते सूरस्य वर्जयेत् ॥ ७० ॥",
+      "transliteration": "keśakīṭādikaṃ varjyamuṣṇodasnānameva ca alpabījādikaṃ sarvaṃ vrate sūrasya varjayet || 70 ||",
+      "hash": "f67df1aa347846665848a406c046c0c3a027831fdb58e4f6c138967e07f3396b"
+    },
+    {
+      "verse": "71",
+      "verseId": "1.77.71",
+      "text": "अन्यच्च नाचरेत्तत्र धर्मचिन्तां विना व्रती सौरव्रतं महापुण्यं पुराणैरभिनन्दितम् ॥ ७१ ॥",
+      "transliteration": "anyacca nācarettatra dharmacintāṃ vinā vratī sauravrataṃ mahāpuṇyaṃ purāṇairabhinanditam || 71 ||",
+      "hash": "ca65ccc2c263734c9b942dab05c3c8a75dc9c0a34c2112cc37fe306d32963567"
+    },
+    {
+      "verse": "72",
+      "verseId": "1.77.72",
+      "text": "वर्षकोटिसहस्राणि वर्षकोटिशतानि च आदित्यस्य समं भोग्यं लभते दिवि शाश्वतम् ॥ ७२ ॥",
+      "transliteration": "varṣakoṭisahasrāṇi varṣakoṭiśatāni ca ādityasya samaṃ bhogyaṃ labhate divi śāśvatam || 72 ||",
+      "hash": "1eba80d82b278767c0923ec346ec1fcd6dae324b57c918755f15e1ece7075735"
+    },
+    {
+      "verse": "73",
+      "verseId": "1.77.73",
+      "text": "एवं स्वर्गक्षयादेव राजा भूमौ महाधनी मर्त्यलोके पुराभ्यासात्करोति भास्करव्रतम् ॥ ७३ ॥",
+      "transliteration": "evaṃ svargakṣayādeva rājā bhūmau mahādhanī martyaloke purābhyāsātkaroti bhāskaravratam || 73 ||",
+      "hash": "aee8a6cad5b28b748343e294f6d799c69239b1c840fa720188cd0d1d54ea5703"
+    },
+    {
+      "verse": "74",
+      "verseId": "1.77.74",
+      "text": "तथा स्वयं सुखं भोग्यं लभते दिवि शाश्वतम् आरोग्यं सम्पदं जन्मी भास्करस्य प्रसादतः ॥ ७४ ॥",
+      "transliteration": "tathā svayaṃ sukhaṃ bhogyaṃ labhate divi śāśvatam ārogyaṃ sampadaṃ janmī bhāskarasya prasādataḥ || 74 ||",
+      "hash": "9fea2aa6cf1c79402574d99ae1e0db861dd7fbdd1bca048e4400bc6c411631ab"
+    },
+    {
+      "verse": "75",
+      "verseId": "1.77.75",
+      "text": "रविवारे भवेद्या च सप्तमी माघशुक्लके महाजयेति विख्याता अन्यत्र विजया स्मृता ॥ ७५ ॥",
+      "transliteration": "ravivāre bhavedyā ca saptamī māghaśuklake mahājayeti vikhyātā anyatra vijayā smṛtā || 75 ||",
+      "hash": "eaf5367e8a5b666db1517351d4bf3e4fd45b25469669998a8d86e7450e6bf264"
+    },
+    {
+      "verse": "76",
+      "verseId": "1.77.76",
+      "text": "विजया कोटिलक्षं स्यादनन्तं स्यान्महाजया तत्रैकेन व्रतेनैव मुच्यते जन्मबन्धनात् ॥ ७६ ॥",
+      "transliteration": "vijayā koṭilakṣaṃ syādanantaṃ syānmahājayā tatraikena vratenaiva mucyate janmabandhanāt || 76 ||",
+      "hash": "10ee0767c69f46a558ee9d745bdbe82a28afcce69d5f6574a31c5b25fab370c3"
+    },
+    {
+      "verse": "77",
+      "verseId": "1.77.77",
+      "text": "अश्वरत्नं सुवर्णं च रक्तवस्त्रं च धान्यकम् ददाति भास्कर प्रीत्या स्वर्ग मर्त्यपतिः क्रमात् ॥ ७७ ॥",
+      "transliteration": "aśvaratnaṃ suvarṇaṃ ca raktavastraṃ ca dhānyakam dadāti bhāskara prītyā svarga martyapatiḥ kramāt || 77 ||",
+      "hash": "79f0c46e2d0c24d472ce1552d2c1858e1fe064b2901386fb8dc39fe694866387"
+    },
+    {
+      "verse": "78",
+      "verseId": "1.77.78",
+      "text": "एषां भेदं प्रवक्ष्यमि शृणु विप्र यथार्थवत् उत्तमाभरणैर्युक्तं सद्वाहं यो ददाति ह ॥ ७८ ॥",
+      "transliteration": "eṣāṃ bhedaṃ pravakṣyami śṛṇu vipra yathārthavat uttamābharaṇairyuktaṃ sadvāhaṃ yo dadāti ha || 78 ||",
+      "hash": "92ad255888856854e52cb601239feb3c4d61456109bcc13bf637299dc383b88f"
+    },
+    {
+      "verse": "79",
+      "verseId": "1.77.79",
+      "text": "समुद्रैस्सप्तभिर्जुष्टां भूमिमेत्यारिवर्जिताम् लभेद्भवान्तरे मर्त्यमेकेनैकाधिपो भवेत् ॥ ७९ ॥",
+      "transliteration": "samudraissaptabhirjuṣṭāṃ bhūmimetyārivarjitām labhedbhavāntare martyamekenaikādhipo bhavet || 79 ||",
+      "hash": "110061a456528ba74842667b499a0ed9d8c68252b03dd8efd22fb0504d11c2c6"
+    },
+    {
+      "verse": "80",
+      "verseId": "1.77.80",
+      "text": "अश्वहीनं च पत्राङ्गं वृषभैर्वाप्यलङ्कृतम् हेममाषं द्विमाषं वा दक्षिणा विहिता बुधैः ॥ ८० ॥",
+      "transliteration": "aśvahīnaṃ ca patrāṅgaṃ vṛṣabhairvāpyalaṅkṛtam hemamāṣaṃ dvimāṣaṃ vā dakṣiṇā vihitā budhaiḥ || 80 ||",
+      "hash": "06d68418bf6e205903c754cb6c12b4366400b0f304e021943865919d640cfa38"
+    },
+    {
+      "verse": "81",
+      "verseId": "1.77.81",
+      "text": "रत्नभाण्डं महार्थं च हैमैरेव कृतं च यत् स्वर्णं वा केवलं दत्वा त्रिविष्टपधनेश्वरः ॥ ८१ ॥",
+      "transliteration": "ratnabhāṇḍaṃ mahārthaṃ ca haimaireva kṛtaṃ ca yat svarṇaṃ vā kevalaṃ datvā triviṣṭapadhaneśvaraḥ || 81 ||",
+      "hash": "e589e4741f4faf4ab168d8f14064931347bce5622429b407af41b3e34e3c8b6c"
+    },
+    {
+      "verse": "82",
+      "verseId": "1.77.82",
+      "text": "रक्तवस्त्रं च धान्यं च शक्तितो यः प्रयच्छति स्वर्गोर्व्योरीशतामेति न तं लक्ष्मीर्विमुञ्चति ॥ ८२ ॥",
+      "transliteration": "raktavastraṃ ca dhānyaṃ ca śaktito yaḥ prayacchati svargorvyorīśatāmeti na taṃ lakṣmīrvimuñcati || 82 ||",
+      "hash": "0f4f793bd3957fc05fd0e2106fd9f0796089f09387479a8c3a01eb744ac76af0"
+    },
+    {
+      "verse": "83",
+      "verseId": "1.77.83",
+      "text": "अरोगी सुप्रसन्नात्मा दस्युजेता प्रतापवान् यावत्प्रभासते भानुस्तावत्पूज्यतमो हि सः ॥ ८३ ॥",
+      "transliteration": "arogī suprasannātmā dasyujetā pratāpavān yāvatprabhāsate bhānustāvatpūjyatamo hi saḥ || 83 ||",
+      "hash": "87ab2c3d5026759cbf245948d39f12691cac90f957d3abb502a99a80000656ce"
+    },
+    {
+      "verse": "84",
+      "verseId": "1.77.84",
+      "text": "माघादौ द्वादशीम्मायां सप्तमीं कारयेत्स तु इहाभीष्टफलं भुक्त्वा सुरैश्चैव प्रपूज्यते ॥ ८४ ॥",
+      "transliteration": "māghādau dvādaśīmmāyāṃ saptamīṃ kārayetsa tu ihābhīṣṭaphalaṃ bhuktvā suraiścaiva prapūjyate || 84 ||",
+      "hash": "76bcc42f033851f05536c1d3476f1db62e88edf96c330e8ab238de983e179de3"
+    },
+    {
+      "verse": "85",
+      "verseId": "1.77.85",
+      "text": "अर्काङ्गसप्तमी व्रतं कृत्वा च विधिवद्बुधः पापात्पूत इहाभीष्टं सम्प्राप्य मुक्तिमाप्नुयात् ॥ ८५ ॥",
+      "transliteration": "arkāṅgasaptamī vrataṃ kṛtvā ca vidhivadbudhaḥ pāpātpūta ihābhīṣṭaṃ samprāpya muktimāpnuyāt || 85 ||",
+      "hash": "3a346935f2a3c3f27918f2a7403f7b886ce8e408e16a1162b322a02060e2c9e2"
+    },
+    {
+      "verse": "86",
+      "verseId": "1.77.86",
+      "text": "लक्षणं च प्रवक्ष्यामि मासि मासि च यो विधिः व्रतस्यास्य प्रसादाच्च सुराणामर्चितो दिवि ॥ ८६ ॥",
+      "transliteration": "lakṣaṇaṃ ca pravakṣyāmi māsi māsi ca yo vidhiḥ vratasyāsya prasādācca surāṇāmarcito divi || 86 ||",
+      "hash": "d6f40180c299ab1542c1bb60425deacfa77c153c53d6ce987623bf300ead8b43"
+    },
+    {
+      "verse": "87",
+      "verseId": "1.77.87",
+      "text": "शुक्लपक्षे रविदिने प्रवृत्ते चोत्तरायणे पुन्नामधेयनक्षत्रे गृह्णीयात्सप्तमीव्रतम् ॥ ८७ ॥",
+      "transliteration": "śuklapakṣe ravidine pravṛtte cottarāyaṇe punnāmadheyanakṣatre gṛhṇīyātsaptamīvratam || 87 ||",
+      "hash": "594b0aab96c19bff119a24c5d425ea6e82bd879dc2797367a41001a4a39800ce"
+    },
+    {
+      "verse": "88",
+      "verseId": "1.77.88",
+      "text": "हस्तो मैत्रं तथा पुष्यः श्रवो मृग पुनर्वसु पुन्नामधेय नक्षत्राण्येतान्याहुर्मनीषिणः ॥ ८८ ॥",
+      "transliteration": "hasto maitraṃ tathā puṣyaḥ śravo mṛga punarvasu punnāmadheya nakṣatrāṇyetānyāhurmanīṣiṇaḥ || 88 ||",
+      "hash": "db3321bbbdbda898822b800b940df7222aa0a11043b158349c5e067dd7b5e450"
+    },
+    {
+      "verse": "89",
+      "verseId": "1.77.89",
+      "text": "पञ्चम्यामेकभक्तं तु षष्ठ्यां नक्तं प्रकीर्तितम् सप्तम्यामुपवासं च अष्टम्यां पारणं भवेत् ॥ ८९ ॥",
+      "transliteration": "pañcamyāmekabhaktaṃ tu ṣaṣṭhyāṃ naktaṃ prakīrtitam saptamyāmupavāsaṃ ca aṣṭamyāṃ pāraṇaṃ bhavet || 89 ||",
+      "hash": "3b31c127a139c986a862e88275ac8da555834e30c17977b104f7b53cb456b967"
+    },
+    {
+      "verse": "90",
+      "verseId": "1.77.90",
+      "text": "अर्काग्रं शुचिगोमयं सुमरिचं तोयं फलं चाश्नुते मूलं नक्तमुपोषणं च विधिवत्कृत्वैकभक्तं तथा क्षीरं वाप्यशनं घृताक्तमिति च प्रोक्ताः क्रमेणामुना कृत्वा वासरसप्तमीं दिनकृतः प्राप्नोत्यभीष्टं फलं ॥ ९० ॥",
+      "transliteration": "arkāgraṃ śucigomayaṃ sumaricaṃ toyaṃ phalaṃ cāśnute mūlaṃ naktamupoṣaṇaṃ ca vidhivatkṛtvaikabhaktaṃ tathā kṣīraṃ vāpyaśanaṃ ghṛtāktamiti ca proktāḥ krameṇāmunā kṛtvā vāsarasaptamīṃ dinakṛtaḥ prāpnotyabhīṣṭaṃ phalaṃ || 90 ||",
+      "hash": "068a44199c283f3d26e1c5c8af749200e6b604b346f601336ab25d25949ca924"
+    },
+    {
+      "verse": "91",
+      "verseId": "1.77.91",
+      "text": "अर्काग्रं ग्रामात्पूर्वोत्तरदिग्गतार्कविटपस्य शाखाग्रस्थितं विशिष्टं सूक्ष्मपत्रद्वयं सतोयं दन्तैरस्पृष्टं पातव्यं शुचिगोमयं भूमावपतितं मद्याङ्गुष्ठाभ्यां पलमात्रं दन्तैरस्पृष्टं सतोयं पातव्यम् सुमरिचमव्रणमपुरातनं स्थूलमवशुष्कमेकं दन्तैरस्पृष्टं सतोयं पातव्यम् तोयं ब्रह्मपित्रङ्गुलीमूलप्रसरं पातव्यम्फलं खर्जूरनारिकेलानामन्यतमं दन्तैरस्पृष्टं पातव्यं घृताक्तमिति चाहारं मयूरडिम्भपरिमाणं घृतमपि तत्परिमाणम् ॥ ९१ ॥",
+      "transliteration": "arkāgraṃ grāmātpūrvottaradiggatārkaviṭapasya śākhāgrasthitaṃ viśiṣṭaṃ sūkṣmapatradvayaṃ satoyaṃ dantairaspṛṣṭaṃ pātavyaṃ śucigomayaṃ bhūmāvapatitaṃ madyāṅguṣṭhābhyāṃ palamātraṃ dantairaspṛṣṭaṃ satoyaṃ pātavyam sumaricamavraṇamapurātanaṃ sthūlamavaśuṣkamekaṃ dantairaspṛṣṭaṃ satoyaṃ pātavyam toyaṃ brahmapitraṅgulīmūlaprasaraṃ pātavyamphalaṃ kharjūranārikelānāmanyatamaṃ dantairaspṛṣṭaṃ pātavyaṃ ghṛtāktamiti cāhāraṃ mayūraḍimbhaparimāṇaṃ ghṛtamapi tatparimāṇam || 91 ||",
+      "hash": "62315d6f72f5843894085c14c9c5d01e2727e83b6faec23d0a65211b4a34effe"
+    },
+    {
+      "verse": "92",
+      "verseId": "1.77.92",
+      "text": "आत्मनो द्विगुणां छायां यदा कुर्वीत भास्करः तदा नक्तं विजानीयान्न नक्तं निशिभोजनं ॥ ९२ ॥",
+      "transliteration": "ātmano dviguṇāṃ chāyāṃ yadā kurvīta bhāskaraḥ tadā naktaṃ vijānīyānna naktaṃ niśibhojanaṃ || 92 ||",
+      "hash": "3dce006bc01cb8bcd430a59994fa8fc63eb4b6c7faef9d833cc85d280607de35"
+    },
+    {
+      "verse": "93",
+      "verseId": "1.77.93",
+      "text": "प्रथमं पूजयेद्देवं फलपुष्पादिमन्त्रकैः अन्नदानं ततः कुर्याद्विध्युक्तपरिमाणकं ॥ ९३ ॥",
+      "transliteration": "prathamaṃ pūjayeddevaṃ phalapuṣpādimantrakaiḥ annadānaṃ tataḥ kuryādvidhyuktaparimāṇakaṃ || 93 ||",
+      "hash": "8254d93e12bd8b3d8012bcea0e0ce131b3518746c46e60620c863d1bdf6bb17c"
+    },
+    {
+      "verse": "94",
+      "verseId": "1.77.94",
+      "text": "ततो ध्यानम् सर्वलक्षणसम्पूर्णं सर्वाभरणभूषितं द्विभुजं रक्तवर्णं च रक्तपङ्कजधृत्करं ॥ ९४ ॥",
+      "transliteration": "tato dhyānam sarvalakṣaṇasampūrṇaṃ sarvābharaṇabhūṣitaṃ dvibhujaṃ raktavarṇaṃ ca raktapaṅkajadhṛtkaraṃ || 94 ||",
+      "hash": "eccc39d130f76754a0b3ec68d8a4f30e4449460dd7329fbb103c36c084370fe2"
+    },
+    {
+      "verse": "95",
+      "verseId": "1.77.95",
+      "text": "तेजोबिम्बं बहुजलमध्यस्थं सपरिच्छदं पद्मासनगतं देवं रक्तगन्धानुलेपनं ॥ ९५ ॥",
+      "transliteration": "tejobimbaṃ bahujalamadhyasthaṃ saparicchadaṃ padmāsanagataṃ devaṃ raktagandhānulepanaṃ || 95 ||",
+      "hash": "f17697da600559dc2a8ec9f5534b15359be1ea429245854cba80b81905efb8c6"
+    },
+    {
+      "verse": "96",
+      "verseId": "1.77.96",
+      "text": "आदित्यं चिन्तयेद्देवं पूजाकाले विशेषतः अथ मन्त्रश्चायं भास्कराय विद्महे सहस्ररश्मये धीमहि तन्नः सूर्यः प्रचोदयात् ॥ ९६ ॥",
+      "transliteration": "ādityaṃ cintayeddevaṃ pūjākāle viśeṣataḥ atha mantraścāyaṃ bhāskarāya vidmahe sahasraraśmaye dhīmahi tannaḥ sūryaḥ pracodayāt || 96 ||",
+      "hash": "b3c9a01dc70cfdf4193ff94666804c56222f87b83d951e4095b95511d4d2a136"
+    },
+    {
+      "verse": "97",
+      "verseId": "1.77.97",
+      "text": "जप्य एष परः प्रोक्तःसप्तम्यां विजयावहः करवीरैः करञ्जैश्च रक्तकुङ्कुमसन्निभैः ॥ ९७ ॥",
+      "transliteration": "japya eṣa paraḥ proktaḥsaptamyāṃ vijayāvahaḥ karavīraiḥ karañjaiśca raktakuṅkumasannibhaiḥ || 97 ||",
+      "hash": "a5208658bcb8a14a18dbb6fe48c95867be5681bdf6968f79321a8003fc652430"
+    },
+    {
+      "verse": "98",
+      "verseId": "1.77.98",
+      "text": "पश्चाच्च पारणा कार्या तथाष्टम्यां विशेषतः अष्टम्यामेव कर्तव्यं नवम्यां नैव पारणं ॥ ९८ ॥",
+      "transliteration": "paścācca pāraṇā kāryā tathāṣṭamyāṃ viśeṣataḥ aṣṭamyāmeva kartavyaṃ navamyāṃ naiva pāraṇaṃ || 98 ||",
+      "hash": "0bf319fe4b0b6e72c542e45a0904ffd825f8536904b63b8de1014947320dbd78"
+    },
+    {
+      "verse": "99",
+      "verseId": "1.77.99",
+      "text": "व्रते फलं न चाप्नोति नवम्यां पारणे कृते पारणं त्वपराह्णे तु कटुतिक्ताम्लवर्जितं ॥ ९९ ॥",
+      "transliteration": "vrate phalaṃ na cāpnoti navamyāṃ pāraṇe kṛte pāraṇaṃ tvaparāhṇe tu kaṭutiktāmlavarjitaṃ || 99 ||",
+      "hash": "ec68d87d4cf7c66ff3ea21fe1491e8cbd27f6fc699f517fa0745eefab404867d"
+    },
+    {
+      "verse": "100",
+      "verseId": "1.77.100",
+      "text": "तण्डुलं शोधयेद्यत्नात्तृणबीजादिकं त्यजेत् मुद्ग माष तिलादीनि घृतं च परिवर्जयेत् ॥ १०० ॥",
+      "transliteration": "taṇḍulaṃ śodhayedyatnāttṛṇabījādikaṃ tyajet mudga māṣa tilādīni ghṛtaṃ ca parivarjayet || 100 ||",
+      "hash": "601bf687b0cb931b1dd10cf6bb0c304c3e598bdfafd1dfdca2656ab6d8beb013"
+    },
+    {
+      "verse": "101",
+      "verseId": "1.77.101",
+      "text": "ब्राह्मणान्भोजयेद्भक्त्या शक्तः क्षीरादिहव्यकैः यथाशक्त्यन्नपानैश्च व्यञ्जनैश्च निरामिषैः ॥ १०१ ॥",
+      "transliteration": "brāhmaṇānbhojayedbhaktyā śaktaḥ kṣīrādihavyakaiḥ yathāśaktyannapānaiśca vyañjanaiśca nirāmiṣaiḥ || 101 ||",
+      "hash": "1ea526c847762b5b1fe5420081fcc90c6b202f9daa07a6f7e7d3a9d1854da58f"
+    },
+    {
+      "verse": "102",
+      "verseId": "1.77.102",
+      "text": "विप्राय दक्षिणां दद्याद्विभज्य चानुरूपतः इमामनन्तफलदां यः कुर्यात्सप्तमीं नरः ॥ १०२ ॥",
+      "transliteration": "viprāya dakṣiṇāṃ dadyādvibhajya cānurūpataḥ imāmanantaphaladāṃ yaḥ kuryātsaptamīṃ naraḥ || 102 ||",
+      "hash": "19dfb14ee25940e9a944ab914c82afbfe3597f84835a0ceeace525cb7c923c37"
+    },
+    {
+      "verse": "103",
+      "verseId": "1.77.103",
+      "text": "सर्वपापप्रशमनीं धनपुत्रविवर्धनीम् मासि मासि द्विजश्रेष्ठ व्रतं कृत्वार्कतुष्टये ॥ १०३ ॥",
+      "transliteration": "sarvapāpapraśamanīṃ dhanaputravivardhanīm māsi māsi dvijaśreṣṭha vrataṃ kṛtvārkatuṣṭaye || 103 ||",
+      "hash": "8262b4346b1a836eb37dc6d3c3298bc12e7d7898ea1292e80031d64fda44cd1a"
+    },
+    {
+      "verse": "104",
+      "verseId": "1.77.104",
+      "text": "यः कुर्यात्पारणं भक्त्या सूर्यलोकं स गच्छति कल्पकोटिं वसेत्स्वर्गे ततो याति परां गतिं ॥ १०४ ॥",
+      "transliteration": "yaḥ kuryātpāraṇaṃ bhaktyā sūryalokaṃ sa gacchati kalpakoṭiṃ vasetsvarge tato yāti parāṃ gatiṃ || 104 ||",
+      "hash": "4a749e86eae971f8ee835baa7480f72f08aadcd26be15afb734e2e769e0183f3"
+    },
+    {
+      "verse": "105",
+      "verseId": "1.77.105",
+      "text": "इदमेव परं गुह्यं भाषितं शम्भुना पुरा श्रवणात्सततं तस्य व्रतस्य परिपालनात् श्रावयेद्वापि लोकस्य फलं तुल्यं प्रकीर्तितं ॥ १०५ ॥",
+      "transliteration": "idameva paraṃ guhyaṃ bhāṣitaṃ śambhunā purā śravaṇātsatataṃ tasya vratasya paripālanāt śrāvayedvāpi lokasya phalaṃ tulyaṃ prakīrtitaṃ || 105 ||",
+      "hash": "4001d6a38fbba284b5dfe7558fad6cbda99f4d40f5d5a5554fd08e5f71616193"
+    }
+  ],
+  "colophon": "इति श्रीपाद्मपुराणे प्रथमे सृष्टिखण्डे अर्काङ्गसप्तमीव्रतन्नाम सप्तसप्ततितमोऽध्यायः७७ ॥"
+}

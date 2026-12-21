@@ -1,0 +1,994 @@
+{
+  "khanda": 9,
+  "khandaName": "उत्तरभागः (विष्णुधर्मोत्तरम्) — तृतीयखण्डः",
+  "khandaIast": "Uttarabhāga · Viṣṇudharmottara Tṛtīya-khaṇḍa",
+  "adhyaya": 96,
+  "title": "वैष्णवादियुगेष्वाश्विन्यादिनक्षत्रेषु संवत्सरादिषु वर्षेषु वसन्ताद्यृतुषु माघादिमासेषु सूर्यादिवारेषु प्रतिपदादितिथिषु शकुनादिकरणेषु मेषादिलग्नेषु सूर्यादिहोरासु प्रतिष्ठाफलानि",
+  "titleIast": "vaiṣṇavādiyugeṣvāśvinyādinakṣatreṣu saṃvatsarādiṣu varṣeṣu vasantādyṛtuṣu māghādimāseṣu sūryādivāreṣu pratipadāditithiṣu śakunādikaraṇeṣu meṣādilagneṣu sūryādihorāsu pratiṣṭhāphalāni",
+  "totalVerses": 140,
+  "verses": [
+    {
+      "verse": "1",
+      "verseId": "9.96.1",
+      "text": "वज्र उवाच ॥\nकस्मिन्काले तु कर्तव्या प्रतिष्ठा भृगुनन्दन ॥ कस्मिन्कस्मिन्कृता काले तदा भवति कीदृशी ॥ १ ॥",
+      "transliteration": "vajra uvāca ||\nkasminkāle tu kartavyā pratiṣṭhā bhṛgunandana || kasminkasminkṛtā kāle tadā bhavati kīdṛśī || 1 ||",
+      "hash": "eafff44054e240a520ff852b8f6d97d32fa62455f820a482bcfa77be44c93f1d",
+      "speaker": "वज्र उवाच"
+    },
+    {
+      "verse": "2",
+      "verseId": "9.96.2",
+      "text": "मार्कण्डेय उवाच ॥\nशृणु कालं प्रवक्ष्यामि प्रतिष्ठाकरणे तव ॥ यस्मिन्यस्मिन्कृता काले यथा भवति यादव ॥ २ ॥",
+      "transliteration": "mārkaṇḍeya uvāca ||\nśṛṇu kālaṃ pravakṣyāmi pratiṣṭhākaraṇe tava || yasminyasminkṛtā kāle yathā bhavati yādava || 2 ||",
+      "hash": "94ef8977e69f3a042697bd94ca112017f87cea1912a4c259387f270b4d7680aa",
+      "speaker": "मार्कण्डेय उवाच"
+    },
+    {
+      "verse": "3",
+      "verseId": "9.96.3",
+      "text": "नित्यं सन्निहिता लोके वैष्णवे त युगे कृता ॥ धनधान्यवती स्फीता वरदा च तथा भवेत् ॥ ३ ॥",
+      "transliteration": "nityaṃ sannihitā loke vaiṣṇave ta yuge kṛtā || dhanadhānyavatī sphītā varadā ca tathā bhavet || 3 ||",
+      "hash": "b9c1dd9d08ac2db682f3a28a7625ee83b1296a71ee1aeeb7c6fbcc62dea8e0ac"
+    },
+    {
+      "verse": "4",
+      "verseId": "9.96.4",
+      "text": "दृष्टा भवति विख्याता त्रिदशेशगुरोर्युगे ॥ ऐन्द्रे तेजोवती स्फीता भूतनिग्रहकारिणी ॥ ४ ॥",
+      "transliteration": "dṛṣṭā bhavati vikhyātā tridaśeśaguroryuge || aindre tejovatī sphītā bhūtanigrahakāriṇī || 4 ||",
+      "hash": "2c08cd52a489cf8d3e2d77b5a53016332c9c1e334a67d8e714e5c28d7525581f"
+    },
+    {
+      "verse": "5",
+      "verseId": "9.96.5",
+      "text": "तथाविधा तथाग्नेये भूतदाहमवाप्नुयात ॥ नित्याश्चर्ययुता त्वाष्ट्रे गम्या लोकैस्तथैव च ॥ ५ ॥",
+      "transliteration": "tathāvidhā tathāgneye bhūtadāhamavāpnuyāta || nityāścaryayutā tvāṣṭre gamyā lokaistathaiva ca || 5 ||",
+      "hash": "5500cdc5cdbb25667fefbd092bbd29238f2fa9f30856658bd1abbced04d4cb4c"
+    },
+    {
+      "verse": "6",
+      "verseId": "9.96.6",
+      "text": "आहिर्बुध्न्ये दृढा नित्यं लोकानुग्रहकारिणी ॥ पित्र्ये विनाशमाप्नोति कर्तुश्च मरणावहा ॥ ६ ॥",
+      "transliteration": "āhirbudhnye dṛḍhā nityaṃ lokānugrahakāriṇī || pitrye vināśamāpnoti kartuśca maraṇāvahā || 6 ||",
+      "hash": "652b653fb9eb383274cd45cd1ab03248c9fed2c711ed035f5300d287c5fa08b0"
+    },
+    {
+      "verse": "7",
+      "verseId": "9.96.7",
+      "text": "वैश्वे लोकहिता कर्तुर्लोकगम्या कृता भवेत ॥ सौम्या सौम्ये तथा कान्ता वरदा च तथा भवेत् ॥ ७ ॥",
+      "transliteration": "vaiśve lokahitā karturlokagamyā kṛtā bhaveta || saumyā saumye tathā kāntā varadā ca tathā bhavet || 7 ||",
+      "hash": "fd5da511284249f6e842b222b5c27c2fdd74fa30a09176fcb456b5922326093e"
+    },
+    {
+      "verse": "8",
+      "verseId": "9.96.8",
+      "text": "ऐन्द्राग्ने नाशमाप्नोति कर्तुः कृत्वा विनाशनम् ॥ अश्विनी श्रीमती भूत्वा शीघ्रं नाशमवाप्नुयात ॥ ८ ॥",
+      "transliteration": "aindrāgne nāśamāpnoti kartuḥ kṛtvā vināśanam || aśvinī śrīmatī bhūtvā śīghraṃ nāśamavāpnuyāta || 8 ||",
+      "hash": "b8bf691a3d77e1445c95af8c54405cc9b30337a09ab9a03888f3efab66050425"
+    },
+    {
+      "verse": "9",
+      "verseId": "9.96.9",
+      "text": "लोकाभिगम्या भाग्ये स्यात्कर्तुर्दोंषवती भवेत ॥ अशुभोऽपि युगे कार्या प्रतिष्ठा मनुजोत्तम ॥ ९ ॥",
+      "transliteration": "lokābhigamyā bhāgye syātkarturdoṃṣavatī bhaveta || aśubho'pi yuge kāryā pratiṣṭhā manujottama || 9 ||",
+      "hash": "151b0948de22ff5b137bdc81a299a92d10f4fcdf53ead3544aa876c52825a5c0"
+    },
+    {
+      "verse": "10",
+      "verseId": "9.96.10",
+      "text": "यस्मिन्यस्मिन्युगे नाथो योयो देवः प्रकीर्तितः ॥ धनधान्यवती स्फीता कर्तुः श्रेयोवहा तथा ॥ १० ॥",
+      "transliteration": "yasminyasminyuge nātho yoyo devaḥ prakīrtitaḥ || dhanadhānyavatī sphītā kartuḥ śreyovahā tathā || 10 ||",
+      "hash": "0710480284863018ce94ca25a81f9e50cc0993cf97469dbc33e75f1d008f453e"
+    },
+    {
+      "verse": "11",
+      "verseId": "9.96.11",
+      "text": "संवत्सराख्ये कर्तव्या नित्यमाज्ञायुता भवेत ॥ परिपूर्वे तु भूतघ्नी लोकख्याता तथैव च ॥ ११ ॥",
+      "transliteration": "saṃvatsarākhye kartavyā nityamājñāyutā bhaveta || paripūrve tu bhūtaghnī lokakhyātā tathaiva ca || 11 ||",
+      "hash": "4220db2c36ba28d6e7da1cd10d50f72bb87b507cdd7a8e59a71d4adee5cb64f5"
+    },
+    {
+      "verse": "12",
+      "verseId": "9.96.12",
+      "text": "इडापूर्वे तथा सौम्या वरदा लोकसुन्दरी ॥ अनुपूर्वे तु वरदा धनधान्यवती भवेत् ॥ १२ ॥",
+      "transliteration": "iḍāpūrve tathā saumyā varadā lokasundarī || anupūrve tu varadā dhanadhānyavatī bhavet || 12 ||",
+      "hash": "242bc3072b07c9d9dbdf2ed361414793862b11df2b894b76bb382d2b26c9c8aa"
+    },
+    {
+      "verse": "13",
+      "verseId": "9.96.13",
+      "text": "तत्पूर्वे नाशमाप्नोति कर्तुर्नाशावहा भवेत् ॥ तत्रापि शंभोर्मृत्योश्च यमस्य च हिता भवेत् ॥ १३ ॥",
+      "transliteration": "tatpūrve nāśamāpnoti karturnāśāvahā bhavet || tatrāpi śaṃbhormṛtyośca yamasya ca hitā bhavet || 13 ||",
+      "hash": "a3286a298567baa653eab56ac92a5d7cca8b5273f6997b03a3584771d6cbeefd"
+    },
+    {
+      "verse": "14",
+      "verseId": "9.96.14",
+      "text": "उत्तरे ह्ययने सौम्या धनवृद्धिकरी भवेत् ॥ धनधान्ययुता स्फीता लोकानन्दकरी भवेत् ॥ १४ ॥",
+      "transliteration": "uttare hyayane saumyā dhanavṛddhikarī bhavet || dhanadhānyayutā sphītā lokānandakarī bhavet || 14 ||",
+      "hash": "fd9efa45fa635cde0dbbb26ba7abe58aeefa511d9ddcaa3210573728d8ab84c0"
+    },
+    {
+      "verse": "15",
+      "verseId": "9.96.15",
+      "text": "दक्षिणे त्वयने कर्तुः पापवृद्धिकरी भवेत् ॥ तत्रापि सुप्ते देवेशे सर्वानर्थविवर्द्धिनी ॥ १५ ॥",
+      "transliteration": "dakṣiṇe tvayane kartuḥ pāpavṛddhikarī bhavet || tatrāpi supte deveśe sarvānarthavivarddhinī || 15 ||",
+      "hash": "a1b9783f4cf85a183742e89930573cc5033d3447dacbd1191bfb62e93714121a"
+    },
+    {
+      "verse": "16",
+      "verseId": "9.96.16",
+      "text": "शिशिरे लोककान्ता स्याद् दृढा च वसुधाधिप ॥ स्फीता वसन्ते सौम्या च वरदा च तथा भवेत् ॥ १६ ॥",
+      "transliteration": "śiśire lokakāntā syād dṛḍhā ca vasudhādhipa || sphītā vasante saumyā ca varadā ca tathā bhavet || 16 ||",
+      "hash": "e06ce8e88cdfe6b5f1121423cb67c94159ebb4f521b2db04d718574d309cb656"
+    },
+    {
+      "verse": "17",
+      "verseId": "9.96.17",
+      "text": "ग्रीष्मे तेजस्विनी कान्ता भूतनिग्रहकारिणी ॥ प्रावृट्काले कृता नाशं कर्त्रा सह समाप्नुयात ॥ १७ ॥",
+      "transliteration": "grīṣme tejasvinī kāntā bhūtanigrahakāriṇī || prāvṛṭkāle kṛtā nāśaṃ kartrā saha samāpnuyāta || 17 ||",
+      "hash": "37a8e33c774a36ab341423e958f2676cbedcdb307c9416b2e1479c8465a8c3a8"
+    },
+    {
+      "verse": "18",
+      "verseId": "9.96.18",
+      "text": "शरत्काले कृता नाशं शीघ्रमेव प्रपद्यते ॥ हेमन्ते वरदा सौम्या धर्मवृद्धिकरी भवेत ॥ १८ ॥",
+      "transliteration": "śaratkāle kṛtā nāśaṃ śīghrameva prapadyate || hemante varadā saumyā dharmavṛddhikarī bhaveta || 18 ||",
+      "hash": "6a6ba874055ed7a3d15006f6e59ac0d1fd372fed0940878d5c1eb492f310c699"
+    },
+    {
+      "verse": "19",
+      "verseId": "9.96.19",
+      "text": "माघे कर्तुर्विनाशाय फाल्गुने सुभगा भवेत ॥ लोकानन्दकरी चैत्रे वैशाखे धनसंयुता ॥ १९ ॥",
+      "transliteration": "māghe karturvināśāya phālgune subhagā bhaveta || lokānandakarī caitre vaiśākhe dhanasaṃyutā || 19 ||",
+      "hash": "451be6459ddfd8556b3a2ce1d4ca3a10e9bcc42297df5f02060b744e76454cfb"
+    },
+    {
+      "verse": "20",
+      "verseId": "9.96.20",
+      "text": "आज्ञायुता तथा ज्येष्ठे आषाढे कर्तृवृद्धिदा ॥ श्रावणे धनहीना स्यात्प्रोष्ठपादे विनश्यति ॥ २० ॥",
+      "transliteration": "ājñāyutā tathā jyeṣṭhe āṣāḍhe kartṛvṛddhidā || śrāvaṇe dhanahīnā syātproṣṭhapāde vinaśyati || 20 ||",
+      "hash": "536ce6951be4280a26eff5f88ddce37b070649beb906be043c017a105fe703df"
+    },
+    {
+      "verse": "21",
+      "verseId": "9.96.21",
+      "text": "आश्विने नाशमाप्नोति वह्निना कार्तिके तथा ॥ सौम्ये सौभाग्यमत्तुल्यं पौषे पुष्टिरनुत्तमा ॥ २१ ॥",
+      "transliteration": "āśvine nāśamāpnoti vahninā kārtike tathā || saumye saubhāgyamattulyaṃ pauṣe puṣṭiranuttamā || 21 ||",
+      "hash": "308b8f923b83fa60dfb8e627b868b6ef8e597eaeb7416b0805485254c01e567e"
+    },
+    {
+      "verse": "22",
+      "verseId": "9.96.22",
+      "text": "दोषावहाधिमासे स्यात्कर्त्तुरात्मन एव च ॥ कृप्णपक्षत्रिभागे तु प्रथमे स्याच्छुभावहा ॥ २२ ॥",
+      "transliteration": "doṣāvahādhimāse syātkartturātmana eva ca || kṛpṇapakṣatribhāge tu prathame syācchubhāvahā || 22 ||",
+      "hash": "b404e0a6cf80fa6a4db73484b8eddcefa26020d09b4b775d700c8c5dcc17a418"
+    },
+    {
+      "verse": "23",
+      "verseId": "9.96.23",
+      "text": "मध्या द्वितीये भवति तृतीये कर्तृनाशिनी ॥ शुक्ले त्रिभागे प्रथमे देशनाशाय कीर्तिता ॥ २३ ॥",
+      "transliteration": "madhyā dvitīye bhavati tṛtīye kartṛnāśinī || śukle tribhāge prathame deśanāśāya kīrtitā || 23 ||",
+      "hash": "b79811a8c8b530ed0a923764695904c0805b154a5d8aa3d522ee700e67a4869b"
+    },
+    {
+      "verse": "24",
+      "verseId": "9.96.24",
+      "text": "द्वितीये मध्यफलदा तृतीये च शुभावहा ॥ धनधान्यवती स्फीता वरदा च तथा भवेत ॥ २४ ॥",
+      "transliteration": "dvitīye madhyaphaladā tṛtīye ca śubhāvahā || dhanadhānyavatī sphītā varadā ca tathā bhaveta || 24 ||",
+      "hash": "1b132f578a22f1138a1bbe4d6d20792f6532422ee6ec6570b09a1b89f8ba7910"
+    },
+    {
+      "verse": "25",
+      "verseId": "9.96.25",
+      "text": "यस्य पक्षस्य वृद्धिः स्यात्तस्मिञ्छुभवहा भवेत् ॥ तेजस्विनी सूर्यदेवे चन्द्रे क्षमावहा भवेत् ॥ २५ ॥",
+      "transliteration": "yasya pakṣasya vṛddhiḥ syāttasmiñchubhavahā bhavet || tejasvinī sūryadeve candre kṣamāvahā bhavet || 25 ||",
+      "hash": "a8a0b085cf22c90fafe2bb504a19f3da57d8c2b701fe04cc7ef59ae9d2311b98"
+    },
+    {
+      "verse": "26",
+      "verseId": "9.96.26",
+      "text": "भौमेऽग्निना प्रदह्येत बुधेन धनदा भवेत् ॥ गुरुणा च दृढा नित्यं लोकानन्दकरी सिते ॥ २६ ॥",
+      "transliteration": "bhaume'gninā pradahyeta budhena dhanadā bhavet || guruṇā ca dṛḍhā nityaṃ lokānandakarī site || 26 ||",
+      "hash": "226c614af3d113f7d4c16fec08ec577d26417a7f0db77d0668d40256f0cde056"
+    },
+    {
+      "verse": "27",
+      "verseId": "9.96.27",
+      "text": "आचन्द्रार्कस्थिरा सौरे प्रतिष्ठा समुदाहृता ॥ तेजस्विनी कृत्तिकासु भूतनिग्रहकारिणी ॥ २७ ॥",
+      "transliteration": "ācandrārkasthirā saure pratiṣṭhā samudāhṛtā || tejasvinī kṛttikāsu bhūtanigrahakāriṇī || 27 ||",
+      "hash": "dab14ebf31ba06f4c4c6ea8ab32043177f9debdc6188f0c2a631960a36cc5a6c"
+    },
+    {
+      "verse": "28",
+      "verseId": "9.96.28",
+      "text": "किञ्चिद्भूता ततः काले पुनर्दह्यति वह्निना ॥ वह्नेः सूर्यस्य भौमस्य कुमारस्य च मानद ॥ २८ ॥",
+      "transliteration": "kiñcidbhūtā tataḥ kāle punardahyati vahninā || vahneḥ sūryasya bhaumasya kumārasya ca mānada || 28 ||",
+      "hash": "ad82a961354f58d2ee1aff4dcd06231ac5ee61b667dc6d665d17033b5acfe46e"
+    },
+    {
+      "verse": "29",
+      "verseId": "9.96.29",
+      "text": "गङ्गायां च कृता तत्र न दह्यति च वह्निना ॥ प्राजापत्ये दृढा नित्यं लोकानुग्रहकारिणी ॥ २९ ॥",
+      "transliteration": "gaṅgāyāṃ ca kṛtā tatra na dahyati ca vahninā || prājāpatye dṛḍhā nityaṃ lokānugrahakāriṇī || 29 ||",
+      "hash": "d03bc45302f9ce18696829a7fe459d74422f43c3624e1e8ad8edbc1c3696ee98"
+    },
+    {
+      "verse": "30",
+      "verseId": "9.96.30",
+      "text": "सौम्ये तु वरदा प्रोक्ता मूषकैस्तु विनाश्यते ॥ आर्द्रायां कर्त्रृमरणं क्षिप्रमेव प्रयच्छति ॥ ३० ॥",
+      "transliteration": "saumye tu varadā proktā mūṣakaistu vināśyate || ārdrāyāṃ kartrṛmaraṇaṃ kṣiprameva prayacchati || 30 ||",
+      "hash": "8c69e1a30d4c69d06cdaa82a8ab4e8a02f358af1c9e2b539a2acf31bb74ed8e2"
+    },
+    {
+      "verse": "31",
+      "verseId": "9.96.31",
+      "text": "पुनर्वसौ विनाशश्च संस्कारं चाप्नुयात्पुनः ॥ पुष्टिं पुष्ये समाप्नोति धनेन यशसा तथा ॥ ३१ ॥",
+      "transliteration": "punarvasau vināśaśca saṃskāraṃ cāpnuyātpunaḥ || puṣṭiṃ puṣye samāpnoti dhanena yaśasā tathā || 31 ||",
+      "hash": "d1f9a84d55c27be66118af3c790248a6cb355f1dc70bf0a5ada9908a49595106"
+    },
+    {
+      "verse": "32",
+      "verseId": "9.96.32",
+      "text": "सार्प्पे कर्तृविनाशः स्यान्नागानां च हिता भवेत ॥ पित्र्ये मरणदा कर्तुस्तथा नाशं च गच्छति ॥ ३२ ॥",
+      "transliteration": "sārppe kartṛvināśaḥ syānnāgānāṃ ca hitā bhaveta || pitrye maraṇadā kartustathā nāśaṃ ca gacchati || 32 ||",
+      "hash": "4c9e88317b48ef4feed0edbb85a0a90b9701c797217b8a68b624f96e1ce3f4b1"
+    },
+    {
+      "verse": "33",
+      "verseId": "9.96.33",
+      "text": "लोकगम्या भवेद्भाग्ये कर्तुर्नाशावहा तथा ॥ तत्रापि कामदेवस्य कर्तुः सौख्यावहा भवेत् ॥ ३३ ॥",
+      "transliteration": "lokagamyā bhavedbhāgye karturnāśāvahā tathā || tatrāpi kāmadevasya kartuḥ saukhyāvahā bhavet || 33 ||",
+      "hash": "8691d0c6709a7502ae4896d7384b4e314cc18953d6f753b8dde89687f8c0f2ff"
+    },
+    {
+      "verse": "34",
+      "verseId": "9.96.34",
+      "text": "अर्यम्णे सदृढा स्फीता लोकानुग्रहकारिणी ॥ आज्ञायुता कृता हस्ते चिरान्नाशमवाप्नुयात ॥ ३४ ॥",
+      "transliteration": "aryamṇe sadṛḍhā sphītā lokānugrahakāriṇī || ājñāyutā kṛtā haste cirānnāśamavāpnuyāta || 34 ||",
+      "hash": "92263fde7b1466d6f09ff5eb956e3f3c08ff6e2de5fd8c26beed038cf667042f"
+    },
+    {
+      "verse": "35",
+      "verseId": "9.96.35",
+      "text": "नित्याश्चर्ययुता लोके चित्रायां च हितप्रदा ॥ स्वातौ तु वरदा सौम्या लोकानुग्रहकारिणी ॥ ३५ ॥",
+      "transliteration": "nityāścaryayutā loke citrāyāṃ ca hitapradā || svātau tu varadā saumyā lokānugrahakāriṇī || 35 ||",
+      "hash": "fcbd08e9b5d38c73194af8da5b1ecc3310d11991377f4ecb377af02847668e94"
+    },
+    {
+      "verse": "36",
+      "verseId": "9.96.36",
+      "text": "ऐन्द्राग्ने कर्तृनाशाय मैत्रे मैत्राभिवृद्धये ॥ ज्येष्ठायां तेजसा युक्ता धनधान्यवती भवेत् ॥ ३६ ॥",
+      "transliteration": "aindrāgne kartṛnāśāya maitre maitrābhivṛddhaye || jyeṣṭhāyāṃ tejasā yuktā dhanadhānyavatī bhavet || 36 ||",
+      "hash": "8f55bec277d34b7fd7a130fb62e6d2a96b2f1ef2150011323a445ebc2afba739"
+    },
+    {
+      "verse": "37",
+      "verseId": "9.96.37",
+      "text": "तथाविधा तथा मूले किन्तु भूतसमाश्रया ॥ आप्ये क्लेशमवाप्नोति वैश्वदेवे सुखप्रदा ॥ ३७ ॥",
+      "transliteration": "tathāvidhā tathā mūle kintu bhūtasamāśrayā || āpye kleśamavāpnoti vaiśvadeve sukhapradā || 37 ||",
+      "hash": "0985eca73278c99424a8c33d764a82175987a3b0fdc24642c12864df1f439170"
+    },
+    {
+      "verse": "38",
+      "verseId": "9.96.38",
+      "text": "श्रवणे धनधान्याढ्या वासवे वसुसंयुता ॥ वारुणे शीघ्रनाशाय तथाजे मनुजोत्तम ॥ ३८ ॥",
+      "transliteration": "śravaṇe dhanadhānyāḍhyā vāsave vasusaṃyutā || vāruṇe śīghranāśāya tathāje manujottama || 38 ||",
+      "hash": "14aaee197251a7e588128c1f2a283851b3cce1815cb2588d37b7cc4b5460261b"
+    },
+    {
+      "verse": "39",
+      "verseId": "9.96.39",
+      "text": "आहिर्बुध्न्ये दृढा स्फीता कर्त्तुस्सौख्यप्रदा तथा ॥ धनधान्ययुता पौष्णे आश्विने रोगनाशिनी ॥ ३९ ॥",
+      "transliteration": "āhirbudhnye dṛḍhā sphītā karttussaukhyapradā tathā || dhanadhānyayutā pauṣṇe āśvine roganāśinī || 39 ||",
+      "hash": "4eb0856abd20ff45139d4bb5148c1bf265291c888bc9bf79fd0bfd84d9036800"
+    },
+    {
+      "verse": "40",
+      "verseId": "9.96.40",
+      "text": "याम्ये मरणदा कर्तुर्यमस्य तु हितप्रदा ॥ नक्षत्रे सव्यतीपाते तथैव च सवैधृते ॥ ४० ॥",
+      "transliteration": "yāmye maraṇadā karturyamasya tu hitapradā || nakṣatre savyatīpāte tathaiva ca savaidhṛte || 40 ||",
+      "hash": "a8a3c63220dd969e395c8f5a8e7b8aba3ec9e0c72ec42c2eb58398112e9db390"
+    },
+    {
+      "verse": "41",
+      "verseId": "9.96.41",
+      "text": "ज्ञेया मरणदा कर्तुरात्मनाशकरी तथा ॥ सार्के स्याच्छोकजननी ससौरे मृत्युदायिनी ॥ ४१ ॥",
+      "transliteration": "jñeyā maraṇadā karturātmanāśakarī tathā || sārke syācchokajananī sasaure mṛtyudāyinī || 41 ||",
+      "hash": "b27e6f232616f08147902322cdc7887241b024b4ec2a231b5487d7cc09af3620"
+    },
+    {
+      "verse": "42",
+      "verseId": "9.96.42",
+      "text": "सभौमे वह्निभयदा सतमस्के स्थिरा न तु ॥ केतुना भूषिते ऋक्षे वह्निदाहमवाप्नुयात् ॥ ४२ ॥",
+      "transliteration": "sabhaume vahnibhayadā satamaske sthirā na tu || ketunā bhūṣite ṛkṣe vahnidāhamavāpnuyāt || 42 ||",
+      "hash": "33331875d26f2c31e3fbfc8b0d865f807bedac6b55e08d29221699dd1693c368"
+    },
+    {
+      "verse": "43",
+      "verseId": "9.96.43",
+      "text": "केतूदयं भवेद्येन तेन दुर्भिक्षमाप्नुयात् ॥ भौमोदयो भवेद्येन तेन दह्यति वह्निना ॥ ४३ ॥",
+      "transliteration": "ketūdayaṃ bhavedyena tena durbhikṣamāpnuyāt || bhaumodayo bhavedyena tena dahyati vahninā || 43 ||",
+      "hash": "bae97d063ff61df86467e0c70c5c4618968c1d7938ab318c46ea3d35ac28f63c"
+    },
+    {
+      "verse": "44",
+      "verseId": "9.96.44",
+      "text": "सौरोदयो भवेद्येन तेन कल्पं विनश्यति ॥ नक्षत्रे सपरीवेशे परचक्रभयं वदेत् ॥ ४४ ॥",
+      "transliteration": "saurodayo bhavedyena tena kalpaṃ vinaśyati || nakṣatre saparīveśe paracakrabhayaṃ vadet || 44 ||",
+      "hash": "3c9a502c0b73c88d05c3df2a1f657158f40a2696fa121fcbe1af246a562aa49c"
+    },
+    {
+      "verse": "45",
+      "verseId": "9.96.45",
+      "text": "उल्काहते विनाशाय सभूकम्पे भयप्रदा ॥ उल्कापातो भवेद्यत्र तत्र व्याधिकरी भवेत् ॥ ४५ ॥",
+      "transliteration": "ulkāhate vināśāya sabhūkampe bhayapradā || ulkāpāto bhavedyatra tatra vyādhikarī bhavet || 45 ||",
+      "hash": "ef128302c1a570e5261d019a4fb45c8c3a7696bfc7be99c81f2659a3ff0713c5"
+    },
+    {
+      "verse": "46",
+      "verseId": "9.96.46",
+      "text": "त्रिविधोत्पातयुक्ते भे न शुभा तु प्रकीर्तिता ॥ दिव्ये कर्तृविनाशाय भौमे चात्मविनाशिनी ॥ ४६ ॥",
+      "transliteration": "trividhotpātayukte bhe na śubhā tu prakīrtitā || divye kartṛvināśāya bhaume cātmavināśinī || 46 ||",
+      "hash": "3278f1c2b5ec6eacbc58b2b43e306bcb595ed8593e020ff170db81b9bba32c77"
+    },
+    {
+      "verse": "47",
+      "verseId": "9.96.47",
+      "text": "अन्तरिक्षे च विज्ञेया लोकनाशकरी तथा ॥ सवैधृतव्यतीपातमृक्षमेकं विवर्जयेत ॥ ४७ ॥",
+      "transliteration": "antarikṣe ca vijñeyā lokanāśakarī tathā || savaidhṛtavyatīpātamṛkṣamekaṃ vivarjayeta || 47 ||",
+      "hash": "c1956c5087d353cf927addb8861931867f75b5b43f79d84b127572527c9bec70"
+    },
+    {
+      "verse": "48",
+      "verseId": "9.96.48",
+      "text": "शेषैर्दोषैस्तथा युक्तं यावदागमनाद्रवेः ॥ जन्मनक्षत्रविहिता कर्तुः श्रेयस्करी भवेत् ॥ ४८ ॥",
+      "transliteration": "śeṣairdoṣaistathā yuktaṃ yāvadāgamanādraveḥ || janmanakṣatravihitā kartuḥ śreyaskarī bhavet || 48 ||",
+      "hash": "5a65b3c298f9de92ffd2492732c65689cb84f72ca91eb544ba5dda1dd43cafca"
+    },
+    {
+      "verse": "49",
+      "verseId": "9.96.49",
+      "text": "सम्पत्करी द्वितीये स्यात्तृतीयेऽरिभयप्रदा ॥ क्षेम्या चतुर्थे भवति पञ्चमे व्याधिवर्धिनी ॥ ४९ ॥",
+      "transliteration": "sampatkarī dvitīye syāttṛtīye'ribhayapradā || kṣemyā caturthe bhavati pañcame vyādhivardhinī || 49 ||",
+      "hash": "18fd523ddd0cac84f6dcd81a4af35432190e4541361f040e82d89b827ae4e5ff"
+    },
+    {
+      "verse": "50",
+      "verseId": "9.96.50",
+      "text": "कार्यवृद्धिकरी षष्ठे सप्तमे निधनप्रदा ॥ अष्टमे वरदा सौम्या नवमे श्रीविवर्धिनी ॥ ५० ॥",
+      "transliteration": "kāryavṛddhikarī ṣaṣṭhe saptame nidhanapradā || aṣṭame varadā saumyā navame śrīvivardhinī || 50 ||",
+      "hash": "29886707035479e00c9a212e8932f0e3af61725f56bf7f7d74c7951915ad9f9a"
+    },
+    {
+      "verse": "51",
+      "verseId": "9.96.51",
+      "text": "कर्मणां साधकी प्रोक्ता जन्मभाद्दशमे तु भे ॥ एकादशे भूतिकरी द्वादशेऽरिभयप्रदा ॥ ५१ ॥",
+      "transliteration": "karmaṇāṃ sādhakī proktā janmabhāddaśame tu bhe || ekādaśe bhūtikarī dvādaśe'ribhayapradā || 51 ||",
+      "hash": "6401c69eeaa8b4ddf0558e992ffac0828d2ce0d28c88a2de008ee67ac1e5235c"
+    },
+    {
+      "verse": "52",
+      "verseId": "9.96.52",
+      "text": "ज्ञेया त्रयोदशे क्षेम्या रोगदा तु चतुर्दशे ॥ वृद्धिदा पञ्चदशके षोडशे निधनप्रदा ॥ ५२ ॥",
+      "transliteration": "jñeyā trayodaśe kṣemyā rogadā tu caturdaśe || vṛddhidā pañcadaśake ṣoḍaśe nidhanapradā || 52 ||",
+      "hash": "78505c44eb95dab4d5a28dbf724c25e2af70853664c3402db76bcc9839a95dc5"
+    },
+    {
+      "verse": "53",
+      "verseId": "9.96.53",
+      "text": "सप्तदशे भूतिकरी श्रीदा चाष्टदशे भवेत् ॥ एकोनविंशतितमे कर्त्तुर्मरणदायिनी ॥ ५३ ॥",
+      "transliteration": "saptadaśe bhūtikarī śrīdā cāṣṭadaśe bhavet || ekonaviṃśatitame kartturmaraṇadāyinī || 53 ||",
+      "hash": "f5b79aea415b05b014aa841accce35802b41373b344cabf7a6c3e81e9fe42328"
+    },
+    {
+      "verse": "54",
+      "verseId": "9.96.54",
+      "text": "ततो द्वितीये धनदा तृतीयेऽरिभयप्रदा ॥ चतुर्थे क्षेमजननी पञ्चमे रोगवर्धिनी ॥ ५४ ॥",
+      "transliteration": "tato dvitīye dhanadā tṛtīye'ribhayapradā || caturthe kṣemajananī pañcame rogavardhinī || 54 ||",
+      "hash": "cd0bd8916d05e56f54130838bb74aa36ba6ed3040c74b2984f68362d33370dd0"
+    },
+    {
+      "verse": "55",
+      "verseId": "9.96.55",
+      "text": "षष्ठे लक्ष्मीकरी ज्ञेया धनधान्यविवर्धिनी ॥ द्वितीये च चतुर्थे च पञ्चमे च तथाष्टमे ॥ ५५ ॥",
+      "transliteration": "ṣaṣṭhe lakṣmīkarī jñeyā dhanadhānyavivardhinī || dvitīye ca caturthe ca pañcame ca tathāṣṭame || 55 ||",
+      "hash": "805dfe91cbcebc5d9a53550b91b8a90c23bd19d352a723f088e9fc157fb7e4da"
+    },
+    {
+      "verse": "56",
+      "verseId": "9.96.56",
+      "text": "द्वादशे नवमे चन्द्रे कर्तुर्दोषकरी भवेत ॥ जन्मस्थश्च तृतीयश्च षष्ठश्चैकादशस्तथा ॥ ५६ ॥",
+      "transliteration": "dvādaśe navame candre karturdoṣakarī bhaveta || janmasthaśca tṛtīyaśca ṣaṣṭhaścaikādaśastathā || 56 ||",
+      "hash": "4c42387fa851a333921a8457ecb77cfb9d637173ee04ac982737b8c14895a204"
+    },
+    {
+      "verse": "57",
+      "verseId": "9.96.57",
+      "text": "दशमः सप्तमश्चैव यदा विद्धो भवेद्ग्रहः ॥ पञ्चमैर्नवमैश्चैव द्वादशैश्च तथाष्टमैः ॥ ५७ ॥",
+      "transliteration": "daśamaḥ saptamaścaiva yadā viddho bhavedgrahaḥ || pañcamairnavamaiścaiva dvādaśaiśca tathāṣṭamaiḥ || 57 ||",
+      "hash": "2d0b17f6b916db54dd76b0b1e3f675eae8412100fc360ed65825dd0e0e85ce69"
+    },
+    {
+      "verse": "58",
+      "verseId": "9.96.58",
+      "text": "चतुर्थे वा द्वितीये वा क्रमात्पादफलो भवेत् ॥ विपर्ययेण वेधस्थो पापोऽपि शुभकृत्स्मृतः ॥ ५८ ॥",
+      "transliteration": "caturthe vā dvitīye vā kramātpādaphalo bhavet || viparyayeṇa vedhastho pāpo'pi śubhakṛtsmṛtaḥ || 58 ||",
+      "hash": "29831f4110d636effd6525067976faa5f3088d91bfe862949a816e6b07c6de96"
+    },
+    {
+      "verse": "59",
+      "verseId": "9.96.59",
+      "text": "चन्द्राद्द्वादशमः सूर्यो द्वितीये वा भयप्रदः ॥ द्वादशेऽथ द्वितीये च भौमे दाहमवाप्नुयात् ॥ ५९ ॥",
+      "transliteration": "candrāddvādaśamaḥ sūryo dvitīye vā bhayapradaḥ || dvādaśe'tha dvitīye ca bhaume dāhamavāpnuyāt || 59 ||",
+      "hash": "5903e5a854e12dcce620f02baaaf90e110debbc175d4744e7a270df955f0095c"
+    },
+    {
+      "verse": "60",
+      "verseId": "9.96.60",
+      "text": "द्वादशे षड्द्वितीये वा सौरे मरणदा भवेत् ॥ पापमध्यगते चन्द्रे ध्रुवं मरणदा भवेत् ॥ ६० ॥",
+      "transliteration": "dvādaśe ṣaḍdvitīye vā saure maraṇadā bhavet || pāpamadhyagate candre dhruvaṃ maraṇadā bhavet || 60 ||",
+      "hash": "6f147d0af0c0553a48793b25ea26adf54a8822ff739245c92e00324405282a04"
+    },
+    {
+      "verse": "61",
+      "verseId": "9.96.61",
+      "text": "एकस्मिंस्तु यदा केन्द्रे चन्द्रः सम्यग्व्यवस्थितः ॥ केन्द्रत्रयमथान्यं स्याद्युक्तं सूर्यारसूर्यजैः ॥ ६१ ॥",
+      "transliteration": "ekasmiṃstu yadā kendre candraḥ samyagvyavasthitaḥ || kendratrayamathānyaṃ syādyuktaṃ sūryārasūryajaiḥ || 61 ||",
+      "hash": "2059a24929ca4c9ebfa50419e1b945ff99b550db9da07cb49177fa3f7be0dc45"
+    },
+    {
+      "verse": "62",
+      "verseId": "9.96.62",
+      "text": "तदा कर्त्तुर्विनाशाय प्रतिष्ठा स्यान्नराधिप ॥ चन्द्रे सार्के विनाशाय भौमे दाहमवाप्नुयात् ॥ ६२ ॥",
+      "transliteration": "tadā kartturvināśāya pratiṣṭhā syānnarādhipa || candre sārke vināśāya bhaume dāhamavāpnuyāt || 62 ||",
+      "hash": "e8680234998e0a340e55ae82dbc10ea409b0e1349ecec2e7b34b3a318be430c7"
+    },
+    {
+      "verse": "63",
+      "verseId": "9.96.63",
+      "text": "ससौरे मृत्युदा ज्ञेया सराहौ निधनप्रदा ॥ नक्षत्रे सोपरागे तु कर्तुर्मरणदायिनी ॥ ६३ ॥",
+      "transliteration": "sasaure mṛtyudā jñeyā sarāhau nidhanapradā || nakṣatre soparāge tu karturmaraṇadāyinī || 63 ||",
+      "hash": "832b19e4a92d463993563e4b182214bedd5b4175d0012299862d1988271142d1"
+    },
+    {
+      "verse": "64",
+      "verseId": "9.96.64",
+      "text": "परिवेष्टे तथा चन्द्रे मरणं तु प्रयच्छति ॥ सार्पान्त्यपादगे चन्द्रे तथा ज्येष्ठान्तपादगे ॥ ६४ ॥",
+      "transliteration": "pariveṣṭe tathā candre maraṇaṃ tu prayacchati || sārpāntyapādage candre tathā jyeṣṭhāntapādage || 64 ||",
+      "hash": "4aba4709b8b1c17c5f4b64c28bcfe98a3b21d630d30b8e183994e135e168efe1"
+    },
+    {
+      "verse": "65",
+      "verseId": "9.96.65",
+      "text": "पौष्णान्तपादगे चैव कर्तुर्निधनकारिणी ॥ यस्मिन्नृक्षे यदेवोक्तं फलं भूपति सत्तम ॥ ६५ ॥",
+      "transliteration": "pauṣṇāntapādage caiva karturnidhanakāriṇī || yasminnṛkṣe yadevoktaṃ phalaṃ bhūpati sattama || 65 ||",
+      "hash": "0335a0ef1e284d884c51c4008608eaaf298eacca6d9c9e0d578a39b54babe373"
+    },
+    {
+      "verse": "66",
+      "verseId": "9.96.66",
+      "text": "तदेवेह फलं प्रोक्तं तन्मुहूर्तेऽपि यादव ॥ दिनमध्यगते सूर्ये मुहूर्तेऽभिजितेऽष्टमे ॥ ६६ ॥",
+      "transliteration": "tadeveha phalaṃ proktaṃ tanmuhūrte'pi yādava || dinamadhyagate sūrye muhūrte'bhijite'ṣṭame || 66 ||",
+      "hash": "9fa38c49062325ad12b7b81cc9d14ba5eedf77632ee34c2bd353886a8add846a"
+    },
+    {
+      "verse": "67",
+      "verseId": "9.96.67",
+      "text": "सर्वकामसमृद्धा स्यात्सर्वोपद्रववर्जिता ॥ गुरावस्तमयं प्राप्ते नीचस्थे कर्तृघातिनी ॥ ६७ ॥",
+      "transliteration": "sarvakāmasamṛddhā syātsarvopadravavarjitā || gurāvastamayaṃ prāpte nīcasthe kartṛghātinī || 67 ||",
+      "hash": "23ede78cfe87d5d6ba9ca0bd9b8f395e12c1c60094cd33d6d5cce1eee6849052"
+    },
+    {
+      "verse": "68",
+      "verseId": "9.96.68",
+      "text": "तस्माद्बलस्थे जीवे तु धनधान्यकरी भवेत ॥ ब्राह्मे राश्ये दृढा ज्ञेया प्राजापत्ये सुखावहा ॥ ६८ ॥",
+      "transliteration": "tasmādbalasthe jīve tu dhanadhānyakarī bhaveta || brāhme rāśye dṛḍhā jñeyā prājāpatye sukhāvahā || 68 ||",
+      "hash": "2aaec4712aa1061321ab770d6fc936c52907235f5bbd5a649cc51d2f4c4eeb78"
+    },
+    {
+      "verse": "69",
+      "verseId": "9.96.69",
+      "text": "स्वर्गलोकप्रदा स्वर्ग्ये चक्रे चक्रप्रवर्तिनी ॥ वानस्पत्ये तु वरदा ह्यान्ने चान्नविवर्धिनी ॥ ६९ ॥",
+      "transliteration": "svargalokapradā svargye cakre cakrapravartinī || vānaspatye tu varadā hyānne cānnavivardhinī || 69 ||",
+      "hash": "f79f9fc3757cdf2dcca958e8d62fd3ef958e54d9c532bd49cea67ed8c1859cb8"
+    },
+    {
+      "verse": "70",
+      "verseId": "9.96.70",
+      "text": "वासे भवति वस्त्राढ्या काले मृत्युप्रदायिनी ॥ आग्नेये दाहमाप्नोति क्लेदमब्दैवते तथा ॥ ७० ॥",
+      "transliteration": "vāse bhavati vastrāḍhyā kāle mṛtyupradāyinī || āgneye dāhamāpnoti kledamabdaivate tathā || 70 ||",
+      "hash": "a15d1fd9c06561b4ead1034de05f3ce0fa38833cf593eaa4d5969b1151418496"
+    },
+    {
+      "verse": "71",
+      "verseId": "9.96.71",
+      "text": "सौरे भवति सुस्फीता चान्द्रे च वरदा तथा ॥ नश्यते शम्भुदैवत्ये गोदेवे वृद्धिमाप्नुयात् ॥ ७१ ॥",
+      "transliteration": "saure bhavati susphītā cāndre ca varadā tathā || naśyate śambhudaivatye godeve vṛddhimāpnuyāt || 71 ||",
+      "hash": "95e1b60edd486814cdd68c0313ec90557c88e5fec394d2f709022b16224afbff"
+    },
+    {
+      "verse": "72",
+      "verseId": "9.96.72",
+      "text": "वैष्णवे पुष्टिदा प्रोक्ता तथा भवति पूजिता ॥ कामारे वृद्धिमाप्नोति पित्र्ये नाशं तथैव च ॥ ७२ ॥",
+      "transliteration": "vaiṣṇave puṣṭidā proktā tathā bhavati pūjitā || kāmāre vṛddhimāpnoti pitrye nāśaṃ tathaiva ca || 72 ||",
+      "hash": "2a6cc2637ab5313a4d92cce6ad4f0286b5c8962874de5a4a6a6438c8a1a33824"
+    },
+    {
+      "verse": "73",
+      "verseId": "9.96.73",
+      "text": "वारुणे रोगदा प्रोक्ता शुभा चानन्तदैवते ॥ चला पवनदैवत्ये याम्ये मृत्युप्रदा भवेत् ॥ ७३ ॥",
+      "transliteration": "vāruṇe rogadā proktā śubhā cānantadaivate || calā pavanadaivatye yāmye mṛtyupradā bhavet || 73 ||",
+      "hash": "39d933e5a8cab460ed33ef3287e342a2bbb0d460650bc1304cc32c7546686ddf"
+    },
+    {
+      "verse": "74",
+      "verseId": "9.96.74",
+      "text": "वाग्दैवते सदा कान्ता श्रीरोधे श्रीयुता भवेत् ॥ धनदे धनसंयुक्ता सुदृढा शैलदैवते ॥ ७४ ॥",
+      "transliteration": "vāgdaivate sadā kāntā śrīrodhe śrīyutā bhavet || dhanade dhanasaṃyuktā sudṛḍhā śailadaivate || 74 ||",
+      "hash": "db9b05405cf34103ecb8bbe69face0d587f418da4b772ecfaf09100d53edd5ad"
+    },
+    {
+      "verse": "75",
+      "verseId": "9.96.75",
+      "text": "पृथ्वी देवी दृढा सौम्या शुभा स्याद्वेददैवते ॥ पौरुषे तु तथा रौचे बहुधर्मविवर्धिनी ॥ ७५ ॥",
+      "transliteration": "pṛthvī devī dṛḍhā saumyā śubhā syādvedadaivate || pauruṣe tu tathā rauce bahudharmavivardhinī || 75 ||",
+      "hash": "26a09339bdcf278f66b147e4b8f137f50050f5a62180d87d597095a1d86cd935"
+    },
+    {
+      "verse": "76",
+      "verseId": "9.96.76",
+      "text": "कर्तुः सुखावहा चैव तथा चाज्ञायुता भवेत् ॥ दृढा धनयुता स्फीता तथा प्रतिपदि स्मृता ॥ ७६ ॥",
+      "transliteration": "kartuḥ sukhāvahā caiva tathā cājñāyutā bhavet || dṛḍhā dhanayutā sphītā tathā pratipadi smṛtā || 76 ||",
+      "hash": "e315b1e5f4039bd3060a049812b4b15beb4ef999477286e5fd1f881ff6ab06b4"
+    },
+    {
+      "verse": "77",
+      "verseId": "9.96.77",
+      "text": "द्वितीयायां धनोपेता तृतीयायां वरप्रदा ॥ चतुर्थ्यां नाशमाप्नोति यमस्य स्यात्सुखावहा ॥ ७७ ॥",
+      "transliteration": "dvitīyāyāṃ dhanopetā tṛtīyāyāṃ varapradā || caturthyāṃ nāśamāpnoti yamasya syātsukhāvahā || 77 ||",
+      "hash": "2b243d59f5cf859ff9f5c01c93d7daa14a5cc4febba04252d01a91db30df608d"
+    },
+    {
+      "verse": "78",
+      "verseId": "9.96.78",
+      "text": "विनायकस्य देवस्य तथा तत्र हितप्रदा ॥ पञ्चम्यां श्रीयुता कान्ता वरदा च तथा भवेत् ॥ ७८ ॥",
+      "transliteration": "vināyakasya devasya tathā tatra hitapradā || pañcamyāṃ śrīyutā kāntā varadā ca tathā bhavet || 78 ||",
+      "hash": "9b8abc85646ef67bdd08d52c524bed2ed255d036ea8162954da26c11ddf14066"
+    },
+    {
+      "verse": "79",
+      "verseId": "9.96.79",
+      "text": "षष्ठ्यां लक्ष्मीयुता नित्यं सप्तम्यां रोगनाशिनी ॥ अष्टम्यां धान्यबहुला नवम्यां तु विनश्यति ॥ ७९ ॥",
+      "transliteration": "ṣaṣṭhyāṃ lakṣmīyutā nityaṃ saptamyāṃ roganāśinī || aṣṭamyāṃ dhānyabahulā navamyāṃ tu vinaśyati || 79 ||",
+      "hash": "8bcdf91d8a9bb51a730283581de8db164ca42827b7ec9782cd640a2a219304a2"
+    },
+    {
+      "verse": "80",
+      "verseId": "9.96.80",
+      "text": "भद्रा काल्या कृता तत्र कर्तुर्भवति पुष्टिदा ॥ धर्मवृद्धिकरी ज्ञेया दशम्यां तु तथा कृता ॥ ८० ॥",
+      "transliteration": "bhadrā kālyā kṛtā tatra karturbhavati puṣṭidā || dharmavṛddhikarī jñeyā daśamyāṃ tu tathā kṛtā || 80 ||",
+      "hash": "5eec43178545cea4a4d7c326f55be2660c673b1f97731d8a26802460303fcf33"
+    },
+    {
+      "verse": "81",
+      "verseId": "9.96.81",
+      "text": "एकादश्यां तथा युक्ता द्वादश्यां सर्वकामदा ॥ त्रयोदश्यां तथा ज्ञेया चतुर्दश्यां विनश्यति ॥ ८१ ॥",
+      "transliteration": "ekādaśyāṃ tathā yuktā dvādaśyāṃ sarvakāmadā || trayodaśyāṃ tathā jñeyā caturdaśyāṃ vinaśyati || 81 ||",
+      "hash": "de1e3f876353afeafa3cc5c1d30790459ce10a055c59bcfdb0943b8442a2c4a6"
+    },
+    {
+      "verse": "82",
+      "verseId": "9.96.82",
+      "text": "कृष्ण पक्षे पञ्चदश्यां कर्तुः क्षयकरी भवेत् ॥ पञ्चदश्यां तथा शुक्ले सर्वकामकरी भवेत् ॥ ८२ ॥",
+      "transliteration": "kṛṣṇa pakṣe pañcadaśyāṃ kartuḥ kṣayakarī bhavet || pañcadaśyāṃ tathā śukle sarvakāmakarī bhavet || 82 ||",
+      "hash": "7d05d7d2a1e92240dec33daf49303a48e2331513edf164bd6fe91c32f2ac518e"
+    },
+    {
+      "verse": "83",
+      "verseId": "9.96.83",
+      "text": "ऊनरात्रे महाराज कर्तुर्मरणदा भवेत ॥ बृहत्स्पृशा च विज्ञेया तथा दोषवती नृप ॥ ८३ ॥",
+      "transliteration": "ūnarātre mahārāja karturmaraṇadā bhaveta || bṛhatspṛśā ca vijñeyā tathā doṣavatī nṛpa || 83 ||",
+      "hash": "d9a8c9c52e143ed68bc0ac7648475503c58609dfa23585cd5a189eea82af1ac2"
+    },
+    {
+      "verse": "84",
+      "verseId": "9.96.84",
+      "text": "दिव्यान्तरिक्षभौमेन चोत्पातेन तु या युता ॥ कर्तव्या विप्रयोगान्ता प्रतिष्ठा तु कृता भवेत् ॥ ८४ ॥",
+      "transliteration": "divyāntarikṣabhaumena cotpātena tu yā yutā || kartavyā viprayogāntā pratiṣṭhā tu kṛtā bhavet || 84 ||",
+      "hash": "2fb50b775ddcdc4c34235203c317648df256a6518fc2ac2c487dcc666d6f8b69"
+    },
+    {
+      "verse": "85",
+      "verseId": "9.96.85",
+      "text": "तिथिहानौ क्षयं प्रोक्तं वृद्धौ वृद्धिः प्रकीर्तिता ॥ शकुनौ दोषजननी चतुष्पदि तथावहा ॥ ८५ ॥",
+      "transliteration": "tithihānau kṣayaṃ proktaṃ vṛddhau vṛddhiḥ prakīrtitā || śakunau doṣajananī catuṣpadi tathāvahā || 85 ||",
+      "hash": "cf6634d6fc315399d536d1cab5bba5e2c817b73c8be2b238b9746abca4114de6"
+    },
+    {
+      "verse": "86",
+      "verseId": "9.96.86",
+      "text": "नागे भवति शून्या च किंस्तुघ्ने तु शुभप्रदा ॥ बवे दृढा तया ज्ञेया बालवे तु शुभप्रदा ॥ ८६ ॥",
+      "transliteration": "nāge bhavati śūnyā ca kiṃstughne tu śubhapradā || bave dṛḍhā tayā jñeyā bālave tu śubhapradā || 86 ||",
+      "hash": "62b064c1fe56295988e00f4993bd7c5fe17448930886eb7e47cb31acd088c01d"
+    },
+    {
+      "verse": "87",
+      "verseId": "9.96.87",
+      "text": "कौलवे वरदा प्रोक्ता तैतले रोगनाशिनी ॥ गरादौ रोगजननी तथा वणिजि पुष्टिदा ॥ ८७ ॥",
+      "transliteration": "kaulave varadā proktā taitale roganāśinī || garādau rogajananī tathā vaṇiji puṣṭidā || 87 ||",
+      "hash": "a092bd398a893a9c62308305a78045117b256cf44e6b81678c031e6f12b9d9b0"
+    },
+    {
+      "verse": "88",
+      "verseId": "9.96.88",
+      "text": "विष्टौ मरणदा कर्तुरात्मदोषवती तथा ॥ जन्मराश्युदये केतुः क्षिप्रं नाशवती भवेत ॥ ८८ ॥",
+      "transliteration": "viṣṭau maraṇadā karturātmadoṣavatī tathā || janmarāśyudaye ketuḥ kṣipraṃ nāśavatī bhaveta || 88 ||",
+      "hash": "6491f267b49355d5e2291dd61500654b16a427cdb80b360508d2dc6dcfc8d58c"
+    },
+    {
+      "verse": "89",
+      "verseId": "9.96.89",
+      "text": "द्वितीये धननाशाय तृतीये कर्तृवृद्धिदा ॥ चतुर्थे गृहनाशाय पञ्चमे व्याधिदा भवेत ॥ ८९ ॥",
+      "transliteration": "dvitīye dhananāśāya tṛtīye kartṛvṛddhidā || caturthe gṛhanāśāya pañcame vyādhidā bhaveta || 89 ||",
+      "hash": "65f906415bc7412d96a927378a3c65773927fc3bc31e9dc17fd23a7a44d0580d"
+    },
+    {
+      "verse": "90",
+      "verseId": "9.96.90",
+      "text": "षष्ठे शत्रुविनाशाय सप्तमे धननाशनी ॥ अष्टमे मृत्युदा ज्ञेया नवमे धर्मनाशनी ॥ ९० ॥",
+      "transliteration": "ṣaṣṭhe śatruvināśāya saptame dhananāśanī || aṣṭame mṛtyudā jñeyā navame dharmanāśanī || 90 ||",
+      "hash": "a8bd53f60aebe36ed59ac9362441d62aaea0cde58455ce0ffd719d911d59b2de"
+    },
+    {
+      "verse": "91",
+      "verseId": "9.96.91",
+      "text": "दशमे कर्मणां वृद्ध्यै लाभे लाभकरी भवेत् ॥ द्वादशे तु व्ययाय स्यात्प्रतिष्ठा तु तथा कृता ॥ ९१ ॥",
+      "transliteration": "daśame karmaṇāṃ vṛddhyai lābhe lābhakarī bhavet || dvādaśe tu vyayāya syātpratiṣṭhā tu tathā kṛtā || 91 ||",
+      "hash": "a508d1cf728a0a3e9890ef565fc17334bb67c743ec612b6f19b2c37ade0eca6b"
+    },
+    {
+      "verse": "92",
+      "verseId": "9.96.92",
+      "text": "जन्मलग्रोदये श्रेष्ठा धनधान्यवती भवेत् ॥ जन्म राशिफलं सर्वं शेषस्थाने तु निर्दिशेत् ॥ ९२ ॥",
+      "transliteration": "janmalagrodaye śreṣṭhā dhanadhānyavatī bhavet || janma rāśiphalaṃ sarvaṃ śeṣasthāne tu nirdiśet || 92 ||",
+      "hash": "e25e7bcdf2b0300b04885810165c835e2bdd898e0ff95419484116811a660725"
+    },
+    {
+      "verse": "93",
+      "verseId": "9.96.93",
+      "text": "मेषोदये कृता क्षिप्रं नाशमाप्नोति पार्थिव ॥ वृषोदये स्थिरा प्रोक्ता धनधान्यवती तथा ॥ ९३ ॥",
+      "transliteration": "meṣodaye kṛtā kṣipraṃ nāśamāpnoti pārthiva || vṛṣodaye sthirā proktā dhanadhānyavatī tathā || 93 ||",
+      "hash": "375dc8d948199f0e68b83414fb6a476721edca04be8b43d585ff2a0c006c9e8b"
+    },
+    {
+      "verse": "94",
+      "verseId": "9.96.94",
+      "text": "लोककान्ता च मिथुने बहुकल्याणकारिणी ॥ कुलीरे क्षिप्रनाशः स्यात्सिंहे वसुदृढा भवेत् ॥ ९४ ॥",
+      "transliteration": "lokakāntā ca mithune bahukalyāṇakāriṇī || kulīre kṣipranāśaḥ syātsiṃhe vasudṛḍhā bhavet || 94 ||",
+      "hash": "2825c8ef65f701fe7f5a2f34028d4323072e67ae4536234efe51c060b8a876c0"
+    },
+    {
+      "verse": "95",
+      "verseId": "9.96.95",
+      "text": "कन्यायां लोककान्ता स्यात्तुले भवति चास्थिरा ॥ वृश्चिके तु स्थिरा प्रोक्ता कल्याणाय धनुर्धरे ॥ ९५ ॥",
+      "transliteration": "kanyāyāṃ lokakāntā syāttule bhavati cāsthirā || vṛścike tu sthirā proktā kalyāṇāya dhanurdhare || 95 ||",
+      "hash": "874a56074e7c65d30cb0905500e3dcab718ee5a84831321f10644cbb3364c280"
+    },
+    {
+      "verse": "96",
+      "verseId": "9.96.96",
+      "text": "मकरे क्षिप्रनाशा स्यात्कुम्भलग्ने दृढा भवेत ॥ मीने पुण्यवहा कर्तुः कल्पाशून्या तथा भवेत् ॥ ९६ ॥",
+      "transliteration": "makare kṣipranāśā syātkumbhalagne dṛḍhā bhaveta || mīne puṇyavahā kartuḥ kalpāśūnyā tathā bhavet || 96 ||",
+      "hash": "290df150f78685e0a3f27b4d66fdb11afcb7c4018297053b001ac2a29b1f8db3"
+    },
+    {
+      "verse": "97",
+      "verseId": "9.96.97",
+      "text": "उग्रा स्यात्सूर्यहोरायां सौम्या सोमस्य कीर्तिता ॥ पापग्रहस्य द्रेष्काणे कर्तुर्नाशाय कीर्तिता ॥ ९७ ॥",
+      "transliteration": "ugrā syātsūryahorāyāṃ saumyā somasya kīrtitā || pāpagrahasya dreṣkāṇe karturnāśāya kīrtitā || 97 ||",
+      "hash": "a4c55f0929db0af218284f42728d6c9706545d546d4a389c44f01069acddf465"
+    },
+    {
+      "verse": "98",
+      "verseId": "9.96.98",
+      "text": "सोमग्रहस्य सुशुभा कर्तुर्भवति वृद्धिदा ॥ फलं यदेव लग्नेषु नवांशेषु तदेव तु ॥ ९८ ॥",
+      "transliteration": "somagrahasya suśubhā karturbhavati vṛddhidā || phalaṃ yadeva lagneṣu navāṃśeṣu tadeva tu || 98 ||",
+      "hash": "fe54de0deae5b7d3076f9e750797bb21174e881f92b8a5a18a4cd57b9864b424"
+    },
+    {
+      "verse": "99",
+      "verseId": "9.96.99",
+      "text": "द्वादशांशेषु विज्ञेयस्तदेव मनुजोत्तम ॥ कर्तुर्नाशाय विज्ञेया त्रिंशांशे भौमसौरयोः ॥ ९९ ॥",
+      "transliteration": "dvādaśāṃśeṣu vijñeyastadeva manujottama || karturnāśāya vijñeyā triṃśāṃśe bhaumasaurayoḥ || 99 ||",
+      "hash": "4d8edafbb32e32ed139ed299f7010cc28cf47b53ebff2168694b2275f21079fe"
+    },
+    {
+      "verse": "100",
+      "verseId": "9.96.100",
+      "text": "सितजीवेन्दुपुत्राणां कर्तुः कल्याणदा भवेत ॥ शुभमंशं महाराज लग्ने पापफले शुभम् ॥ १०० ॥",
+      "transliteration": "sitajīvenduputrāṇāṃ kartuḥ kalyāṇadā bhaveta || śubhamaṃśaṃ mahārāja lagne pāpaphale śubham || 100 ||",
+      "hash": "2863228558e9142f22e0b9edd223e9ba5e3ae03dbc9b774b5693f178351f2458"
+    },
+    {
+      "verse": "101",
+      "verseId": "9.96.101",
+      "text": "लग्ने शुभतरे ज्ञेयः पापांशः पापदो नृणाम ॥ लग्नस्थे शङ्करा कर्तुः कृता भवति भास्करे ॥ १०१ ॥",
+      "transliteration": "lagne śubhatare jñeyaḥ pāpāṃśaḥ pāpado nṛṇāma || lagnasthe śaṅkarā kartuḥ kṛtā bhavati bhāskare || 101 ||",
+      "hash": "0663ca3d51f7612011f4900ba9c2018aced93d316a25dff33f10f52aec13be03"
+    },
+    {
+      "verse": "102",
+      "verseId": "9.96.102",
+      "text": "द्वितीयेऽर्थस्य हानिः स्यात्तृतीये धनसंयुता ॥ आयुःक्षयं चतुर्थस्थे पञ्चमे स्वत्वनाशनम् ॥ १०२ ॥",
+      "transliteration": "dvitīye'rthasya hāniḥ syāttṛtīye dhanasaṃyutā || āyuḥkṣayaṃ caturthasthe pañcame svatvanāśanam || 102 ||",
+      "hash": "76d1822643d3493fdd34e4b11b1082a0dc274b74d7597805eb95040769d78aaa"
+    },
+    {
+      "verse": "103",
+      "verseId": "9.96.103",
+      "text": "षष्ठे शत्रुविघातं तु दारिद्र्यं सप्तमे भवेत् ॥ मरणं चाष्टमे भानौ नवमे धर्मपीडनम् ॥ १०३ ॥",
+      "transliteration": "ṣaṣṭhe śatruvighātaṃ tu dāridryaṃ saptame bhavet || maraṇaṃ cāṣṭame bhānau navame dharmapīḍanam || 103 ||",
+      "hash": "6553072624b4628b3f1491adab8c3048cac0ebd05d433bb7bcc9ed4141e229c3"
+    },
+    {
+      "verse": "104",
+      "verseId": "9.96.104",
+      "text": "दशमे सुतवृद्धिश्च लाभे लाभयुता भवेत् ॥ द्वादशे व्ययसंयुक्ता निर्धना तु तथा भवेत् ॥१ ॥ १०४ ॥",
+      "transliteration": "daśame sutavṛddhiśca lābhe lābhayutā bhavet || dvādaśe vyayasaṃyuktā nirdhanā tu tathā bhavet ||1 || 104 ||",
+      "hash": "2e5cf5e67f5a5119697edab41d52fdbfbca3d285437e5ebc664c4b0e360f67dd"
+    },
+    {
+      "verse": "105",
+      "verseId": "9.96.105",
+      "text": "चन्द्रे लग्नगते ज्ञेया सुदृढा मनुजोत्तम ॥ धनान्विता द्वितीये तु तृतीये लाभसंयुता ॥ १०५ ॥",
+      "transliteration": "candre lagnagate jñeyā sudṛḍhā manujottama || dhanānvitā dvitīye tu tṛtīye lābhasaṃyutā || 105 ||",
+      "hash": "366303b689148a6a28aa47bb45ebcbc7e364b8c13dcafbf359e86f63d21470cd"
+    },
+    {
+      "verse": "106",
+      "verseId": "9.96.106",
+      "text": "चतुर्थे बान्धवहिता पञ्चमे सुतवृद्धिदा ॥ षष्ठे रिपुविनाशाय सप्तमे च धनावहा ॥ १०६ ॥",
+      "transliteration": "caturthe bāndhavahitā pañcame sutavṛddhidā || ṣaṣṭhe ripuvināśāya saptame ca dhanāvahā || 106 ||",
+      "hash": "3c9836f9caeb3bd3c974a5eec6bee05e47821cce2848a7833aa1054243c05c77"
+    },
+    {
+      "verse": "107",
+      "verseId": "9.96.107",
+      "text": "अष्टमे मरणायोक्ता नवमे धर्मपीडनम् ॥ दशमे कर्मदा प्रोक्ता लाभे लाभप्रदा भवेत् ॥ १०७ ॥",
+      "transliteration": "aṣṭame maraṇāyoktā navame dharmapīḍanam || daśame karmadā proktā lābhe lābhapradā bhavet || 107 ||",
+      "hash": "eb5ad16cd473335fb823a847ae0b42a3409297ed3c0522905ea4116b53ef2f71"
+    },
+    {
+      "verse": "108",
+      "verseId": "9.96.108",
+      "text": "व्यये व्ययवती राजंस्तथा धनविवर्जिता ॥ अर्धबिम्बाधिके क्षीणे क्रमादथ निबोध मे ॥ १०८ ॥",
+      "transliteration": "vyaye vyayavatī rājaṃstathā dhanavivarjitā || ardhabimbādhike kṣīṇe kramādatha nibodha me || 108 ||",
+      "hash": "0b2d1d0d4e5ce7f41e9966e1a1c6b9df1a6eac9b00cab35a2420ced4a93a5d73"
+    },
+    {
+      "verse": "109",
+      "verseId": "9.96.109",
+      "text": "चन्द्रे लग्नगते ज्ञेया क्षिप्रनाशा महाभुज ॥ द्वितीये च दरिद्रा स्यात्तृतीये धनसंयुता ॥ १०९ ॥",
+      "transliteration": "candre lagnagate jñeyā kṣipranāśā mahābhuja || dvitīye ca daridrā syāttṛtīye dhanasaṃyutā || 109 ||",
+      "hash": "d37a0c22df6bfdc3674fb74c9e2787b537a545f44ce9afefd35241aa69b7308b"
+    },
+    {
+      "verse": "110",
+      "verseId": "9.96.110",
+      "text": "बह्वनर्था चतुर्थे स्यात्पुत्रनाशाय पञ्चमे ॥ षष्ठे रिपुविनाशाय भार्यानाशाय सप्तमे ॥ ११० ॥",
+      "transliteration": "bahvanarthā caturthe syātputranāśāya pañcame || ṣaṣṭhe ripuvināśāya bhāryānāśāya saptame || 110 ||",
+      "hash": "8bb94162de70fc7879ab631e7ade4eae24d32907021197e19723e655f4a87324"
+    },
+    {
+      "verse": "111",
+      "verseId": "9.96.111",
+      "text": "अष्टमे मरणायोक्ता नवमे धर्मघातिनी ॥ धनान्विता स्याद्दशमे लाभे लाभवती भवेत् ॥ १११ ॥",
+      "transliteration": "aṣṭame maraṇāyoktā navame dharmaghātinī || dhanānvitā syāddaśame lābhe lābhavatī bhavet || 111 ||",
+      "hash": "a000c21f4d451de42a1b517bebb93b52b5e2fe57ce68672adff774baa1794096"
+    },
+    {
+      "verse": "112",
+      "verseId": "9.96.112",
+      "text": "व्यये व्ययवती नित्ये दरिद्रा च तथा भवेत् ॥ लग्ने मृत्युकरो भौमस्तथा दारिद्र्यदो धने ॥ ११२ ॥",
+      "transliteration": "vyaye vyayavatī nitye daridrā ca tathā bhavet || lagne mṛtyukaro bhaumastathā dāridryado dhane || 112 ||",
+      "hash": "b0fad1f50287786d9401cf63f3ae3fc511d3722f7509b4c02db430bf5cd89b4d"
+    },
+    {
+      "verse": "113",
+      "verseId": "9.96.113",
+      "text": "कीर्तिं त्रिभुवने शुभ्रां तृतीयस्थः करोत्यसौ ॥ चतुर्थे बन्धुनाशः स्यात्सुतनाशस्तथा सुते ॥ ११३ ॥",
+      "transliteration": "kīrtiṃ tribhuvane śubhrāṃ tṛtīyasthaḥ karotyasau || caturthe bandhunāśaḥ syātsutanāśastathā sute || 113 ||",
+      "hash": "8cd39136c7df4a383f134d1c46aa16c357cde5aeac52d9ea2bc74bee0cc21611"
+    },
+    {
+      "verse": "114",
+      "verseId": "9.96.114",
+      "text": "अरिनाशस्तथा षष्ठे सप्तमेऽग्नौ विनश्यति ॥ अष्टमे कर्तृमरणं नवमे देशविच्युतिः ॥ ११४ ॥",
+      "transliteration": "arināśastathā ṣaṣṭhe saptame'gnau vinaśyati || aṣṭame kartṛmaraṇaṃ navame deśavicyutiḥ || 114 ||",
+      "hash": "220306c98a76ba1f18fc62bee42164f8aa64a6fab22a08286aaac3f3d5c0d50d"
+    },
+    {
+      "verse": "115",
+      "verseId": "9.96.115",
+      "text": "दशमे कर्मसिद्धिः स्याल्लाभे लाभवती भवेत् ॥ धनजायात्मजैर्नित्यं वियोगो व्ययगे भवेत् ॥ ११५ ॥",
+      "transliteration": "daśame karmasiddhiḥ syāllābhe lābhavatī bhavet || dhanajāyātmajairnityaṃ viyogo vyayage bhavet || 115 ||",
+      "hash": "d100ca86bc33d08d2e69adc7bb7c9d3182ff28e8bbc1c40f313cc72087399b0c"
+    },
+    {
+      "verse": "116",
+      "verseId": "9.96.116",
+      "text": "बुधो लग्ने धनयुतो द्वितीये च तथा भवेत् ॥ तृतीये वरदा प्रोक्ता चतुर्थे धनसंयुता ॥ ११६ ॥",
+      "transliteration": "budho lagne dhanayuto dvitīye ca tathā bhavet || tṛtīye varadā proktā caturthe dhanasaṃyutā || 116 ||",
+      "hash": "5fa572667a1d5a575154f480d01d136b224180637238dfb5216ff4e2639a7c13"
+    },
+    {
+      "verse": "117",
+      "verseId": "9.96.117",
+      "text": "कीर्तिश्च पञ्चमे ज्ञेया षष्ठे रिपुविनाशिनी ॥ सुखदा सप्तमे ज्ञेया हर्षदा च तथाष्टमे ॥ ११७ ॥",
+      "transliteration": "kīrtiśca pañcame jñeyā ṣaṣṭhe ripuvināśinī || sukhadā saptame jñeyā harṣadā ca tathāṣṭame || 117 ||",
+      "hash": "3b18b586cb23019600b5ce7dd9ad21d2c24f137c42f2591d1153a48aee520288"
+    },
+    {
+      "verse": "118",
+      "verseId": "9.96.118",
+      "text": "सौख्यदा नवमे राजन्दशमे कर्मवृद्धिदा ॥ स्थिरा लाभगते ज्ञेया व्यये धनसमन्विता ॥ ११८ ॥",
+      "transliteration": "saukhyadā navame rājandaśame karmavṛddhidā || sthirā lābhagate jñeyā vyaye dhanasamanvitā || 118 ||",
+      "hash": "2e4bf565cdd7ae42c69c6bd117c10fd6db0f98910673493e02669217b4f285c3"
+    },
+    {
+      "verse": "119",
+      "verseId": "9.96.119",
+      "text": "जीवे धनाढ्या लग्नस्थे द्वितीये च तथा भवेत् ॥ दृढास्पदा तृतीये स्याच्चतुर्थे धनसंयुता ॥ ११९ ॥",
+      "transliteration": "jīve dhanāḍhyā lagnasthe dvitīye ca tathā bhavet || dṛḍhāspadā tṛtīye syāccaturthe dhanasaṃyutā || 119 ||",
+      "hash": "1d79635dc9ed0b1c59121177c596339b603ae26cc26c11d96780d7b361615857"
+    },
+    {
+      "verse": "120",
+      "verseId": "9.96.120",
+      "text": "पञ्चमे सुतदा प्रोक्ता षष्ठे शत्रुविनाशिनी ॥ सप्तमे राज्यदा कर्तुरष्टमे च समृद्धिदा ॥ १२० ॥",
+      "transliteration": "pañcame sutadā proktā ṣaṣṭhe śatruvināśinī || saptame rājyadā karturaṣṭame ca samṛddhidā || 120 ||",
+      "hash": "0d3dad6c30f09caa8a6aaff97dca3f48fa1e9751420d64e33adee90982bd9436"
+    },
+    {
+      "verse": "121",
+      "verseId": "9.96.121",
+      "text": "कीर्तिदा नवमे ज्ञेया दशमे च समृद्धिदा ॥ लाभस्थे लाभदा ज्ञेया व्यये लाभसमन्विता ॥ १२१ ॥",
+      "transliteration": "kīrtidā navame jñeyā daśame ca samṛddhidā || lābhasthe lābhadā jñeyā vyaye lābhasamanvitā || 121 ||",
+      "hash": "79de0ec1ea3cfea51ae6103de91461f92884ea9a3518275fefe906bb8733b757"
+    },
+    {
+      "verse": "122",
+      "verseId": "9.96.122",
+      "text": "लग्नस्थे निश्चला शुक्रे सर्वकामप्रदा भवेत् ॥ धनगे च धनं दद्यात्तृतीये भ्रातृवृद्धिदा ॥ १२२ ॥",
+      "transliteration": "lagnasthe niścalā śukre sarvakāmapradā bhavet || dhanage ca dhanaṃ dadyāttṛtīye bhrātṛvṛddhidā || 122 ||",
+      "hash": "061def1d3c55c0bdb22f59e63615a8e6c8005d18b8ecbe32a869a202ae3b2631"
+    },
+    {
+      "verse": "123",
+      "verseId": "9.96.123",
+      "text": "चतुर्थे सुभगा ज्ञेया पञ्चमे सुतवृद्धिदा ॥ षष्ठे पूज्या तथा लोके सप्तमे धनवृद्धिदा ॥ १२३ ॥",
+      "transliteration": "caturthe subhagā jñeyā pañcame sutavṛddhidā || ṣaṣṭhe pūjyā tathā loke saptame dhanavṛddhidā || 123 ||",
+      "hash": "75019c9752b00f559d3b9855d094208303aad43caf7df4816221b840ec3e44a1"
+    },
+    {
+      "verse": "124",
+      "verseId": "9.96.124",
+      "text": "अष्टमे सुखदा प्रोक्ता नवमे च सुखार्थदा ॥ दशमे लोककान्ता स्यादरिनाशस्तथायुगे ॥ १२४ ॥",
+      "transliteration": "aṣṭame sukhadā proktā navame ca sukhārthadā || daśame lokakāntā syādarināśastathāyuge || 124 ||",
+      "hash": "dafdda56e432b6da511c01689c14404342653bef9aeeb2296bfa11ab5729f129"
+    },
+    {
+      "verse": "125",
+      "verseId": "9.96.125",
+      "text": "तथा व्ययस्थे विज्ञेया सव्यया सधना तया ॥ मृत्युदा लग्नगे सौरौ दरिद्रा स्याद्द्वितीयगे ॥ १२५ ॥",
+      "transliteration": "tathā vyayasthe vijñeyā savyayā sadhanā tayā || mṛtyudā lagnage saurau daridrā syāddvitīyage || 125 ||",
+      "hash": "6ade97f52927c150cd94265811362782d71f2a0dd21d2b16fdfa96fc5eb7718d"
+    },
+    {
+      "verse": "126",
+      "verseId": "9.96.126",
+      "text": "तृतीये धनलाभाय चतुर्थे कर्तृमृत्युदा ॥ सुतगे सुतनाशः स्यादरिनाशस्तथारिगे ॥ १२६ ॥",
+      "transliteration": "tṛtīye dhanalābhāya caturthe kartṛmṛtyudā || sutage sutanāśaḥ syādarināśastathārige || 126 ||",
+      "hash": "bf05fb1c60679778d0f772659ad32c0925c54f65d4a6789f135ab22d0491fbdd"
+    },
+    {
+      "verse": "127",
+      "verseId": "9.96.127",
+      "text": "जायानाशस्तु जायास्थे मृत्युर्मृत्युगृहोपगे ॥ धर्मगे धर्महानिः स्यात्कर्मवृद्धिस्तु कर्मगे ॥ १२७ ॥",
+      "transliteration": "jāyānāśastu jāyāsthe mṛtyurmṛtyugṛhopage || dharmage dharmahāniḥ syātkarmavṛddhistu karmage || 127 ||",
+      "hash": "fb00a2f6e98681dd56665639dd07254798eb42d91dff13ec6f2fb012da9d129b"
+    },
+    {
+      "verse": "128",
+      "verseId": "9.96.128",
+      "text": "महीलाभस्तु लाभस्थे व्ययगे च व्ययो भवेत् ॥ शून्यं विवर्जयेत्केन्द्रं शुभाकेन्द्रे नियोजयेत ॥ १२८ ॥",
+      "transliteration": "mahīlābhastu lābhasthe vyayage ca vyayo bhavet || śūnyaṃ vivarjayetkendraṃ śubhākendre niyojayeta || 128 ||",
+      "hash": "1ee41802cce8718196395199eac21b706f5c48e5d10f60bfa0557c25900fc099"
+    },
+    {
+      "verse": "129",
+      "verseId": "9.96.129",
+      "text": "एवं ज्ञात्वा शुभं कालं प्रयत्नेन तु दैववित् ॥ छायाम्बुभिः प्रयत्नेन गृह्णीयादवधानतः ॥ १२९ ॥",
+      "transliteration": "evaṃ jñātvā śubhaṃ kālaṃ prayatnena tu daivavit || chāyāmbubhiḥ prayatnena gṛhṇīyādavadhānataḥ || 129 ||",
+      "hash": "80e554a2d45315965d262ee143a1eb292ea42ab0e35c3b0e9c8f15cbbc627ef7"
+    },
+    {
+      "verse": "130",
+      "verseId": "9.96.130",
+      "text": "शुभेऽह्नि पूर्वयन्त्रस्थं तत्कालं प्रतिमां स्वयम् ॥ समां तु पीठिकां गर्ते स्थपतिर्विनिवेशयेत् ॥ १३० ॥",
+      "transliteration": "śubhe'hni pūrvayantrasthaṃ tatkālaṃ pratimāṃ svayam || samāṃ tu pīṭhikāṃ garte sthapatirviniveśayet || 130 ||",
+      "hash": "f8362f0bef4eff2982cbc16f607087052a35ef4e5f28575f2697db0614d6cc07"
+    },
+    {
+      "verse": "131",
+      "verseId": "9.96.131",
+      "text": "तत्कालमेव कुर्वीत नाम चास्याः समाहितः ॥ स्वस्थां तां तु स्वनां नान्ते वैष्णवी प्रतिमा भवेत ॥ १३१ ॥",
+      "transliteration": "tatkālameva kurvīta nāma cāsyāḥ samāhitaḥ || svasthāṃ tāṃ tu svanāṃ nānte vaiṣṇavī pratimā bhaveta || 131 ||",
+      "hash": "33008c6b64a52b2edc32884147bd0d43ba67dbd20d4d04c5cf687d2f72629c05"
+    },
+    {
+      "verse": "132",
+      "verseId": "9.96.132",
+      "text": "केशवान्ताः स्त्रियः कार्या नाथान्तो ब्राह्मणो भवेत् ॥ ईश्वरान्ता हरस्योक्ता मिहिरान्ता रवेः स्मृता ॥ १३२ ॥",
+      "transliteration": "keśavāntāḥ striyaḥ kāryā nāthānto brāhmaṇo bhavet || īśvarāntā harasyoktā mihirāntā raveḥ smṛtā || 132 ||",
+      "hash": "c272df82bd523e3111fa83323c30fdc0ad59e134e2fa6db7ca7bbc41923019a4"
+    },
+    {
+      "verse": "133",
+      "verseId": "9.96.133",
+      "text": "अन्येषां देवनामान्ताः सुराणां प्रतिमाः स्मृताः ॥ सूक्ष्मा तु प्रतिमा कार्या द्वितीया चाधिवासने ॥ १३३ ॥",
+      "transliteration": "anyeṣāṃ devanāmāntāḥ surāṇāṃ pratimāḥ smṛtāḥ || sūkṣmā tu pratimā kāryā dvitīyā cādhivāsane || 133 ||",
+      "hash": "7a8161af0bad1db1051ce34a83b1762d0b14cdaf6629a796f84548335b4c42c3"
+    },
+    {
+      "verse": "134",
+      "verseId": "9.96.134",
+      "text": "चित्रकर्मकरा या च मृन्मयी या तथा भवेत् ॥ तस्याः पवित्रके कार्यं तथा चैवाधिवासनम् ॥ १३४ ॥",
+      "transliteration": "citrakarmakarā yā ca mṛnmayī yā tathā bhavet || tasyāḥ pavitrake kāryaṃ tathā caivādhivāsanam || 134 ||",
+      "hash": "f17f2fe3c9d8469524c8c55f68a2ffa78dcccfa4890ffd041a1daaa41b60ef55"
+    },
+    {
+      "verse": "135",
+      "verseId": "9.96.135",
+      "text": "संवत्सरं तु कर्तव्यं षण्मासानथ वा पुनः ॥ पक्षं द्वादशरात्रं वा सप्ताहं त्र्यहमेव वा ॥ १३५ ॥",
+      "transliteration": "saṃvatsaraṃ tu kartavyaṃ ṣaṇmāsānatha vā punaḥ || pakṣaṃ dvādaśarātraṃ vā saptāhaṃ tryahameva vā || 135 ||",
+      "hash": "209420dce83df68963e0f3bdba290b24509a5bca48b999fb07271c0d65758f95"
+    },
+    {
+      "verse": "136",
+      "verseId": "9.96.136",
+      "text": "एकाहमेकरात्रं वा यथावदधिवासनम् ॥ विभवेनातिमहता गीतैर्नृत्यैः सुशोभनैः ॥ १३६ ॥",
+      "transliteration": "ekāhamekarātraṃ vā yathāvadadhivāsanam || vibhavenātimahatā gītairnṛtyaiḥ suśobhanaiḥ || 136 ||",
+      "hash": "53d2f8a4fb5f37aad37a873fb853cd6a5dc6641caabed4ed5a676deb0de4b209"
+    },
+    {
+      "verse": "137",
+      "verseId": "9.96.137",
+      "text": "नित्यमम्बुप्रदानैश्च वह्निपूजाभिरेव च ॥ निजपुण्याहघोषेण कर्तव्यमधिवासनम् ॥ १३७ ॥",
+      "transliteration": "nityamambupradānaiśca vahnipūjābhireva ca || nijapuṇyāhaghoṣeṇa kartavyamadhivāsanam || 137 ||",
+      "hash": "b8c18bd66dd38cc75cd83194c03e94ba9d58daaba56cd918aa3f4b3edec5acaf"
+    },
+    {
+      "verse": "138",
+      "verseId": "9.96.138",
+      "text": "ततः प्रतिष्ठा कर्तव्या काले संवत्सरोचिते ॥ शुभे काले कृता सा तु परा वृद्धिकरी भवेत् ॥ १३८ ॥",
+      "transliteration": "tataḥ pratiṣṭhā kartavyā kāle saṃvatsarocite || śubhe kāle kṛtā sā tu parā vṛddhikarī bhavet || 138 ||",
+      "hash": "3e5f2777d2e379a9a5fb2a7e6b6086c08a70429fe6c06bc44ea2f3b7e9d96701"
+    },
+    {
+      "verse": "139",
+      "verseId": "9.96.139",
+      "text": "राज्ञां प्रजानां कर्तुश्च तथा कालविदो नृप ॥ ऋत्विजां च महाराज शुभकालकृता हिता ॥ १३९ ॥",
+      "transliteration": "rājñāṃ prajānāṃ kartuśca tathā kālavido nṛpa || ṛtvijāṃ ca mahārāja śubhakālakṛtā hitā || 139 ||",
+      "hash": "d571d4001aface07988e1f74abb804cf3418ab0df0b385ad5b1e2d0b101a000c"
+    },
+    {
+      "verse": "140",
+      "verseId": "9.96.140",
+      "text": "सुलक्षणा लक्षणसंयुता च देशे कृता शास्त्रविदा तु सम्यक् ॥ काले शुभे लोकसुखावहा स्यात्कर्तुः प्रशस्ता वरदानसौम्या ॥ १४० ॥",
+      "transliteration": "sulakṣaṇā lakṣaṇasaṃyutā ca deśe kṛtā śāstravidā tu samyak || kāle śubhe lokasukhāvahā syātkartuḥ praśastā varadānasaumyā || 140 ||",
+      "hash": "4ceecdf2da8ee99531e2bec102ecc912d7c2db3b421604624222dd6c31d168fa"
+    }
+  ],
+  "colophon": "इति श्रीविष्णुधर्मोत्तरे तृतीयखण्डे मार्कण्डेयवज्रसंवादे प्रतिष्ठाप्रतिमालक्षणकालनिर्देशो नाम षण्णवतितमोऽध्यायः ॥ ९६ ॥"
+}

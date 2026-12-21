@@ -1,0 +1,20 @@
+[Unit]
+Description=Yugala library discovery and Panini bridge
+After=network.target
+
+[Service]
+Type=simple
+User=ubuntu
+Group=ubuntu
+ExecStart=/usr/bin/python3 -B /opt/yugala-library/library_tools.py
+Environment=YUGALA_LIBRARY_DB=/var/lib/yugala-library/search.sqlite
+Restart=on-failure
+RestartSec=3
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=read-only
+MemoryMax=256M
+
+[Install]
+WantedBy=multi-user.target

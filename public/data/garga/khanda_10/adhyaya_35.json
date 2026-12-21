@@ -1,0 +1,368 @@
+{
+  "khanda": 10,
+  "khandaName": "अश्वमेधखण्डम्",
+  "khandaIast": "Aśvamedha-khaṇḍa",
+  "adhyaya": 35,
+  "title": "दानवैः सह युद्धे यादवानां जयम्",
+  "titleIast": "dānavaiḥ saha yuddhe yādavānāṃ jayam",
+  "totalVerses": 50,
+  "verses": [
+    {
+      "verse": "1",
+      "verseId": "10.35.1",
+      "text": "गर्ग उवाच ॥\nअथ वै तत्र सङ्ग्रामेऽनुशाल्वो दुर्मुखेन च ॥ युयुधे चेन्द्रनीलस्तु दुर्नेत्रेण दुरात्मना ॥ १ ॥",
+      "transliteration": "garga uvāca ||\natha vai tatra saṅgrāme'nuśālvo durmukhena ca || yuyudhe cendranīlastu durnetreṇa durātmanā || 1 ||",
+      "hash": "0211b52dd9d23692adb9413ed38f8d3342fffa149e3e1890a81847982eeff218",
+      "speaker": "गर्ग उवाच"
+    },
+    {
+      "verse": "2",
+      "verseId": "10.35.2",
+      "text": "हेमाङ्गदो दुर्मदेन दुःस्वभावेन सारणः ॥ एवं परस्परं युद्धं बभूव रणमण्डले ॥ २ ॥",
+      "transliteration": "hemāṅgado durmadena duḥsvabhāvena sāraṇaḥ || evaṃ parasparaṃ yuddhaṃ babhūva raṇamaṇḍale || 2 ||",
+      "hash": "0ded9d80b0c186110ff50bb113f79e5f371a742c686efb603598eb3496fa3919"
+    },
+    {
+      "verse": "3",
+      "verseId": "10.35.3",
+      "text": "सारणो गदया दैत्यं मारयामास वेगतः ॥ हेमाङ्गदस्त्रिभिर्बाणैस्तताड दुर्मदं मृधे ॥ ३ ॥",
+      "transliteration": "sāraṇo gadayā daityaṃ mārayāmāsa vegataḥ || hemāṅgadastribhirbāṇaistatāḍa durmadaṃ mṛdhe || 3 ||",
+      "hash": "c682cd32c6660e927e04b2b09c8381eb0053387291142ecad89bc0ed801158b0"
+    },
+    {
+      "verse": "4",
+      "verseId": "10.35.4",
+      "text": "स स्वबाणैर्मृधे तं तु सोऽपि शक्त्या जघान तम् ॥ इन्द्रनीलश्च दुर्नेत्रं जघान लीलया शैरैः ॥ ४ ॥",
+      "transliteration": "sa svabāṇairmṛdhe taṃ tu so'pi śaktyā jaghāna tam || indranīlaśca durnetraṃ jaghāna līlayā śairaiḥ || 4 ||",
+      "hash": "d3b8068b687a35e5390ba8bcd60e7d34f6a6ec0e2bf827f2826c157fe673f4b0"
+    },
+    {
+      "verse": "5",
+      "verseId": "10.35.5",
+      "text": "दुर्मुखं चानुशाल्वो वै चकार विरथं शरैः ॥ स चान्यं रथामारुह्य चक्रे तं विरथं शरैः ॥ ५ ॥",
+      "transliteration": "durmukhaṃ cānuśālvo vai cakāra virathaṃ śaraiḥ || sa cānyaṃ rathāmāruhya cakre taṃ virathaṃ śaraiḥ || 5 ||",
+      "hash": "7a52d475f4b57d62922dfeab39c7778aa27ed93073b463997ca0e4df700996b0"
+    },
+    {
+      "verse": "6",
+      "verseId": "10.35.6",
+      "text": "परिघेणानुशाल्वस्तु जघान दुर्मुखं मृधे ॥ दुर्नेत्रे दुःस्वभावे च दुर्मुखे दुर्मदे हते ॥ ६ ॥",
+      "transliteration": "parigheṇānuśālvastu jaghāna durmukhaṃ mṛdhe || durnetre duḥsvabhāve ca durmukhe durmade hate || 6 ||",
+      "hash": "fe4a5c5bb6b6af7f2193d8bd673e9e858206f0987b2b5c39c44bec83c9b56f47"
+    },
+    {
+      "verse": "7",
+      "verseId": "10.35.7",
+      "text": "अवशेषा दुद्रुवुर्वै दैत्याः प्राणपरीप्सया ॥ ततः पपात चाकाशाद्राजपुत्रश्च विभ्रमन् ॥ ७ ॥",
+      "transliteration": "avaśeṣā dudruvurvai daityāḥ prāṇaparīpsayā || tataḥ papāta cākāśādrājaputraśca vibhraman || 7 ||",
+      "hash": "750bda854baece0448c4d9fb381303e716c976e850c549443c7c057061ac6267"
+    },
+    {
+      "verse": "8",
+      "verseId": "10.35.8",
+      "text": "मूर्च्छितोऽभूद्रणे राजन्नुद्वमन् रुधिरं मुखात् ॥ रथश्चाङ्गारवत्तस्य भग्नोऽभूत्तुरगा हताः ॥ ८ ॥",
+      "transliteration": "mūrcchito'bhūdraṇe rājannudvaman rudhiraṃ mukhāt || rathaścāṅgāravattasya bhagno'bhūtturagā hatāḥ || 8 ||",
+      "hash": "388dd4c99f56989ac16e168093646999b3e0b1e20994913afc9bb4572bb20864"
+    },
+    {
+      "verse": "9",
+      "verseId": "10.35.9",
+      "text": "ततश्च बल्वलः क्रुद्धः पुत्रं दृष्ट्वा च मूर्च्छितम् ॥ मुमोच धनुषा बाणाननिरुद्धाय वेगतः ॥ ९ ॥",
+      "transliteration": "tataśca balvalaḥ kruddhaḥ putraṃ dṛṣṭvā ca mūrcchitam || mumoca dhanuṣā bāṇānaniruddhāya vegataḥ || 9 ||",
+      "hash": "e453474a735760be243737e429e768d0ce64dcf7c7bd475d25d8f1624874ec57"
+    },
+    {
+      "verse": "10",
+      "verseId": "10.35.10",
+      "text": "तानागतान्दश शरान्दृष्ट्वा रुक्मवतीसुतः ॥ स्वबाणैस्तीक्ष्णधारैश्च चिच्छेद स्वर्णभूषितैः ॥ १० ॥",
+      "transliteration": "tānāgatāndaśa śarāndṛṣṭvā rukmavatīsutaḥ || svabāṇaistīkṣṇadhāraiśca ciccheda svarṇabhūṣitaiḥ || 10 ||",
+      "hash": "6569052e5cb0102f4841e85b7eebf9c7c6cadf734460b06cef2708073a64a189"
+    },
+    {
+      "verse": "11",
+      "verseId": "10.35.11",
+      "text": "ततो दैत्यो रुषाविष्टश्चापे धृत्वा पुनः शरम् ॥ उवाच माधवं युद्धे प्रद्युम्नं शकुनिर्यथा ॥ ११ ॥",
+      "transliteration": "tato daityo ruṣāviṣṭaścāpe dhṛtvā punaḥ śaram || uvāca mādhavaṃ yuddhe pradyumnaṃ śakuniryathā || 11 ||",
+      "hash": "7345ef24f277103085292088dafbdb439349bc5e626b996e0d56b870c530334b"
+    },
+    {
+      "verse": "12",
+      "verseId": "10.35.12",
+      "text": "बल्वल उवाच ॥\nअनेन बाणेन यदुप्रवीर धनुर्धरं त्वां रणमानिनं च ॥ मृधे हनिष्ये न वदाम्यसत्यं रक्षस्व प्राणान्यदि जीवितेच्छा ॥ १२ ॥",
+      "transliteration": "balvala uvāca ||\nanena bāṇena yadupravīra dhanurdharaṃ tvāṃ raṇamāninaṃ ca || mṛdhe haniṣye na vadāmyasatyaṃ rakṣasva prāṇānyadi jīvitecchā || 12 ||",
+      "hash": "50e7ad11d3ca40a0a7f0eba666f41d9aa1ed99f9d8a5019bd1cad8b25f018d6c",
+      "speaker": "बल्वल उवाच"
+    },
+    {
+      "verse": "13",
+      "verseId": "10.35.13",
+      "text": "सोऽपि श्रुत्वा स्वकोदण्डे शरमेकं निधाय च ॥ प्रत्याह प्रहसन्वाक्यं प्रद्युम्नः शकुनिं यथा ॥ १३ ॥",
+      "transliteration": "so'pi śrutvā svakodaṇḍe śaramekaṃ nidhāya ca || pratyāha prahasanvākyaṃ pradyumnaḥ śakuniṃ yathā || 13 ||",
+      "hash": "4a1f3b79d55de3af278391e104b0fdf98e2e2ca13831dd94e1b0bab64c813d2c"
+    },
+    {
+      "verse": "14",
+      "verseId": "10.35.14",
+      "text": "अनिरुद्ध उवाच ॥\nकः केन हन्यते जन्तुस्तथा कः केन रक्ष्यते ॥ हनिष्यति सदा कालस्तथा रक्षति दुःखतः ॥ १४ ॥",
+      "transliteration": "aniruddha uvāca ||\nkaḥ kena hanyate jantustathā kaḥ kena rakṣyate || haniṣyati sadā kālastathā rakṣati duḥkhataḥ || 14 ||",
+      "hash": "312742ed877d2f1b4f2ecb25fd6d6629d924c7447ce537461ea6b01ee89b5f8e",
+      "speaker": "अनिरुद्ध उवाच"
+    },
+    {
+      "verse": "15",
+      "verseId": "10.35.15",
+      "text": "अहं करोमि कर्ताहं हर्ताहं पालकोऽप्यहम् ॥ यो वदेच्चेदृशं वाक्यं स विनश्यति कालतः ॥ १५ ॥",
+      "transliteration": "ahaṃ karomi kartāhaṃ hartāhaṃ pālako'pyaham || yo vadeccedṛśaṃ vākyaṃ sa vinaśyati kālataḥ || 15 ||",
+      "hash": "3568e16ce44c2cc1c7a848f61d09bb23898b9be1693f6cc3ccac4fa7304fe1a9"
+    },
+    {
+      "verse": "16",
+      "verseId": "10.35.16",
+      "text": "नाहं त्वां तु विजेष्यामि न विजेष्यसि त्वं तु माम् ॥ त्वां मां जेष्यति विश्वात्मा कालोरूपो जगत्पतिः ॥ १६ ॥",
+      "transliteration": "nāhaṃ tvāṃ tu vijeṣyāmi na vijeṣyasi tvaṃ tu mām || tvāṃ māṃ jeṣyati viśvātmā kālorūpo jagatpatiḥ || 16 ||",
+      "hash": "652fa0756b472fd84eb239ad843890daa5117bf6396075367e28cdccd0578c80"
+    },
+    {
+      "verse": "17",
+      "verseId": "10.35.17",
+      "text": "न जाने कस्य कुरुते जयं वा च पराजयम् ॥ कालस्तं मनसा वन्दे विजयार्थे च दानव ॥ १७ ॥",
+      "transliteration": "na jāne kasya kurute jayaṃ vā ca parājayam || kālastaṃ manasā vande vijayārthe ca dānava || 17 ||",
+      "hash": "594f4d5ebba7deb5e7e04b0bad40eb329c8aca78c355a3b80c93b735de54a4c5"
+    },
+    {
+      "verse": "18",
+      "verseId": "10.35.18",
+      "text": "तस्मादेव हि मनसा कालं हि बलिनां वरम् ॥ मद्वाक्याच्च महाऽज्ञानं विहाय त्वं रणं कुरु ॥ १८ ॥",
+      "transliteration": "tasmādeva hi manasā kālaṃ hi balināṃ varam || madvākyācca mahā'jñānaṃ vihāya tvaṃ raṇaṃ kuru || 18 ||",
+      "hash": "6e6d9394de6b7b6c0b06d49de0d1df431054d96e01c43930696fe22be562ed4e"
+    },
+    {
+      "verse": "19",
+      "verseId": "10.35.19",
+      "text": "इति तस्य वचः श्रुत्वा बल्वलो विस्मयान्वितः ॥ तमाह तोषितः प्रीतो यथा त्वाष्ट्रो मरुत्पतिम् ॥ १९ ॥",
+      "transliteration": "iti tasya vacaḥ śrutvā balvalo vismayānvitaḥ || tamāha toṣitaḥ prīto yathā tvāṣṭro marutpatim || 19 ||",
+      "hash": "cb80b99c2f4e393e880650f6eb6125663a381500dbbeb2f8dcbd6762b34974b3"
+    },
+    {
+      "verse": "20",
+      "verseId": "10.35.20",
+      "text": "बल्वल उवाच ॥\nकर्म प्रधानं भूमध्ये कर्मैव गुरुरीश्वरः ॥ उच्चावचत्वं भवति कर्मणा वै यदूत्तम ॥ २० ॥",
+      "transliteration": "balvala uvāca ||\nkarma pradhānaṃ bhūmadhye karmaiva gururīśvaraḥ || uccāvacatvaṃ bhavati karmaṇā vai yadūttama || 20 ||",
+      "hash": "01d1120b822f3f8c196eeba605e4b3c3a959b75558dd3e9b49a5311df260048d",
+      "speaker": "बल्वल उवाच"
+    },
+    {
+      "verse": "21",
+      "verseId": "10.35.21",
+      "text": "सहस्रेषु गवां वत्सः यथा विन्दति मातरम् ॥ तथा शुभाशुभं येन कृतं तिष्ठत्सु पश्यति ॥ २१ ॥",
+      "transliteration": "sahasreṣu gavāṃ vatsaḥ yathā vindati mātaram || tathā śubhāśubhaṃ yena kṛtaṃ tiṣṭhatsu paśyati || 21 ||",
+      "hash": "58472b9d79a2e03bfe0a24b502957f5351bc9e9c9906d90ceb140b2a772c8539"
+    },
+    {
+      "verse": "22",
+      "verseId": "10.35.22",
+      "text": "ततो जेष्यामि सङ्ग्रामे भवन्तं दृढकर्मणा ॥ मया कृतश्च शपथः प्रतीकारं कुरु त्वरम् ॥ २२ ॥",
+      "transliteration": "tato jeṣyāmi saṅgrāme bhavantaṃ dṛḍhakarmaṇā || mayā kṛtaśca śapathaḥ pratīkāraṃ kuru tvaram || 22 ||",
+      "hash": "dfb8809fb612f8191fb00081ca477cafa29123bec37e941202d07631ab521869"
+    },
+    {
+      "verse": "23",
+      "verseId": "10.35.23",
+      "text": "अनिरुद्ध उवाच ॥\nप्रधानं मन्यसे कर्म विना कालेन तत्फलम् ॥ न विद्यते यथा पाके कृते स्याद्विघ्नता क्वचित् ॥ २३ ॥",
+      "transliteration": "aniruddha uvāca ||\npradhānaṃ manyase karma vinā kālena tatphalam || na vidyate yathā pāke kṛte syādvighnatā kvacit || 23 ||",
+      "hash": "b3225f68e2307204f40bac448cefb25f6d007ca7559edbea972409fb86026a29",
+      "speaker": "अनिरुद्ध उवाच"
+    },
+    {
+      "verse": "24",
+      "verseId": "10.35.24",
+      "text": "पाकप्रकारे पाकश्च विना कर्त्रा न जायते ॥ तस्माद्वदन्ति कर्तारं कर्मकालात्परं वरम् ॥ २४ ॥",
+      "transliteration": "pākaprakāre pākaśca vinā kartrā na jāyate || tasmādvadanti kartāraṃ karmakālātparaṃ varam || 24 ||",
+      "hash": "e6ec57a193e1849d5bc1bb72b43a07d6b9cece2057c59ee59df8a810b2653a5b"
+    },
+    {
+      "verse": "25",
+      "verseId": "10.35.25",
+      "text": "स कर्ता कृष्णचन्द्रस्तु गोलोकेशः परात्परः ॥ येन वै निर्मिताः सर्वे ब्रह्मविष्णुशिवादयः ॥ २५ ॥",
+      "transliteration": "sa kartā kṛṣṇacandrastu golokeśaḥ parātparaḥ || yena vai nirmitāḥ sarve brahmaviṣṇuśivādayaḥ || 25 ||",
+      "hash": "4c56e19be948b02e4a07ae4da85d479526ffe47addb3c2405b0788a3cb5459f6"
+    },
+    {
+      "verse": "26",
+      "verseId": "10.35.26",
+      "text": "बल्वल उवाच ॥\nश्रीकृष्णपौत्र धन्यस्त्वमृषीन् वाक्यैर्विडम्बयन् ॥ त्रिभिर्गुणैः पृथग्भूतः स्वभावो दुस्त्यजो नृणाम् ॥ २६ ॥",
+      "transliteration": "balvala uvāca ||\nśrīkṛṣṇapautra dhanyastvamṛṣīn vākyairviḍambayan || tribhirguṇaiḥ pṛthagbhūtaḥ svabhāvo dustyajo nṛṇām || 26 ||",
+      "hash": "a0237a259334821ac29495a7380265de9dc7b44a3f6f965fc27b39df2a89ed63",
+      "speaker": "बल्वल उवाच"
+    },
+    {
+      "verse": "27",
+      "verseId": "10.35.27",
+      "text": "सावधानतया चाद्य पश्य प्राणहरं शरम् ॥ सम्प्राप्तं यादवश्रेष्ठ कृत्वा युद्धे मनः स्वकम् ॥ २७ ॥",
+      "transliteration": "sāvadhānatayā cādya paśya prāṇaharaṃ śaram || samprāptaṃ yādavaśreṣṭha kṛtvā yuddhe manaḥ svakam || 27 ||",
+      "hash": "5cad1c14493e69899a901dfff62971fbcf96e68e6d1734df459ff817aa812887"
+    },
+    {
+      "verse": "28",
+      "verseId": "10.35.28",
+      "text": "इत्युक्त्वा व्यसृजन्मायां स्वबाणेन मयस्य च ॥ तदाभवत्तमस्तीव्रं तत्र कोऽपि न लक्ष्यते ॥ २८ ॥",
+      "transliteration": "ityuktvā vyasṛjanmāyāṃ svabāṇena mayasya ca || tadābhavattamastīvraṃ tatra ko'pi na lakṣyate || 28 ||",
+      "hash": "e6d913bb95f9fea90d7caeb1314dba2ad681dc5c30b5351a639f7b83e90649c2"
+    },
+    {
+      "verse": "29",
+      "verseId": "10.35.29",
+      "text": "न च स्वीयो न पारक्यो विदामास जनान्बहून् ॥ शिलाः पर्वततुङ्गाभाः पतन्ति सुभटोपरि ॥ २९ ॥",
+      "transliteration": "na ca svīyo na pārakyo vidāmāsa janānbahūn || śilāḥ parvatatuṅgābhāḥ patanti subhaṭopari || 29 ||",
+      "hash": "ec837cb248e53efb7c11d12c94051c38f4828c2158889bcaf4432fd268666b81"
+    },
+    {
+      "verse": "30",
+      "verseId": "10.35.30",
+      "text": "वार्भिर्हताश्च सर्वेऽपि व्याकुलाश्च समन्ततः ॥ विद्युतो विलसन्त्यत्र गर्जन्ति वारिदा भृशम् ॥ ३० ॥",
+      "transliteration": "vārbhirhatāśca sarve'pi vyākulāśca samantataḥ || vidyuto vilasantyatra garjanti vāridā bhṛśam || 30 ||",
+      "hash": "f617f84300327e6a802779bf56c01899fa0a57ac4564361496df3f5142a99d92"
+    },
+    {
+      "verse": "31",
+      "verseId": "10.35.31",
+      "text": "वर्षन्ति रुधिरं चोष्णं मुञ्चन्ति सशकृञ्जलम् ॥ गगनात्पतमानानि कबन्धानि शिरांसि च ॥ ३१ ॥",
+      "transliteration": "varṣanti rudhiraṃ coṣṇaṃ muñcanti saśakṛñjalam || gaganātpatamānāni kabandhāni śirāṃsi ca || 31 ||",
+      "hash": "1032dbe9d03394b9a9510f745db964ec2bdf39471f993a05b15f86d93ffe7786"
+    },
+    {
+      "verse": "32",
+      "verseId": "10.35.32",
+      "text": "तदा व्याकुलिताः सर्वे परस्परभयातुराः ॥ पलायनपरा जाताः सङ्ग्रामे च यदूत्तमाः ॥ ३२ ॥",
+      "transliteration": "tadā vyākulitāḥ sarve parasparabhayāturāḥ || palāyanaparā jātāḥ saṅgrāme ca yadūttamāḥ || 32 ||",
+      "hash": "237f2e4ade6e541cb4fa811516503ddc2acd9f26d8be43a9e6713877ad1ef3b0"
+    },
+    {
+      "verse": "33",
+      "verseId": "10.35.33",
+      "text": "तदानिरुद्धः प्रधने स्मृत्वा कृष्णपदद्वयम् ॥ मायां तां स विधूयाथ मोहनास्त्रेण लीलया ॥ ३३ ॥",
+      "transliteration": "tadāniruddhaḥ pradhane smṛtvā kṛṣṇapadadvayam || māyāṃ tāṃ sa vidhūyātha mohanāstreṇa līlayā || 33 ||",
+      "hash": "2a93252c1e7b8d5db6b89634186a50629a7cfdfee76d70925e889cb1b128e815"
+    },
+    {
+      "verse": "34",
+      "verseId": "10.35.34",
+      "text": "तदा दिशः प्रसेदुस्ताः सूर्यस्त्वपरिवेषवान् ॥ मेघा यथागतं याताश्चपलाः शान्तिमागताः ॥ ३४ ॥",
+      "transliteration": "tadā diśaḥ prasedustāḥ sūryastvapariveṣavān || meghā yathāgataṃ yātāścapalāḥ śāntimāgatāḥ || 34 ||",
+      "hash": "b06cfad9ddf5a66cbb2cfe64940d885bd302d00b499e4100007e60ac104a2549"
+    },
+    {
+      "verse": "35",
+      "verseId": "10.35.35",
+      "text": "तदा दैत्यश्च पुरतो दृश्यते दानवैर्युतः ॥ नानायुधधरो राजन्मायावी चण्डविक्रमः ॥ ३५ ॥",
+      "transliteration": "tadā daityaśca purato dṛśyate dānavairyutaḥ || nānāyudhadharo rājanmāyāvī caṇḍavikramaḥ || 35 ||",
+      "hash": "c0b1b87b0f2d8a6e6b0bdfcd59c1d3e498a64d3bc93c9a78de131b628f480302"
+    },
+    {
+      "verse": "36",
+      "verseId": "10.35.36",
+      "text": "ब्रह्मास्त्रं सन्दधे क्रुद्धो यादवानां वधाय च ॥ ब्रह्मास्त्रेण तु ब्रह्मास्त्रं जहार माधवः पुनः ॥ ३६ ॥",
+      "transliteration": "brahmāstraṃ sandadhe kruddho yādavānāṃ vadhāya ca || brahmāstreṇa tu brahmāstraṃ jahāra mādhavaḥ punaḥ || 36 ||",
+      "hash": "dac7031517e27aabe96a41458af9a65720b088ea4eccc8433b495e295036b5ae"
+    },
+    {
+      "verse": "37",
+      "verseId": "10.35.37",
+      "text": "ततश्च बल्वलः क्रुद्धो गान्धर्वीं मोहिनीं पराम् ॥ विजयार्थे च सङ्ग्रामे मायां सोऽपि चकार ह ॥ ३७ ॥",
+      "transliteration": "tataśca balvalaḥ kruddho gāndharvīṃ mohinīṃ parām || vijayārthe ca saṅgrāme māyāṃ so'pi cakāra ha || 37 ||",
+      "hash": "ed2ba30a5f17c666a71e69f8add5b3ab697f2fd3bf3bdcb93c0b6226b0489116"
+    },
+    {
+      "verse": "38",
+      "verseId": "10.35.38",
+      "text": "गन्धर्वनगरं यत्र दृश्यते नृपसत्तम ॥ न दृश्यते च सङ्ग्रामः स्वर्णसौधानि कोटिशः ॥ ३८ ॥",
+      "transliteration": "gandharvanagaraṃ yatra dṛśyate nṛpasattama || na dṛśyate ca saṅgrāmaḥ svarṇasaudhāni koṭiśaḥ || 38 ||",
+      "hash": "a0f3fabab52885e08607dd5d138d145d210a1993a70e81ab3d6a1182fba27c35"
+    },
+    {
+      "verse": "39",
+      "verseId": "10.35.39",
+      "text": "बभूवुस्तत्र गन्धर्व्यो नृत्यन्त्यो गानतत्पराः ॥ वीणातालमृदङ्गैश्च कलकण्ठैश्च कन्दुकैः ॥ ३९ ॥",
+      "transliteration": "babhūvustatra gandharvyo nṛtyantyo gānatatparāḥ || vīṇātālamṛdaṅgaiśca kalakaṇṭhaiśca kandukaiḥ || 39 ||",
+      "hash": "8e84c98557067e67f1ba4aa073559d3b58e94e123661e1c1a289395818a3c141"
+    },
+    {
+      "verse": "40",
+      "verseId": "10.35.40",
+      "text": "हावभावकटाक्षैश्च कटिवेणीनिदर्शनैः ॥ तोषयन्त्यो जनान्सर्वान्सुन्दर्यः कञ्जलोचनाः ॥ ४० ॥",
+      "transliteration": "hāvabhāvakaṭākṣaiśca kaṭiveṇīnidarśanaiḥ || toṣayantyo janānsarvānsundaryaḥ kañjalocanāḥ || 40 ||",
+      "hash": "7f4fd414bc685b73088dfb69792a6f1848a03da9807af8f545b21012e30d5486"
+    },
+    {
+      "verse": "41",
+      "verseId": "10.35.41",
+      "text": "तासां दृष्ट्वा च सौन्दर्यं यादवाः स्मरविह्वलाः ॥ ऊचुः परस्परं सर्वे धृत्वा शस्त्राणि भूतले ॥ ४१ ॥",
+      "transliteration": "tāsāṃ dṛṣṭvā ca saundaryaṃ yādavāḥ smaravihvalāḥ || ūcuḥ parasparaṃ sarve dhṛtvā śastrāṇi bhūtale || 41 ||",
+      "hash": "f877f95b99fc453f5631931e6f3e1ae6c1e84cc930937da34c33099576613447"
+    },
+    {
+      "verse": "42",
+      "verseId": "10.35.42",
+      "text": "वयं कुत्रागताः सर्वे स्वर्लोके किं तु दैवतः ॥ यत्र नृत्यन्ति सुन्दर्यः कलकण्ठ्यो मनोहराः ॥ ४२ ॥",
+      "transliteration": "vayaṃ kutrāgatāḥ sarve svarloke kiṃ tu daivataḥ || yatra nṛtyanti sundaryaḥ kalakaṇṭhyo manoharāḥ || 42 ||",
+      "hash": "f8dbf7d145d220738e2f5519570019756a6674b60288972f62b02e2a61ad1137"
+    },
+    {
+      "verse": "43",
+      "verseId": "10.35.43",
+      "text": "आसां लावण्यजलधौ वयं मग्नाः स्मरातुराः ॥ कथं भविष्यति जयो रणं चात्र न दृश्यते ॥ ४३ ॥",
+      "transliteration": "āsāṃ lāvaṇyajaladhau vayaṃ magnāḥ smarāturāḥ || kathaṃ bhaviṣyati jayo raṇaṃ cātra na dṛśyate || 43 ||",
+      "hash": "b31860c2878fb34e1d28350c38b96c310de84bae247bd5256b83756e7a8c068c"
+    },
+    {
+      "verse": "44",
+      "verseId": "10.35.44",
+      "text": "इति ब्रुवत्सु सर्वेषु बल्वलः क्रोधपूरितः ॥ शीघ्रं निस्त्रिंशमादय हन्तुं सर्वान्समाययौ ॥ ४४ ॥",
+      "transliteration": "iti bruvatsu sarveṣu balvalaḥ krodhapūritaḥ || śīghraṃ nistriṃśamādaya hantuṃ sarvānsamāyayau || 44 ||",
+      "hash": "dcf92c14c6a72544e667a623cf70f53a8b13623393db11ff7d9a06d917746981"
+    },
+    {
+      "verse": "45",
+      "verseId": "10.35.45",
+      "text": "आगत्य खड्गेन यदुप्रवीरान्विमोहितान्सोऽपि सहस्रशश्च ॥ जघान युद्धे यदि ते निपेतुर्दृष्ट्वानिरुद्धस्तु रुषा तमूचे ॥ ४५ ॥",
+      "transliteration": "āgatya khaḍgena yadupravīrānvimohitānso'pi sahasraśaśca || jaghāna yuddhe yadi te nipeturdṛṣṭvāniruddhastu ruṣā tamūce || 45 ||",
+      "hash": "665e2e355ed0e64ba4e89aa6e6da29342e2544118478610800c1de6abd3f9b68"
+    },
+    {
+      "verse": "46",
+      "verseId": "10.35.46",
+      "text": "किं करिष्यसि सङ्ग्रामेऽधर्मं सद्भिर्विगर्हितम् ॥ मोहितानां मारणे च न श्लाघा ते भविष्यति ॥ ४६ ॥",
+      "transliteration": "kiṃ kariṣyasi saṅgrāme'dharmaṃ sadbhirvigarhitam || mohitānāṃ māraṇe ca na ślāghā te bhaviṣyati || 46 ||",
+      "hash": "a5edd973db4f155d93bf217293676d1d5b67cb4fb7cc85ed00bbb8d2bcced4d7"
+    },
+    {
+      "verse": "47",
+      "verseId": "10.35.47",
+      "text": "यदि शक्तिः शरीरेऽस्ति मया सार्धं रणं कुरु ॥ इति तद्वाक्यमाकर्ण्य बल्वलो बलदर्पितः ॥ आजगाम पदातिर्वै खड्गचर्मधरो नदन् ॥ ४७ ॥",
+      "transliteration": "yadi śaktiḥ śarīre'sti mayā sārdhaṃ raṇaṃ kuru || iti tadvākyamākarṇya balvalo baladarpitaḥ || ājagāma padātirvai khaḍgacarmadharo nadan || 47 ||",
+      "hash": "470908190dd0d53ec3063f1bb3d3040ee0cd9293bc0131252292e45cac6f95b2"
+    },
+    {
+      "verse": "48",
+      "verseId": "10.35.48",
+      "text": "तमापतन्तं स निरीक्ष्य रोषाद्रथादवप्लुत्य मनोजपुत्रः ॥ कृतान्तदण्डेन जघान दैत्यं यथा महेन्द्रो भिदुरेण शैलम् ॥ ४८ ॥",
+      "transliteration": "tamāpatantaṃ sa nirīkṣya roṣādrathādavaplutya manojaputraḥ || kṛtāntadaṇḍena jaghāna daityaṃ yathā mahendro bhidureṇa śailam || 48 ||",
+      "hash": "47c6588e010d86516600e8f1c871941216093c980177bb06727abca47f22c864"
+    },
+    {
+      "verse": "49",
+      "verseId": "10.35.49",
+      "text": "निर्भिन्नहृदयो दैत्यः पपात चालयन्महीम् ॥ चतुर्वासरपर्यन्न्तं मूर्च्छितोऽभूद्रणाङ्गणे ॥ ४९ ॥",
+      "transliteration": "nirbhinnahṛdayo daityaḥ papāta cālayanmahīm || caturvāsaraparyanntaṃ mūrcchito'bhūdraṇāṅgaṇe || 49 ||",
+      "hash": "ad6e4d9baa854f364286403a737550f00b4e290412a618c92088a3bf2d65fcf4"
+    },
+    {
+      "verse": "50",
+      "verseId": "10.35.50",
+      "text": "तदा निपतिते दैत्ये माया शान्तिं गता स्वतः ॥ युद्धं प्रदृश्यते तत्र यादवा विस्मयं गताः ॥ ५० ॥",
+      "transliteration": "tadā nipatite daitye māyā śāntiṃ gatā svataḥ || yuddhaṃ pradṛśyate tatra yādavā vismayaṃ gatāḥ || 50 ||",
+      "hash": "9a6198144cce0c04487d17a2ad04906480cb5b3e2dcef727c8f22c937ae2b139"
+    }
+  ],
+  "colophon": "इति श्रीगर्गसंहितायां हयमेधखण्डे ऽनिरुद्धजयो नाम पञ्चत्रिंशोऽध्यायः ॥ ३५ ॥"
+}

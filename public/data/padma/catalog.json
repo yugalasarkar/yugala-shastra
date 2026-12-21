@@ -1,0 +1,59 @@
+{
+  "id": "padma-purana",
+  "title": "श्रीपद्ममहापुराणम्",
+  "titleIast": "Śrī Padma Mahāpurāṇa",
+  "totalKhandas": 7,
+  "totalAdhyayas": 693,
+  "totalVerses": 49725,
+  "khandas": [
+    {
+      "id": 1,
+      "name": "सृष्टिखण्डः (Sṛṣṭi-khaṇḍa)",
+      "totalAdhyayas": 82,
+      "totalVerses": 11523,
+      "description": "सृष्टिखण्डः — 82 अध्यायाः, 11523 श्लोकाः।"
+    },
+    {
+      "id": 2,
+      "name": "भूमिखण्डः (Bhūmi-khaṇḍa)",
+      "totalAdhyayas": 125,
+      "totalVerses": 6514,
+      "description": "भूमिखण्डः — 125 अध्यायाः, 6514 श्लोकाः।"
+    },
+    {
+      "id": 3,
+      "name": "स्वर्गखण्डः (Svarga-khaṇḍa)",
+      "totalAdhyayas": 62,
+      "totalVerses": 3115,
+      "description": "स्वर्गखण्डः — 62 अध्यायाः, 3115 श्लोकाः।"
+    },
+    {
+      "id": 4,
+      "name": "ब्रह्मखण्डः (Brahma-khaṇḍa)",
+      "totalAdhyayas": 26,
+      "totalVerses": 1068,
+      "description": "ब्रह्मखण्डः — 26 अध्यायाः, 1068 श्लोकाः।"
+    },
+    {
+      "id": 5,
+      "name": "पातालखण्डः (Pātāla-khaṇḍa)",
+      "totalAdhyayas": 117,
+      "totalVerses": 9485,
+      "description": "पातालखण्डः — 117 अध्यायाः, 9485 श्लोकाः।"
+    },
+    {
+      "id": 6,
+      "name": "उत्तरखण्डः (Uttara-khaṇḍa)",
+      "totalAdhyayas": 255,
+      "totalVerses": 14842,
+      "description": "उत्तरखण्डः — 255 अध्यायाः, 14842 श्लोकाः।"
+    },
+    {
+      "id": 7,
+      "name": "क्रियायोगसारखण्डः (Kriyāyogasāra-khaṇḍa)",
+      "totalAdhyayas": 26,
+      "totalVerses": 3178,
+      "description": "क्रियायोगसारखण्डः — 26 अध्यायाः, 3178 श्लोकाः।"
+    }
+  ]
+}

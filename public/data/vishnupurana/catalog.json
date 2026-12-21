@@ -1,0 +1,73 @@
+{
+  "id": "visnu-purana",
+  "title": "श्रीविष्णुमहापुराणम्",
+  "titleIast": "Śrī Viṣṇu Mahāpurāṇa",
+  "totalKhandas": 9,
+  "totalAdhyayas": 933,
+  "totalVerses": 27833,
+  "khandas": [
+    {
+      "id": 1,
+      "name": "पूर्वभागः — प्रथमांशः (Pūrvabhāga · Prathamāṃśa)",
+      "totalAdhyayas": 22,
+      "totalVerses": 1411,
+      "description": "पूर्वभागः — प्रथमांशः — 22 अध्यायाः, 1411 श्लोकाः।"
+    },
+    {
+      "id": 2,
+      "name": "पूर्वभागः — द्वितीयांशः (Pūrvabhāga · Dvitīyāṃśa)",
+      "totalAdhyayas": 16,
+      "totalVerses": 787,
+      "description": "पूर्वभागः — द्वितीयांशः — 16 अध्यायाः, 787 श्लोकाः।"
+    },
+    {
+      "id": 3,
+      "name": "पूर्वभागः — तृतीयांशः (Pūrvabhāga · Tṛtīyāṃśa)",
+      "totalAdhyayas": 18,
+      "totalVerses": 837,
+      "description": "पूर्वभागः — तृतीयांशः — 18 अध्यायाः, 837 श्लोकाः।"
+    },
+    {
+      "id": 4,
+      "name": "पूर्वभागः — चतुर्थांशः (Pūrvabhāga · Caturthāṃśa)",
+      "totalAdhyayas": 24,
+      "totalVerses": 1115,
+      "description": "पूर्वभागः — चतुर्थांशः — 24 अध्यायाः, 1115 श्लोकाः।"
+    },
+    {
+      "id": 5,
+      "name": "पूर्वभागः — पञ्चमांशः (Pūrvabhāga · Pañcamāṃśa)",
+      "totalAdhyayas": 38,
+      "totalVerses": 1517,
+      "description": "पूर्वभागः — पञ्चमांशः — 38 अध्यायाः, 1517 श्लोकाः।"
+    },
+    {
+      "id": 6,
+      "name": "पूर्वभागः — षष्ठांशः (Pūrvabhāga · Ṣaṣṭhāṃśa)",
+      "totalAdhyayas": 8,
+      "totalVerses": 498,
+      "description": "पूर्वभागः — षष्ठांशः — 8 अध्यायाः, 498 श्लोकाः।"
+    },
+    {
+      "id": 7,
+      "name": "उत्तरभागः (विष्णुधर्मोत्तरम्) — प्रथमखण्डः (Uttarabhāga · Viṣṇudharmottara Prathama-khaṇḍa)",
+      "totalAdhyayas": 269,
+      "totalVerses": 8151,
+      "description": "उत्तरभागः (विष्णुधर्मोत्तरम्) — प्रथमखण्डः — 269 अध्यायाः, 8151 श्लोकाः।"
+    },
+    {
+      "id": 8,
+      "name": "उत्तरभागः (विष्णुधर्मोत्तरम्) — द्वितीयखण्डः (Uttarabhāga · Viṣṇudharmottara Dvitīya-khaṇḍa)",
+      "totalAdhyayas": 183,
+      "totalVerses": 6096,
+      "description": "उत्तरभागः (विष्णुधर्मोत्तरम्) — द्वितीयखण्डः — 183 अध्यायाः, 6096 श्लोकाः।"
+    },
+    {
+      "id": 9,
+      "name": "उत्तरभागः (विष्णुधर्मोत्तरम्) — तृतीयखण्डः (Uttarabhāga · Viṣṇudharmottara Tṛtīya-khaṇḍa)",
+      "totalAdhyayas": 355,
+      "totalVerses": 7421,
+      "description": "उत्तरभागः (विष्णुधर्मोत्तरम्) — तृतीयखण्डः — 355 अध्यायाः, 7421 श्लोकाः।"
+    }
+  ]
+}

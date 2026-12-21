@@ -1,0 +1,686 @@
+[
+  {
+    "chapter": 1,
+    "title": "Arjuna Vishada Yoga",
+    "sanskritTitle": "अर्जुनविषादयोगः",
+    "englishTitle": "Observing the Armies on the Battlefield of Kurukshetra",
+    "invocation": "धर्मक्षेत्रे कुरुक्षेत्रे समवेता युयुत्सवः। मामकाः पाण्डवाश्चैव किमकुर्वत सञ्जय ॥",
+    "transliteration": "dharmakṣetre kurukṣetre samavetā yuyutsavaḥ | māmakāḥ pāṇḍavāścaiva kimakurvata sañjaya ||",
+    "sha256Hash": "0x3db1a1b212218e87ee06205174082f8e0c466d208a6c39028c7f1259342faf74",
+    "anchorTxHash": "0xc80da62efa6ae6f2fd0d06d99fd31305591b747270a8ffc63c704cd779ad6107",
+    "anchorBlock": 109,
+    "masterTxHash": "0xeed29f57b2f2122798c3c7281413c4e950016d9c855d1d6946b9e62f725948d6",
+    "masterMerkleRoot": "60267187867bbd3ebbfc490e2ae3dead91ae2740ed331aea759876f073bba935",
+    "merkleProof": [
+      {
+        "position": "right",
+        "hash": "0xafaf470eb5fcd876196c1ed58d8c4b7cd9c78b63074e8d9a456e68d372d6b935"
+      },
+      {
+        "position": "right",
+        "hash": "0xa0df132e56be72765d2a3ad4564ed934216f19ca4f9e7f923c276bd5b57c686a"
+      },
+      {
+        "position": "right",
+        "hash": "0x7f9bbb3a001b6a7341564c3ae0fe28e6e7b83d9037b1870e580c8d690cfdc800"
+      },
+      {
+        "position": "right",
+        "hash": "0xba86bc5f12d6b6322d2f9eb0781a0cdc7fda18de62d6f7682193801b108c0408"
+      },
+      {
+        "position": "right",
+        "hash": "0x8cf8c008b93f2aad5f02805fdcae3cf6afa8788639db0f334916a92eef629bdc"
+      }
+    ],
+    "verifiedStatus": "VERIFIED",
+    "targetContract": "0x1081080000000000000000000000000000000001",
+    "canonicalSource": "https://book.yugala.org"
+  },
+  {
+    "chapter": 2,
+    "title": "Sankhya Yoga",
+    "sanskritTitle": "साङ्ख्ययोगः",
+    "englishTitle": "Contents of the Gita Summarized & Analytical Knowledge",
+    "invocation": "क्लैब्यं मा स्म गमः पार्थ नैतत्त्वय्युपपद्यते। क्षुद्रं हृदयदौर्बल्यम् त्यक्त्वोत्तिष्ठ परन्तप ॥",
+    "transliteration": "klaibyaṁ mā sma gamaḥ pārtha naitattvayyupapadyate | kṣudraṁ hṛdayadaurbalyaṁ tyaktvottiṣṭha parantapa ||",
+    "sha256Hash": "0xafaf470eb5fcd876196c1ed58d8c4b7cd9c78b63074e8d9a456e68d372d6b935",
+    "anchorTxHash": "0xb2469d755add25f2dcec87420c17e60e23ae4950c02eb4ae0274cc2a6dbed246",
+    "anchorBlock": 110,
+    "masterTxHash": "0xeed29f57b2f2122798c3c7281413c4e950016d9c855d1d6946b9e62f725948d6",
+    "masterMerkleRoot": "60267187867bbd3ebbfc490e2ae3dead91ae2740ed331aea759876f073bba935",
+    "merkleProof": [
+      {
+        "position": "left",
+        "hash": "0x3db1a1b212218e87ee06205174082f8e0c466d208a6c39028c7f1259342faf74"
+      },
+      {
+        "position": "right",
+        "hash": "0xa0df132e56be72765d2a3ad4564ed934216f19ca4f9e7f923c276bd5b57c686a"
+      },
+      {
+        "position": "right",
+        "hash": "0x7f9bbb3a001b6a7341564c3ae0fe28e6e7b83d9037b1870e580c8d690cfdc800"
+      },
+      {
+        "position": "right",
+        "hash": "0xba86bc5f12d6b6322d2f9eb0781a0cdc7fda18de62d6f7682193801b108c0408"
+      },
+      {
+        "position": "right",
+        "hash": "0x8cf8c008b93f2aad5f02805fdcae3cf6afa8788639db0f334916a92eef629bdc"
+      }
+    ],
+    "verifiedStatus": "VERIFIED",
+    "targetContract": "0x1081080000000000000000000000000000000001",
+    "canonicalSource": "https://book.yugala.org"
+  },
+  {
+    "chapter": 3,
+    "title": "Karma Yoga",
+    "sanskritTitle": "कर्मयोगः",
+    "englishTitle": "The Path of Unselfish Action",
+    "invocation": "ज्यायसी चेत्कर्मणस्ते मता बुद्धिर्जनार्दन। तत्किं कर्मणि घोरे मां नियोजयसि केशव ॥",
+    "transliteration": "jyāyasī chetkarmaṇaste matā buddhirjanārdana | tatkiṁ karmaṇi ghore māṁ niyojayasi keśava ||",
+    "sha256Hash": "0xa3135d842063aec11344bef5b9411f843a854c436c1574c1d7cc3bb5376c517c",
+    "anchorTxHash": "0x031e3454726d69bdf5229bb1a699da63dab15d9616672684070b75a178663491",
+    "anchorBlock": 111,
+    "masterTxHash": "0xeed29f57b2f2122798c3c7281413c4e950016d9c855d1d6946b9e62f725948d6",
+    "masterMerkleRoot": "60267187867bbd3ebbfc490e2ae3dead91ae2740ed331aea759876f073bba935",
+    "merkleProof": [
+      {
+        "position": "right",
+        "hash": "0xa4ef72ea5282ef9030a3c359dc9e7ab64e177f6a408dec32b3e0fcda0ecb75f0"
+      },
+      {
+        "position": "left",
+        "hash": "0x2ce5a7eda020ccd59dc0a08d26e5f49d72f3a68b8600779269b6d3b75f91d35c"
+      },
+      {
+        "position": "right",
+        "hash": "0x7f9bbb3a001b6a7341564c3ae0fe28e6e7b83d9037b1870e580c8d690cfdc800"
+      },
+      {
+        "position": "right",
+        "hash": "0xba86bc5f12d6b6322d2f9eb0781a0cdc7fda18de62d6f7682193801b108c0408"
+      },
+      {
+        "position": "right",
+        "hash": "0x8cf8c008b93f2aad5f02805fdcae3cf6afa8788639db0f334916a92eef629bdc"
+      }
+    ],
+    "verifiedStatus": "VERIFIED",
+    "targetContract": "0x1081080000000000000000000000000000000001",
+    "canonicalSource": "https://book.yugala.org"
+  },
+  {
+    "chapter": 4,
+    "title": "Jnana Karma Sanyasa Yoga",
+    "sanskritTitle": "ज्ञानकर्मसंन्यासयोगः",
+    "englishTitle": "Transcendental Knowledge & Divine Incarnation",
+    "invocation": "इमं विवस्वते योगं प्रोक्तवानहमव्ययम्। विवस्वान् मनवे प्राह मनुरिक्ष्वाकवेऽब्रवीत् ॥",
+    "transliteration": "imaṁ vivasvate yogaṁ proktavānahamavyayam | vivasvān manave prāha manurikṣvākave'bravīt ||",
+    "sha256Hash": "0xa4ef72ea5282ef9030a3c359dc9e7ab64e177f6a408dec32b3e0fcda0ecb75f0",
+    "anchorTxHash": "0x1d4d62eda3b7dc6dbc381a3d16aa536fb52a72c5688f1f452021f74ec4378b80",
+    "anchorBlock": 112,
+    "masterTxHash": "0xeed29f57b2f2122798c3c7281413c4e950016d9c855d1d6946b9e62f725948d6",
+    "masterMerkleRoot": "60267187867bbd3ebbfc490e2ae3dead91ae2740ed331aea759876f073bba935",
+    "merkleProof": [
+      {
+        "position": "left",
+        "hash": "0xa3135d842063aec11344bef5b9411f843a854c436c1574c1d7cc3bb5376c517c"
+      },
+      {
+        "position": "left",
+        "hash": "0x2ce5a7eda020ccd59dc0a08d26e5f49d72f3a68b8600779269b6d3b75f91d35c"
+      },
+      {
+        "position": "right",
+        "hash": "0x7f9bbb3a001b6a7341564c3ae0fe28e6e7b83d9037b1870e580c8d690cfdc800"
+      },
+      {
+        "position": "right",
+        "hash": "0xba86bc5f12d6b6322d2f9eb0781a0cdc7fda18de62d6f7682193801b108c0408"
+      },
+      {
+        "position": "right",
+        "hash": "0x8cf8c008b93f2aad5f02805fdcae3cf6afa8788639db0f334916a92eef629bdc"
+      }
+    ],
+    "verifiedStatus": "VERIFIED",
+    "targetContract": "0x1081080000000000000000000000000000000001",
+    "canonicalSource": "https://book.yugala.org"
+  },
+  {
+    "chapter": 5,
+    "title": "Karma Sanyasa Yoga",
+    "sanskritTitle": "कर्मसंन्यासयोगः",
+    "englishTitle": "Action in Renunciation",
+    "invocation": "संन्यासं कर्मणां कृष्ण पुनर्योगं च शंससि। यच्छ्रेय एतयोरेकं तन्मे ब्रूहि सुनिश्चितम् ॥",
+    "transliteration": "saṁnyāsaṁ karmaṇāṁ kṛṣṇa punaryogaṁ cha śaṁsasi | yacchreya etayorekaṁ tanme brūhi suniśchitram ||",
+    "sha256Hash": "0x99c6dbdaddf2cfc6f2c96e005cbe19b43ba513188b4c1a050bc91f1a6bf52cc9",
+    "anchorTxHash": "0x05ad11591770821ef15e08acbd9bd92d43e929f1c0de0292e8c2d10103c0a8cb",
+    "anchorBlock": 113,
+    "masterTxHash": "0xeed29f57b2f2122798c3c7281413c4e950016d9c855d1d6946b9e62f725948d6",
+    "masterMerkleRoot": "60267187867bbd3ebbfc490e2ae3dead91ae2740ed331aea759876f073bba935",
+    "merkleProof": [
+      {
+        "position": "right",
+        "hash": "0x4126527588aa73293e7accc5806583e4b50d08720d96b09709e4c7a9aad1921b"
+      },
+      {
+        "position": "right",
+        "hash": "0x41581359c64fffd0fdac819538b3a6c0dbb4e25bf617d76d560c6e2a43cdd251"
+      },
+      {
+        "position": "left",
+        "hash": "0xad75f764f04795a5db1904aa2889f367b0ae99d096bc46a29d35d2dd1f940e62"
+      },
+      {
+        "position": "right",
+        "hash": "0xba86bc5f12d6b6322d2f9eb0781a0cdc7fda18de62d6f7682193801b108c0408"
+      },
+      {
+        "position": "right",
+        "hash": "0x8cf8c008b93f2aad5f02805fdcae3cf6afa8788639db0f334916a92eef629bdc"
+      }
+    ],
+    "verifiedStatus": "VERIFIED",
+    "targetContract": "0x1081080000000000000000000000000000000001",
+    "canonicalSource": "https://book.yugala.org"
+  },
+  {
+    "chapter": 6,
+    "title": "Dhyana Yoga",
+    "sanskritTitle": "ध्यानयोगः",
+    "englishTitle": "The Path of Meditation & Self-Control",
+    "invocation": "अनाश्रितः कर्मफलं कार्यं कर्म करोति यः। स संन्यासी च योगी च न निरग्निर्न चाक्रियः ॥",
+    "transliteration": "anāśritaḥ karmaphalaṁ kāryaṁ karma karoti yaḥ | sa saṁnyāsī cha yogī cha na niragnirna chākriyaḥ ||",
+    "sha256Hash": "0x4126527588aa73293e7accc5806583e4b50d08720d96b09709e4c7a9aad1921b",
+    "anchorTxHash": "0x6e8c7fcf260b0fc171e2528f8f0c0df5e53cf2bb4be5e5ed34744b548234b806",
+    "anchorBlock": 114,
+    "masterTxHash": "0xeed29f57b2f2122798c3c7281413c4e950016d9c855d1d6946b9e62f725948d6",
+    "masterMerkleRoot": "60267187867bbd3ebbfc490e2ae3dead91ae2740ed331aea759876f073bba935",
+    "merkleProof": [
+      {
+        "position": "left",
+        "hash": "0x99c6dbdaddf2cfc6f2c96e005cbe19b43ba513188b4c1a050bc91f1a6bf52cc9"
+      },
+      {
+        "position": "right",
+        "hash": "0x41581359c64fffd0fdac819538b3a6c0dbb4e25bf617d76d560c6e2a43cdd251"
+      },
+      {
+        "position": "left",
+        "hash": "0xad75f764f04795a5db1904aa2889f367b0ae99d096bc46a29d35d2dd1f940e62"
+      },
+      {
+        "position": "right",
+        "hash": "0xba86bc5f12d6b6322d2f9eb0781a0cdc7fda18de62d6f7682193801b108c0408"
+      },
+      {
+        "position": "right",
+        "hash": "0x8cf8c008b93f2aad5f02805fdcae3cf6afa8788639db0f334916a92eef629bdc"
+      }
+    ],
+    "verifiedStatus": "VERIFIED",
+    "targetContract": "0x1081080000000000000000000000000000000001",
+    "canonicalSource": "https://book.yugala.org"
+  },
+  {
+    "chapter": 7,
+    "title": "Jnana Vijnana Yoga",
+    "sanskritTitle": "ज्ञानविज्ञानयोगः",
+    "englishTitle": "Knowledge of the Ultimate Reality",
+    "invocation": "मय्यासक्तमनाः पार्थ योगं युञ्जन्मदाश्रयः। असंशयं समग्रं मां यथा ज्ञास्यसि तच्छृणु ॥",
+    "transliteration": "mayyāsaktamanāḥ pārtha yogaṁ yuñjanmadāśrayaḥ | asaṁśayaṁ samagraṁ māṁ yathā jñāsyasi tacchṛṇu ||",
+    "sha256Hash": "0x5811aeaf93fea94a57fe60125a5add597fbc1aa2b9fa21de525e021e6ea7e432",
+    "anchorTxHash": "0x75cea9a4b9c4f48f743026b9fd9db669e77788480a323308b4bb9e756c81b097",
+    "anchorBlock": 115,
+    "masterTxHash": "0xeed29f57b2f2122798c3c7281413c4e950016d9c855d1d6946b9e62f725948d6",
+    "masterMerkleRoot": "60267187867bbd3ebbfc490e2ae3dead91ae2740ed331aea759876f073bba935",
+    "merkleProof": [
+      {
+        "position": "right",
+        "hash": "0xb9ffaafbfece6ddc290fb291ee91558eaad46e024b2d2df8829b9b948ac6a75d"
+      },
+      {
+        "position": "left",
+        "hash": "0xf54484e379526b760e29f17dce2837282feef1cf68b77341c1d987b78fc84c21"
+      },
+      {
+        "position": "left",
+        "hash": "0xad75f764f04795a5db1904aa2889f367b0ae99d096bc46a29d35d2dd1f940e62"
+      },
+      {
+        "position": "right",
+        "hash": "0xba86bc5f12d6b6322d2f9eb0781a0cdc7fda18de62d6f7682193801b108c0408"
+      },
+      {
+        "position": "right",
+        "hash": "0x8cf8c008b93f2aad5f02805fdcae3cf6afa8788639db0f334916a92eef629bdc"
+      }
+    ],
+    "verifiedStatus": "VERIFIED",
+    "targetContract": "0x1081080000000000000000000000000000000001",
+    "canonicalSource": "https://book.yugala.org"
+  },
+  {
+    "chapter": 8,
+    "title": "Akshara Brahma Yoga",
+    "sanskritTitle": "अक्षरब्रह्मयोगः",
+    "englishTitle": "Attaining the Supreme Imperishable Eternal",
+    "invocation": "किं तद्ब्रह्म किमध्यात्मं किं कर्म पुरुषोत्तम। अधिभूतं च किं प्रोक्तमधिदैवं किमुच्यते ॥",
+    "transliteration": "kiṁ tadbrahma kimadhyātmaṁ kiṁ karma puruṣottama | adhibhūtaṁ cha kiṁ proktamadhidaivaṁ kimuchyate ||",
+    "sha256Hash": "0xb9ffaafbfece6ddc290fb291ee91558eaad46e024b2d2df8829b9b948ac6a75d",
+    "anchorTxHash": "0x06414121864e8832e5cceec287511e5e51ed3e77b01214db05125f64a14c5656",
+    "anchorBlock": 116,
+    "masterTxHash": "0xeed29f57b2f2122798c3c7281413c4e950016d9c855d1d6946b9e62f725948d6",
+    "masterMerkleRoot": "60267187867bbd3ebbfc490e2ae3dead91ae2740ed331aea759876f073bba935",
+    "merkleProof": [
+      {
+        "position": "left",
+        "hash": "0x5811aeaf93fea94a57fe60125a5add597fbc1aa2b9fa21de525e021e6ea7e432"
+      },
+      {
+        "position": "left",
+        "hash": "0xf54484e379526b760e29f17dce2837282feef1cf68b77341c1d987b78fc84c21"
+      },
+      {
+        "position": "left",
+        "hash": "0xad75f764f04795a5db1904aa2889f367b0ae99d096bc46a29d35d2dd1f940e62"
+      },
+      {
+        "position": "right",
+        "hash": "0xba86bc5f12d6b6322d2f9eb0781a0cdc7fda18de62d6f7682193801b108c0408"
+      },
+      {
+        "position": "right",
+        "hash": "0x8cf8c008b93f2aad5f02805fdcae3cf6afa8788639db0f334916a92eef629bdc"
+      }
+    ],
+    "verifiedStatus": "VERIFIED",
+    "targetContract": "0x1081080000000000000000000000000000000001",
+    "canonicalSource": "https://book.yugala.org"
+  },
+  {
+    "chapter": 9,
+    "title": "Raja Vidya Raja Guhya Yoga",
+    "sanskritTitle": "राजविद्याराजगुह्ययोगः",
+    "englishTitle": "The Sovereign Science & Supreme Secret",
+    "invocation": "इदं तु ते गुह्यतमं प्रवक्ष्याम्यनसूयवे। ज्ञानं विज्ञानसहितं यज्ज्ञात्वा मोक्ष्यसेऽशुभात् ॥",
+    "transliteration": "idaṁ tu te guhyatamaṁ pravakṣyāmyanasūyave | jñānaṁ vijñānasahitaṁ yajjñātvā mokṣyase'śubhāt ||",
+    "sha256Hash": "0x5a1b4481991f083dd9da0dc35037e896aa1e910a54c6bae0e9506f8a0df0d844",
+    "anchorTxHash": "0xf6dbdf3cf5df5a4268294db1b9eaace81bbc2990490e60197438131608b31da9",
+    "anchorBlock": 117,
+    "masterTxHash": "0xeed29f57b2f2122798c3c7281413c4e950016d9c855d1d6946b9e62f725948d6",
+    "masterMerkleRoot": "60267187867bbd3ebbfc490e2ae3dead91ae2740ed331aea759876f073bba935",
+    "merkleProof": [
+      {
+        "position": "right",
+        "hash": "0xa4da10a0de54f6c630e9826c618181b2f60860ed27f973256f490c21d768578e"
+      },
+      {
+        "position": "right",
+        "hash": "0xc75dd891e48035528eb428ef1a46433488b04a9c11799950792a0c1f316be31f"
+      },
+      {
+        "position": "right",
+        "hash": "0x90002226afc3374344b39ad67d0092d9cde8edb7fa82e097327040e8f16a2e2c"
+      },
+      {
+        "position": "left",
+        "hash": "0x9556f214b3cd9a63dbbaf8d28c9cf77851db0d15d64625e09ce02f88c1c036c8"
+      },
+      {
+        "position": "right",
+        "hash": "0x8cf8c008b93f2aad5f02805fdcae3cf6afa8788639db0f334916a92eef629bdc"
+      }
+    ],
+    "verifiedStatus": "VERIFIED",
+    "targetContract": "0x1081080000000000000000000000000000000001",
+    "canonicalSource": "https://book.yugala.org"
+  },
+  {
+    "chapter": 10,
+    "title": "Vibhuti Yoga",
+    "sanskritTitle": "विभूतियोगः",
+    "englishTitle": "The Infinite Divine Opulences",
+    "invocation": "भूय एव महाबाहो शृणु मे परमं वचः। यत्तेऽहं प्रीयमाणाय वक्ष्यामि हितकाम्यया ॥",
+    "transliteration": "bhūya eva mahābāho śṛṇu me paramaṁ vacaḥ | yatte'haṁ prīyamāṇāya vakṣyāmi hitakāmyayā ||",
+    "sha256Hash": "0xa4da10a0de54f6c630e9826c618181b2f60860ed27f973256f490c21d768578e",
+    "anchorTxHash": "0x4660b91886cbf6f800039de706bfcf86a41c7e08689dd9a2caf78797dc6e0091",
+    "anchorBlock": 118,
+    "masterTxHash": "0xeed29f57b2f2122798c3c7281413c4e950016d9c855d1d6946b9e62f725948d6",
+    "masterMerkleRoot": "60267187867bbd3ebbfc490e2ae3dead91ae2740ed331aea759876f073bba935",
+    "merkleProof": [
+      {
+        "position": "left",
+        "hash": "0x5a1b4481991f083dd9da0dc35037e896aa1e910a54c6bae0e9506f8a0df0d844"
+      },
+      {
+        "position": "right",
+        "hash": "0xc75dd891e48035528eb428ef1a46433488b04a9c11799950792a0c1f316be31f"
+      },
+      {
+        "position": "right",
+        "hash": "0x90002226afc3374344b39ad67d0092d9cde8edb7fa82e097327040e8f16a2e2c"
+      },
+      {
+        "position": "left",
+        "hash": "0x9556f214b3cd9a63dbbaf8d28c9cf77851db0d15d64625e09ce02f88c1c036c8"
+      },
+      {
+        "position": "right",
+        "hash": "0x8cf8c008b93f2aad5f02805fdcae3cf6afa8788639db0f334916a92eef629bdc"
+      }
+    ],
+    "verifiedStatus": "VERIFIED",
+    "targetContract": "0x1081080000000000000000000000000000000001",
+    "canonicalSource": "https://book.yugala.org"
+  },
+  {
+    "chapter": 11,
+    "title": "Vishwarupa Darshana Yoga",
+    "sanskritTitle": "विश्वरूपदर्शनयोगः",
+    "englishTitle": "Vision of the Cosmic Universal Form",
+    "invocation": "मदनुग्रहाय परमं गुह्यमध्यात्मसंज्ञितम्। यत्त्वयोक्तं वचस्तेन मोहोऽयं विगतो मम ॥",
+    "transliteration": "madanugrahāya paramaṁ guhyamadhyātmasaṁjñitam | yattvayoktaṁ vacastena moho'yaṁ vigato mama ||",
+    "sha256Hash": "0xd0137a1ef950f9391f4e39c58686ad70f6d85a8246474a971ba4e7adb3a7b0be",
+    "anchorTxHash": "0x465f6a247300447fdef730a5d0fc18ac326b24304aec626d9265f4885b20e509",
+    "anchorBlock": 119,
+    "masterTxHash": "0xeed29f57b2f2122798c3c7281413c4e950016d9c855d1d6946b9e62f725948d6",
+    "masterMerkleRoot": "60267187867bbd3ebbfc490e2ae3dead91ae2740ed331aea759876f073bba935",
+    "merkleProof": [
+      {
+        "position": "right",
+        "hash": "0x02d88ee09d40b22e8ad5a630e5bf26aef3ca664b39030251550fd80c3e2891cf"
+      },
+      {
+        "position": "left",
+        "hash": "0x17981164d76e019c827a0d50805cb4cf5092f12f7c753a94290c1f8dde0c9f4d"
+      },
+      {
+        "position": "right",
+        "hash": "0x90002226afc3374344b39ad67d0092d9cde8edb7fa82e097327040e8f16a2e2c"
+      },
+      {
+        "position": "left",
+        "hash": "0x9556f214b3cd9a63dbbaf8d28c9cf77851db0d15d64625e09ce02f88c1c036c8"
+      },
+      {
+        "position": "right",
+        "hash": "0x8cf8c008b93f2aad5f02805fdcae3cf6afa8788639db0f334916a92eef629bdc"
+      }
+    ],
+    "verifiedStatus": "VERIFIED",
+    "targetContract": "0x1081080000000000000000000000000000000001",
+    "canonicalSource": "https://book.yugala.org"
+  },
+  {
+    "chapter": 12,
+    "title": "Bhakti Yoga",
+    "sanskritTitle": "भक्तियोगः",
+    "englishTitle": "The Supreme Path of Devotion",
+    "invocation": "एवं सततयुक्ता ये भक्तास्त्वां पर्युपासते। ये चाप्यक्षरमव्यक्तं तेषां के योगवित्तमाः ॥",
+    "transliteration": "evaṁ satatayuktā ye bhaktāstvāṁ paryupāsate | ye chāpyakṣaramavyaktaṁ teṣāṁ ke yogavittamāḥ ||",
+    "sha256Hash": "0x02d88ee09d40b22e8ad5a630e5bf26aef3ca664b39030251550fd80c3e2891cf",
+    "anchorTxHash": "0x25db35004e9b453d36c191f90f65144fc823251be74842d7b2dbbe77bf065668",
+    "anchorBlock": 120,
+    "masterTxHash": "0xeed29f57b2f2122798c3c7281413c4e950016d9c855d1d6946b9e62f725948d6",
+    "masterMerkleRoot": "60267187867bbd3ebbfc490e2ae3dead91ae2740ed331aea759876f073bba935",
+    "merkleProof": [
+      {
+        "position": "left",
+        "hash": "0xd0137a1ef950f9391f4e39c58686ad70f6d85a8246474a971ba4e7adb3a7b0be"
+      },
+      {
+        "position": "left",
+        "hash": "0x17981164d76e019c827a0d50805cb4cf5092f12f7c753a94290c1f8dde0c9f4d"
+      },
+      {
+        "position": "right",
+        "hash": "0x90002226afc3374344b39ad67d0092d9cde8edb7fa82e097327040e8f16a2e2c"
+      },
+      {
+        "position": "left",
+        "hash": "0x9556f214b3cd9a63dbbaf8d28c9cf77851db0d15d64625e09ce02f88c1c036c8"
+      },
+      {
+        "position": "right",
+        "hash": "0x8cf8c008b93f2aad5f02805fdcae3cf6afa8788639db0f334916a92eef629bdc"
+      }
+    ],
+    "verifiedStatus": "VERIFIED",
+    "targetContract": "0x1081080000000000000000000000000000000001",
+    "canonicalSource": "https://book.yugala.org"
+  },
+  {
+    "chapter": 13,
+    "title": "Kshetra Kshetrajna Vibhaga Yoga",
+    "sanskritTitle": "क्षेत्रक्षेत्रज्ञविभागयोगः",
+    "englishTitle": "Distinction Between the Field and the Knower",
+    "invocation": "इदं शरीरं कौन्तेय क्षेत्रमित्यभिधीयते। एतद्यो वेत्ति तं प्राहुः क्षेत्रज्ञ इति तद्विदः ॥",
+    "transliteration": "idaṁ śarīraṁ kaunteya kṣetramityabhidhīyate | etadyo vetti taṁ prāhuḥ kṣetrajña iti tadvidaḥ ||",
+    "sha256Hash": "0x8e9043a6d1e544bc4d26fcccece743e1a08f48a76cf6bd220679eb75bfded06a",
+    "anchorTxHash": "0xf6ca3cd73c71e9536c1db3555c16082f2249da67ea5f529ab8e113c422b1f634",
+    "anchorBlock": 121,
+    "masterTxHash": "0xeed29f57b2f2122798c3c7281413c4e950016d9c855d1d6946b9e62f725948d6",
+    "masterMerkleRoot": "60267187867bbd3ebbfc490e2ae3dead91ae2740ed331aea759876f073bba935",
+    "merkleProof": [
+      {
+        "position": "right",
+        "hash": "0x0b8b4d65943f4add68fbd7552a592b35858ac272acebd52765761908ce1a47fb"
+      },
+      {
+        "position": "right",
+        "hash": "0x571e7405d71e620badabb81324a6c8462aa37a6b321eab10eaee8b0407e98488"
+      },
+      {
+        "position": "left",
+        "hash": "0x70a37fc449dc5c5d045c322d2f276cfbabf304537db124a0ac76dca7c7514a29"
+      },
+      {
+        "position": "left",
+        "hash": "0x9556f214b3cd9a63dbbaf8d28c9cf77851db0d15d64625e09ce02f88c1c036c8"
+      },
+      {
+        "position": "right",
+        "hash": "0x8cf8c008b93f2aad5f02805fdcae3cf6afa8788639db0f334916a92eef629bdc"
+      }
+    ],
+    "verifiedStatus": "VERIFIED",
+    "targetContract": "0x1081080000000000000000000000000000000001",
+    "canonicalSource": "https://book.yugala.org"
+  },
+  {
+    "chapter": 14,
+    "title": "Gunatraya Vibhaga Yoga",
+    "sanskritTitle": "गुणत्रयविभागयोगः",
+    "englishTitle": "The Three Gunas of Material Nature",
+    "invocation": "परं भूयः प्रवक्ष्यामि ज्ञानानां ज्ञानमुत्तमम्। यज्ज्ञात्वा मुनयः सर्वे परां सिद्धिमितो गताः ॥",
+    "transliteration": "paraṁ bhūyaḥ pravakṣyāmi jñānānāṁ jñānamuttamam | yajjñātvā munayaḥ sarve parāṁ siddhimito gatāḥ ||",
+    "sha256Hash": "0x0b8b4d65943f4add68fbd7552a592b35858ac272acebd52765761908ce1a47fb",
+    "anchorTxHash": "0x8f41978de97e5b71b500d11784746e9f10c9d20acfd70ae116ab0cfad92fb9ed",
+    "anchorBlock": 122,
+    "masterTxHash": "0xeed29f57b2f2122798c3c7281413c4e950016d9c855d1d6946b9e62f725948d6",
+    "masterMerkleRoot": "60267187867bbd3ebbfc490e2ae3dead91ae2740ed331aea759876f073bba935",
+    "merkleProof": [
+      {
+        "position": "left",
+        "hash": "0x8e9043a6d1e544bc4d26fcccece743e1a08f48a76cf6bd220679eb75bfded06a"
+      },
+      {
+        "position": "right",
+        "hash": "0x571e7405d71e620badabb81324a6c8462aa37a6b321eab10eaee8b0407e98488"
+      },
+      {
+        "position": "left",
+        "hash": "0x70a37fc449dc5c5d045c322d2f276cfbabf304537db124a0ac76dca7c7514a29"
+      },
+      {
+        "position": "left",
+        "hash": "0x9556f214b3cd9a63dbbaf8d28c9cf77851db0d15d64625e09ce02f88c1c036c8"
+      },
+      {
+        "position": "right",
+        "hash": "0x8cf8c008b93f2aad5f02805fdcae3cf6afa8788639db0f334916a92eef629bdc"
+      }
+    ],
+    "verifiedStatus": "VERIFIED",
+    "targetContract": "0x1081080000000000000000000000000000000001",
+    "canonicalSource": "https://book.yugala.org"
+  },
+  {
+    "chapter": 15,
+    "title": "Purushottama Yoga",
+    "sanskritTitle": "पुरुषोत्तमयोगः",
+    "englishTitle": "The Supreme Cosmic Person",
+    "invocation": "ऊर्ध्वमूलमधःशाखमश्वत्थं प्राहुरव्ययम्। छन्दांसि यस्य पर्णानि यस्तं वेद स वेदवित् ॥",
+    "transliteration": "ūrdhvamūlamadhaḥśākhamaśvatthaṁ prāhuravyayam | chandāṁsi yasya parṇāni yastaṁ veda sa vedavit ||",
+    "sha256Hash": "0x9f36f3295ed240c4fdcf7b5326aa64836a95d4fa099f80108dfe1673ad7d2e7f",
+    "anchorTxHash": "0xceb8ffd2917b267aa66d4d350169622c1ca2f2da890868b25eb3e3ccdf383e61",
+    "anchorBlock": 123,
+    "masterTxHash": "0xeed29f57b2f2122798c3c7281413c4e950016d9c855d1d6946b9e62f725948d6",
+    "masterMerkleRoot": "60267187867bbd3ebbfc490e2ae3dead91ae2740ed331aea759876f073bba935",
+    "merkleProof": [
+      {
+        "position": "right",
+        "hash": "0x076d1e967bb6df54a8dea9a5a9772d8172ff10a6be319d885d96348a3a88e5b5"
+      },
+      {
+        "position": "left",
+        "hash": "0xdc0522f37bdf233d62069fcaf7c56a48aac348139a9b278da0d9624c19862b81"
+      },
+      {
+        "position": "left",
+        "hash": "0x70a37fc449dc5c5d045c322d2f276cfbabf304537db124a0ac76dca7c7514a29"
+      },
+      {
+        "position": "left",
+        "hash": "0x9556f214b3cd9a63dbbaf8d28c9cf77851db0d15d64625e09ce02f88c1c036c8"
+      },
+      {
+        "position": "right",
+        "hash": "0x8cf8c008b93f2aad5f02805fdcae3cf6afa8788639db0f334916a92eef629bdc"
+      }
+    ],
+    "verifiedStatus": "VERIFIED",
+    "targetContract": "0x1081080000000000000000000000000000000001",
+    "canonicalSource": "https://book.yugala.org"
+  },
+  {
+    "chapter": 16,
+    "title": "Daivasura Sampad Vibhaga Yoga",
+    "sanskritTitle": "दैवासुरसम्पद्विभागयोगः",
+    "englishTitle": "Divine and Demoniac Natures",
+    "invocation": "अभयं सत्त्वसंशुद्धिर्ज्ञानयोगव्यवस्थितिः। दानं दमश्च यज्ञश्च स्वाध्यायस्तप आर्जवम् ॥",
+    "transliteration": "abhayaṁ sattvasaṁśuddhirjñānayogavyavasthitiḥ | dānaṁ damaścha yajñaścha svādhyāyastapa ārjavam ||",
+    "sha256Hash": "0x076d1e967bb6df54a8dea9a5a9772d8172ff10a6be319d885d96348a3a88e5b5",
+    "anchorTxHash": "0xfe36276903efecd66a40f20a58dc5749d3e06d38513e95a5564ae2f274bee455",
+    "anchorBlock": 124,
+    "masterTxHash": "0xeed29f57b2f2122798c3c7281413c4e950016d9c855d1d6946b9e62f725948d6",
+    "masterMerkleRoot": "60267187867bbd3ebbfc490e2ae3dead91ae2740ed331aea759876f073bba935",
+    "merkleProof": [
+      {
+        "position": "left",
+        "hash": "0x9f36f3295ed240c4fdcf7b5326aa64836a95d4fa099f80108dfe1673ad7d2e7f"
+      },
+      {
+        "position": "left",
+        "hash": "0xdc0522f37bdf233d62069fcaf7c56a48aac348139a9b278da0d9624c19862b81"
+      },
+      {
+        "position": "left",
+        "hash": "0x70a37fc449dc5c5d045c322d2f276cfbabf304537db124a0ac76dca7c7514a29"
+      },
+      {
+        "position": "left",
+        "hash": "0x9556f214b3cd9a63dbbaf8d28c9cf77851db0d15d64625e09ce02f88c1c036c8"
+      },
+      {
+        "position": "right",
+        "hash": "0x8cf8c008b93f2aad5f02805fdcae3cf6afa8788639db0f334916a92eef629bdc"
+      }
+    ],
+    "verifiedStatus": "VERIFIED",
+    "targetContract": "0x1081080000000000000000000000000000000001",
+    "canonicalSource": "https://book.yugala.org"
+  },
+  {
+    "chapter": 17,
+    "title": "Shraddhatraya Vibhaga Yoga",
+    "sanskritTitle": "श्रद्धात्रयविभागयोगः",
+    "englishTitle": "The Three Fold Division of Faith",
+    "invocation": "ये शास्त्रविधिमुत्सृज्य यजन्ते श्रद्धयान्विताः। तेषां निष्ठा तु का कृष्ण सत्त्वमाहो रजस्तमः ॥",
+    "transliteration": "ye śāstravidhimutsṛjya yajante śraddhayānvitāḥ | teṣāṁ niṣṭhā tu kā kṛṣṇa sattvamāho rajastamaḥ ||",
+    "sha256Hash": "0xd70bc5ccd64ae8e67c9ec394e9ec22c4466a787fd6c8c52e4d1d73a7156c6f60",
+    "anchorTxHash": "0x8a540a86434912ff83204b1492c8d952365c035afefe610ca6502ca0fe5da2f8",
+    "anchorBlock": 125,
+    "masterTxHash": "0xeed29f57b2f2122798c3c7281413c4e950016d9c855d1d6946b9e62f725948d6",
+    "masterMerkleRoot": "60267187867bbd3ebbfc490e2ae3dead91ae2740ed331aea759876f073bba935",
+    "merkleProof": [
+      {
+        "position": "right",
+        "hash": "0x0580b96259edf844d5b0d1534a4e30401e61fd050915a2f8fcc8bf6e5d66a05d"
+      },
+      {
+        "position": "right",
+        "hash": "0xe1642b13d81321e94afd78476a29d5bf46d6fbfa2687ee7264ee7b5caa320d17"
+      },
+      {
+        "position": "right",
+        "hash": "0xe8c82479aff56ccb69e0050e210ff4d9badccdacabeb237aebf8e4128886c1d5"
+      },
+      {
+        "position": "right",
+        "hash": "0xd090344375d9606954d560afb6530878f161b18ecd8ae2c0585c805883f3d09b"
+      },
+      {
+        "position": "left",
+        "hash": "0xe5dc5f4ed5752222a39ae0f29886cd8d55c32860cf5acd16b097eeebc7ee9566"
+      }
+    ],
+    "verifiedStatus": "VERIFIED",
+    "targetContract": "0x1081080000000000000000000000000000000001",
+    "canonicalSource": "https://book.yugala.org"
+  },
+  {
+    "chapter": 18,
+    "title": "Moksha Sanyasa Yoga",
+    "sanskritTitle": "मोक्षसंन्यासयोगः",
+    "englishTitle": "The Perfection of Renunciation and Liberation",
+    "invocation": "संन्यासस्य महाबाहो तत्त्वमिच्छामि वेदितुम्। त्यागस्य च हृषीकेश पृथक्केशिनिषूदन ॥",
+    "transliteration": "saṁnyāsasya mahābāho tattvamicchāmi veditum | tyāgasya cha hṛṣīkeśa pṛthakkeśiniṣūdana ||",
+    "sha256Hash": "0x0580b96259edf844d5b0d1534a4e30401e61fd050915a2f8fcc8bf6e5d66a05d",
+    "anchorTxHash": "0xf1e9c97faf57c5e84e82f1934db32f56abca2bc74b28ebb8ca977e251772b4e8",
+    "anchorBlock": 126,
+    "masterTxHash": "0xeed29f57b2f2122798c3c7281413c4e950016d9c855d1d6946b9e62f725948d6",
+    "masterMerkleRoot": "60267187867bbd3ebbfc490e2ae3dead91ae2740ed331aea759876f073bba935",
+    "merkleProof": [
+      {
+        "position": "left",
+        "hash": "0xd70bc5ccd64ae8e67c9ec394e9ec22c4466a787fd6c8c52e4d1d73a7156c6f60"
+      },
+      {
+        "position": "right",
+        "hash": "0xe1642b13d81321e94afd78476a29d5bf46d6fbfa2687ee7264ee7b5caa320d17"
+      },
+      {
+        "position": "right",
+        "hash": "0xe8c82479aff56ccb69e0050e210ff4d9badccdacabeb237aebf8e4128886c1d5"
+      },
+      {
+        "position": "right",
+        "hash": "0xd090344375d9606954d560afb6530878f161b18ecd8ae2c0585c805883f3d09b"
+      },
+      {
+        "position": "left",
+        "hash": "0xe5dc5f4ed5752222a39ae0f29886cd8d55c32860cf5acd16b097eeebc7ee9566"
+      }
+    ],
+    "verifiedStatus": "VERIFIED",
+    "targetContract": "0x1081080000000000000000000000000000000001",
+    "canonicalSource": "https://book.yugala.org"
+  }
+]

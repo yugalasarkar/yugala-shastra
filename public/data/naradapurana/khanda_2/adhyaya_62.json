@@ -1,0 +1,398 @@
+{
+  "khanda": 2,
+  "khandaName": "उत्तरभागः (बृहदुपाख्यानम्)",
+  "khandaIast": "Uttarabhāga",
+  "adhyaya": 62,
+  "title": "अध्यायः ६२",
+  "titleIast": "adhyāyaḥ 62",
+  "totalVerses": 55,
+  "verses": [
+    {
+      "verse": "1",
+      "verseId": "2.62.1",
+      "text": "वसिष्ठ उवाच ॥\nएतच्छ्रुत्वा तु भूपाल मोहिनी विधिनन्दिनी ॥ पुरुषोत्तममाहात्म्यं भुक्तिमुक्तिप्रदायकम् ॥ १ ॥",
+      "transliteration": "vasiṣṭha uvāca ||\netacchrutvā tu bhūpāla mohinī vidhinandinī || puruṣottamamāhātmyaṃ bhuktimuktipradāyakam || 1 ||",
+      "hash": "3a7c8658eee5fa18ad251472a4fca402688921252fc5916d3e61da77c200e620",
+      "speaker": "वसिष्ठ उवाच"
+    },
+    {
+      "verse": "2",
+      "verseId": "2.62.2",
+      "text": "पुनः पप्रच्छ तं विप्रं वसुं स्वस्य पुरोहितम् ॥ मोहिन्युवाच ॥ श्रुतमत्यद्भुतं विप्र पुरुषोत्तमसम्भवम् ॥ २ ॥",
+      "transliteration": "punaḥ papraccha taṃ vipraṃ vasuṃ svasya purohitam || mohinyuvāca || śrutamatyadbhutaṃ vipra puruṣottamasambhavam || 2 ||",
+      "hash": "507ea4bbf103efdc3de3efb9617e9cb954c4387d3fbc0ec2fe11977849ff0918"
+    },
+    {
+      "verse": "3",
+      "verseId": "2.62.3",
+      "text": "माहात्म्यं चाधुना ब्रूहि प्रयागस्यापि सुव्रत ॥ तीर्थराजः प्रयागाख्यः श्रुतः पूर्वं मया गुरो ॥ ३ ॥",
+      "transliteration": "māhātmyaṃ cādhunā brūhi prayāgasyāpi suvrata || tīrtharājaḥ prayāgākhyaḥ śrutaḥ pūrvaṃ mayā guro || 3 ||",
+      "hash": "a5e5bed83bc117055db563642809cb1a589781399807f758569c69b451c3d04e"
+    },
+    {
+      "verse": "4",
+      "verseId": "2.62.4",
+      "text": "तन्माहात्म्यं ममाख्याहि तीर्थयात्राविधानयुक् ॥ स मान्यानां विशेषाणां तीर्थानां गमने द्विज ॥ ४ ॥",
+      "transliteration": "tanmāhātmyaṃ mamākhyāhi tīrthayātrāvidhānayuk || sa mānyānāṃ viśeṣāṇāṃ tīrthānāṃ gamane dvija || 4 ||",
+      "hash": "53aacc92dc6bc91e391f6b0db8ab14a8f740493edc34618667eefc78554154da"
+    },
+    {
+      "verse": "5",
+      "verseId": "2.62.5",
+      "text": "यत्कर्त्तव्यं च विधिना नृभिर्द्धर्मपरायणैः ॥ तच्छ्रुत्वा स द्विजो राजन्मोहिन्या भाषितं वचः ॥ ५ ॥",
+      "transliteration": "yatkarttavyaṃ ca vidhinā nṛbhirddharmaparāyaṇaiḥ || tacchrutvā sa dvijo rājanmohinyā bhāṣitaṃ vacaḥ || 5 ||",
+      "hash": "67420ff922dd57bf2d5452efa6ef132fa0f9e2d37de1b8dfd387d3790d31fdc9"
+    },
+    {
+      "verse": "6",
+      "verseId": "2.62.6",
+      "text": "सामान्यविधिपूर्वं तत्प्रयागाख्यानमब्रवीत् ॥ वसुरुवाच ॥ शृणु भद्रे प्रवक्ष्यामि तीर्थाभिगमने विधिम् ॥ ६ ॥",
+      "transliteration": "sāmānyavidhipūrvaṃ tatprayāgākhyānamabravīt || vasuruvāca || śṛṇu bhadre pravakṣyāmi tīrthābhigamane vidhim || 6 ||",
+      "hash": "defeb787f30147d15c8a230b583709e4f001a64738aaa0fc5e52093251387fe2"
+    },
+    {
+      "verse": "7",
+      "verseId": "2.62.7",
+      "text": "यं समाश्रित्य मनुजो यथोक्तं फलमाप्नुयात् ॥ तीर्थाभिगमनं पुण्यं यज्ञैरपि विशिष्यते ॥ ७ ॥",
+      "transliteration": "yaṃ samāśritya manujo yathoktaṃ phalamāpnuyāt || tīrthābhigamanaṃ puṇyaṃ yajñairapi viśiṣyate || 7 ||",
+      "hash": "66c1e7d8104a3d1531db690766f57b56ac61712123f6a934a9e286d9e4881096"
+    },
+    {
+      "verse": "8",
+      "verseId": "2.62.8",
+      "text": "अनुपोष्य त्रिरात्राणि तीर्थान्यप्यभिगम्य च ॥ अदत्त्वा काञ्चनं गाश्च दारिद्रो जायते नरः ॥ ८ ॥",
+      "transliteration": "anupoṣya trirātrāṇi tīrthānyapyabhigamya ca || adattvā kāñcanaṃ gāśca dāridro jāyate naraḥ || 8 ||",
+      "hash": "3c097f81007b2d904fa11ec301b23ce1760f9964cab9397ce0eb6092c8c36cce"
+    },
+    {
+      "verse": "9",
+      "verseId": "2.62.9",
+      "text": "अग्निष्टोमादिभिर्यज्ञैरिष्ट्वा विपुलदक्षिणैः ॥ न तत्फलमवाप्नोति तीर्थाभिगमनेन यत् ॥ ९ ॥",
+      "transliteration": "agniṣṭomādibhiryajñairiṣṭvā vipuladakṣiṇaiḥ || na tatphalamavāpnoti tīrthābhigamanena yat || 9 ||",
+      "hash": "cec260e72be925d9be9db77c58ba7f080ada655c9b7133ae809919c758ca6c4d"
+    },
+    {
+      "verse": "10",
+      "verseId": "2.62.10",
+      "text": "अज्ञानेनापि यस्येह तीर्थामिगमनं भवेत् ॥ सर्वकामसमृद्धः स स्वर्गलोके महीयते ॥ १० ॥",
+      "transliteration": "ajñānenāpi yasyeha tīrthāmigamanaṃ bhavet || sarvakāmasamṛddhaḥ sa svargaloke mahīyate || 10 ||",
+      "hash": "f9d9291831d34f3312bdf3a341bd793f109a54d9106f495f4bcfcc5da489ec58"
+    },
+    {
+      "verse": "11",
+      "verseId": "2.62.11",
+      "text": "स्थानं च लभते नित्यं धनधान्यसमाकुलम् ॥ ऐश्वर्यज्ञानसम्पूर्णः सदा भवति भोगवान् ॥ ११ ॥",
+      "transliteration": "sthānaṃ ca labhate nityaṃ dhanadhānyasamākulam || aiśvaryajñānasampūrṇaḥ sadā bhavati bhogavān || 11 ||",
+      "hash": "ed873fa85197d2e08f17ecf4896630bef60c03ac7b54034225a5f409a2f1ff0b"
+    },
+    {
+      "verse": "12",
+      "verseId": "2.62.12",
+      "text": "तारिताः पितररतेन नरकात्प्रपितामहाः ॥ यस्य हस्तौ च पादौ च मनश्चैव सुसंयतम् ॥ १२ ॥",
+      "transliteration": "tāritāḥ pitararatena narakātprapitāmahāḥ || yasya hastau ca pādau ca manaścaiva susaṃyatam || 12 ||",
+      "hash": "48c0e343a1f687bfc45a99eafa9b86e7d105e54a5df0d1c589a903a124d979eb"
+    },
+    {
+      "verse": "13",
+      "verseId": "2.62.13",
+      "text": "विद्या तपश्च कीर्तिश्च स तीर्थफलमश्नुते ॥ प्रतिग्रहादपावृत्तः सन्तुष्टो येन केनचित् ॥ १३ ॥",
+      "transliteration": "vidyā tapaśca kīrtiśca sa tīrthaphalamaśnute || pratigrahādapāvṛttaḥ santuṣṭo yena kenacit || 13 ||",
+      "hash": "f5ff155ffe390642a47f42a8aa4ab573e82338b941c0182bdca4301e5c6c3b13"
+    },
+    {
+      "verse": "14",
+      "verseId": "2.62.14",
+      "text": "अहङ्कारविमुक्तश्च स तीर्थफलमाप्नुयात ॥ अकल्पको निरारम्भो लघ्वाहारो जितेन्द्रियः ॥ १४ ॥",
+      "transliteration": "ahaṅkāravimuktaśca sa tīrthaphalamāpnuyāta || akalpako nirārambho laghvāhāro jitendriyaḥ || 14 ||",
+      "hash": "da94df52b90687b1f9f2d97ff2377923bc4aa62f89a05e853b3f5c3fe6091c88"
+    },
+    {
+      "verse": "15",
+      "verseId": "2.62.15",
+      "text": "विनुक्तः सर्वसङ्गैस्तु स तीर्थफलभाग्भवेत् ॥ तीर्थान्यनुसरन्धीरः श्रद्दधानः समाहितः ॥ १५ ॥",
+      "transliteration": "vinuktaḥ sarvasaṅgaistu sa tīrthaphalabhāgbhavet || tīrthānyanusarandhīraḥ śraddadhānaḥ samāhitaḥ || 15 ||",
+      "hash": "f1b43fff5de682ef5cfc9171ba2ca8c997889d2d711f6e52431d616de8f38f0a"
+    },
+    {
+      "verse": "16",
+      "verseId": "2.62.16",
+      "text": "कृतपापो विशुध्येत्तु किं पुनः शुद्धकर्मकृत् ॥ अश्रद्दधानः पापार्तो नास्तिकोऽच्छिन्नसंशयः ॥ १६ ॥",
+      "transliteration": "kṛtapāpo viśudhyettu kiṃ punaḥ śuddhakarmakṛt || aśraddadhānaḥ pāpārto nāstiko'cchinnasaṃśayaḥ || 16 ||",
+      "hash": "36bd2f82057d61752ea7712ce07d21cc2fb30ee515bbfd4d770141536f44b239"
+    },
+    {
+      "verse": "17",
+      "verseId": "2.62.17",
+      "text": "हेतुनिष्टश्च पञ्चैते न तीर्थफलभागिनः ॥ नृणां पापकृतां तीर्थे पापस्य शमनं भवेत् ॥ १७ ॥",
+      "transliteration": "hetuniṣṭaśca pañcaite na tīrthaphalabhāginaḥ || nṛṇāṃ pāpakṛtāṃ tīrthe pāpasya śamanaṃ bhavet || 17 ||",
+      "hash": "74050a8bd46710094f67c42f80ce86df43cc17559820e38307bda91a2432eb1b"
+    },
+    {
+      "verse": "18",
+      "verseId": "2.62.18",
+      "text": "यथोक्तफलदं तीर्थं भवेच्छुद्धात्मनां नृणाम् ॥ कामं क्रोधं च लोभं च यो जित्वा तीर्थमाविशेत् ॥ न तेन किञ्चिदप्राप्तं तीर्थाभिगमनाद्भवेत् ॥ तीर्थानि च यथाक्तेन विधिना सञ्चरन्ति ये ॥ सर्वद्वन्द्वसहा धीरास्ते नराः स्वर्गगामिनः ॥ १८ ॥",
+      "transliteration": "yathoktaphaladaṃ tīrthaṃ bhavecchuddhātmanāṃ nṛṇām || kāmaṃ krodhaṃ ca lobhaṃ ca yo jitvā tīrthamāviśet || na tena kiñcidaprāptaṃ tīrthābhigamanādbhavet || tīrthāni ca yathāktena vidhinā sañcaranti ye || sarvadvandvasahā dhīrāste narāḥ svargagāminaḥ || 18 ||",
+      "hash": "15fef80f44d52f4ddf89cde589dd0dcd0ed4bd48f4b0ea96b3d6149433779a7d"
+    },
+    {
+      "verse": "19",
+      "verseId": "2.62.19",
+      "text": "गङ्गादितीर्थेषु वसन्ति मत्स्या देवालये पक्षिगणाश्च सन्ति ॥ भावोज्झितास्ते न फलं लभन्ते तीर्थाच्च देवायतनाच्च मुख्यात् ॥ १९ ॥",
+      "transliteration": "gaṅgāditīrtheṣu vasanti matsyā devālaye pakṣigaṇāśca santi || bhāvojjhitāste na phalaṃ labhante tīrthācca devāyatanācca mukhyāt || 19 ||",
+      "hash": "e1af579279bc7b1454fee8950eea14161c391017cf1f6fe1774d0cf387b91ea3"
+    },
+    {
+      "verse": "20",
+      "verseId": "2.62.20",
+      "text": "भावं ततो हृत्कमले निधाय तीर्थानि सेवेत समाहितात्मा ॥ या तीर्थयात्रा कथिता मुनीन्द्रैः कृता प्रयुक्ता ह्यनुमोदिता च ॥ २० ॥",
+      "transliteration": "bhāvaṃ tato hṛtkamale nidhāya tīrthāni seveta samāhitātmā || yā tīrthayātrā kathitā munīndraiḥ kṛtā prayuktā hyanumoditā ca || 20 ||",
+      "hash": "1b50736232c08451bfb1c8ad5b4756bce588a143bc39e3049a5dd60abab3ba4f"
+    },
+    {
+      "verse": "21",
+      "verseId": "2.62.21",
+      "text": "तां ब्रह्मचारी विधिवत्करोति सुसंयतो गुरुणा सन्नियुक्तः ॥ सर्वस्वनाशेऽप्यथवाल्पपक्षे स ब्राह्मणानग्रत एव कृत्वा ॥ २१ ॥",
+      "transliteration": "tāṃ brahmacārī vidhivatkaroti susaṃyato guruṇā sanniyuktaḥ || sarvasvanāśe'pyathavālpapakṣe sa brāhmaṇānagrata eva kṛtvā || 21 ||",
+      "hash": "85904aa3e6c9593007c8499dfe0d6d118451692d07d106a2997690db4dd814b0"
+    },
+    {
+      "verse": "22",
+      "verseId": "2.62.22",
+      "text": "यज्ञाधिकारेऽप्यथवा निवृत्ते विप्रस्तु तीर्थानि परिभ्रमेच्च ॥ तीर्थेष्वलं यज्ञफलं हि यस्मात्प्रोक्तं मुनीन्द्रैरमलस्वभावैः ॥ २२ ॥",
+      "transliteration": "yajñādhikāre'pyathavā nivṛtte viprastu tīrthāni paribhramecca || tīrtheṣvalaṃ yajñaphalaṃ hi yasmātproktaṃ munīndrairamalasvabhāvaiḥ || 22 ||",
+      "hash": "40293e48f85d3182609ff8bef21b28af386aac760f4916fd890704c026c20c9f"
+    },
+    {
+      "verse": "23",
+      "verseId": "2.62.23",
+      "text": "यस्येष्टियज्ञेष्वधिकारितास्ति वरं गृहं गृहधर्माश्च सर्वे ॥ एवं गृहस्ताश्रमसंस्थितस्य तीर्थे गतिः पूर्वतरैर्निषिद्धा ॥ सर्वाणि तीर्थान्यपि चाग्निहोत्रतुल्यानि नैवेति वदन्ति केचित् ॥ २३ ॥",
+      "transliteration": "yasyeṣṭiyajñeṣvadhikāritāsti varaṃ gṛhaṃ gṛhadharmāśca sarve || evaṃ gṛhastāśramasaṃsthitasya tīrthe gatiḥ pūrvatarairniṣiddhā || sarvāṇi tīrthānyapi cāgnihotratulyāni naiveti vadanti kecit || 23 ||",
+      "hash": "3798261c1b918a50c0cbeddca136b63abb053af75e476b3471528ed1b1cd99a8"
+    },
+    {
+      "verse": "24",
+      "verseId": "2.62.24",
+      "text": "यो यः कश्चित्तीर्थयात्रां तु गच्छेत्सुसंयतः स च पूर्वं गृहेषु ॥ कृतावासः शुचिरप्रमत्तः सम्पूजयेद्भक्तिनम्रो गणेशम् ॥ २४ ॥",
+      "transliteration": "yo yaḥ kaścittīrthayātrāṃ tu gacchetsusaṃyataḥ sa ca pūrvaṃ gṛheṣu || kṛtāvāsaḥ śucirapramattaḥ sampūjayedbhaktinamro gaṇeśam || 24 ||",
+      "hash": "6299ca6a6b1ae92f0051ff7ac295aff415cb15fbfb110dcc002fc39ab4dc4268"
+    },
+    {
+      "verse": "25",
+      "verseId": "2.62.25",
+      "text": "देवान्पितॄन्ब्राह्मणांश्चैव साधून्धीमान्विप्रो वित्तशक्त्या प्रयत्नात् ॥ प्रत्यागतश्चापि पुनस्तथैव देवान्पितृन्ब्राह्मणान्पूजयेच्च ॥ २५ ॥",
+      "transliteration": "devānpitṝnbrāhmaṇāṃścaiva sādhūndhīmānvipro vittaśaktyā prayatnāt || pratyāgataścāpi punastathaiva devānpitṛnbrāhmaṇānpūjayecca || 25 ||",
+      "hash": "a8825d0ecde3ff501192a3ec1cc56af2467dd2ce1e0d800aefff6d3ad9b4b31b"
+    },
+    {
+      "verse": "26",
+      "verseId": "2.62.26",
+      "text": "एवं कुर्वतस्तस्य तीर्थाद्यदुक्तं फलं तत्स्यान्नात्र सन्देहलेशः ॥ २६ ॥",
+      "transliteration": "evaṃ kurvatastasya tīrthādyaduktaṃ phalaṃ tatsyānnātra sandehaleśaḥ || 26 ||",
+      "hash": "9e5c348e44856c2c346802996f9d93743f7b59eb888f540693077532167aae48"
+    },
+    {
+      "verse": "27",
+      "verseId": "2.62.27",
+      "text": "गच्छन्देशान्तरं यस्तु श्राद्धं कुर्यात्स सर्पिषा ॥ यात्रार्थमिति तत्प्रोक्तं प्रवेशे च संशयः ॥ २७ ॥",
+      "transliteration": "gacchandeśāntaraṃ yastu śrāddhaṃ kuryātsa sarpiṣā || yātrārthamiti tatproktaṃ praveśe ca saṃśayaḥ || 27 ||",
+      "hash": "ab29df23a7564afc934557b391801f370d51644033989686d0a8ea3d0381d70a"
+    },
+    {
+      "verse": "28",
+      "verseId": "2.62.28",
+      "text": "प्रयागे तीर्थयात्रायां पितृमातृवियोगतः ॥ कचानां वपनं कुर्याद् वृथा न विकचो भवेत् ॥ २८ ॥",
+      "transliteration": "prayāge tīrthayātrāyāṃ pitṛmātṛviyogataḥ || kacānāṃ vapanaṃ kuryād vṛthā na vikaco bhavet || 28 ||",
+      "hash": "345ef9cc1bbf15dadb988e12aa55ae666756479a7d9966eac8b9cce18807a43e"
+    },
+    {
+      "verse": "29",
+      "verseId": "2.62.29",
+      "text": "उद्यतश्चेद्गयां गन्तुं श्राद्धं कृत्वा विधानतः ॥ विधाय कार्पटीवेषं कृत्वा ग्रामप्रदक्षिणाम् ॥ २९ ॥",
+      "transliteration": "udyataścedgayāṃ gantuṃ śrāddhaṃ kṛtvā vidhānataḥ || vidhāya kārpaṭīveṣaṃ kṛtvā grāmapradakṣiṇām || 29 ||",
+      "hash": "f0047b32d37f1c6a6d50286ac2f36dc1781aff04dee8746341ba6d9a09374080"
+    },
+    {
+      "verse": "30",
+      "verseId": "2.62.30",
+      "text": "ततो ग्रामान्तरं गत्वा श्राद्धशेषस्य भोजनम् ॥ ततः प्रतिदिनं गच्छैत्प्रतिग्रहविवर्जितः ॥ ३० ॥",
+      "transliteration": "tato grāmāntaraṃ gatvā śrāddhaśeṣasya bhojanam || tataḥ pratidinaṃ gacchaitpratigrahavivarjitaḥ || 30 ||",
+      "hash": "70e7ae419f67c34709c61522004a5cc4d5e38d0b32321790d42c36acca685664"
+    },
+    {
+      "verse": "31",
+      "verseId": "2.62.31",
+      "text": "पदेपदेऽश्वमेधस्य स्यात्फलं गच्छतो गयाम् ॥ बलीवर्दसमारूढस्तीर्थं यो याति सुव्रते ॥ ३१ ॥",
+      "transliteration": "padepade'śvamedhasya syātphalaṃ gacchato gayām || balīvardasamārūḍhastīrthaṃ yo yāti suvrate || 31 ||",
+      "hash": "9f8cdad0e8107d8f0864388d6fe0783b78f633e0c77d36b1288af10c8fc36996"
+    },
+    {
+      "verse": "32",
+      "verseId": "2.62.32",
+      "text": "नरके वसते घोरे गवां क्रोधो हि दारुणः ॥ सलिलं च न गृह्णन्ति पितरस्तस्य देहिनः ॥ ३२ ॥",
+      "transliteration": "narake vasate ghore gavāṃ krodho hi dāruṇaḥ || salilaṃ ca na gṛhṇanti pitarastasya dehinaḥ || 32 ||",
+      "hash": "3bf73f7eda54b213f65645dfc4dfa85805e0f4a127ced9a11a998e357d86144b"
+    },
+    {
+      "verse": "33",
+      "verseId": "2.62.33",
+      "text": "ऐश्वर्याल्लोभमोहाद्वा गच्छेद्यानेन यो नरः ॥ निष्फलं तस्य तत्तीर्थं तस्माद्यान विवर्जयेत् ॥ ३३ ॥",
+      "transliteration": "aiśvaryāllobhamohādvā gacchedyānena yo naraḥ || niṣphalaṃ tasya tattīrthaṃ tasmādyāna vivarjayet || 33 ||",
+      "hash": "9e99aa21927e20b9e88941629ff46935a3e78c244e85c8dd7dd04f642dd4f516"
+    },
+    {
+      "verse": "34",
+      "verseId": "2.62.34",
+      "text": "गोयाने गोवधः प्रोक्तो हययाने तु निष्फलम् ॥ नरयाने तदर्द्धं स्यात्पद्भ्यां तच्च चतुर्गुणम् ॥ ३४ ॥",
+      "transliteration": "goyāne govadhaḥ prokto hayayāne tu niṣphalam || narayāne tadarddhaṃ syātpadbhyāṃ tacca caturguṇam || 34 ||",
+      "hash": "e365c6d1809c3919e891a86f5ad9156653dfc53a7bb3b37951eb19bc22b5f2fc"
+    },
+    {
+      "verse": "35",
+      "verseId": "2.62.35",
+      "text": "वर्षातपादिके छत्री दण्डी शर्करकण्टके ॥ शरीरत्राणकामोऽसौ सोपानत्कः सदा व्रजेत् ॥ ३५ ॥",
+      "transliteration": "varṣātapādike chatrī daṇḍī śarkarakaṇṭake || śarīratrāṇakāmo'sau sopānatkaḥ sadā vrajet || 35 ||",
+      "hash": "bc371d0131e7847e6959b2b9aad512028efed42cf9d77cb4ee7154a7f4b9dd03"
+    },
+    {
+      "verse": "36",
+      "verseId": "2.62.36",
+      "text": "तीर्थं प्राप्यानुषङ्गेण स्नानं तीर्थे समाचरन् ॥ स्रानजं फलमाप्नोति तीर्थयात्राफलं न तु ॥ ३६ ॥",
+      "transliteration": "tīrthaṃ prāpyānuṣaṅgeṇa snānaṃ tīrthe samācaran || srānajaṃ phalamāpnoti tīrthayātrāphalaṃ na tu || 36 ||",
+      "hash": "f7cdad2b53d7076d4bcc17390445b60dcfc44715676bdf7851beab364d05eb13"
+    },
+    {
+      "verse": "37",
+      "verseId": "2.62.37",
+      "text": "षोडशांशं स लभते यः परार्थेन गच्छति ॥ अर्द्धं तीर्थफलं तस्य यः प्रसङ्गेन गच्छति ॥ ३७ ॥",
+      "transliteration": "ṣoḍaśāṃśaṃ sa labhate yaḥ parārthena gacchati || arddhaṃ tīrthaphalaṃ tasya yaḥ prasaṅgena gacchati || 37 ||",
+      "hash": "9e67ee09001f5bbe98987068bb97824e7047bf2bc34243330776b8c9df6755ba"
+    },
+    {
+      "verse": "38",
+      "verseId": "2.62.38",
+      "text": "तीर्थेषु ब्राह्मणं नैव परीक्षेत कदाचन ॥ अत्रार्थिनमनुप्राप्तं भोज्यं तं मनुरब्रवीत् ॥ ३८ ॥",
+      "transliteration": "tīrtheṣu brāhmaṇaṃ naiva parīkṣeta kadācana || atrārthinamanuprāptaṃ bhojyaṃ taṃ manurabravīt || 38 ||",
+      "hash": "e7beed23b0c0d9425c042a33ca43ea8475b837304f946314263e9ef70935819b"
+    },
+    {
+      "verse": "39",
+      "verseId": "2.62.39",
+      "text": "सक्तुभिः पिण्डदानं च संयावैः पायसेन वा ॥ बदरामलकैर्वापि पिण्याकैर्वा सुलोचने ॥ ३९ ॥",
+      "transliteration": "saktubhiḥ piṇḍadānaṃ ca saṃyāvaiḥ pāyasena vā || badarāmalakairvāpi piṇyākairvā sulocane || 39 ||",
+      "hash": "0de424297d0de1ed410e1034400fa392657c5051729c20254c09529a60dd8955"
+    },
+    {
+      "verse": "40",
+      "verseId": "2.62.40",
+      "text": "श्राद्धं तु तत्र कर्तव्यमर्च्चावाहनवर्जितम् ॥ श्वध्वाङ्क्षगृध्रपापानां नैव दृष्टिहतं च यत् ॥ ४० ॥",
+      "transliteration": "śrāddhaṃ tu tatra kartavyamarccāvāhanavarjitam || śvadhvāṅkṣagṛdhrapāpānāṃ naiva dṛṣṭihataṃ ca yat || 40 ||",
+      "hash": "c41ec34b92418c9c477f10cbb3f0004de76c603fdc3f2e5f0c2f47fabc0c239f"
+    },
+    {
+      "verse": "41",
+      "verseId": "2.62.41",
+      "text": "श्राद्धं तु तैर्थिकं प्रोक्तं पितॄणां तृप्तिकारकम् ॥ अकालेऽप्यथवा काले तीर्थश्राद्धं तथा नरैः ॥ ४१ ॥",
+      "transliteration": "śrāddhaṃ tu tairthikaṃ proktaṃ pitṝṇāṃ tṛptikārakam || akāle'pyathavā kāle tīrthaśrāddhaṃ tathā naraiḥ || 41 ||",
+      "hash": "aeaa8ee03cc326968651e8b47b65cc43f634fa85cfcc4bcf916b45fe27c32c0c"
+    },
+    {
+      "verse": "42",
+      "verseId": "2.62.42",
+      "text": "प्राप्तैरेव सदा तत्र कर्तव्यं पितृतर्पणम् ॥ विलम्बो नैव कर्तव्यो नैव विघ्नं समाचरेत् ॥ ४२ ॥",
+      "transliteration": "prāptaireva sadā tatra kartavyaṃ pitṛtarpaṇam || vilambo naiva kartavyo naiva vighnaṃ samācaret || 42 ||",
+      "hash": "ff69ef082ac68d147e6b9a51b62059828ce8c08caa23a5ccd6af8b99d25991ce"
+    },
+    {
+      "verse": "43",
+      "verseId": "2.62.43",
+      "text": "प्रतिकृतिं कुशमयीं तीर्थवारिणि मज्जयेत् ॥ यमुद्दिश्य विशालाक्षि सोऽष्टमांशं फलं लभेत् ॥ ४३ ॥",
+      "transliteration": "pratikṛtiṃ kuśamayīṃ tīrthavāriṇi majjayet || yamuddiśya viśālākṣi so'ṣṭamāṃśaṃ phalaṃ labhet || 43 ||",
+      "hash": "6f8f73f338017f83726e7d4514a46c2d2e4db63de97a2a88f2fd843b0c5e2ad2"
+    },
+    {
+      "verse": "44",
+      "verseId": "2.62.44",
+      "text": "कुशोऽसि कुशपुत्रोऽसि ब्रह्मणा निर्मितः पुरा ॥ त्वयि स्नाते तु स स्नातो यस्येदं ग्रन्थिबन्धनम् ॥ ४४ ॥",
+      "transliteration": "kuśo'si kuśaputro'si brahmaṇā nirmitaḥ purā || tvayi snāte tu sa snāto yasyedaṃ granthibandhanam || 44 ||",
+      "hash": "49cfb80f2ab27a406dadbcd2456f288a14a441ea01d98d71b0c142777835693b"
+    },
+    {
+      "verse": "45",
+      "verseId": "2.62.45",
+      "text": "मुण्डनं चोपवासश्च सर्वतीर्थेष्वयं विधिः ॥ वर्जयित्वा कुरुक्षेत्रं विशालां विरजां गयाम् ॥ ४५ ॥",
+      "transliteration": "muṇḍanaṃ copavāsaśca sarvatīrtheṣvayaṃ vidhiḥ || varjayitvā kurukṣetraṃ viśālāṃ virajāṃ gayām || 45 ||",
+      "hash": "9a29293a513ff545b5a10fd2a22ef379290f6b11e3544e51a0c776ceda632b28"
+    },
+    {
+      "verse": "46",
+      "verseId": "2.62.46",
+      "text": "भौमानामथ तीर्थानां पुण्यत्वे कारणं शृणु ॥ यथा शरीरस्योद्देशाः केचिन्मुख्यतमाः स्मृताः ॥ ४६ ॥",
+      "transliteration": "bhaumānāmatha tīrthānāṃ puṇyatve kāraṇaṃ śṛṇu || yathā śarīrasyoddeśāḥ kecinmukhyatamāḥ smṛtāḥ || 46 ||",
+      "hash": "fbac2052d5fc16e1df1a05fd2ee237731d8af2306c0eafacf137108b3d01183d"
+    },
+    {
+      "verse": "47",
+      "verseId": "2.62.47",
+      "text": "प्रभावादद्भूमेः सलिलस्य च तेजसः ॥ परिग्रहान्मुनीनां च तीर्थानां पुण्यता स्मृता ॥ ४७ ॥",
+      "transliteration": "prabhāvādadbhūmeḥ salilasya ca tejasaḥ || parigrahānmunīnāṃ ca tīrthānāṃ puṇyatā smṛtā || 47 ||",
+      "hash": "d88eab60a7a8bc111fe13d5fc621f0a3f1b31555947f4edea3906204783ce0d8"
+    },
+    {
+      "verse": "48",
+      "verseId": "2.62.48",
+      "text": "गङ्गां सम्प्राप्य यो देवि मुण्डनं नैव कारयेत् ॥ क्रिया तस्याक्रिया सर्वा तीर्थद्रोही भवेत्तथा ॥ ४८ ॥",
+      "transliteration": "gaṅgāṃ samprāpya yo devi muṇḍanaṃ naiva kārayet || kriyā tasyākriyā sarvā tīrthadrohī bhavettathā || 48 ||",
+      "hash": "25884e6449d9386f6aa0f2a4172b6dff43568790dca5581994e29943d33356b1"
+    },
+    {
+      "verse": "49",
+      "verseId": "2.62.49",
+      "text": "गङ्गायां भास्करक्षेत्रे मुण्डनं यो न कारयेत् ॥ स कोटिकुलसंयुक्त आकल्पं रौरवं व्रजेत् ॥ ४९ ॥",
+      "transliteration": "gaṅgāyāṃ bhāskarakṣetre muṇḍanaṃ yo na kārayet || sa koṭikulasaṃyukta ākalpaṃ rauravaṃ vrajet || 49 ||",
+      "hash": "ba62039197e740531e80955b1b0254a7ccc186a8e47b93f45bbc673bd09cd1e6"
+    },
+    {
+      "verse": "50",
+      "verseId": "2.62.50",
+      "text": "गङ्गां प्राप्य सरिच्छ्रेष्ठां कल्पान्तपापसञ्चयाः ॥ केशानाश्रित्य तिष्ठन्ति तस्मात्तान्परिवर्जयेत् ॥ ५० ॥",
+      "transliteration": "gaṅgāṃ prāpya saricchreṣṭhāṃ kalpāntapāpasañcayāḥ || keśānāśritya tiṣṭhanti tasmāttānparivarjayet || 50 ||",
+      "hash": "d59dcda2fb094ffb63e5c4e95d0122cec92e4c838fafb41552a330f9cf0dea85"
+    },
+    {
+      "verse": "51",
+      "verseId": "2.62.51",
+      "text": "यावन्ति नखलोमानि गङ्गातोये पतन्ति वै ॥ तावद्वर्षसहस्राणि स्वर्गलोके महीयते ॥ ५१ ॥",
+      "transliteration": "yāvanti nakhalomāni gaṅgātoye patanti vai || tāvadvarṣasahasrāṇi svargaloke mahīyate || 51 ||",
+      "hash": "54b123a1766ef0166baf3b3ab3177d43847b27d736ac6e9ef95b96a385138fd1"
+    },
+    {
+      "verse": "52",
+      "verseId": "2.62.52",
+      "text": "प्रयागव्यतिरेके तु गङ्गायां मुण्डनं न हि ॥ योऽन्यथा कुरुते मोहात्स महारौरवं विशेत् ॥ ५२ ॥",
+      "transliteration": "prayāgavyatireke tu gaṅgāyāṃ muṇḍanaṃ na hi || yo'nyathā kurute mohātsa mahārauravaṃ viśet || 52 ||",
+      "hash": "a145b07363ed59f4643eaa513f22507546ad6a462cba0291244371506cb246ca"
+    },
+    {
+      "verse": "53",
+      "verseId": "2.62.53",
+      "text": "स जीवत्पितृको यस्तु तीर्थं प्राप्य विधानवित् ॥ क्षौरं समाचरेन्नैव श्मश्रूणां वपनं सति ॥ ५३ ॥",
+      "transliteration": "sa jīvatpitṛko yastu tīrthaṃ prāpya vidhānavit || kṣauraṃ samācarennaiva śmaśrūṇāṃ vapanaṃ sati || 53 ||",
+      "hash": "eaab80855a1080ac4ffe1271cb2184beebe47964d3a4cc0fbcc9ab4bb5bd4ac1"
+    },
+    {
+      "verse": "54",
+      "verseId": "2.62.54",
+      "text": "गयादावपि देवेशि श्मश्रूणां वपनं विना ॥ न क्षौरं मुनिभिः सर्वैर्निषिद्धं चेति कीर्तितम् ॥ ५४ ॥",
+      "transliteration": "gayādāvapi deveśi śmaśrūṇāṃ vapanaṃ vinā || na kṣauraṃ munibhiḥ sarvairniṣiddhaṃ ceti kīrtitam || 54 ||",
+      "hash": "4cf6af4855de5ed22d7249673a0fe9be011e580b333bfb0a1a7da3c7e5c26691"
+    },
+    {
+      "verse": "55",
+      "verseId": "2.62.55",
+      "text": "सश्मश्रुकेशवपनं मुण्डनं तद्विदुर्बुधाः ॥ न क्षौरं मुण्डनं सुभ्रु कीर्तितं वेदवेदिभिः ॥ ५५ ॥",
+      "transliteration": "saśmaśrukeśavapanaṃ muṇḍanaṃ tadvidurbudhāḥ || na kṣauraṃ muṇḍanaṃ subhru kīrtitaṃ vedavedibhiḥ || 55 ||",
+      "hash": "9696076c06a7dfcf8f2c80c4917f5551eca23a2557011f3734146072dfb40056"
+    }
+  ],
+  "colophon": "इति श्रीबृहन्नारदीयपुराणे बृहदुपाख्याने उत्तरभागे वसुमोहिनीसंवादे प्रयागराजमाहगात्म्ये तीर्थविधिर्नाम द्विषष्टितमोऽध्यायः ॥ ६२॥"
+}

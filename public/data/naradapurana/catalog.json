@@ -1,0 +1,24 @@
+{
+  "id": "narada-purana",
+  "title": "श्रीनारदीयमहापुराणम्",
+  "titleIast": "Śrī Nāradīya Mahāpurāṇa",
+  "totalKhandas": 2,
+  "totalAdhyayas": 207,
+  "totalVerses": 18574,
+  "khandas": [
+    {
+      "id": 1,
+      "name": "पूर्वभागः (चतुष्पादः) (Pūrvabhāga (4 Pādas))",
+      "totalAdhyayas": 125,
+      "totalVerses": 13181,
+      "description": "पूर्वभागः (चतुष्पादः) — 125 अध्यायाः, 13181 श्लोकाः।"
+    },
+    {
+      "id": 2,
+      "name": "उत्तरभागः (बृहदुपाख्यानम्) (Uttarabhāga)",
+      "totalAdhyayas": 82,
+      "totalVerses": 5393,
+      "description": "उत्तरभागः (बृहदुपाख्यानम्) — 82 अध्यायाः, 5393 श्लोकाः।"
+    }
+  ]
+}

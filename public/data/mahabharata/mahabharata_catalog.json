@@ -1,0 +1,136 @@
+{
+  "id": "mahabharata",
+  "title": "श्रीमन्महाभारतम् (सहरिवंशपर्व)",
+  "titleIast": "Śrīmad Mahābhārata (with Harivaṃśa)",
+  "totalKhandas": 21,
+  "totalAdhyayas": 2638,
+  "totalVerses": 114170,
+  "khandas": [
+    {
+      "id": 1,
+      "name": "आदिपर्व (Ādiparva)",
+      "totalAdhyayas": 260,
+      "totalVerses": 11344
+    },
+    {
+      "id": 2,
+      "name": "सभापर्व (Sabhāparva)",
+      "totalAdhyayas": 103,
+      "totalVerses": 4364
+    },
+    {
+      "id": 3,
+      "name": "वनपर्व (Vanaparva)",
+      "totalAdhyayas": 315,
+      "totalVerses": 12492
+    },
+    {
+      "id": 4,
+      "name": "विराटपर्व (Virāṭaparva)",
+      "totalAdhyayas": 78,
+      "totalVerses": 3572
+    },
+    {
+      "id": 5,
+      "name": "उद्योगपर्व (Udyogaparva)",
+      "totalAdhyayas": 196,
+      "totalVerses": 6941
+    },
+    {
+      "id": 6,
+      "name": "भीष्मपर्व (Bhīṣmaparva)",
+      "totalAdhyayas": 122,
+      "totalVerses": 6039
+    },
+    {
+      "id": 7,
+      "name": "द्रोणपर्व (Droṇaparva)",
+      "totalAdhyayas": 203,
+      "totalVerses": 10130
+    },
+    {
+      "id": 8,
+      "name": "कर्णपर्व (Karṇaparva)",
+      "totalAdhyayas": 102,
+      "totalVerses": 5095
+    },
+    {
+      "id": 9,
+      "name": "शल्यपर्व (Śalyaparva)",
+      "totalAdhyayas": 67,
+      "totalVerses": 3662
+    },
+    {
+      "id": 10,
+      "name": "सौप्तिकपर्व (Sauptikaparva)",
+      "totalAdhyayas": 19,
+      "totalVerses": 834
+    },
+    {
+      "id": 11,
+      "name": "स्त्रीपर्व (Strīparva)",
+      "totalAdhyayas": 28,
+      "totalVerses": 839
+    },
+    {
+      "id": 12,
+      "name": "शान्तिपर्व (Śāntiparva)",
+      "totalAdhyayas": 376,
+      "totalVerses": 15522
+    },
+    {
+      "id": 13,
+      "name": "अनुशासनपर्व (Anuśāsanaparva)",
+      "totalAdhyayas": 274,
+      "totalVerses": 11200
+    },
+    {
+      "id": 14,
+      "name": "आश्वमेधिकपर्व (Āśvamedhikaparva)",
+      "totalAdhyayas": 118,
+      "totalVerses": 4544
+    },
+    {
+      "id": 15,
+      "name": "आश्रमवासिकपर्व (Āśramavāsikaparva)",
+      "totalAdhyayas": 41,
+      "totalVerses": 1101
+    },
+    {
+      "id": 16,
+      "name": "मौसलपर्व (Mausalaparva)",
+      "totalAdhyayas": 9,
+      "totalVerses": 302
+    },
+    {
+      "id": 17,
+      "name": "महाप्रस्थानिकपर्व (Mahāprasthānikaparva)",
+      "totalAdhyayas": 3,
+      "totalVerses": 112
+    },
+    {
+      "id": 18,
+      "name": "स्वर्गारोहणपर्व (Svargārohaṇaparva)",
+      "totalAdhyayas": 6,
+      "totalVerses": 338
+    },
+    {
+      "id": 19,
+      "name": "हरिवंशपर्व — हरिवंशपर्व (Harivaṃśa · Harivaṃśaparva)",
+      "totalAdhyayas": 55,
+      "totalVerses": 2864
+    },
+    {
+      "id": 20,
+      "name": "हरिवंशपर्व — विष्णुपर्व (Harivaṃśa · Viṣṇuparva)",
+      "totalAdhyayas": 128,
+      "totalVerses": 7704
+    },
+    {
+      "id": 21,
+      "name": "हरिवंशपर्व — भविष्यपर्व (Harivaṃśa · Bhaviṣyaparva)",
+      "totalAdhyayas": 135,
+      "totalVerses": 5171
+    }
+  ]
+}

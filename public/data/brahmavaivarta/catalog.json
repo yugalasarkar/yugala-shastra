@@ -1,0 +1,38 @@
+{
+  "id": "brahmavaivarta-purana",
+  "title": "ब्रह्मवैवर्तमहापुराणम्",
+  "titleIast": "Brahma-vaivarta Mahāpurāṇa",
+  "totalKhandas": 4,
+  "totalAdhyayas": 276,
+  "totalVerses": 21092,
+  "khandas": [
+    {
+      "id": 1,
+      "name": "ब्रह्मखण्डम् (Brahma-khaṇḍa)",
+      "totalAdhyayas": 30,
+      "totalVerses": 1844,
+      "description": "ब्रह्मखण्डम् — 30 अध्यायाः, 1844 श्लोकाः।"
+    },
+    {
+      "id": 2,
+      "name": "प्रकृतिखण्डम् (Prakṛti-khaṇḍa)",
+      "totalAdhyayas": 67,
+      "totalVerses": 5274,
+      "description": "प्रकृतिखण्डम् — 67 अध्यायाः, 5274 श्लोकाः।"
+    },
+    {
+      "id": 3,
+      "name": "गणेशखण्डम् (Gaṇeśa-khaṇḍa)",
+      "totalAdhyayas": 46,
+      "totalVerses": 2634,
+      "description": "गणेशखण्डम् — 46 अध्यायाः, 2634 श्लोकाः।"
+    },
+    {
+      "id": 4,
+      "name": "श्रीकृष्णजन्मखण्डम् (Śrīkṛṣṇa-janma-khaṇḍa)",
+      "totalAdhyayas": 133,
+      "totalVerses": 11340,
+      "description": "श्रीकृष्णजन्मखण्डम् — 133 अध्यायाः, 11340 श्लोकाः।"
+    }
+  ]
+}

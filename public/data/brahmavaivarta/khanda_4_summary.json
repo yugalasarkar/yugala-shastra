@@ -1,0 +1,940 @@
+{
+  "khanda": 4,
+  "khandaName": "श्रीकृष्णजन्मखण्डम्",
+  "khandaIast": "Śrīkṛṣṇa-janma-khaṇḍa",
+  "totalAdhyayas": 133,
+  "totalVerses": 11340,
+  "adhyayas": [
+    {
+      "adhyaya": 1,
+      "title": "विष्णुवैष्णवयोर्गुणप्रशंसाप्रस्ताववर्णनं",
+      "titleIast": "viṣṇuvaiṣṇavayorguṇapraśaṃsāprastāvavarṇanaṃ",
+      "totalVerses": 68,
+      "summary": "viṣṇuvaiṣṇavayorguṇapraśaṃsāprastāvavarṇanaṃ • 68 ślokas"
+    },
+    {
+      "adhyaya": 2,
+      "title": "विरजानदप्रस्ताववर्णनं",
+      "titleIast": "virajānadaprastāvavarṇanaṃ",
+      "totalVerses": 68,
+      "summary": "virajānadaprastāvavarṇanaṃ • 68 ślokas"
+    },
+    {
+      "adhyaya": 3,
+      "title": "अध्यायः ३",
+      "titleIast": "adhyāyaḥ 3",
+      "totalVerses": 119,
+      "summary": "adhyāyaḥ 3 • 119 ślokas"
+    },
+    {
+      "adhyaya": 4,
+      "title": "गोलोकवर्णनं",
+      "titleIast": "golokavarṇanaṃ",
+      "totalVerses": 187,
+      "summary": "golokavarṇanaṃ • 187 ślokas"
+    },
+    {
+      "adhyaya": 5,
+      "title": "अध्यायः ५",
+      "titleIast": "adhyāyaḥ 5",
+      "totalVerses": 127,
+      "summary": "adhyāyaḥ 5 • 127 ślokas"
+    },
+    {
+      "adhyaya": 6,
+      "title": "अध्यायः ६",
+      "titleIast": "adhyāyaḥ 6",
+      "totalVerses": 283,
+      "summary": "adhyāyaḥ 6 • 283 ślokas"
+    },
+    {
+      "adhyaya": 7,
+      "title": "अध्यायः ७",
+      "titleIast": "adhyāyaḥ 7",
+      "totalVerses": 132,
+      "summary": "adhyāyaḥ 7 • 132 ślokas"
+    },
+    {
+      "adhyaya": 8,
+      "title": "कृष्णजन्माष्टमीव्रतपूजोपवासनिरूपणं",
+      "titleIast": "kṛṣṇajanmāṣṭamīvratapūjopavāsanirūpaṇaṃ",
+      "totalVerses": 86,
+      "summary": "kṛṣṇajanmāṣṭamīvratapūjopavāsanirūpaṇaṃ • 86 ślokas"
+    },
+    {
+      "adhyaya": 9,
+      "title": "अध्यायः ९",
+      "titleIast": "adhyāyaḥ 9",
+      "totalVerses": 80,
+      "summary": "adhyāyaḥ 9 • 80 ślokas"
+    },
+    {
+      "adhyaya": 10,
+      "title": "अध्यायः १०",
+      "titleIast": "adhyāyaḥ 10",
+      "totalVerses": 49,
+      "summary": "adhyāyaḥ 10 • 49 ślokas"
+    },
+    {
+      "adhyaya": 11,
+      "title": "अध्यायः ११",
+      "titleIast": "adhyāyaḥ 11",
+      "totalVerses": 36,
+      "summary": "adhyāyaḥ 11 • 36 ślokas"
+    },
+    {
+      "adhyaya": 12,
+      "title": "अध्यायः १२",
+      "titleIast": "adhyāyaḥ 12",
+      "totalVerses": 43,
+      "summary": "adhyāyaḥ 12 • 43 ślokas"
+    },
+    {
+      "adhyaya": 13,
+      "title": "वर्णननामकरणप्रस्तावो",
+      "titleIast": "varṇananāmakaraṇaprastāvo",
+      "totalVerses": 249,
+      "summary": "varṇananāmakaraṇaprastāvo • 249 ślokas"
+    },
+    {
+      "adhyaya": 14,
+      "title": "अध्यायः १४",
+      "titleIast": "adhyāyaḥ 14",
+      "totalVerses": 54,
+      "summary": "adhyāyaḥ 14 • 54 ślokas"
+    },
+    {
+      "adhyaya": 15,
+      "title": "राधाकृष्णविवाहनवसङ्गमप्रस्तावो",
+      "titleIast": "rādhākṛṣṇavivāhanavasaṅgamaprastāvo",
+      "totalVerses": 180,
+      "summary": "rādhākṛṣṇavivāhanavasaṅgamaprastāvo • 180 ślokas"
+    },
+    {
+      "adhyaya": 16,
+      "title": "अध्यायः १६",
+      "titleIast": "adhyāyaḥ 16",
+      "totalVerses": 179,
+      "summary": "adhyāyaḥ 16 • 179 ślokas"
+    },
+    {
+      "adhyaya": 17,
+      "title": "श्रीवृन्दावननगरवर्णनं",
+      "titleIast": "śrīvṛndāvananagaravarṇanaṃ",
+      "totalVerses": 262,
+      "summary": "śrīvṛndāvananagaravarṇanaṃ • 262 ślokas"
+    },
+    {
+      "adhyaya": 18,
+      "title": "णप्रस्तावो",
+      "titleIast": "ṇaprastāvo",
+      "totalVerses": 130,
+      "summary": "ṇaprastāvo • 130 ślokas"
+    },
+    {
+      "adhyaya": 19,
+      "title": "अध्यायः १९",
+      "titleIast": "adhyāyaḥ 19",
+      "totalVerses": 188,
+      "summary": "adhyāyaḥ 19 • 188 ślokas"
+    },
+    {
+      "adhyaya": 20,
+      "title": "गोवत्सबालकहरणप्रस्तावो",
+      "titleIast": "govatsabālakaharaṇaprastāvo",
+      "totalVerses": 59,
+      "summary": "govatsabālakaharaṇaprastāvo • 59 ślokas"
+    },
+    {
+      "adhyaya": 21,
+      "title": "अध्यायः २१",
+      "titleIast": "adhyāyaḥ 21",
+      "totalVerses": 232,
+      "summary": "adhyāyaḥ 21 • 232 ślokas"
+    },
+    {
+      "adhyaya": 22,
+      "title": "अध्यायः २२",
+      "titleIast": "adhyāyaḥ 22",
+      "totalVerses": 102,
+      "summary": "adhyāyaḥ 22 • 102 ślokas"
+    },
+    {
+      "adhyaya": 23,
+      "title": "अध्यायः २३",
+      "titleIast": "adhyāyaḥ 23",
+      "totalVerses": 151,
+      "summary": "adhyāyaḥ 23 • 151 ślokas"
+    },
+    {
+      "adhyaya": 24,
+      "title": "अध्यायः २४",
+      "titleIast": "adhyāyaḥ 24",
+      "totalVerses": 90,
+      "summary": "adhyāyaḥ 24 • 90 ślokas"
+    },
+    {
+      "adhyaya": 25,
+      "title": "अध्यायः २५",
+      "titleIast": "adhyāyaḥ 25",
+      "totalVerses": 157,
+      "summary": "adhyāyaḥ 25 • 157 ślokas"
+    },
+    {
+      "adhyaya": 26,
+      "title": "अध्यायः २६",
+      "titleIast": "adhyāyaḥ 26",
+      "totalVerses": 94,
+      "summary": "adhyāyaḥ 26 • 94 ślokas"
+    },
+    {
+      "adhyaya": 27,
+      "title": "अध्यायः २७",
+      "titleIast": "adhyāyaḥ 27",
+      "totalVerses": 239,
+      "summary": "adhyāyaḥ 27 • 239 ślokas"
+    },
+    {
+      "adhyaya": 28,
+      "title": "अध्यायः २८",
+      "titleIast": "adhyāyaḥ 28",
+      "totalVerses": 170,
+      "summary": "adhyāyaḥ 28 • 170 ślokas"
+    },
+    {
+      "adhyaya": 29,
+      "title": "अध्यायः २९",
+      "titleIast": "adhyāyaḥ 29",
+      "totalVerses": 53,
+      "summary": "adhyāyaḥ 29 • 53 ślokas"
+    },
+    {
+      "adhyaya": 30,
+      "title": "अध्यायः ३०",
+      "titleIast": "adhyāyaḥ 30",
+      "totalVerses": 110,
+      "summary": "adhyāyaḥ 30 • 110 ślokas"
+    },
+    {
+      "adhyaya": 31,
+      "title": "स्तोत्रवर्णनं",
+      "titleIast": "stotravarṇanaṃ",
+      "totalVerses": 79,
+      "summary": "stotravarṇanaṃ • 79 ślokas"
+    },
+    {
+      "adhyaya": 32,
+      "title": "अध्यायः ३२",
+      "titleIast": "adhyāyaḥ 32",
+      "totalVerses": 82,
+      "summary": "adhyāyaḥ 32 • 82 ślokas"
+    },
+    {
+      "adhyaya": 33,
+      "title": "अध्यायः ३३",
+      "titleIast": "adhyāyaḥ 33",
+      "totalVerses": 76,
+      "summary": "adhyāyaḥ 33 • 76 ślokas"
+    },
+    {
+      "adhyaya": 34,
+      "title": "जाह्नवीजन्मप्रस्तावो",
+      "titleIast": "jāhnavījanmaprastāvo",
+      "totalVerses": 45,
+      "summary": "jāhnavījanmaprastāvo • 45 ślokas"
+    },
+    {
+      "adhyaya": 35,
+      "title": "अध्यायः ३५",
+      "titleIast": "adhyāyaḥ 35",
+      "totalVerses": 103,
+      "summary": "adhyāyaḥ 35 • 103 ślokas"
+    },
+    {
+      "adhyaya": 36,
+      "title": "अध्यायः ३६",
+      "titleIast": "adhyāyaḥ 36",
+      "totalVerses": 121,
+      "summary": "adhyāyaḥ 36 • 121 ślokas"
+    },
+    {
+      "adhyaya": 37,
+      "title": "अध्यायः ३७",
+      "titleIast": "adhyāyaḥ 37",
+      "totalVerses": 55,
+      "summary": "adhyāyaḥ 37 • 55 ślokas"
+    },
+    {
+      "adhyaya": 38,
+      "title": "अध्यायः ३८",
+      "titleIast": "adhyāyaḥ 38",
+      "totalVerses": 79,
+      "summary": "adhyāyaḥ 38 • 79 ślokas"
+    },
+    {
+      "adhyaya": 39,
+      "title": "अध्यायः ३९",
+      "titleIast": "adhyāyaḥ 39",
+      "totalVerses": 64,
+      "summary": "adhyāyaḥ 39 • 64 ślokas"
+    },
+    {
+      "adhyaya": 40,
+      "title": "अध्यायः ४०",
+      "titleIast": "adhyāyaḥ 40",
+      "totalVerses": 152,
+      "summary": "adhyāyaḥ 40 • 152 ślokas"
+    },
+    {
+      "adhyaya": 41,
+      "title": "अध्यायः ४१",
+      "titleIast": "adhyāyaḥ 41",
+      "totalVerses": 147,
+      "summary": "adhyāyaḥ 41 • 147 ślokas"
+    },
+    {
+      "adhyaya": 42,
+      "title": "अध्यायः ४२",
+      "titleIast": "adhyāyaḥ 42",
+      "totalVerses": 95,
+      "summary": "adhyāyaḥ 42 • 95 ślokas"
+    },
+    {
+      "adhyaya": 43,
+      "title": "अध्यायः ४३",
+      "titleIast": "adhyāyaḥ 43",
+      "totalVerses": 106,
+      "summary": "adhyāyaḥ 43 • 106 ślokas"
+    },
+    {
+      "adhyaya": 44,
+      "title": "अध्यायः ४४",
+      "titleIast": "adhyāyaḥ 44",
+      "totalVerses": 71,
+      "summary": "adhyāyaḥ 44 • 71 ślokas"
+    },
+    {
+      "adhyaya": 45,
+      "title": "अध्यायः ४५",
+      "titleIast": "adhyāyaḥ 45",
+      "totalVerses": 84,
+      "summary": "adhyāyaḥ 45 • 84 ślokas"
+    },
+    {
+      "adhyaya": 46,
+      "title": "मङ्गलवर्णनं",
+      "titleIast": "maṅgalavarṇanaṃ",
+      "totalVerses": 69,
+      "summary": "maṅgalavarṇanaṃ • 69 ślokas"
+    },
+    {
+      "adhyaya": 47,
+      "title": "अध्यायः ४७",
+      "titleIast": "adhyāyaḥ 47",
+      "totalVerses": 160,
+      "summary": "adhyāyaḥ 47 • 160 ślokas"
+    },
+    {
+      "adhyaya": 48,
+      "title": "अध्यायः ४८",
+      "titleIast": "adhyāyaḥ 48",
+      "totalVerses": 18,
+      "summary": "adhyāyaḥ 48 • 18 ślokas"
+    },
+    {
+      "adhyaya": 49,
+      "title": "अध्यायः ४९",
+      "titleIast": "adhyāyaḥ 49",
+      "totalVerses": 17,
+      "summary": "adhyāyaḥ 49 • 17 ślokas"
+    },
+    {
+      "adhyaya": 50,
+      "title": "अध्यायः ५०",
+      "titleIast": "adhyāyaḥ 50",
+      "totalVerses": 24,
+      "summary": "adhyāyaḥ 50 • 24 ślokas"
+    },
+    {
+      "adhyaya": 51,
+      "title": "अध्यायः ५१",
+      "titleIast": "adhyāyaḥ 51",
+      "totalVerses": 72,
+      "summary": "adhyāyaḥ 51 • 72 ślokas"
+    },
+    {
+      "adhyaya": 52,
+      "title": "रासवर्णनं",
+      "titleIast": "rāsavarṇanaṃ",
+      "totalVerses": 40,
+      "summary": "rāsavarṇanaṃ • 40 ślokas"
+    },
+    {
+      "adhyaya": 53,
+      "title": "अध्यायः ५३",
+      "titleIast": "adhyāyaḥ 53",
+      "totalVerses": 55,
+      "summary": "adhyāyaḥ 53 • 55 ślokas"
+    },
+    {
+      "adhyaya": 54,
+      "title": "अध्यायः ५४",
+      "titleIast": "adhyāyaḥ 54",
+      "totalVerses": 31,
+      "summary": "adhyāyaḥ 54 • 31 ślokas"
+    },
+    {
+      "adhyaya": 55,
+      "title": "अध्यायः ५५",
+      "titleIast": "adhyāyaḥ 55",
+      "totalVerses": 30,
+      "summary": "adhyāyaḥ 55 • 30 ślokas"
+    },
+    {
+      "adhyaya": 56,
+      "title": "लक्ष्मीस्तोत्रकथनं",
+      "titleIast": "lakṣmīstotrakathanaṃ",
+      "totalVerses": 91,
+      "summary": "lakṣmīstotrakathanaṃ • 91 ślokas"
+    },
+    {
+      "adhyaya": 57,
+      "title": "अध्यायः ५७",
+      "titleIast": "adhyāyaḥ 57",
+      "totalVerses": 38,
+      "summary": "adhyāyaḥ 57 • 38 ślokas"
+    },
+    {
+      "adhyaya": 58,
+      "title": "अध्यायः ५८",
+      "titleIast": "adhyāyaḥ 58",
+      "totalVerses": 15,
+      "summary": "adhyāyaḥ 58 • 15 ślokas"
+    },
+    {
+      "adhyaya": 59,
+      "title": "शचीकृतगुरुस्तोत्रकथनं",
+      "titleIast": "śacīkṛtagurustotrakathanaṃ",
+      "totalVerses": 176,
+      "summary": "śacīkṛtagurustotrakathanaṃ • 176 ślokas"
+    },
+    {
+      "adhyaya": 60,
+      "title": "शक्रमोक्षकथनं",
+      "titleIast": "śakramokṣakathanaṃ",
+      "totalVerses": 58,
+      "summary": "śakramokṣakathanaṃ • 58 ślokas"
+    },
+    {
+      "adhyaya": 61,
+      "title": "अध्यायः ६१",
+      "titleIast": "adhyāyaḥ 61",
+      "totalVerses": 57,
+      "summary": "adhyāyaḥ 61 • 57 ślokas"
+    },
+    {
+      "adhyaya": 62,
+      "title": "अध्यायः ६२",
+      "titleIast": "adhyāyaḥ 62",
+      "totalVerses": 100,
+      "summary": "adhyāyaḥ 62 • 100 ślokas"
+    },
+    {
+      "adhyaya": 63,
+      "title": "अध्यायः ६३",
+      "titleIast": "adhyāyaḥ 63",
+      "totalVerses": 30,
+      "summary": "adhyāyaḥ 63 • 30 ślokas"
+    },
+    {
+      "adhyaya": 64,
+      "title": "अध्यायः ६४",
+      "titleIast": "adhyāyaḥ 64",
+      "totalVerses": 58,
+      "summary": "adhyāyaḥ 64 • 58 ślokas"
+    },
+    {
+      "adhyaya": 65,
+      "title": "अक्रूरहर्षोत्कर्षकथनं",
+      "titleIast": "akrūraharṣotkarṣakathanaṃ",
+      "totalVerses": 38,
+      "summary": "akrūraharṣotkarṣakathanaṃ • 38 ślokas"
+    },
+    {
+      "adhyaya": 66,
+      "title": "अध्यायः ६६",
+      "titleIast": "adhyāyaḥ 66",
+      "totalVerses": 25,
+      "summary": "adhyāyaḥ 66 • 25 ślokas"
+    },
+    {
+      "adhyaya": 67,
+      "title": "योगकथनं",
+      "titleIast": "yogakathanaṃ",
+      "totalVerses": 82,
+      "summary": "yogakathanaṃ • 82 ślokas"
+    },
+    {
+      "adhyaya": 68,
+      "title": "अध्यायः ६८",
+      "titleIast": "adhyāyaḥ 68",
+      "totalVerses": 31,
+      "summary": "adhyāyaḥ 68 • 31 ślokas"
+    },
+    {
+      "adhyaya": 69,
+      "title": "अध्यायः ६९",
+      "titleIast": "adhyāyaḥ 69",
+      "totalVerses": 91,
+      "summary": "adhyāyaḥ 69 • 91 ślokas"
+    },
+    {
+      "adhyaya": 70,
+      "title": "अध्यायः ७०",
+      "titleIast": "adhyāyaḥ 70",
+      "totalVerses": 90,
+      "summary": "adhyāyaḥ 70 • 90 ślokas"
+    },
+    {
+      "adhyaya": 71,
+      "title": "अध्यायः ७१",
+      "titleIast": "adhyāyaḥ 71",
+      "totalVerses": 23,
+      "summary": "adhyāyaḥ 71 • 23 ślokas"
+    },
+    {
+      "adhyaya": 72,
+      "title": "अध्यायः ७२",
+      "titleIast": "adhyāyaḥ 72",
+      "totalVerses": 114,
+      "summary": "adhyāyaḥ 72 • 114 ślokas"
+    },
+    {
+      "adhyaya": 73,
+      "title": "अध्यायः ७३",
+      "titleIast": "adhyāyaḥ 73",
+      "totalVerses": 103,
+      "summary": "adhyāyaḥ 73 • 103 ślokas"
+    },
+    {
+      "adhyaya": 74,
+      "title": "अध्यायः ७४",
+      "titleIast": "adhyāyaḥ 74",
+      "totalVerses": 26,
+      "summary": "adhyāyaḥ 74 • 26 ślokas"
+    },
+    {
+      "adhyaya": 75,
+      "title": "अध्यायः ७५",
+      "titleIast": "adhyāyaḥ 75",
+      "totalVerses": 104,
+      "summary": "adhyāyaḥ 75 • 104 ślokas"
+    },
+    {
+      "adhyaya": 76,
+      "title": "अध्यायः ७६",
+      "titleIast": "adhyāyaḥ 76",
+      "totalVerses": 82,
+      "summary": "adhyāyaḥ 76 • 82 ślokas"
+    },
+    {
+      "adhyaya": 77,
+      "title": "अध्यायः ७७",
+      "titleIast": "adhyāyaḥ 77",
+      "totalVerses": 76,
+      "summary": "adhyāyaḥ 77 • 76 ślokas"
+    },
+    {
+      "adhyaya": 78,
+      "title": "अध्यायः ७८",
+      "titleIast": "adhyāyaḥ 78",
+      "totalVerses": 63,
+      "summary": "adhyāyaḥ 78 • 63 ślokas"
+    },
+    {
+      "adhyaya": 79,
+      "title": "अध्यायः ७९",
+      "titleIast": "adhyāyaḥ 79",
+      "totalVerses": 63,
+      "summary": "adhyāyaḥ 79 • 63 ślokas"
+    },
+    {
+      "adhyaya": 80,
+      "title": "अध्यायः ८०",
+      "titleIast": "adhyāyaḥ 80",
+      "totalVerses": 39,
+      "summary": "adhyāyaḥ 80 • 39 ślokas"
+    },
+    {
+      "adhyaya": 81,
+      "title": "अध्यायः ८१",
+      "titleIast": "adhyāyaḥ 81",
+      "totalVerses": 67,
+      "summary": "adhyāyaḥ 81 • 67 ślokas"
+    },
+    {
+      "adhyaya": 82,
+      "title": "अध्यायः ८२",
+      "titleIast": "adhyāyaḥ 82",
+      "totalVerses": 58,
+      "summary": "adhyāyaḥ 82 • 58 ślokas"
+    },
+    {
+      "adhyaya": 83,
+      "title": "अध्यायः ८३",
+      "titleIast": "adhyāyaḥ 83",
+      "totalVerses": 146,
+      "summary": "adhyāyaḥ 83 • 146 ślokas"
+    },
+    {
+      "adhyaya": 84,
+      "title": "अध्यायः ८४",
+      "titleIast": "adhyāyaḥ 84",
+      "totalVerses": 135,
+      "summary": "adhyāyaḥ 84 • 135 ślokas"
+    },
+    {
+      "adhyaya": 85,
+      "title": "अध्यायः ८५",
+      "titleIast": "adhyāyaḥ 85",
+      "totalVerses": 212,
+      "summary": "adhyāyaḥ 85 • 212 ślokas"
+    },
+    {
+      "adhyaya": 86,
+      "title": "अध्यायः ८६",
+      "titleIast": "adhyāyaḥ 86",
+      "totalVerses": 152,
+      "summary": "adhyāyaḥ 86 • 152 ślokas"
+    },
+    {
+      "adhyaya": 87,
+      "title": "अध्यायः ८७",
+      "titleIast": "adhyāyaḥ 87",
+      "totalVerses": 84,
+      "summary": "adhyāyaḥ 87 • 84 ślokas"
+    },
+    {
+      "adhyaya": 88,
+      "title": "अध्यायः ८८",
+      "titleIast": "adhyāyaḥ 88",
+      "totalVerses": 75,
+      "summary": "adhyāyaḥ 88 • 75 ślokas"
+    },
+    {
+      "adhyaya": 89,
+      "title": "अध्यायः ८९",
+      "titleIast": "adhyāyaḥ 89",
+      "totalVerses": 20,
+      "summary": "adhyāyaḥ 89 • 20 ślokas"
+    },
+    {
+      "adhyaya": 90,
+      "title": "अध्यायः ९०",
+      "titleIast": "adhyāyaḥ 90",
+      "totalVerses": 81,
+      "summary": "adhyāyaḥ 90 • 81 ślokas"
+    },
+    {
+      "adhyaya": 91,
+      "title": "अध्यायः ९१",
+      "titleIast": "adhyāyaḥ 91",
+      "totalVerses": 14,
+      "summary": "adhyāyaḥ 91 • 14 ślokas"
+    },
+    {
+      "adhyaya": 92,
+      "title": "राधास्तोत्रं",
+      "titleIast": "rādhāstotraṃ",
+      "totalVerses": 94,
+      "summary": "rādhāstotraṃ • 94 ślokas"
+    },
+    {
+      "adhyaya": 93,
+      "title": "अध्यायः ९३",
+      "titleIast": "adhyāyaḥ 93",
+      "totalVerses": 100,
+      "summary": "adhyāyaḥ 93 • 100 ślokas"
+    },
+    {
+      "adhyaya": 94,
+      "title": "अध्यायः ९४",
+      "titleIast": "adhyāyaḥ 94",
+      "totalVerses": 117,
+      "summary": "adhyāyaḥ 94 • 117 ślokas"
+    },
+    {
+      "adhyaya": 95,
+      "title": "अध्यायः ९५",
+      "titleIast": "adhyāyaḥ 95",
+      "totalVerses": 37,
+      "summary": "adhyāyaḥ 95 • 37 ślokas"
+    },
+    {
+      "adhyaya": 96,
+      "title": "कालनिरूपणं",
+      "titleIast": "kālanirūpaṇaṃ",
+      "totalVerses": 107,
+      "summary": "kālanirūpaṇaṃ • 107 ślokas"
+    },
+    {
+      "adhyaya": 97,
+      "title": "अध्यायः ९७",
+      "titleIast": "adhyāyaḥ 97",
+      "totalVerses": 64,
+      "summary": "adhyāyaḥ 97 • 64 ślokas"
+    },
+    {
+      "adhyaya": 98,
+      "title": "अध्यायः ९८",
+      "titleIast": "adhyāyaḥ 98",
+      "totalVerses": 44,
+      "summary": "adhyāyaḥ 98 • 44 ślokas"
+    },
+    {
+      "adhyaya": 99,
+      "title": "अध्यायः ९९",
+      "titleIast": "adhyāyaḥ 99",
+      "totalVerses": 58,
+      "summary": "adhyāyaḥ 99 • 58 ślokas"
+    },
+    {
+      "adhyaya": 100,
+      "title": "अध्यायः १००",
+      "titleIast": "adhyāyaḥ 100",
+      "totalVerses": 33,
+      "summary": "adhyāyaḥ 100 • 33 ślokas"
+    },
+    {
+      "adhyaya": 101,
+      "title": "अध्यायः १०१",
+      "titleIast": "adhyāyaḥ 101",
+      "totalVerses": 41,
+      "summary": "adhyāyaḥ 101 • 41 ślokas"
+    },
+    {
+      "adhyaya": 102,
+      "title": "मुनिपत्नीस्तोत्रं",
+      "titleIast": "munipatnīstotraṃ",
+      "totalVerses": 33,
+      "summary": "munipatnīstotraṃ • 33 ślokas"
+    },
+    {
+      "adhyaya": 103,
+      "title": "अध्यायः १०३",
+      "titleIast": "adhyāyaḥ 103",
+      "totalVerses": 80,
+      "summary": "adhyāyaḥ 103 • 80 ślokas"
+    },
+    {
+      "adhyaya": 104,
+      "title": "अध्यायः १०४",
+      "titleIast": "adhyāyaḥ 104",
+      "totalVerses": 99,
+      "summary": "adhyāyaḥ 104 • 99 ślokas"
+    },
+    {
+      "adhyaya": 105,
+      "title": "अध्यायः १०५",
+      "titleIast": "adhyāyaḥ 105",
+      "totalVerses": 84,
+      "summary": "adhyāyaḥ 105 • 84 ślokas"
+    },
+    {
+      "adhyaya": 106,
+      "title": "अध्यायः १०६",
+      "titleIast": "adhyāyaḥ 106",
+      "totalVerses": 27,
+      "summary": "adhyāyaḥ 106 • 27 ślokas"
+    },
+    {
+      "adhyaya": 107,
+      "title": "अध्यायः १०७",
+      "titleIast": "adhyāyaḥ 107",
+      "totalVerses": 101,
+      "summary": "adhyāyaḥ 107 • 101 ślokas"
+    },
+    {
+      "adhyaya": 108,
+      "title": "अध्यायः १०८",
+      "titleIast": "adhyāyaḥ 108",
+      "totalVerses": 14,
+      "summary": "adhyāyaḥ 108 • 14 ślokas"
+    },
+    {
+      "adhyaya": 109,
+      "title": "अध्यायः १०९",
+      "titleIast": "adhyāyaḥ 109",
+      "totalVerses": 50,
+      "summary": "adhyāyaḥ 109 • 50 ślokas"
+    },
+    {
+      "adhyaya": 110,
+      "title": "अध्यायः ११०",
+      "titleIast": "adhyāyaḥ 110",
+      "totalVerses": 40,
+      "summary": "adhyāyaḥ 110 • 40 ślokas"
+    },
+    {
+      "adhyaya": 111,
+      "title": "अध्यायः १११",
+      "titleIast": "adhyāyaḥ 111",
+      "totalVerses": 63,
+      "summary": "adhyāyaḥ 111 • 63 ślokas"
+    },
+    {
+      "adhyaya": 112,
+      "title": "अध्यायः ११२",
+      "titleIast": "adhyāyaḥ 112",
+      "totalVerses": 61,
+      "summary": "adhyāyaḥ 112 • 61 ślokas"
+    },
+    {
+      "adhyaya": 113,
+      "title": "अध्यायः ११३",
+      "titleIast": "adhyāyaḥ 113",
+      "totalVerses": 61,
+      "summary": "adhyāyaḥ 113 • 61 ślokas"
+    },
+    {
+      "adhyaya": 114,
+      "title": "अध्यायः ११४",
+      "titleIast": "adhyāyaḥ 114",
+      "totalVerses": 94,
+      "summary": "adhyāyaḥ 114 • 94 ślokas"
+    },
+    {
+      "adhyaya": 115,
+      "title": "अध्यायः ११५",
+      "titleIast": "adhyāyaḥ 115",
+      "totalVerses": 116,
+      "summary": "adhyāyaḥ 115 • 116 ślokas"
+    },
+    {
+      "adhyaya": 116,
+      "title": "अध्यायः ११६",
+      "titleIast": "adhyāyaḥ 116",
+      "totalVerses": 54,
+      "summary": "adhyāyaḥ 116 • 54 ślokas"
+    },
+    {
+      "adhyaya": 117,
+      "title": "अध्यायः ११७",
+      "titleIast": "adhyāyaḥ 117",
+      "totalVerses": 20,
+      "summary": "adhyāyaḥ 117 • 20 ślokas"
+    },
+    {
+      "adhyaya": 118,
+      "title": "अध्यायः ११८",
+      "titleIast": "adhyāyaḥ 118",
+      "totalVerses": 39,
+      "summary": "adhyāyaḥ 118 • 39 ślokas"
+    },
+    {
+      "adhyaya": 119,
+      "title": "अध्यायः ११९",
+      "titleIast": "adhyāyaḥ 119",
+      "totalVerses": 75,
+      "summary": "adhyāyaḥ 119 • 75 ślokas"
+    },
+    {
+      "adhyaya": 120,
+      "title": "अध्यायः १२०",
+      "titleIast": "adhyāyaḥ 120",
+      "totalVerses": 80,
+      "summary": "adhyāyaḥ 120 • 80 ślokas"
+    },
+    {
+      "adhyaya": 121,
+      "title": "अध्यायः १२१",
+      "titleIast": "adhyāyaḥ 121",
+      "totalVerses": 54,
+      "summary": "adhyāyaḥ 121 • 54 ślokas"
+    },
+    {
+      "adhyaya": 122,
+      "title": "अध्यायः १२२",
+      "titleIast": "adhyāyaḥ 122",
+      "totalVerses": 32,
+      "summary": "adhyāyaḥ 122 • 32 ślokas"
+    },
+    {
+      "adhyaya": 123,
+      "title": "अध्यायः १२३",
+      "titleIast": "adhyāyaḥ 123",
+      "totalVerses": 61,
+      "summary": "adhyāyaḥ 123 • 61 ślokas"
+    },
+    {
+      "adhyaya": 124,
+      "title": "ब्रह्मेशशेषादिकृतराधिकास्तोत्रं",
+      "titleIast": "brahmeśaśeṣādikṛtarādhikāstotraṃ",
+      "totalVerses": 111,
+      "summary": "brahmeśaśeṣādikṛtarādhikāstotraṃ • 111 ślokas"
+    },
+    {
+      "adhyaya": 125,
+      "title": "अध्यायः १२५",
+      "titleIast": "adhyāyaḥ 125",
+      "totalVerses": 54,
+      "summary": "adhyāyaḥ 125 • 54 ślokas"
+    },
+    {
+      "adhyaya": 126,
+      "title": "अध्यायः १२६",
+      "titleIast": "adhyāyaḥ 126",
+      "totalVerses": 103,
+      "summary": "adhyāyaḥ 126 • 103 ślokas"
+    },
+    {
+      "adhyaya": 127,
+      "title": "अध्यायः १२७",
+      "titleIast": "adhyāyaḥ 127",
+      "totalVerses": 45,
+      "summary": "adhyāyaḥ 127 • 45 ślokas"
+    },
+    {
+      "adhyaya": 128,
+      "title": "अध्यायः १२८",
+      "titleIast": "adhyāyaḥ 128",
+      "totalVerses": 53,
+      "summary": "adhyāyaḥ 128 • 53 ślokas"
+    },
+    {
+      "adhyaya": 129,
+      "title": "अध्यायः १२९",
+      "titleIast": "adhyāyaḥ 129",
+      "totalVerses": 110,
+      "summary": "adhyāyaḥ 129 • 110 ślokas"
+    },
+    {
+      "adhyaya": 130,
+      "title": "अध्यायः १३०",
+      "titleIast": "adhyāyaḥ 130",
+      "totalVerses": 60,
+      "summary": "adhyāyaḥ 130 • 60 ślokas"
+    },
+    {
+      "adhyaya": 131,
+      "title": "अध्यायः १३१",
+      "titleIast": "adhyāyaḥ 131",
+      "totalVerses": 38,
+      "summary": "adhyāyaḥ 131 • 38 ślokas"
+    },
+    {
+      "adhyaya": 132,
+      "title": "अध्यायः १३२",
+      "titleIast": "adhyāyaḥ 132",
+      "totalVerses": 90,
+      "summary": "adhyāyaḥ 132 • 90 ślokas"
+    },
+    {
+      "adhyaya": 133,
+      "title": "अध्यायः १३३",
+      "titleIast": "adhyāyaḥ 133",
+      "totalVerses": 74,
+      "summary": "adhyāyaḥ 133 • 74 ślokas"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+[Unit]
+Description=Yugala scripture feedback
+After=network.target postfix.service
+
+[Service]
+Type=simple
+DynamicUser=yes
+StateDirectory=yugala-feedback
+ExecStart=/usr/bin/python3 /opt/yugala-verse-feedback/feedback.py
+Restart=on-failure
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+NoNewPrivileges=yes
+
+[Install]
+WantedBy=multi-user.target

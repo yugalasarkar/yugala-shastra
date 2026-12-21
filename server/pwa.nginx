@@ -1,0 +1,10 @@
+location = /manifest.webmanifest {
+    types { application/manifest+json webmanifest; }
+    add_header Cache-Control 'no-cache';
+    try_files $uri =404;
+}
+location = /sw.js {
+    add_header Cache-Control 'no-cache, max-age=0' always;
+    add_header Service-Worker-Allowed '/' always;
+    try_files $uri =404;
+}

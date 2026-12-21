@@ -1,0 +1,800 @@
+{
+  "khanda": 6,
+  "khandaName": "उत्तरखण्डः",
+  "khandaIast": "Uttara-khaṇḍa",
+  "adhyaya": 249,
+  "title": "सत्यापरिणयनवृत्तान्तवर्णनम्",
+  "titleIast": "satyāpariṇayanavṛttāntavarṇanam",
+  "totalVerses": 111,
+  "verses": [
+    {
+      "verse": "1",
+      "verseId": "6.249.1",
+      "text": "श्रीरुद्र उवाच ॥\nसत्राजितस्य तनया नाम्ना सत्या यशस्विनी पृथिव्यंशेन सम्भूता भार्यां कृष्णस्य वा परा ॥ १ ॥",
+      "transliteration": "śrīrudra uvāca ||\nsatrājitasya tanayā nāmnā satyā yaśasvinī pṛthivyaṃśena sambhūtā bhāryāṃ kṛṣṇasya vā parā || 1 ||",
+      "hash": "9a884e206609743b9cb8f40d5205d129728ac9de48c4f403a76236668f35293a",
+      "speaker": "श्रीरुद्र उवाच"
+    },
+    {
+      "verse": "2",
+      "verseId": "6.249.2",
+      "text": "वैवस्वती महाभागा कालिन्दी नाम नामतः तृतीया तस्य भार्या सा लीलांशा समुपस्थिता ॥ २ ॥",
+      "transliteration": "vaivasvatī mahābhāgā kālindī nāma nāmataḥ tṛtīyā tasya bhāryā sā līlāṃśā samupasthitā || 2 ||",
+      "hash": "fdf8d964d4efdec1c5cf0fdd8081846b5a50261a52095a6151bc8709e7220d5c"
+    },
+    {
+      "verse": "3",
+      "verseId": "6.249.3",
+      "text": "विन्दानुविन्दस्य सुतां मित्रविन्दां शुचिस्मिताम् स्वयंवरस्थितां कन्यामुपयेमे जनार्दनः ॥ ३ ॥",
+      "transliteration": "vindānuvindasya sutāṃ mitravindāṃ śucismitām svayaṃvarasthitāṃ kanyāmupayeme janārdanaḥ || 3 ||",
+      "hash": "1804623a85caf7f8228c72fc851bf9cc3be80ab9ecdc7807a58829b77b1ebe6e"
+    },
+    {
+      "verse": "4",
+      "verseId": "6.249.4",
+      "text": "पाशेनैकेन बद्ध्वा तान् वृषभान्सप्तदुर्मदान् तां वीर्यशुल्कां जग्राह पद्मपत्रायतेक्षणः ॥ ४ ॥",
+      "transliteration": "pāśenaikena baddhvā tān vṛṣabhānsaptadurmadān tāṃ vīryaśulkāṃ jagrāha padmapatrāyatekṣaṇaḥ || 4 ||",
+      "hash": "0a28b0c1b8539cb61798ea7b8818823246611d5eec3ddfea0df6ce2dcbf7f2a1"
+    },
+    {
+      "verse": "5",
+      "verseId": "6.249.5",
+      "text": "सत्राजितो महारत्नं स्यमन्ताख्यं महीपतिः अनुजाय ददौ सोऽयं प्रसेनाय महात्मने ॥ ५ ॥",
+      "transliteration": "satrājito mahāratnaṃ syamantākhyaṃ mahīpatiḥ anujāya dadau so'yaṃ prasenāya mahātmane || 5 ||",
+      "hash": "aebd4a5818b5ce4d0b4aa286d58357df4ad1b18ef7a8ad0637780495f33083ec"
+    },
+    {
+      "verse": "6",
+      "verseId": "6.249.6",
+      "text": "ययाचे तं मणिवरं कदाचिन्मधुसूदनः उवाच वासुदेवं तं प्रसेनः प्रसभं तदा ॥ ६ ॥",
+      "transliteration": "yayāce taṃ maṇivaraṃ kadācinmadhusūdanaḥ uvāca vāsudevaṃ taṃ prasenaḥ prasabhaṃ tadā || 6 ||",
+      "hash": "c52f12d7f300cdeca0d32551456015954b9c85e8eac3bf0c4dc08e78f04aaf78"
+    },
+    {
+      "verse": "7",
+      "verseId": "6.249.7",
+      "text": "प्रसेन उवाच ॥\nभारानष्टसुवर्णानि नित्यं प्रसवते मणिः तस्मात्कस्य न दातव्यं स्यमन्ताख्यमिदं मया ॥ ७ ॥",
+      "transliteration": "prasena uvāca ||\nbhārānaṣṭasuvarṇāni nityaṃ prasavate maṇiḥ tasmātkasya na dātavyaṃ syamantākhyamidaṃ mayā || 7 ||",
+      "hash": "31e8231ce4b22746ff10b51633d0fb5c9e90c2b866bdba13715af4a128d3243d",
+      "speaker": "प्रसेन उवाच"
+    },
+    {
+      "verse": "8",
+      "verseId": "6.249.8",
+      "text": "महादेव उवाच ॥\nकृष्णस्तु तदभिप्रायं ज्ञात्वा तूष्णीमुवास ह कदाचिन्मृगयां कर्त्तुं कृष्णः सर्वैर्यदूत्तमैः ॥ ८ ॥",
+      "transliteration": "mahādeva uvāca ||\nkṛṣṇastu tadabhiprāyaṃ jñātvā tūṣṇīmuvāsa ha kadācinmṛgayāṃ karttuṃ kṛṣṇaḥ sarvairyadūttamaiḥ || 8 ||",
+      "hash": "226293d21f683c0242c97de0db0cc7fb33bbd9db44e82a1534b050a793fb8270",
+      "speaker": "महादेव उवाच"
+    },
+    {
+      "verse": "9",
+      "verseId": "6.249.9",
+      "text": "प्रविवेश महारण्यं प्रसेनाद्यैर्महाबलैः प्रत्येकं वै मृगान्हन्तुमनुयाताः सहस्रशः ॥ ९ ॥",
+      "transliteration": "praviveśa mahāraṇyaṃ prasenādyairmahābalaiḥ pratyekaṃ vai mṛgānhantumanuyātāḥ sahasraśaḥ || 9 ||",
+      "hash": "6d0110dd166ca8460ab57fff91bfafd03d0a4aa278a620ca8822992b65599c54"
+    },
+    {
+      "verse": "10",
+      "verseId": "6.249.10",
+      "text": "एक एव महारण्ये प्रसेनो दूरमागतः तं सिंहो दृष्टमासाद्य हत्वा रत्नं जहार सः ॥ १० ॥",
+      "transliteration": "eka eva mahāraṇye praseno dūramāgataḥ taṃ siṃho dṛṣṭamāsādya hatvā ratnaṃ jahāra saḥ || 10 ||",
+      "hash": "3034b2201d8deca0f7b862e35894bcb2d3f45245a1e312d4d3abbe3d5f5d333e"
+    },
+    {
+      "verse": "11",
+      "verseId": "6.249.11",
+      "text": "तं सिंहं जाम्बबान्हत्वा मणिं गृह्य महाबलः प्रविवेश बिलं तूर्णं दिव्यस्त्रीभिर्निषेवितम् ॥ ११ ॥",
+      "transliteration": "taṃ siṃhaṃ jāmbabānhatvā maṇiṃ gṛhya mahābalaḥ praviveśa bilaṃ tūrṇaṃ divyastrībhirniṣevitam || 11 ||",
+      "hash": "92d70c1b2d9322dd8b38608d23209669718cccb50146d2bc067afde0e0a8d81e"
+    },
+    {
+      "verse": "12",
+      "verseId": "6.249.12",
+      "text": "तस्मिन्नस्तङ्गते सूर्ये वासुदेवं सहानुगः चतुर्थ्यामुदितं चन्द्रं दृष्ट्वा स्वं पुरमाविशत् ॥ १२ ॥",
+      "transliteration": "tasminnastaṅgate sūrye vāsudevaṃ sahānugaḥ caturthyāmuditaṃ candraṃ dṛṣṭvā svaṃ puramāviśat || 12 ||",
+      "hash": "4fb8c5ee01ee636a49fc7c2a27a241254f8985fe4730e501eeef46d3906255a5"
+    },
+    {
+      "verse": "13",
+      "verseId": "6.249.13",
+      "text": "ततः सर्वे पुरजनाः कृष्णं प्रोचुः परस्परम् हत्वा प्रसेनं गोविन्दो मृगव्याजेन कानने ॥ १३ ॥",
+      "transliteration": "tataḥ sarve purajanāḥ kṛṣṇaṃ procuḥ parasparam hatvā prasenaṃ govindo mṛgavyājena kānane || 13 ||",
+      "hash": "8bcc45593f257cbcbd5d22bdea8b308ff0c1f3bedcf0faceb17b5b13c335fbe3"
+    },
+    {
+      "verse": "14",
+      "verseId": "6.249.14",
+      "text": "स्यमन्तकं मणिवरमग्रहीदविशङ्कया तदाकर्ण्य हरिस्तस्मिन्द्वारकाजनभाषितम् ॥ १४ ॥",
+      "transliteration": "syamantakaṃ maṇivaramagrahīdaviśaṅkayā tadākarṇya haristasmindvārakājanabhāṣitam || 14 ||",
+      "hash": "9f010a121718dc3b6f1012b5729c094021e6be9c49e8e481827a4442c5054d9c"
+    },
+    {
+      "verse": "15",
+      "verseId": "6.249.15",
+      "text": "अज्ञलोकभयात्सर्वैर्यदुभिर्गहनं ययौ दर्शयामास तान्सर्वान्सिंहेन निहतं वने ॥ १५ ॥",
+      "transliteration": "ajñalokabhayātsarvairyadubhirgahanaṃ yayau darśayāmāsa tānsarvānsiṃhena nihataṃ vane || 15 ||",
+      "hash": "bc016ca29540eb857c12f32c0ecdba59d697c6d150ff3153d761588d451803a4"
+    },
+    {
+      "verse": "16",
+      "verseId": "6.249.16",
+      "text": "लब्धात्मशुद्धिस्तत्रैव संस्थाप्य महतीं चमूम् एकः शार्ङ्गगदापाणिर्जगाम गहनं वनम् ॥ १६ ॥",
+      "transliteration": "labdhātmaśuddhistatraiva saṃsthāpya mahatīṃ camūm ekaḥ śārṅgagadāpāṇirjagāma gahanaṃ vanam || 16 ||",
+      "hash": "eff5abbe04b89a40c9ef15dc66409c81a293d986ced7273467f948167b4b83e3"
+    },
+    {
+      "verse": "17",
+      "verseId": "6.249.17",
+      "text": "दृष्ट्वा महाबिलं कृष्णः प्रविवेश विशङ्कितः तत्र नाना मणिवरद्योतिते विमले गृहे ॥ १७ ॥",
+      "transliteration": "dṛṣṭvā mahābilaṃ kṛṣṇaḥ praviveśa viśaṅkitaḥ tatra nānā maṇivaradyotite vimale gṛhe || 17 ||",
+      "hash": "314f3aa8b8d76f35a9254ecda42c2ec893843057a78507b7014a9320b5f1d1a7"
+    },
+    {
+      "verse": "18",
+      "verseId": "6.249.18",
+      "text": "सुतं जाम्बवतो धात्री दोलामारोप्य लीलया दोलामुखे मणिं धृत्वा दोलयन्गायती मुदा ॥ १८ ॥",
+      "transliteration": "sutaṃ jāmbavato dhātrī dolāmāropya līlayā dolāmukhe maṇiṃ dhṛtvā dolayangāyatī mudā || 18 ||",
+      "hash": "a3bd7dc408fd238a25cc092bc2d4ccbd1854c7220ea4ed47de6c841e96db096a"
+    },
+    {
+      "verse": "19",
+      "verseId": "6.249.19",
+      "text": "सिंहः प्रसेनमवधीत्सिंहो जाम्बवता हतः सुकुमारक मा रोदीस्तव ह्येष स्यमन्तकः ॥ १९ ॥",
+      "transliteration": "siṃhaḥ prasenamavadhītsiṃho jāmbavatā hataḥ sukumāraka mā rodīstava hyeṣa syamantakaḥ || 19 ||",
+      "hash": "50edc1c9d3bb72bf75884ee6dde350b8eefacc56f907643519cb522421ae7e2a"
+    },
+    {
+      "verse": "20",
+      "verseId": "6.249.20",
+      "text": "तच्छ्रुत्वा वासुदेवोऽथ शङ्खं दध्मौ प्रतापवान् तेन नादेन महता निर्जगामात्र जाम्बवान् ॥ २० ॥",
+      "transliteration": "tacchrutvā vāsudevo'tha śaṅkhaṃ dadhmau pratāpavān tena nādena mahatā nirjagāmātra jāmbavān || 20 ||",
+      "hash": "6a962222e0991dd86d22326b3fb46d2691c331c6a4d2f736309cb6e70888978a"
+    },
+    {
+      "verse": "21",
+      "verseId": "6.249.21",
+      "text": "तयोर्युद्धमभूद्घोरं दशरात्रं निरन्तरम् मुष्टिभिर्वज्रकल्पैश्च सर्वभूतभयावहम् ॥ २१ ॥",
+      "transliteration": "tayoryuddhamabhūdghoraṃ daśarātraṃ nirantaram muṣṭibhirvajrakalpaiśca sarvabhūtabhayāvaham || 21 ||",
+      "hash": "9e58e5f549993ddb18749f382727fe218bd41db4f0c94b4d568bc285ee96e072"
+    },
+    {
+      "verse": "22",
+      "verseId": "6.249.22",
+      "text": "कृष्णस्य बलवृद्धिं च तथात्मबलसङ्क्षयम् अवेक्ष्य पूर्ववचनं बुबुधे परमात्मनः ॥ २२ ॥",
+      "transliteration": "kṛṣṇasya balavṛddhiṃ ca tathātmabalasaṅkṣayam avekṣya pūrvavacanaṃ bubudhe paramātmanaḥ || 22 ||",
+      "hash": "7ef12a4ed004121ae5337c457a3b66f23a2fbbd1f41e46a466fb9db1d42e51fd"
+    },
+    {
+      "verse": "23",
+      "verseId": "6.249.23",
+      "text": "सोऽयं रामोऽवतीर्णोऽत्र धर्मत्राणाय वै पुनः स आगतो मम स्वामी दातुं मम मनोरथम् ॥ २३ ॥",
+      "transliteration": "so'yaṃ rāmo'vatīrṇo'tra dharmatrāṇāya vai punaḥ sa āgato mama svāmī dātuṃ mama manoratham || 23 ||",
+      "hash": "f3d7529bb4dede37b6ca1f8634d255650974d9c78002ab9ede7a1aa74e7c63ee"
+    },
+    {
+      "verse": "24",
+      "verseId": "6.249.24",
+      "text": "एवं ज्ञात्वाथ ऋक्षेशो निर्वर्त्य रणकर्म तत् प्राञ्जलि प्राह गोविन्दं को भवानिति विस्मयात् ॥ २४ ॥",
+      "transliteration": "evaṃ jñātvātha ṛkṣeśo nirvartya raṇakarma tat prāñjali prāha govindaṃ ko bhavāniti vismayāt || 24 ||",
+      "hash": "faeef7f076951d11517bdb232dc1bdcc6b416b28ca502a280b04d11cf15d7f23"
+    },
+    {
+      "verse": "25",
+      "verseId": "6.249.25",
+      "text": "श्रीकृष्ण उवाच ॥\nनिवर्त्य कदनं शौरिः प्रोचे गम्भीरया गिरा पुत्रोऽहं वसुदेवस्य वासुदेव इतीरितः ॥ २५ ॥",
+      "transliteration": "śrīkṛṣṇa uvāca ||\nnivartya kadanaṃ śauriḥ proce gambhīrayā girā putro'haṃ vasudevasya vāsudeva itīritaḥ || 25 ||",
+      "hash": "84ecb2d88bbe3174b47b2be8a304a32de425f446d24227fe3b68ec522ca4ee07",
+      "speaker": "श्रीकृष्ण उवाच"
+    },
+    {
+      "verse": "26",
+      "verseId": "6.249.26",
+      "text": "ममरत्नं स्यमन्ताख्यं हृतवांस्त्वं सुनिर्भयः तद्दीयतां च शीघ्रं मे अन्यथा वधमेष्यसि ॥ २६ ॥",
+      "transliteration": "mamaratnaṃ syamantākhyaṃ hṛtavāṃstvaṃ sunirbhayaḥ taddīyatāṃ ca śīghraṃ me anyathā vadhameṣyasi || 26 ||",
+      "hash": "0d90baa7786b96ddeaca7d3e5067d083602e15ee057e7a36480753606080d7aa"
+    },
+    {
+      "verse": "27",
+      "verseId": "6.249.27",
+      "text": "महादेव उवाच ॥\nतच्छ्रुत्वा जाम्बवान्हृष्टः प्रणनामाथ दण्डवत् परिणीय नमस्कृत्य विनयात्प्राह केशवम् ॥ २७ ॥",
+      "transliteration": "mahādeva uvāca ||\ntacchrutvā jāmbavānhṛṣṭaḥ praṇanāmātha daṇḍavat pariṇīya namaskṛtya vinayātprāha keśavam || 27 ||",
+      "hash": "b1eb91e7532d18d265cd5bd37c16dd98a16fff50dc4c29531e79add2d6c8be3e",
+      "speaker": "महादेव उवाच"
+    },
+    {
+      "verse": "28",
+      "verseId": "6.249.28",
+      "text": "जाम्बवानुवाच धन्योस्मि कृतकृत्योस्मि तव सन्दर्शनात्प्रभो दासोऽहं पूर्वभावेन तव देवकिनन्दन ॥ २८ ॥",
+      "transliteration": "jāmbavānuvāca dhanyosmi kṛtakṛtyosmi tava sandarśanātprabho dāso'haṃ pūrvabhāvena tava devakinandana || 28 ||",
+      "hash": "419b9f854ff7d1585de01b2296fb28c006b3bb7eaba093e0165e928b2cfc869a"
+    },
+    {
+      "verse": "29",
+      "verseId": "6.249.29",
+      "text": "दत्तवानसि गोविन्द कदनं पूर्वकाङ्क्षितम् मयेदं कदनं मोहाद्यत्कृतं स्वामिना त्वया तत्क्षम्यतां जगन्नाथ करुणाकर शाश्वत ॥ २९ ॥",
+      "transliteration": "dattavānasi govinda kadanaṃ pūrvakāṅkṣitam mayedaṃ kadanaṃ mohādyatkṛtaṃ svāminā tvayā tatkṣamyatāṃ jagannātha karuṇākara śāśvata || 29 ||",
+      "hash": "b8a2a9c829a51fe97c314b33eff31173d762d9c2646a3337c369dd63a7388c55"
+    },
+    {
+      "verse": "30",
+      "verseId": "6.249.30",
+      "text": "महादेव उवाच ॥\nइत्युक्त्वा प्रणतो भूत्वा नमस्कृत्य पुनः पुनः नानारत्नमये पीठे निवेश्य विनयात्प्रभुम् ॥ ३० ॥",
+      "transliteration": "mahādeva uvāca ||\nityuktvā praṇato bhūtvā namaskṛtya punaḥ punaḥ nānāratnamaye pīṭhe niveśya vinayātprabhum || 30 ||",
+      "hash": "b599612fcfeb8b038749c371629b8d278c350f4b2e08d392faecc90299841a35",
+      "speaker": "महादेव उवाच"
+    },
+    {
+      "verse": "31",
+      "verseId": "6.249.31",
+      "text": "शारदाब्जनिभौ पादौ प्रक्षाल्य शुभवारिणा मधुपर्कविधानेन पूजयित्वा यदूद्वहम् ॥ ३१ ॥",
+      "transliteration": "śāradābjanibhau pādau prakṣālya śubhavāriṇā madhuparkavidhānena pūjayitvā yadūdvaham || 31 ||",
+      "hash": "cf8f354859c3151fa28cc659e7c2825e4d5a5e6ebc4ba0fcb2e8802a11690757"
+    },
+    {
+      "verse": "32",
+      "verseId": "6.249.32",
+      "text": "वस्त्रैराभरणैर्दिव्यैः पूजयित्वा विधानतः पुत्रीं जाम्बवतीं नाम कन्यां लावण्यसंयुताम् ॥ ३२ ॥",
+      "transliteration": "vastrairābharaṇairdivyaiḥ pūjayitvā vidhānataḥ putrīṃ jāmbavatīṃ nāma kanyāṃ lāvaṇyasaṃyutām || 32 ||",
+      "hash": "31f700d7f8052feff8c419002f3d07acc1699f4a08acc2d6d538868e40150789"
+    },
+    {
+      "verse": "33",
+      "verseId": "6.249.33",
+      "text": "कन्यारत्नं ददौ तस्मै भार्यार्थममितौजसे अन्यैश्च मणिमुख्यैश्च स्यमन्ताख्यं ददौ मणिम् ॥ ३३ ॥",
+      "transliteration": "kanyāratnaṃ dadau tasmai bhāryārthamamitaujase anyaiśca maṇimukhyaiśca syamantākhyaṃ dadau maṇim || 33 ||",
+      "hash": "b3c8a0ae2ec2cb44eff902b8ddfb31ae0e9603a337c4455475a4dadff4e6e1e6"
+    },
+    {
+      "verse": "34",
+      "verseId": "6.249.34",
+      "text": "तत्रैवोद्वाह्य तां कन्यां प्रहृष्टपरवीरहा ददौ तस्मै परां मुक्तिं प्रीत्या जाम्बवते हरिः ॥ ३४ ॥",
+      "transliteration": "tatraivodvāhya tāṃ kanyāṃ prahṛṣṭaparavīrahā dadau tasmai parāṃ muktiṃ prītyā jāmbavate hariḥ || 34 ||",
+      "hash": "776c145d9cf3542f1eac14501a18cff897eb6e55bcfc621c50a9b8f305256f80"
+    },
+    {
+      "verse": "35",
+      "verseId": "6.249.35",
+      "text": "गृहीत्वा तनयां तस्य कन्यां जाम्बवतीं मुदा विनिर्गत्य बिलात्तस्मात्प्रययौ द्वारकां पुरीम् ॥ ३५ ॥",
+      "transliteration": "gṛhītvā tanayāṃ tasya kanyāṃ jāmbavatīṃ mudā vinirgatya bilāttasmātprayayau dvārakāṃ purīm || 35 ||",
+      "hash": "1fc36cb40a52f7a10353d09d1f967edc115680723ee4484389be1b1c7aac363a"
+    },
+    {
+      "verse": "36",
+      "verseId": "6.249.36",
+      "text": "सत्राजिते ददौ रत्नं स्यमन्ताख्यं यदूत्तमः दुहित्रे प्रददौसोऽपि कन्यायै मणिमुत्तमम् ॥ ३६ ॥",
+      "transliteration": "satrājite dadau ratnaṃ syamantākhyaṃ yadūttamaḥ duhitre pradadauso'pi kanyāyai maṇimuttamam || 36 ||",
+      "hash": "29413924e0a9dbcdc1d26d11267042bcfe102e004a9a635d0efc3fa5fe908ec9"
+    },
+    {
+      "verse": "37",
+      "verseId": "6.249.37",
+      "text": "मासि भाद्रपदे शुक्ले चतुर्थ्यां चन्द्रदर्शनम् मिथ्याभिदूषणं प्राहुस्तस्मात्तत्परिवर्जयेत् ॥ ३७ ॥",
+      "transliteration": "māsi bhādrapade śukle caturthyāṃ candradarśanam mithyābhidūṣaṇaṃ prāhustasmāttatparivarjayet || 37 ||",
+      "hash": "1ef14e73547af6fc69df577f228213a3ec6e1a9e7871e193dc061a313c11a8e2"
+    },
+    {
+      "verse": "38",
+      "verseId": "6.249.38",
+      "text": "प्राप्यते दर्शनं तत्र चतुर्थ्यां शीतगोर्नरः स्यमन्तस्य कथां श्रुत्वा मिथ्यावादात्प्रमुच्यते ॥ ३८ ॥",
+      "transliteration": "prāpyate darśanaṃ tatra caturthyāṃ śītagornaraḥ syamantasya kathāṃ śrutvā mithyāvādātpramucyate || 38 ||",
+      "hash": "a4c4fc949cbd60a47c74e56488835eadca6c26a9f29b68201a30ca33ce2ec380"
+    },
+    {
+      "verse": "39",
+      "verseId": "6.249.39",
+      "text": "सुलक्ष्मणां नाग्नजितीं सुशीलां च यशस्विनीम् मद्रराजसुतास्तिस्रः कन्यकास्ताः शुभाननाः ॥ ३९ ॥",
+      "transliteration": "sulakṣmaṇāṃ nāgnajitīṃ suśīlāṃ ca yaśasvinīm madrarājasutāstisraḥ kanyakāstāḥ śubhānanāḥ || 39 ||",
+      "hash": "5adb179b5d6339f67de899e1d3fb4614cbba95f0a12bda8b93a6130ca5b177b8"
+    },
+    {
+      "verse": "40",
+      "verseId": "6.249.40",
+      "text": "स्वयंवरस्थास्ताः कृष्णं वरयामासुरुज्ज्वलाः एकस्मिन्दिवसे तास्तु उपयेमे यदूद्वहः ॥ ४० ॥",
+      "transliteration": "svayaṃvarasthāstāḥ kṛṣṇaṃ varayāmāsurujjvalāḥ ekasmindivase tāstu upayeme yadūdvahaḥ || 40 ||",
+      "hash": "a8f267f8521b9955948289b4a720b1bd5edc1282c6dbca84d5dafaf2ae5c0647"
+    },
+    {
+      "verse": "41",
+      "verseId": "6.249.41",
+      "text": "अष्टौ महिष्यस्ताः सर्वा रुक्मिण्याद्या महात्मनः रुक्मिणी सत्यभामा च कालिन्दी च शुचिस्मिता ॥ ४१ ॥",
+      "transliteration": "aṣṭau mahiṣyastāḥ sarvā rukmiṇyādyā mahātmanaḥ rukmiṇī satyabhāmā ca kālindī ca śucismitā || 41 ||",
+      "hash": "94214121f02f3dfe56030f62092b8ae343dd7f48d14e426db5d151241f916188"
+    },
+    {
+      "verse": "42",
+      "verseId": "6.249.42",
+      "text": "मित्रविन्दा जाम्बवती नाग्नजित्यः सुलक्ष्मणा सुशीला नाम तन्वङ्गी महिषी चाष्टमी स्मृता ॥ ४२ ॥",
+      "transliteration": "mitravindā jāmbavatī nāgnajityaḥ sulakṣmaṇā suśīlā nāma tanvaṅgī mahiṣī cāṣṭamī smṛtā || 42 ||",
+      "hash": "4c99794e5c758b110941c36a65005699aca4982c89d78091ec0cd0426f178e73"
+    },
+    {
+      "verse": "43",
+      "verseId": "6.249.43",
+      "text": "भूमिपुत्रो महावीर्यो नरको नाम राक्षसः जित्वा देवपतिं शक्रं सर्वांश्चैव सुरान्रणे ॥ ४३ ॥",
+      "transliteration": "bhūmiputro mahāvīryo narako nāma rākṣasaḥ jitvā devapatiṃ śakraṃ sarvāṃścaiva surānraṇe || 43 ||",
+      "hash": "45f31f3c31616aeff47414a0d98dfd3a07932c298cb8552a67eea109424d4201"
+    },
+    {
+      "verse": "44",
+      "verseId": "6.249.44",
+      "text": "अदित्या देवमातुश्च कुण्डले च सुवर्चसी बलाज्जग्राह देवानां रत्नानि विविधानि च ॥ ४४ ॥",
+      "transliteration": "adityā devamātuśca kuṇḍale ca suvarcasī balājjagrāha devānāṃ ratnāni vividhāni ca || 44 ||",
+      "hash": "0b526a40a6ce9b1d86d4f6af506de5484b45c702969ab014a9556b87008de778"
+    },
+    {
+      "verse": "45",
+      "verseId": "6.249.45",
+      "text": "ऐरावतं महेन्द्रस्य तथैवोच्चैःश्रवं हयम् माणिक्यादि धनेशस्य शङ्खपद्मनिधिं तथा ॥ ४५ ॥",
+      "transliteration": "airāvataṃ mahendrasya tathaivoccaiḥśravaṃ hayam māṇikyādi dhaneśasya śaṅkhapadmanidhiṃ tathā || 45 ||",
+      "hash": "7343b8182b137b16bf2e1c606104a001625222c1c32c827ee4771731bd784c8e"
+    },
+    {
+      "verse": "46",
+      "verseId": "6.249.46",
+      "text": "स्त्रियश्चाप्सरसश्चैव हृतवान्क्षितिनन्दनः वज्रादिहेतीस्तेषां च बलाद्धृत्वा दिवौकसाम् ॥ ४६ ॥",
+      "transliteration": "striyaścāpsarasaścaiva hṛtavānkṣitinandanaḥ vajrādihetīsteṣāṃ ca balāddhṛtvā divaukasām || 46 ||",
+      "hash": "72d6394dae5fbfcf6b3cb5e3f834c0e5ba88953831635250320b8ee176f9df24"
+    },
+    {
+      "verse": "47",
+      "verseId": "6.249.47",
+      "text": "तैरेव स सुरान्हत्वा सभां मयविनिर्मिताम् उवास व्योमगो दिव्यो नगर्यां विमलेम्बरे ॥ ४७ ॥",
+      "transliteration": "taireva sa surānhatvā sabhāṃ mayavinirmitām uvāsa vyomago divyo nagaryāṃ vimalembare || 47 ||",
+      "hash": "d8aec6c68cd40ff892c51b6237c72fa397c38eda4df27907fbc494dd9d05a798"
+    },
+    {
+      "verse": "48",
+      "verseId": "6.249.48",
+      "text": "ततो देवगणाः सर्वे पुरस्कृत्य शचीपतिम् भयार्ताः शरणं जग्मुः कृष्णमक्लिष्टकारिणम् ॥ ४८ ॥",
+      "transliteration": "tato devagaṇāḥ sarve puraskṛtya śacīpatim bhayārtāḥ śaraṇaṃ jagmuḥ kṛṣṇamakliṣṭakāriṇam || 48 ||",
+      "hash": "500d39d493bff1dc54d20ebb44e15eddccf7f618c770aa4b7047b4d5f1ea5a35"
+    },
+    {
+      "verse": "49",
+      "verseId": "6.249.49",
+      "text": "कृष्णोऽपि तदुपश्रुत्य सर्वं नरकचेष्टितम् देवानामभयं दत्वा वैनतेयं व्यचिन्तयत् ॥ ४९ ॥",
+      "transliteration": "kṛṣṇo'pi tadupaśrutya sarvaṃ narakaceṣṭitam devānāmabhayaṃ datvā vainateyaṃ vyacintayat || 49 ||",
+      "hash": "9c7229029600744c0f8d48e17376dfe668748713d2e3262ff16b02499676fab6"
+    },
+    {
+      "verse": "50",
+      "verseId": "6.249.50",
+      "text": "तस्मिन्क्षणे हरेस्तस्य वैनतेयो महाबलः प्राञ्जलिः पुरतस्तस्थौ सर्वदेवनमस्कृतः ॥ ५० ॥",
+      "transliteration": "tasminkṣaṇe harestasya vainateyo mahābalaḥ prāñjaliḥ puratastasthau sarvadevanamaskṛtaḥ || 50 ||",
+      "hash": "9dc46cd4fe2d304eed6fd95270da6d4e6be47419abd293023ebead402fa765d7"
+    },
+    {
+      "verse": "51",
+      "verseId": "6.249.51",
+      "text": "तमारुह्य द्विजश्रेष्ठं सत्यया सह केशवः संस्तूयमानो मुनिभिः प्रययौ राक्षसालयम् ॥ ५१ ॥",
+      "transliteration": "tamāruhya dvijaśreṣṭhaṃ satyayā saha keśavaḥ saṃstūyamāno munibhiḥ prayayau rākṣasālayam || 51 ||",
+      "hash": "6b327fb31a365c8562df0a07424e30779398b8cf9919eb30a3dc8fc7223d58bd"
+    },
+    {
+      "verse": "52",
+      "verseId": "6.249.52",
+      "text": "प्रदीप्यमानमाकाशे यथा सूर्यस्य मण्डलम् राक्षसैर्बहुभिर्युक्तं दिव्यैराभरणैर्युतम् ॥ ५२ ॥",
+      "transliteration": "pradīpyamānamākāśe yathā sūryasya maṇḍalam rākṣasairbahubhiryuktaṃ divyairābharaṇairyutam || 52 ||",
+      "hash": "ceadeff3d97f634de533b158f6f66c54062519ee3d3d1de46adaf20c433fcd91"
+    },
+    {
+      "verse": "53",
+      "verseId": "6.249.53",
+      "text": "ददर्श तत्पुरं कृष्णो दुर्भेद्यं त्रिदशैरपि तदावरणानि भगवान्वीक्ष्य चक्रेण वीर्यवान् ॥ ५३ ॥",
+      "transliteration": "dadarśa tatpuraṃ kṛṣṇo durbhedyaṃ tridaśairapi tadāvaraṇāni bhagavānvīkṣya cakreṇa vīryavān || 53 ||",
+      "hash": "58bac4db72d880e166f1605682c0f9ba32cfef6aa3a22131153eaab79a0147e2"
+    },
+    {
+      "verse": "54",
+      "verseId": "6.249.54",
+      "text": "चिच्छेद तेजसा दीप्त्या तमांसि च दिवाकरः ततस्ते राक्षसाः सर्वे शतशोऽथ सहस्रशः ॥ ५४ ॥",
+      "transliteration": "ciccheda tejasā dīptyā tamāṃsi ca divākaraḥ tataste rākṣasāḥ sarve śataśo'tha sahasraśaḥ || 54 ||",
+      "hash": "8debd13641ba085f01b2a59a34f19b94c850529fa8120c75912d1d214f174768"
+    },
+    {
+      "verse": "55",
+      "verseId": "6.249.55",
+      "text": "उद्यम्य शूलानि तदा युद्धायाभिमुखं ययुः ततस्तु तोमरैर्दिव्यैर्भिण्डिपालैः सुपट्टिशैः ॥ ५५ ॥",
+      "transliteration": "udyamya śūlāni tadā yuddhāyābhimukhaṃ yayuḥ tatastu tomarairdivyairbhiṇḍipālaiḥ supaṭṭiśaiḥ || 55 ||",
+      "hash": "167a42686daa78c622d3eac48a073cc870eb955b8031764eab873dac0e01861f"
+    },
+    {
+      "verse": "56",
+      "verseId": "6.249.56",
+      "text": "केशवं ताडयामासुः पलालैरिव पावकम् ततस्तु शार्ङ्गमादाय भगवान्गरुडध्वजः ॥ ५६ ॥",
+      "transliteration": "keśavaṃ tāḍayāmāsuḥ palālairiva pāvakam tatastu śārṅgamādāya bhagavāngaruḍadhvajaḥ || 56 ||",
+      "hash": "9475dc611cef56b2d0298acd8143b5368f4474bb8f325aad6db15f66dc8c4fba"
+    },
+    {
+      "verse": "57",
+      "verseId": "6.249.57",
+      "text": "दिव्यशस्त्राणि चिच्छेद बाणैरग्निशिखोपमैः तेषां शिरोधरा नागानश्वांश्चैव तरस्विनः ॥ ५७ ॥",
+      "transliteration": "divyaśastrāṇi ciccheda bāṇairagniśikhopamaiḥ teṣāṃ śirodharā nāgānaśvāṃścaiva tarasvinaḥ || 57 ||",
+      "hash": "c60f4dfdc7b2281c8065dd1f23ca4f3f05850ee9b8ee5fa3e31fcdd1a682850c"
+    },
+    {
+      "verse": "58",
+      "verseId": "6.249.58",
+      "text": "चक्रेणैव प्रचिच्छेद वीर्यवान्पुरुषोत्तमः केचिच्चक्रेण सञ्छिन्नास्तथान्ये शरताडिताः ॥ ५८ ॥",
+      "transliteration": "cakreṇaiva praciccheda vīryavānpuruṣottamaḥ keciccakreṇa sañchinnāstathānye śaratāḍitāḥ || 58 ||",
+      "hash": "0bab47c2e409c95f1e4914b6f6ec67ca8b6494897c09d2355b28a2a9f23df45c"
+    },
+    {
+      "verse": "59",
+      "verseId": "6.249.59",
+      "text": "गदया निहताः केचिद्राक्षसास्तद्रणाजिरे एवं ते राक्षसाः सर्वे पातिता धरणीतले ॥ ५९ ॥",
+      "transliteration": "gadayā nihatāḥ kecidrākṣasāstadraṇājire evaṃ te rākṣasāḥ sarve pātitā dharaṇītale || 59 ||",
+      "hash": "9a98a274b440026e7bfd9062ea7aee22831b39a6a6033a61110e76c2d503ee9a"
+    },
+    {
+      "verse": "60",
+      "verseId": "6.249.60",
+      "text": "शक्रोत्सृष्टेन वज्रेण निर्भिन्ना इव भूधराः निहत्य दानवान्सर्वान्पुण्डरीकायतेक्षणः ॥ ६० ॥",
+      "transliteration": "śakrotsṛṣṭena vajreṇa nirbhinnā iva bhūdharāḥ nihatya dānavānsarvānpuṇḍarīkāyatekṣaṇaḥ || 60 ||",
+      "hash": "31bb80039a15cfa261c5fff48e71e22f6dd1d1d0629049a5b90df760ae019e46"
+    },
+    {
+      "verse": "61",
+      "verseId": "6.249.61",
+      "text": "पाञ्चजन्यं महाशङ्खं प्रदध्मौ पुरुषोत्तमः ततः स नरको दैत्यो धनुरादाय वीर्यवान् ॥ ६१ ॥",
+      "transliteration": "pāñcajanyaṃ mahāśaṅkhaṃ pradadhmau puruṣottamaḥ tataḥ sa narako daityo dhanurādāya vīryavān || 61 ||",
+      "hash": "a7211baccd520f0697327e8dbcfc0d6e8fe9a220efb4af2def6b9e201aaef9a9"
+    },
+    {
+      "verse": "62",
+      "verseId": "6.249.62",
+      "text": "दिव्यं स्यन्दनमारुह्य ययौ युद्धाय केशवम् तयोर्युद्धमभूद्घोरं तुमुलं लोमहर्षणम् ॥ ६२ ॥",
+      "transliteration": "divyaṃ syandanamāruhya yayau yuddhāya keśavam tayoryuddhamabhūdghoraṃ tumulaṃ lomaharṣaṇam || 62 ||",
+      "hash": "13f99be3ea520b652a0f62e4b17ade35bbe4f1bd3a1d9c32bf2b3b1bb89cd31e"
+    },
+    {
+      "verse": "63",
+      "verseId": "6.249.63",
+      "text": "बहुभिर्बाणसाहस्रैर्मेघयोरिव वर्षतोः ततोऽर्द्धचन्द्र बाणेन वासुदेवः सनातनः ॥ ६३ ॥",
+      "transliteration": "bahubhirbāṇasāhasrairmeghayoriva varṣatoḥ tato'rddhacandra bāṇena vāsudevaḥ sanātanaḥ || 63 ||",
+      "hash": "e89462c7542f2e0aab7fe7ba8acacb4cdaf050ccd5102d8592c606f916484954"
+    },
+    {
+      "verse": "64",
+      "verseId": "6.249.64",
+      "text": "तस्य राक्षसमुख्यस्य धनुश्चिच्छेद वीर्यवान् ससर्जास्त्रं महादिव्यं नरकस्य महोरसि ॥ ६४ ॥",
+      "transliteration": "tasya rākṣasamukhyasya dhanuściccheda vīryavān sasarjāstraṃ mahādivyaṃ narakasya mahorasi || 64 ||",
+      "hash": "3de65716b2fc0adcc3fca99dc95edf821dd9e8cbb759905330ae7d5b10c413d4"
+    },
+    {
+      "verse": "65",
+      "verseId": "6.249.65",
+      "text": "स तेन भिन्नहृदयः पपातोर्व्यां महासुरः शक्रवज्रेण निर्भिन्नो महाचल इवोन्नदन् ॥ ६५ ॥",
+      "transliteration": "sa tena bhinnahṛdayaḥ papātorvyāṃ mahāsuraḥ śakravajreṇa nirbhinno mahācala ivonnadan || 65 ||",
+      "hash": "32c2a83cbc7dab25b366c1ff046ad8c9e05f0be0ee8d13150ce5671322dfe80e"
+    },
+    {
+      "verse": "66",
+      "verseId": "6.249.66",
+      "text": "उपगम्य ततः कृष्णः समीपं तस्य रक्षसः भूम्या सम्प्रार्थितः प्राह वरं वृण्विति राक्षसम् स चाह राक्षसः कृष्णं गरुडोपरि संस्थितम् ॥ ६६ ॥",
+      "transliteration": "upagamya tataḥ kṛṣṇaḥ samīpaṃ tasya rakṣasaḥ bhūmyā samprārthitaḥ prāha varaṃ vṛṇviti rākṣasam sa cāha rākṣasaḥ kṛṣṇaṃ garuḍopari saṃsthitam || 66 ||",
+      "hash": "93f74b6b748ce3157f5b9f01594223a71842046856ec955f420cd56e99570984"
+    },
+    {
+      "verse": "67",
+      "verseId": "6.249.67",
+      "text": "न मे कृत्यं वरेणास्ति नरकोऽहं तथापि च अन्यलोकहितार्थाय वृणेऽहं वरमुत्तमम् ॥ ६७ ॥",
+      "transliteration": "na me kṛtyaṃ vareṇāsti narako'haṃ tathāpi ca anyalokahitārthāya vṛṇe'haṃ varamuttamam || 67 ||",
+      "hash": "340a7624c79a3a0595442036aa01298030d10110f487d5ad50bcbee8ab963275"
+    },
+    {
+      "verse": "68",
+      "verseId": "6.249.68",
+      "text": "मृताहनि तु मे कृष्ण सर्वभूतेश्वरेश्वर ये नरा मङ्गलस्नानं कुर्वन्ति मधुसूदन न तेषां निरयप्राप्तिर्भवत्वेवं भयापह ॥ ६८ ॥",
+      "transliteration": "mṛtāhani tu me kṛṣṇa sarvabhūteśvareśvara ye narā maṅgalasnānaṃ kurvanti madhusūdana na teṣāṃ nirayaprāptirbhavatvevaṃ bhayāpaha || 68 ||",
+      "hash": "cd295ac9ac016cd27e74ffc1784fb0efcefb6a57fdb11135379893b5cf0f2364"
+    },
+    {
+      "verse": "69",
+      "verseId": "6.249.69",
+      "text": "महादेव उवाच ॥\nएवमस्त्विति गोविन्दो ददौ तस्मै वरं प्रभुः ततः पश्यन्हरेः साक्षाच्छरदम्बुज सन्निभौ ॥ ६९ ॥",
+      "transliteration": "mahādeva uvāca ||\nevamastviti govindo dadau tasmai varaṃ prabhuḥ tataḥ paśyanhareḥ sākṣāccharadambuja sannibhau || 69 ||",
+      "hash": "ada7726107dfec96728c57895547970fec2112eeb3d8d1adb3e98daaf5ec20ac",
+      "speaker": "महादेव उवाच"
+    },
+    {
+      "verse": "70",
+      "verseId": "6.249.70",
+      "text": "चरणौ वज्रवैडूर्य्यनूपुराभ्यां विराजितौ अर्चितौ विधिरुद्राद्यैस्त्रिदशैर्मुनिभिस्तथा ॥ ७० ॥",
+      "transliteration": "caraṇau vajravaiḍūryyanūpurābhyāṃ virājitau arcitau vidhirudrādyaistridaśairmunibhistathā || 70 ||",
+      "hash": "e7196bb22ed905ef894bd47a00bfae4ad773df0a920fc6f2aa8843bcf9c8b956"
+    },
+    {
+      "verse": "71",
+      "verseId": "6.249.71",
+      "text": "त्यक्त्वा प्राणान्महीपुत्रः सारूप्यमगमद्धरेः ततो देवगणाः सर्वे हर्षनिर्भरमानसाः ॥ ७१ ॥",
+      "transliteration": "tyaktvā prāṇānmahīputraḥ sārūpyamagamaddhareḥ tato devagaṇāḥ sarve harṣanirbharamānasāḥ || 71 ||",
+      "hash": "1953407a34207a87ef234000cd7f16b485a9c35c464e5bf31a2055c6f0d7c5e3"
+    },
+    {
+      "verse": "72",
+      "verseId": "6.249.72",
+      "text": "ववृषुः पुष्पवर्षाणि तुष्टुवुश्च महर्षयः प्रविश्य नगरं तस्य कृष्णः कमललोचनः ॥ ७२ ॥",
+      "transliteration": "vavṛṣuḥ puṣpavarṣāṇi tuṣṭuvuśca maharṣayaḥ praviśya nagaraṃ tasya kṛṣṇaḥ kamalalocanaḥ || 72 ||",
+      "hash": "18fd5a6bba1585339db4a498b07ecaff0e74b1df08853f460388edc919cdd809"
+    },
+    {
+      "verse": "73",
+      "verseId": "6.249.73",
+      "text": "बलात्तेन गृहीतानि रत्नानि त्रिदिवौकसाम् कुण्डले देवमातुश्च तथैवोच्चैःश्रवो हयम् ॥ ७३ ॥",
+      "transliteration": "balāttena gṛhītāni ratnāni tridivaukasām kuṇḍale devamātuśca tathaivoccaiḥśravo hayam || 73 ||",
+      "hash": "5945ee64c1b7b0a86b62aef35e675d381d1af94d8ce60f4c6ec07209a90d9d5b"
+    },
+    {
+      "verse": "74",
+      "verseId": "6.249.74",
+      "text": "ऐरावतं गजश्रेष्ठं प्रदीप्तं मणिपर्वतम् सर्वमेतद्यदुश्रेष्ठो ददौ शक्राय वज्रिणे ॥ ७४ ॥",
+      "transliteration": "airāvataṃ gajaśreṣṭhaṃ pradīptaṃ maṇiparvatam sarvametadyaduśreṣṭho dadau śakrāya vajriṇe || 74 ||",
+      "hash": "2fbca95590afba79b232614a68be856adc74ce53e2973c6f04e18338f6de0e7a"
+    },
+    {
+      "verse": "75",
+      "verseId": "6.249.75",
+      "text": "पार्थिवान्सर्वराष्ट्रेभ्यो जित्वाऽसौ नरको बली कन्याषोडशसाहस्रं हृतवान्नरकस्तदा ॥ ७५ ॥",
+      "transliteration": "pārthivānsarvarāṣṭrebhyo jitvā'sau narako balī kanyāṣoḍaśasāhasraṃ hṛtavānnarakastadā || 75 ||",
+      "hash": "fc1d21e5eb0d9d5f2ad4b9b540a69e51d353f82a412d2f0f7944b3c31f112aa4"
+    },
+    {
+      "verse": "76",
+      "verseId": "6.249.76",
+      "text": "सन्निरुद्धास्तु ताः सर्वा नरकान्तःपुरे तदा दृष्ट्वा कृष्णं महावीर्यं कन्दर्पशतसन्निभम् ॥ ७६ ॥",
+      "transliteration": "sanniruddhāstu tāḥ sarvā narakāntaḥpure tadā dṛṣṭvā kṛṣṇaṃ mahāvīryaṃ kandarpaśatasannibham || 76 ||",
+      "hash": "eb266a028d94afb44d0957dad84760625f3e793186ae3cd20f320d05216856a7"
+    },
+    {
+      "verse": "77",
+      "verseId": "6.249.77",
+      "text": "भर्तारं वव्रिरे सर्वाः पतिं विश्वस्य सर्वगम् एतस्मिन्नेव काले तु गोविन्दोऽनन्तरूपवान् ॥ ७७ ॥",
+      "transliteration": "bhartāraṃ vavrire sarvāḥ patiṃ viśvasya sarvagam etasminneva kāle tu govindo'nantarūpavān || 77 ||",
+      "hash": "727ab3167746c27eeb5195c84f1e5962f85821936b7324cbc16a96581d76a1e9"
+    },
+    {
+      "verse": "78",
+      "verseId": "6.249.78",
+      "text": "तासां करग्रहं चक्रे विधिना पुरुषोत्तमः नरकस्य सुताः सर्वे पुरस्कृत्य महीं तदा ॥ ७८ ॥",
+      "transliteration": "tāsāṃ karagrahaṃ cakre vidhinā puruṣottamaḥ narakasya sutāḥ sarve puraskṛtya mahīṃ tadā || 78 ||",
+      "hash": "aeea1ec451911d871d73c64412002d9ea696aa3b1ebcfa932d1bbe67975a985a"
+    },
+    {
+      "verse": "79",
+      "verseId": "6.249.79",
+      "text": "गोविन्दं शरणं जग्मुस्तानरक्षद्घृणानिधिः तद्राज्ये स्थाप्य तान्सर्वान्पृथिव्या वाक्य गौरवात् ॥ ७९ ॥",
+      "transliteration": "govindaṃ śaraṇaṃ jagmustānarakṣadghṛṇānidhiḥ tadrājye sthāpya tānsarvānpṛthivyā vākya gauravāt || 79 ||",
+      "hash": "cc470b1db41118ca9341715078ed40bde0f42c471b40f763af16da189f8534bf"
+    },
+    {
+      "verse": "80",
+      "verseId": "6.249.80",
+      "text": "ऐन्द्रं विमानमारोप्य ताश्च सर्वा वरस्त्रियः देवदूतैर्महाभागैर्द्वारवत्यां न्यवेशयत् ॥ ८० ॥",
+      "transliteration": "aindraṃ vimānamāropya tāśca sarvā varastriyaḥ devadūtairmahābhāgairdvāravatyāṃ nyaveśayat || 80 ||",
+      "hash": "4d082f8eb97c0469fddf893f2f3beb2f9448975bc8cbfd69ebc9b4578e56e755"
+    },
+    {
+      "verse": "81",
+      "verseId": "6.249.81",
+      "text": "वैनतेयं समारुह्य सत्यया सह केशवः स्वर्लोकं प्रययौ तूर्णं द्रष्टुं तां देवमातरम् ॥ ८१ ॥",
+      "transliteration": "vainateyaṃ samāruhya satyayā saha keśavaḥ svarlokaṃ prayayau tūrṇaṃ draṣṭuṃ tāṃ devamātaram || 81 ||",
+      "hash": "61959ace98ec92e8f8b7d1c58b863a9429cd4663e517957d178a3f70614d7be0"
+    },
+    {
+      "verse": "82",
+      "verseId": "6.249.82",
+      "text": "प्रविश्य नगरीं तत्र देवराज्ञो जनार्दनः अवरुह्य द्विजश्रेष्ठात्पत्न्या सह महाबलः ॥ ८२ ॥",
+      "transliteration": "praviśya nagarīṃ tatra devarājño janārdanaḥ avaruhya dvijaśreṣṭhātpatnyā saha mahābalaḥ || 82 ||",
+      "hash": "489441e06bfdd2cf1c05cbc5b8d529bd41d297336e151460411dabebbddcfb7d"
+    },
+    {
+      "verse": "83",
+      "verseId": "6.249.83",
+      "text": "ववन्दे मातरं तत्र वन्द्यां तां त्रिदिवौकसाम् सम्परिष्वज्य बाहुभ्यामदितिः पुत्रवत्सला ॥ ८३ ॥",
+      "transliteration": "vavande mātaraṃ tatra vandyāṃ tāṃ tridivaukasām sampariṣvajya bāhubhyāmaditiḥ putravatsalā || 83 ||",
+      "hash": "53bc3d392d0e6a1d6be44fa7808ef9ff717b5c18e69b79f44d48c15a6b09b682"
+    },
+    {
+      "verse": "84",
+      "verseId": "6.249.84",
+      "text": "निवेश्यासनमुख्ये तु पूजयामास भक्तितः आदित्या वसवो रुद्राः शतक्रतुपुरोगमाः ॥ ८४ ॥",
+      "transliteration": "niveśyāsanamukhye tu pūjayāmāsa bhaktitaḥ ādityā vasavo rudrāḥ śatakratupurogamāḥ || 84 ||",
+      "hash": "55fb7cc199c7599e25ea0fa74ae6f5b1a9395be19662509cf51ab683fed15315"
+    },
+    {
+      "verse": "85",
+      "verseId": "6.249.85",
+      "text": "तत्र सम्पूजयामासुर्यथार्हं परमेश्वरम् शचीगृहं समागम्य सत्यभामा यशस्विनी ॥ ८५ ॥",
+      "transliteration": "tatra sampūjayāmāsuryathārhaṃ parameśvaram śacīgṛhaṃ samāgamya satyabhāmā yaśasvinī || 85 ||",
+      "hash": "da6627cff03a7f86c81af508b6dbe0b0e0fcad95b65273fedfc065488f4912b0"
+    },
+    {
+      "verse": "86",
+      "verseId": "6.249.86",
+      "text": "तया समर्चिता देव्या समासीना सुखासने तस्मिन्काले सुपुष्पाणि पारिजातस्य किङ्कराः ॥ ८६ ॥",
+      "transliteration": "tayā samarcitā devyā samāsīnā sukhāsane tasminkāle supuṣpāṇi pārijātasya kiṅkarāḥ || 86 ||",
+      "hash": "1a32ad0e3a1dcf146946914edb9c075da105c6c43dc18b06ea5c2bed826e5832"
+    },
+    {
+      "verse": "87",
+      "verseId": "6.249.87",
+      "text": "शच्यै देव्यै ददुः प्रीत्या सहस्राक्षेण चोदिताः प्रगृह्य तानि पुष्पाणि शचीदेवी सुमध्यमा ॥ ८७ ॥",
+      "transliteration": "śacyai devyai daduḥ prītyā sahasrākṣeṇa coditāḥ pragṛhya tāni puṣpāṇi śacīdevī sumadhyamā || 87 ||",
+      "hash": "ce2b1f0b9df3d5895ad5f3a08520f1704911ce036a60e28a348500408334ffd7"
+    },
+    {
+      "verse": "88",
+      "verseId": "6.249.88",
+      "text": "नीलनिर्मलकेशे च बबन्ध स्वस्य मूर्धनि अवमान्य शची तत्र सत्यभामां यशस्विनीम् ॥ ८८ ॥",
+      "transliteration": "nīlanirmalakeśe ca babandha svasya mūrdhani avamānya śacī tatra satyabhāmāṃ yaśasvinīm || 88 ||",
+      "hash": "09d34bab2d7fbbc82c035a28529c0c6fe6bbfabb587dbf6b881c404c8eb0eeac"
+    },
+    {
+      "verse": "89",
+      "verseId": "6.249.89",
+      "text": "अनर्हा मानुषी चेयं देवार्हं कुसुमं शुभम् इति कृत्वा मतिं तस्यै न ददौ कुसुमानि सा ॥ ८९ ॥",
+      "transliteration": "anarhā mānuṣī ceyaṃ devārhaṃ kusumaṃ śubham iti kṛtvā matiṃ tasyai na dadau kusumāni sā || 89 ||",
+      "hash": "22adf95f081400861c32e8e9a805500abb02b4b87f8a2ac863920e1e19d56006"
+    },
+    {
+      "verse": "90",
+      "verseId": "6.249.90",
+      "text": "विनिष्क्रम्य पुरात्तस्मात्सत्या कोपसमन्विता समेत्य कृष्णं भर्त्तारमुवाच कमलेक्षणा ॥ ९० ॥",
+      "transliteration": "viniṣkramya purāttasmātsatyā kopasamanvitā sametya kṛṣṇaṃ bharttāramuvāca kamalekṣaṇā || 90 ||",
+      "hash": "c9992546a3f1e86ebcc6260c0aafa3e3f160e1c7148402ee1daabbb925299d6e"
+    },
+    {
+      "verse": "91",
+      "verseId": "6.249.91",
+      "text": "सत्योवाच एषा शची यदुश्रेष्ठ पारिजातेन गर्विता अदत्त्वा मम गोविन्द बबन्ध स्वस्य मूर्द्धनि ॥ ९१ ॥",
+      "transliteration": "satyovāca eṣā śacī yaduśreṣṭha pārijātena garvitā adattvā mama govinda babandha svasya mūrddhani || 91 ||",
+      "hash": "e05999da201286a4a1ea510cef424289a46631eeaca385238a6897a4fc84f65e"
+    },
+    {
+      "verse": "92",
+      "verseId": "6.249.92",
+      "text": "महादेव उवाच ॥\nसत्यया भाषितं श्रुत्वा वासुदेवो महाबलः उत्पाट्य पारिजातं तु निवेश्य गरुडोपरि ॥ ९२ ॥",
+      "transliteration": "mahādeva uvāca ||\nsatyayā bhāṣitaṃ śrutvā vāsudevo mahābalaḥ utpāṭya pārijātaṃ tu niveśya garuḍopari || 92 ||",
+      "hash": "d11ccb878164cd7a6570d5cf8e64a3bbacf0d2386065e3979ddb9c5627b62bce",
+      "speaker": "महादेव उवाच"
+    },
+    {
+      "verse": "93",
+      "verseId": "6.249.93",
+      "text": "आरुह्य सत्यया तूर्णं वैनतेयं महाबलम् प्रययौ द्वारकां रम्यां नगरीं देवकीसुतः ॥ ९३ ॥",
+      "transliteration": "āruhya satyayā tūrṇaṃ vainateyaṃ mahābalam prayayau dvārakāṃ ramyāṃ nagarīṃ devakīsutaḥ || 93 ||",
+      "hash": "f6862e01453d2ef485acff32863fb46ff7e2cd445997f5e383218ab882bafb35"
+    },
+    {
+      "verse": "94",
+      "verseId": "6.249.94",
+      "text": "ततः कोपसमाविष्टो देवराजः शतक्रतुः रुद्रैर्वसुभिरादित्यैः साध्यैश्च मरुतां गणैः ॥ ९४ ॥",
+      "transliteration": "tataḥ kopasamāviṣṭo devarājaḥ śatakratuḥ rudrairvasubhirādityaiḥ sādhyaiśca marutāṃ gaṇaiḥ || 94 ||",
+      "hash": "bb0848f65c27f53b987b097aa2cda5e56f18836b2aa8de03f4d12d2cbc83e49c"
+    },
+    {
+      "verse": "95",
+      "verseId": "6.249.95",
+      "text": "ऐरावतं समारुह्य ययौ युद्धाय केशवम् ततो देवगणाः सर्वे परिवार्य्य जनार्दनम् ॥ ९५ ॥",
+      "transliteration": "airāvataṃ samāruhya yayau yuddhāya keśavam tato devagaṇāḥ sarve parivāryya janārdanam || 95 ||",
+      "hash": "77fb1aa8618c19cb18e7a260f1a94b91c8253359e47220f859d1fc1d21324551"
+    },
+    {
+      "verse": "96",
+      "verseId": "6.249.96",
+      "text": "ववृषुः शस्त्रवर्षाणि मेघा इव महाचलम् कृष्णश्चिच्छेद चक्रेण तान्यस्त्राणि दिवौकसाम् ॥ ९६ ॥",
+      "transliteration": "vavṛṣuḥ śastravarṣāṇi meghā iva mahācalam kṛṣṇaściccheda cakreṇa tānyastrāṇi divaukasām || 96 ||",
+      "hash": "eef843de0e772191d634860285ccd2d49064dfda3fbafc508451818acd9a7c91"
+    },
+    {
+      "verse": "97",
+      "verseId": "6.249.97",
+      "text": "वैनतयस्तु सङ्क्रुद्धः पक्षपातेन वीर्यवान् पातयामास तान्देवान्पलालानीव मारुतः ॥ ९७ ॥",
+      "transliteration": "vainatayastu saṅkruddhaḥ pakṣapātena vīryavān pātayāmāsa tāndevānpalālānīva mārutaḥ || 97 ||",
+      "hash": "029a002244e221c26cd6955d2efbe85df881c74ee69adecdeb996085491cf5df"
+    },
+    {
+      "verse": "98",
+      "verseId": "6.249.98",
+      "text": "ततः क्रुद्धः सहस्राक्षो देवानामीश्वरः प्रभुः मुमोच सहसा दीप्तं वज्रं कृष्णजिघांसया ॥ ९८ ॥",
+      "transliteration": "tataḥ kruddhaḥ sahasrākṣo devānāmīśvaraḥ prabhuḥ mumoca sahasā dīptaṃ vajraṃ kṛṣṇajighāṃsayā || 98 ||",
+      "hash": "1d4b41094d3036f83e5244ccd0790fddd7374b9cd66069f1e70afb420fe977e9"
+    },
+    {
+      "verse": "99",
+      "verseId": "6.249.99",
+      "text": "जग्राह कृष्णस्तं वज्रं हस्तेनैकेन लीलया ततो भीतः सहस्राक्षो नागेन्द्रादवरुह्य सः ॥ ९९ ॥",
+      "transliteration": "jagrāha kṛṣṇastaṃ vajraṃ hastenaikena līlayā tato bhītaḥ sahasrākṣo nāgendrādavaruhya saḥ || 99 ||",
+      "hash": "ff22b469569b9836b7fde83c13fcf64d7f57fbbe13a167f7d4cf83d49dab3189"
+    },
+    {
+      "verse": "100",
+      "verseId": "6.249.100",
+      "text": "प्राञ्जलिः पुरतः स्थित्वा नमस्कृत्वा जनार्दनम् प्राह गद्गदया वाचा स्तुत्वा स्तुतिभिरेव च ॥ १०० ॥",
+      "transliteration": "prāñjaliḥ purataḥ sthitvā namaskṛtvā janārdanam prāha gadgadayā vācā stutvā stutibhireva ca || 100 ||",
+      "hash": "7a8a6a5395fb5695ecfdb8049fffb1b52b228acbe813d51397e7699ad255ee00"
+    },
+    {
+      "verse": "101",
+      "verseId": "6.249.101",
+      "text": "इन्द्र उवाच ॥\nदेवयोग्यमिदं कृष्ण पारिजातं त्वया पुरा दत्तो मम सुराणां च कथं स्थास्यति मानुषे ॥ १०१ ॥",
+      "transliteration": "indra uvāca ||\ndevayogyamidaṃ kṛṣṇa pārijātaṃ tvayā purā datto mama surāṇāṃ ca kathaṃ sthāsyati mānuṣe || 101 ||",
+      "hash": "cb3e8bd7e801252a38a1eafa6be1defd53d69c03298854a3e5dd36ac256488cf",
+      "speaker": "इन्द्र उवाच"
+    },
+    {
+      "verse": "102",
+      "verseId": "6.249.102",
+      "text": "महादेव उवाच ॥\nततः प्रोवाच भगवान्सहस्राक्षमुपस्थितम् शच्यावमानिता सत्या तव गेहे सुरेश्वर ॥ १०२ ॥",
+      "transliteration": "mahādeva uvāca ||\ntataḥ provāca bhagavānsahasrākṣamupasthitam śacyāvamānitā satyā tava gehe sureśvara || 102 ||",
+      "hash": "73cfe77628063e0e98558cead98b700c6aa9bfc2aa3f19f4e11996c66b752164",
+      "speaker": "महादेव उवाच"
+    },
+    {
+      "verse": "103",
+      "verseId": "6.249.103",
+      "text": "अदत्त्वा पारिजातानि सत्यायै सा पुलोमजा स्वयमेव स्वशिरसि धारयामास ते प्रिया ॥ १०३ ॥",
+      "transliteration": "adattvā pārijātāni satyāyai sā pulomajā svayameva svaśirasi dhārayāmāsa te priyā || 103 ||",
+      "hash": "b44d8e1fa46b01fc32a6d99b7ed94428a6269a6316c18d6b1a2af73cef32af13"
+    },
+    {
+      "verse": "104",
+      "verseId": "6.249.104",
+      "text": "अस्या निमित्तं देवेन्द्र पारिजातो हृतो मया अस्यै प्रतिश्रुतं दातुं मया सुरगणेश्वर ॥ १०४ ॥",
+      "transliteration": "asyā nimittaṃ devendra pārijāto hṛto mayā asyai pratiśrutaṃ dātuṃ mayā suragaṇeśvara || 104 ||",
+      "hash": "15b335752fdaa1672e3fa87f935b8fe310605a94b1b1317750b98555c206eb94"
+    },
+    {
+      "verse": "105",
+      "verseId": "6.249.105",
+      "text": "तव गेहे पारिजातं स्थापयामीति वासव तस्मादद्य न दातव्यः पारिजातः सुरेश्वर ॥ १०५ ॥",
+      "transliteration": "tava gehe pārijātaṃ sthāpayāmīti vāsava tasmādadya na dātavyaḥ pārijātaḥ sureśvara || 105 ||",
+      "hash": "85ddca796317730e1df6348b94398d4bcc12dc60612acac14c8c7107d3c1eac9"
+    },
+    {
+      "verse": "106",
+      "verseId": "6.249.106",
+      "text": "देवतानां हितार्थाय प्रापयिष्यामि भूतले तावत्तिष्ठतु देवेन्द्र पारिजातो ममालये ॥ १०६ ॥",
+      "transliteration": "devatānāṃ hitārthāya prāpayiṣyāmi bhūtale tāvattiṣṭhatu devendra pārijāto mamālaye || 106 ||",
+      "hash": "876316a22fc959cd084a4e86f80d71ebe3eb55bed126f71c30e32cee116c6867"
+    },
+    {
+      "verse": "107",
+      "verseId": "6.249.107",
+      "text": "महादेव उवाच ॥\nमयि स्वर्गं गते शक्र गृहाण त्वं यथेच्छया एवमुक्त्वा यदुश्रेष्ठस्तस्मै वज्रं ददौ स्वयम् ॥ १०७ ॥",
+      "transliteration": "mahādeva uvāca ||\nmayi svargaṃ gate śakra gṛhāṇa tvaṃ yathecchayā evamuktvā yaduśreṣṭhastasmai vajraṃ dadau svayam || 107 ||",
+      "hash": "28ab886b3e20fbe5aefab225b697267c5c95b2a4afbd68c06d60ef7cd3643841",
+      "speaker": "महादेव उवाच"
+    },
+    {
+      "verse": "108",
+      "verseId": "6.249.108",
+      "text": "एवमस्त्विति गोविन्दं नमस्कृत्य स वज्रभृत् प्रययौ स्वपुरं दिव्यं सह देवगणैर्वृतः ॥ १०८ ॥",
+      "transliteration": "evamastviti govindaṃ namaskṛtya sa vajrabhṛt prayayau svapuraṃ divyaṃ saha devagaṇairvṛtaḥ || 108 ||",
+      "hash": "bc2b26004aba1927a802ae16aa507c58117ccb5a556c6eb0dee9fe03059121f9"
+    },
+    {
+      "verse": "109",
+      "verseId": "6.249.109",
+      "text": "कृष्णोऽपि सत्यया देव्या गरुडोपरि संस्थितः संस्तूयमानो मुनिभिर्द्वारवत्यां विवेश ह ॥ १०९ ॥",
+      "transliteration": "kṛṣṇo'pi satyayā devyā garuḍopari saṃsthitaḥ saṃstūyamāno munibhirdvāravatyāṃ viveśa ha || 109 ||",
+      "hash": "c9b636159f819bde0597d7e8b46cc3b710e85c1654c6935dcebc9fc7c02a0c36"
+    },
+    {
+      "verse": "110",
+      "verseId": "6.249.110",
+      "text": "सत्यया निकटे स्थाप्य पारिजातं सुरद्रुमम् रमयामास भार्याभिः सर्वाभिः सर्वगो हरिः ॥ ११० ॥",
+      "transliteration": "satyayā nikaṭe sthāpya pārijātaṃ suradrumam ramayāmāsa bhāryābhiḥ sarvābhiḥ sarvago hariḥ || 110 ||",
+      "hash": "0299e212ebdf7d3485bcae303b71f7524e196be5e17f0138c72e218a247734ae"
+    },
+    {
+      "verse": "111",
+      "verseId": "6.249.111",
+      "text": "निशासु तासां सर्वासां गृहेषु मधुसूदनः विश्वरूपधरः श्रीमानुवास स सुखप्रदः ॥ १११ ॥",
+      "transliteration": "niśāsu tāsāṃ sarvāsāṃ gṛheṣu madhusūdanaḥ viśvarūpadharaḥ śrīmānuvāsa sa sukhapradaḥ || 111 ||",
+      "hash": "2b82df2a9b1f0452c4bf71076efb62f2085d6d72bfca51522b30e9285feaf51e"
+    }
+  ],
+  "colophon": "इति श्रीपाद्मे महापुराणे पञ्चपञ्चाशत्साहस्र्यां संहितायामुत्तरखण्डे उमामहेश्वरसंवादे श्रीकृष्णचरिते श्रीवासुदेवविवाहकथनं नामैकोनपञ्चाशदधिकद्विशततमोऽध्यायः २४९ ॥"
+}

@@ -1,0 +1,449 @@
+/* Gold linework follows the printed jackets. Colour is concentrated at navigation and section breaks. */
+.site-shell { --imprint: #2e465c; --seal-ink: #673248; }
+.site-shell[data-book="mahabharata"] { --imprint: #454258; }
+.site-shell[data-book="srimad-bhagavatam"] { --imprint: #713448; }
+.site-shell[data-book="brahmavaivarta-purana"] { --imprint: #8f2d56; }
+.site-shell[data-book="narada-purana"] { --imprint: #841f27; }
+.site-shell[data-book="garga-samhita"] { --imprint: #8d1925; }
+.site-shell[data-book="padma-purana"] { --imprint: #7b1e2b; }
+.site-shell[data-book="visnu-purana"] { --imprint: #1d4e89; }
+.site-shell[data-book="vishnudharma"] { --imprint: #0e5a6f; }
+.site-shell[data-book="brahma-purana"] { --imprint: #8a5a1b; }
+.site-shell[data-book="matsya-purana"] { --imprint: #17385f; }
+[data-theme="obsidian"] .site-shell { --imprint: #e4c29a; --seal-ink: #ecc69e; }
+:lang(sa) { letter-spacing: 0; }
+.site-header { border-bottom-color: var(--gold-rule); }
+.header-inner { min-height: 4.75rem; }
+.wordmark-latin { font: 500 .87rem/1.25 var(--serif); margin-top: .18rem; color: var(--imprint); }
+.featured-nav { gap: clamp(.8rem, 2vw, 2rem); }
+.featured-nav a { position: relative; border: 0; color: var(--ink-subtle); }
+.featured-nav a::after { content: ''; position: absolute; bottom: .75rem; left: 0; right: 0; height: 2px; background: transparent; }
+.featured-nav a[aria-current], .featured-nav a:hover { color: var(--imprint); }
+.featured-nav a[aria-current]::after, .featured-nav a:hover::after { background: var(--gold-rule); }
+.header-actions { border-left: 1px solid var(--rule); padding-left: .8rem; }
+.library-workspace { gap: .4rem 1.75rem; padding-block: .25rem; }
+.library-workspace > * { display: inline-flex; align-items: center; gap: .45rem; }
+.library-workspace svg { color: var(--imprint); }
+.site-main { padding-top: clamp(1.3rem, 3.2vw, 3.1rem); }
+.action-primary { background: #bf4b1c; border-color: #a6401b; box-shadow: none; color: white; }
+.action-primary:hover, .reader-dialog .dialog-body button.action-primary:hover:not(:disabled) { background: #9e3d17; color: white; }
+:where(button, a, summary, input, select, textarea, [tabindex]):focus-visible { outline: 2px solid var(--orange-ink); outline-offset: 3px; }
+.book-ornament { display: flex; width: fit-content; align-items: center; gap: .5rem; color: var(--gold-rule); }
+.book-ornament::before, .book-ornament::after { content: ''; width: 1.8rem; height: 1px; background: currentColor; }
+.book-ornament svg { width: 2.4rem; height: auto; }
+.library-entrance {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: clamp(1.5rem, 3vw, 2.5rem);
+  padding: clamp(1.5rem, 4vw, 3.2rem) clamp(.7rem, 3.5vw, 2.5rem);
+  border-block: 1px solid var(--gold-rule);
+  background: radial-gradient(ellipse at 50% 20%, var(--wash), transparent 75%);
+}
+.entrance-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  max-width: 48rem;
+  margin-inline: auto;
+}
+.entrance-copy h1 {
+  margin: .8rem 0 .6rem;
+  color: var(--imprint);
+  font: 475 clamp(2.4rem, 4.5vw, 3.8rem)/1.08 var(--serif);
+  text-wrap: balance;
+}
+.entrance-copy p {
+  max-width: 48ch;
+  color: var(--ink-subtle);
+  line-height: 1.65;
+  font-size: 1.05rem;
+}
+.entrance-cta-row {
+  margin-top: 1.25rem;
+  display: flex;
+  gap: .8rem;
+  justify-content: center;
+}
+
+/* Category Filter Tabs */
+.shelf-category-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .55rem;
+  justify-content: center;
+  margin-block: .25rem .75rem;
+}
+.shelf-tab-button {
+  display: inline-flex;
+  align-items: center;
+  gap: .45rem;
+  padding: .5rem 1rem;
+  border: 1px solid var(--rule);
+  border-radius: 2rem;
+  background: var(--paper-bright);
+  color: var(--ink);
+  cursor: pointer;
+  transition: all .16s ease;
+  font-size: .88rem;
+}
+.shelf-tab-button:hover {
+  border-color: var(--gold-rule);
+  background: var(--wash);
+  color: var(--orange-ink);
+}
+.shelf-tab-button.active {
+  background: var(--orange-ink);
+  color: #fff;
+  border-color: var(--orange-ink);
+  box-shadow: 0 2px 8px #d55c1630;
+}
+.shelf-tab-button .tab-sa {
+  font-family: var(--devanagari);
+  font-weight: 550;
+}
+.shelf-tab-button .tab-en {
+  opacity: .85;
+  font-size: .82rem;
+}
+.shelf-tab-button.active .tab-en {
+  color: #ffe6d4;
+}
+
+/* Canonical Bookshelf Grid */
+.edition-shelf {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 13.5rem), 1fr));
+  gap: clamp(1rem, 2vw, 1.8rem);
+  align-items: stretch;
+  width: 100%;
+}
+.shelf-volume {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.shelf-volume > a:first-child {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: .75rem;
+  width: 100%;
+  color: var(--imprint);
+  text-decoration: none;
+}
+.shelf-niche {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  align-items: end;
+  width: 100%;
+  max-width: 16rem;
+  padding: 18% 10% 10%;
+  border: 1px solid var(--cover-edge);
+  border-bottom: 3px double var(--gold-rule);
+  border-radius: 50% 50% 3px 3px / 28% 28% 3px 3px;
+  background: linear-gradient(150deg, var(--paper-bright), var(--wash));
+  box-shadow: 0 2px 8px #482e1d0f;
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+.shelf-volume:hover .shelf-niche {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 18px #482e1d1f;
+}
+.shelf-niche::before {
+  content: '';
+  position: absolute;
+  inset: 5px;
+  border: 1px solid var(--rule);
+  border-radius: inherit;
+  pointer-events: none;
+}
+.shelf-niche img {
+  position: relative;
+  display: block;
+  height: auto;
+  width: 100%;
+  border-radius: 2px;
+  box-shadow: .15rem .45rem .85rem #482e1d44;
+}
+.shelf-attested-pill {
+  position: absolute;
+  top: .6rem;
+  display: inline-flex;
+  align-items: center;
+  gap: .25rem;
+  padding: .2rem .55rem;
+  font-size: .72rem;
+  font-weight: 600;
+  color: #7c4800;
+  background: #fff6d9;
+  border: 1px solid #ecc266;
+  border-radius: 1rem;
+  box-shadow: 0 1px 3px #00000018;
+}
+.shelf-titles {
+  display: flex;
+  flex-direction: column;
+  gap: .2rem;
+  align-items: center;
+}
+.shelf-cat-tag {
+  font-size: .72rem;
+  color: var(--orange-ink);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: .05em;
+}
+.shelf-title-sa {
+  font-family: var(--devanagari);
+  font-size: clamp(1rem, 1.4vw, 1.25rem);
+  font-weight: 550;
+  line-height: 1.2;
+}
+.shelf-title-en {
+  font-family: var(--serif);
+  font-size: .92rem;
+  color: var(--ink);
+  font-weight: 500;
+}
+.shelf-verses-meta {
+  font-size: .76rem;
+  color: var(--ink-subtle);
+  margin-top: .15rem;
+}
+.dhara-preface { margin: 1.65rem auto; max-width: 57rem; border: 1px solid var(--rule); background: var(--paper-bright); }
+.dhara-preface summary { display: flex; flex-wrap: wrap; align-items: baseline; gap: .4rem .75rem; padding: 1rem clamp(.9rem,3vw,1.65rem); color: var(--imprint); }
+.dhara-preface summary::after { content: '+'; margin-inline-start: auto; color: var(--orange-ink); }
+.dhara-preface[open] summary::after { content: '−'; }
+.dhara-preface summary [lang="sa"] { font-size: 1.45rem; }
+.dhara-preface > [role="status"] { margin-inline: 1.25rem; }
+.preface-pages { border-top: 1px solid var(--rule); padding: 1rem clamp(.9rem,4vw,2.3rem); }
+.preface-pages p { font-family: var(--devanagari); font-size: clamp(1rem,2vw,1.2rem); white-space: pre-wrap; overflow-wrap: anywhere; margin: 0 0 1.35rem; line-height: 1.8; }
+.site-shell[data-book="radha-tattvatita-dhara"] { --imprint: #693d54; --cover-edge: #c58982; --cover-paper: #fff3e9; --folio-surface: radial-gradient(ellipse at 45% 33%,#fff2cc,#edbcb0); }
+[data-theme="obsidian"] .site-shell[data-book="radha-tattvatita-dhara"] { --imprint: #ecc7bf; --cover-edge: #844e54; --cover-paper: #342425; --folio-surface: radial-gradient(ellipse at 45% 35%,#634145,#2a2028); }
+.site-shell[data-book="ananga-manjari-samputika"] { --imprint: #324a78; --cover-edge: #c59b49; --cover-paper: #fff9eb; --folio-surface: radial-gradient(ellipse at 45% 30%,#fff4cb,#d7def2); }
+[data-theme="obsidian"] .site-shell[data-book="ananga-manjari-samputika"] { --imprint: #b9cbf5; --cover-edge: #7c6230; --cover-paper: #1e2436; --folio-surface: radial-gradient(ellipse at 45% 35%,#313c5c,#171c2b); }
+.site-shell[data-book="kalisantaranopanisad"] { --imprint: #1b3668; --cover-edge: #c9963b; --cover-paper: #fbf6eb; --folio-surface: radial-gradient(ellipse at 45% 30%,#fceacc,#ced8ed); }
+[data-theme="obsidian"] .site-shell[data-book="kalisantaranopanisad"] { --imprint: #b3c9f7; --cover-edge: #806129; --cover-paper: #161d2e; --folio-surface: radial-gradient(ellipse at 45% 35%,#253356,#111726); }
+.cover-author { margin: .35rem 0 0; color: var(--imprint); font: 460 1rem/1.5 var(--serif); }
+.cover-author [lang="sa"] { font-family: var(--devanagari); font-size: 1.08em; }
+.verse-bengali { max-width: 36em; margin-inline: auto; }
+@media (min-width:49.01rem) and (max-width:63rem) {
+  .header-inner { flex-wrap: wrap; gap: 0; }
+  .featured-nav { order: 3; justify-content: center; align-items: center; flex-basis: 100%; min-height: 2.9rem; }
+  .featured-nav a { min-height: 2.9rem; }
+  .featured-nav a::after { bottom: 0; }
+}
+.shelf-resume { display: inline-flex; align-items: center; gap: .25rem; color: var(--orange-ink); font-size: .85rem; min-height: 2.75rem; }
+.library-entrance + .verse-lookup, .book-cover + .verse-lookup { margin: 1.65rem auto; max-width: 57rem; padding: 1rem clamp(1rem,3vw,2rem); background: var(--paper-bright); }
+.contents-section, .text-view { max-width: 67rem; margin-inline: auto; }
+.contents-section > .book-ornament { margin-bottom: 1.35rem; }
+.text-view-heading { padding: clamp(1.3rem,3vw,2.7rem); background: linear-gradient(110deg,var(--wash),var(--paper-bright)); border-block-color: var(--gold-rule); }
+.text-view-heading .book-ornament, .chapter-heading .book-ornament { margin-bottom: .85rem; }
+.contents-titles > span { line-height: 1.53; }
+.contents-row { padding-block: 1rem; }
+.contents-list { background: linear-gradient(90deg, transparent calc(50% - .5px), var(--rule) 50%, transparent calc(50% + .5px)); }
+.contents-number, .chapter-art-number { color: var(--imprint); }
+.reader-view { max-width: 56rem; }
+.reader-view .verse-text { max-width: 35em; margin-inline: auto; line-height: 1.87; }
+.verse-iast { max-width: 60ch; margin-inline: auto; line-height: 1.7; }
+.verse-speaker { color: var(--imprint); }
+.verse-entry { padding-block: 1.1rem 2rem; }
+.reader-heading { background: linear-gradient(115deg,var(--paper-bright),var(--cover-paper)); }
+.daily-shloka { border-top: 3px double var(--gold-rule); }
+.art-trigger { position: relative; display: block; max-width: 100%; cursor: zoom-in; }
+.art-expand { position: absolute; right: .55rem; bottom: .55rem; display: grid; place-items: center; width: 1.95rem; height: 1.95rem; color: #fff5dd; background: #302933ed; border: 1px solid #d5ad67; border-radius: 50%; z-index: 3; }
+.chapter-gallery { border-block: 1px solid var(--rule); margin-block: .8rem 1.4rem; padding: 0 .65rem; }
+.chapter-gallery > summary { display: flex; align-items: center; gap: .65rem; padding: .65rem 0; color: var(--imprint); font: 480 1.3rem/1.4 var(--serif); }
+.chapter-gallery > summary::after { content: '+'; margin-left: auto; color: var(--orange-ink); }
+.chapter-gallery[open] > summary::after { content: '−'; }
+.chapter-gallery summary small { color: var(--ink-subtle); font: .8rem var(--sans); }
+.chapter-gallery ul { display: grid; grid-template-columns: repeat(auto-fill,minmax(min(100%,12rem),1fr)); gap: 1.25rem; padding: .6rem 0 1.25rem; list-style: none; }
+.gallery-plate { display: block; padding: .5rem; border: 1px solid var(--gold-rule); background: var(--paper-bright); }
+.gallery-plate img { width: 100%; height: 10rem; object-fit: contain; }
+.chapter-gallery li > div { display: flex; gap: .45rem; align-items: center; justify-content: space-between; padding: .4rem 0; }
+.chapter-gallery li small { display: block; color: var(--ink-subtle); font-size: .8rem; }
+.chapter-gallery li .art-trigger { width: 2.75rem; height: 2.75rem; flex: none; }
+.chapter-heading > .art-trigger { width: 100%; }
+.art-viewer[open] { width: 100vw; max-width: 100vw; height: 100dvh; max-height: 100dvh; margin: 0; border: 0; border-radius: 0; overflow: hidden; }
+.art-viewer .dialog-body { height: 100%; display: grid; grid-template-rows: auto auto minmax(0,1fr); padding: 0 clamp(.75rem,3vw,2rem) .75rem; }
+.art-tools { display: flex; align-items: center; justify-content: center; gap: .65rem; padding-block: .35rem; }
+.art-tools output { min-width: 2ch; text-align: center; }
+.art-stage { min-height: 0; min-width: 0; overflow: auto; overscroll-behavior: contain; background: var(--paper); }
+.art-stage[data-zoomed=true] { cursor: grab; }
+.art-stage[data-zoomed=true]:active { cursor: grabbing; }
+.art-mat { width: max-content; min-width: 100%; min-height: 100%; display: grid; place-items: center; }
+.art-mat img { max-width: none; user-select: none; }
+.reader-dialog:not(.art-viewer) .dialog-body { padding-inline: clamp(1rem,2.6vw,2rem); }
+.reader-dialog .dialog-body > header { border-bottom: 2px solid var(--gold-rule); padding-block: .9rem; }
+.reader-dialog h2 { color: var(--imprint); font: 490 clamp(1.7rem,3vw,2.25rem)/1.12 var(--serif); }
+.search-section { display: grid; grid-template-columns: minmax(5.4rem, .26fr) minmax(0,1fr); align-items: start; gap: 1.2rem; padding-block: 1.1rem; border-top: 1px solid var(--gold-rule); }
+.search-section h3 { color: var(--imprint); font: 500 1.45rem/1.25 var(--serif); }
+.search-section h3 small { display: block; font: .82rem/1.65 var(--sans); color: var(--ink-subtle); }
+.search-section .discovery-results { margin: 0; }
+.discovery-results li { padding: .8rem 0; }
+.discovery-results li:first-child { padding-top: 0; }
+.discovery-results li:last-child { border: 0; }
+.discovery-results strong { font: 540 1.25rem/1.45 var(--serif), var(--devanagari); }
+.discovery-results a:hover { text-decoration: underline; text-underline-offset: .2em; }
+.discovery-results p { font-size: .98rem; line-height: 1.65; }
+.study-columns { gap: clamp(.6rem,2vw,1.65rem); align-items: stretch; }
+.study-pane { height: 100%; padding: clamp(.8rem,1.9vw,1.55rem); border-top: 3px double var(--gold-rule); background: linear-gradient(90deg,var(--wash),transparent .7rem),var(--paper); }
+.study-side-name { color: var(--imprint); font: 500 1.5rem/1.2 var(--serif); margin: .2rem 0 .9rem; }
+.study-pane .verse-lookup { padding: 0 0 .9rem; border: 0; border-bottom: 1px solid var(--rule); border-radius: 0; background: transparent; }
+.study-pane .workspace-form textarea, .note-form textarea, .saved-note { border-inline-start: 3px solid var(--gold-rule); line-height: 1.7; padding-inline: 1rem; }
+.study-pane .workspace-form, .saved-note { margin-top: 1.4rem; }
+.saved-dialog { width: min(95vw,48rem); }
+.notebook-shelf { display: flex; flex-wrap: wrap; gap: .5rem; margin-block: 1rem; }
+.reader-dialog .notebook-shelf button { width: auto; max-width: 100%; min-height: 2.75rem; display: inline-flex; gap: .45rem; border: 1px solid var(--rule); border-inline-start: .25rem solid var(--gold-rule); background: var(--paper); color: var(--imprint); overflow-wrap: anywhere; }
+.reader-dialog .notebook-shelf button[aria-pressed=true] { border-inline-start-color: var(--imprint); background: var(--wash); }
+.notebook-shelf button > span { min-width: 0; }
+.notebook-shelf small { color: var(--ink-subtle); }
+.notebook-shelf + .notebook-tools :is(label[for=notebook-select],#notebook-select) { display: none; }
+.notebook-tools { background: var(--paper); border-block: 1px solid var(--rule); padding: .85rem 1rem; }
+.empty-note { padding: 1rem; border-inline-start: 2px solid var(--gold-rule); background: var(--paper); }
+.dialog-detail[role=status]:not(:empty) { padding-inline-start: .65rem; border-inline-start: 2px solid var(--gold-rule); }
+@media (prefers-reduced-motion:no-preference) {
+  .shelf-niche img, .action-primary, .action-secondary, .icon-button, .contents-row { transition: transform .16s ease, background-color .16s ease; }
+  .shelf-volume a:is(:hover,:focus-visible) .shelf-niche img { transform: translateY(-.24rem); }
+  .action-primary:active:not(:disabled), .action-secondary:active:not(:disabled) { transform: translateY(1px); }
+  .search-section, .reader-dialog[open] { animation: paper-appear .16s ease-out; }
+  @keyframes paper-appear { from { opacity: .7; } to { opacity: 1; } }
+}
+@media (max-width:58rem) {
+  .header-actions { border-left: 0; padding-left: 0; }
+  .library-entrance { grid-template-columns: minmax(0,1fr); text-align: center; gap: 1.75rem; }
+  .entrance-copy { display: grid; justify-items: center; }
+  .entrance-copy h1 { max-width: none; }
+  .entrance-copy p { max-width: 50ch; }
+  .edition-shelf { width: 100%; justify-self: center; }
+}
+@media (max-width:49rem) {
+  .header-inner { row-gap: 0; }
+  .featured-nav a::after { left: 12%; right: 12%; bottom: 0; }
+  .collection-menu { position: static; }
+  .collection-menu .collection-panel { width: min(calc(100vw - 1.5rem),32rem); right: .75rem; left: auto; top: calc(100% + 1px); padding: .8rem; border-top: 2px solid var(--gold-rule); max-height: min(65dvh,36rem); }
+  .tier-books > summary { min-height: 3rem; border-bottom: 1px solid var(--rule); }
+  .library-workspace { gap: .1rem 1.1rem; }
+}
+@media (max-width:36rem) {
+  .library-workspace { display: grid; grid-template-columns: auto auto; justify-content: space-between; }
+  .library-workspace > * { min-height: 2.6rem; font-size: .83rem; }
+  .library-entrance { padding: 1.4rem .2rem .95rem; gap: 1.2rem; }
+  .entrance-copy .book-ornament svg { width: 1.9rem; }
+  .entrance-copy h1 { font-size: clamp(2.45rem,9vw,3.4rem); margin: .65rem 0 .45rem; }
+  .entrance-copy p { max-width: 34ch; font-size: .94rem; }
+  .entrance-copy .action-primary { margin-top: .7rem; }
+  .edition-shelf { gap: .55rem; }
+  .shelf-volume > a:first-child { gap: .55rem; font-size: clamp(.92rem,4vw,1.25rem); }
+  .contents-list { background: none; }
+  .search-section { display: block; }
+  .search-section h3 { margin-bottom: .75rem; }
+  .search-section h3 small { display: inline; margin-left: .4rem; }
+  .chapter-heading .book-ornament { margin-inline: auto; }
+}
+@media (max-width:50rem) {
+  .study-side-name { display: none; }
+}
+@media (max-width:36rem) {
+  .header-inner { display: grid; grid-template-columns: minmax(0,1fr) auto; padding-top: .4rem; }
+  .header-actions { gap: 0; }
+  .header-inner .featured-nav { grid-column: 1 / -1; }
+  .collection-menu > summary { width: 2.75rem; justify-content: center; padding: 0; }
+  .collection-menu > summary > svg:last-child { display: none; }
+  .theme-picker { position: relative; width: 2.75rem; height: 2.75rem; display: grid; place-items: center; }
+  .theme-picker svg { display: block; }
+  .theme-picker select { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; }
+  .theme-picker:focus-within { outline: 2px solid var(--orange-ink); outline-offset: -2px; border-radius: .3rem; }
+  .wordmark { gap: .4rem; }
+}
+@media (max-width:22rem) {
+  .wordmark-seal { width: 1.9rem; height: 1.9rem; }
+  .wordmark-title { font-size: 1.05rem; }
+  .wordmark-latin { font-size: .72rem; }
+}
+
+.site-shell[data-book="vayu-purana"] { --imprint: #773729; --cover-paper: #fff2dd; --cover-edge: #cf9b6b; --folio-surface: linear-gradient(145deg,#ffecd4,#efbc82); }
+[data-theme="obsidian"] .site-shell[data-book="vayu-purana"] { --imprint: #e4c29a; --cover-paper: #2d2421; --cover-edge: #735137; --folio-surface: linear-gradient(145deg,#493023,#2a1c23); }
+.site-shell[data-book="lakshmi-tantram"] { --imprint: #7c1c20; --cover-paper: #fff3e3; --cover-edge: #d4a05c; --folio-surface: linear-gradient(145deg,#fff0d6,#ecc27a); }
+[data-theme="obsidian"] .site-shell[data-book="lakshmi-tantram"] { --imprint: #efc987; --cover-paper: #2d1e20; --cover-edge: #7b5332; --folio-surface: linear-gradient(145deg,#472626,#28181c); }
+.source-heading { margin-block: .45rem 0; color: var(--ink-subtle); }
+.source-colophon { margin: 1.1rem auto 0; padding-block: 1.1rem; border-top: 1px solid var(--gold-rule); max-width: 44ch; text-align: center; white-space: pre-line; color: var(--ink-subtle); font-size: 1.2rem; line-height: 1.8; }
+
+.dhara-scope { width: 100%; }
+.dhara-status { color: var(--orange-ink); font-size: .83rem; }
+.dhara-scope dl { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .65rem 1.15rem; margin-top: .85rem; }
+.dhara-scope dl > div { display: flex; flex-direction: column-reverse; align-items: start; }
+.dhara-scope dt { color: var(--ink-subtle); font-size: .81rem; line-height: 1.4; }
+.dhara-scope dd { color: var(--imprint); font: 500 clamp(1.65rem,3.4vw,2.45rem)/1.12 var(--serif); font-variant-numeric: lining-nums; }
+.mallika-panel {
+  --mallika-ink: #26446b;
+  display: grid;
+  align-items: center;
+  gap: clamp(1rem,4vw,3.25rem);
+  padding: clamp(.9rem,3vw,2.25rem);
+  border: 1px solid var(--gold-rule);
+  background: linear-gradient(125deg,var(--paper-bright),var(--cover-paper));
+}
+[data-theme="obsidian"] .mallika-panel { --mallika-ink: #b9cdea; }
+.mallika-link { grid-template-columns: minmax(6rem,13rem) minmax(0,1fr); }
+.mallika-heading {
+  grid-template-columns: minmax(0,1fr) minmax(12rem,39%);
+  margin: .85rem 0 2rem;
+}
+.mallika-frame {
+  display: block;
+  margin: 0;
+  padding: clamp(.24rem,.8vw,.48rem);
+  background: #122943;
+  border: 1px solid var(--gold-rule);
+  box-shadow: .22rem .35rem 1.15rem #2b354724;
+}
+.mallika-frame img { display: block; width: 100%; height: auto; }
+.mallika-details { display: grid; gap: .35rem; min-width: 0; }
+.mallika-details .book-ornament { margin-bottom: .4rem; }
+.mallika-name { color: var(--mallika-ink); font-size: clamp(1.45rem,4.2vw,3.1rem); line-height: 1.27; overflow-wrap: anywhere; }
+.mallika-link .mallika-name { font-size: clamp(1.35rem,3.5vw,2.5rem); }
+.mallika-latin { color: var(--mallika-ink); font: 500 clamp(1.03rem,2vw,1.45rem)/1.25 var(--serif); }
+.mallika-meta { color: var(--ink-subtle); font-size: .91rem; line-height: 1.45; }
+.mallika-action { display: flex; align-items: center; gap: .5rem; width: fit-content; margin-top: .34rem; color: var(--orange-ink); font-size: .87rem; }
+.mallika-link:hover .mallika-action { text-decoration: underline; text-underline-offset: .22em; }
+@media (max-width:35rem) {
+  .mallika-heading { grid-template-columns: minmax(0,1fr); }
+  .mallika-heading .mallika-frame { width: min(100%,18rem); justify-self: center; }
+}
+
+.manjari-cover .book-jacket { width: fit-content; padding: .48rem; border: 1px solid var(--gold-rule); background: var(--paper-bright); }
+.manjari-cover .book-jacket img { width: auto; max-width: 100%; max-height: min(64dvh,32rem); object-fit: contain; }
+.manjari-preface .preface-pages p { margin-bottom: 1rem; }
+.continuous-chapter .verse-entry:not([data-linked="true"]) { content-visibility: auto; contain-intrinsic-block-size: auto 15rem; }
+
+.site-shell[data-book="rupa-manjari-pada"] .cover-copy h1 {
+  font-size: clamp(1.6rem, 4.15vw, 3.75rem);
+  line-height: 1.18;
+  text-wrap: balance;
+}
+:root:not([data-theme="obsidian"]) .site-shell[data-book="rupa-manjari-pada"] .cover-folio {
+  background: radial-gradient(ellipse at 44% 36%, var(--paper-bright), var(--wash) 58%, var(--chapter-cover));
+}
+
+.chapter-heading > .chapter-portrait-trigger {
+  width: min(100%, 15rem);
+  justify-self: center;
+}
+.chapter-portrait-trigger .chapter-art-frame {
+  width: 100%;
+  box-shadow: 0 .6rem 1.2rem -1rem #171318b0;
+}
+.chapter-portrait-trigger .chapter-art-frame img { padding: .35rem; }
+.chapter-heading:has(> .chapter-portrait-trigger) h1 {
+  font-size: clamp(1.6rem, 4.25vw, 3.55rem);
+  text-wrap: balance;
+}
+@media (max-width: 40rem) {
+  .chapter-heading > .chapter-portrait-trigger { width: min(70%, 12rem); }
+}

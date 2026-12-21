@@ -1,0 +1,412 @@
+{
+  "khanda": 9,
+  "khandaName": "उत्तरभागः (विष्णुधर्मोत्तरम्) — तृतीयखण्डः",
+  "khandaIast": "Uttarabhāga · Viṣṇudharmottara Tṛtīya-khaṇḍa",
+  "adhyaya": 105,
+  "title": "लोकवृषशूलनन्दीश्वराद्यावाहनम्",
+  "titleIast": "lokavṛṣaśūlanandīśvarādyāvāhanam",
+  "totalVerses": 57,
+  "verses": [
+    {
+      "verse": "1",
+      "verseId": "9.105.1",
+      "text": "मार्कण्डेय उवाच ॥\nलोकानावाहयिष्यामि हंसरूपान्मनोहरान् ॥ आयान्तु वाहनत्वेन ये स्थिताः परमेष्ठिनः ॥ १ ॥",
+      "transliteration": "mārkaṇḍeya uvāca ||\nlokānāvāhayiṣyāmi haṃsarūpānmanoharān || āyāntu vāhanatvena ye sthitāḥ parameṣṭhinaḥ || 1 ||",
+      "hash": "a50ec0df3c67333da69b4aa600a60193860aa97fdc3e8b01caebb20353335463",
+      "speaker": "मार्कण्डेय उवाच"
+    },
+    {
+      "verse": "2",
+      "verseId": "9.105.2",
+      "text": "वृषमावाहयिष्यामि चतुष्पादं ककुद्मिनम् ॥ वृषाभ्येहि महाभाग धर्ममूर्ते वरप्रद ॥ २ ॥",
+      "transliteration": "vṛṣamāvāhayiṣyāmi catuṣpādaṃ kakudminam || vṛṣābhyehi mahābhāga dharmamūrte varaprada || 2 ||",
+      "hash": "5579e4ddf479694d17985f99582d401da154330c559e8bb642ba1174723715ca"
+    },
+    {
+      "verse": "3",
+      "verseId": "9.105.3",
+      "text": "शूलमावाहयिष्यामि गुणाधारं महाद्युतिम् ॥ एहि शूल महाभाग दैत्यनाथगणान्तक ॥ ३ ॥",
+      "transliteration": "śūlamāvāhayiṣyāmi guṇādhāraṃ mahādyutim || ehi śūla mahābhāga daityanāthagaṇāntaka || 3 ||",
+      "hash": "9333c046e784ff6c2cd623437b11fdf5c35c0eee796cdfcf45d483cb6013b727"
+    },
+    {
+      "verse": "4",
+      "verseId": "9.105.4",
+      "text": "अहमावाहयिष्यामि देवं नन्दीश्वरं प्रभुम् ॥ अभ्येहि नन्दिन्भगवन् सर्वलोकनमस्कृत ॥ ४ ॥",
+      "transliteration": "ahamāvāhayiṣyāmi devaṃ nandīśvaraṃ prabhum || abhyehi nandinbhagavan sarvalokanamaskṛta || 4 ||",
+      "hash": "5a292178f0a5685a777813385edcbf25dec21bbade6072bde5d1ed4962360d15"
+    },
+    {
+      "verse": "5",
+      "verseId": "9.105.5",
+      "text": "आवाहयामि वरदं वीरभद्रं महाबलम् ॥ अभ्येहि वीरभद्राय महागणगणेश्वर ॥ ५ ॥",
+      "transliteration": "āvāhayāmi varadaṃ vīrabhadraṃ mahābalam || abhyehi vīrabhadrāya mahāgaṇagaṇeśvara || 5 ||",
+      "hash": "46a573892b4c4d2f1b5404836f2e990cb641ee279b9fb7f799376ec838b506f6"
+    },
+    {
+      "verse": "6",
+      "verseId": "9.105.6",
+      "text": "ज्वरमावाहयिष्यामि त्रिपादं त्रिभुजं प्रभुम् ॥ ज्वराभ्येहि महाभाग सततं चरणोज्ज्वल ॥ ६ ॥",
+      "transliteration": "jvaramāvāhayiṣyāmi tripādaṃ tribhujaṃ prabhum || jvarābhyehi mahābhāga satataṃ caraṇojjvala || 6 ||",
+      "hash": "eb8c16b0daef1d28aa6c7f6942689023e8c9920e3c41981e27f347904a2d576f"
+    },
+    {
+      "verse": "7",
+      "verseId": "9.105.7",
+      "text": "देवीमावाहयिष्यामि भद्रकालीं सुखप्रदाम् ॥ आगच्छ वरदे दुर्गे सर्वलोकनमस्कृते ॥ ७ ॥",
+      "transliteration": "devīmāvāhayiṣyāmi bhadrakālīṃ sukhapradām || āgaccha varade durge sarvalokanamaskṛte || 7 ||",
+      "hash": "98a5110cb1c5669a97c4b6d597f0bc51256ac6f507676f18c00f41bdb740b360"
+    },
+    {
+      "verse": "8",
+      "verseId": "9.105.8",
+      "text": "आवाहयामि पौलोमीं वरदां नित्यनन्दिनीम ॥ शक्रपत्नि त्वमभ्येहि वरदे कामरूपिणि ॥ ८ ॥",
+      "transliteration": "āvāhayāmi paulomīṃ varadāṃ nityanandinīma || śakrapatni tvamabhyehi varade kāmarūpiṇi || 8 ||",
+      "hash": "1fd83c671afe4c02067f4db4ebd418a4ccb0fd66f4698818e6ff973f53cf236c"
+    },
+    {
+      "verse": "9",
+      "verseId": "9.105.9",
+      "text": "नागमावाहयिप्यामि तथैरावणसंज्ञितम् ॥ इहाभ्येहि महाभाग शक्रनाग जयावह ॥ ९ ॥",
+      "transliteration": "nāgamāvāhayipyāmi tathairāvaṇasaṃjñitam || ihābhyehi mahābhāga śakranāga jayāvaha || 9 ||",
+      "hash": "c549fdb5c94324ee9677109ee36b50e73d594ad15cef9d0fb243b874ff80eb8c"
+    },
+    {
+      "verse": "10",
+      "verseId": "9.105.10",
+      "text": "वज्रमावाहयिष्यामि सर्वभेदकमाशुगम् ॥ शीघ्रं वज्र त्वमभ्येहि सर्वदुष्टनिबर्हण ॥ १० ॥",
+      "transliteration": "vajramāvāhayiṣyāmi sarvabhedakamāśugam || śīghraṃ vajra tvamabhyehi sarvaduṣṭanibarhaṇa || 10 ||",
+      "hash": "a1390c2908ea0a54ac6f7b78a0f54dd11ca13fffbe26a0d673f7f88f35e53c80"
+    },
+    {
+      "verse": "11",
+      "verseId": "9.105.11",
+      "text": "हयानावाहयिष्यामि छन्दोरू पान्मनोहरान् ॥ आगच्छन्तु ममाद्येह तुरगा व्योमगोचराः ॥ ११ ॥",
+      "transliteration": "hayānāvāhayiṣyāmi chandorū pānmanoharān || āgacchantu mamādyeha turagā vyomagocarāḥ || 11 ||",
+      "hash": "cc4653842fe59db2432de3f25ea24d7636442e891303a556fd6737f63924c83f"
+    },
+    {
+      "verse": "12",
+      "verseId": "9.105.12",
+      "text": "अहमावाहयिष्यामि दण्डसंज्ञं बलोत्कटम् ॥ दण्ड शीघ्रमिहाभ्येहि महाबलपराक्रम ॥ १२ ॥",
+      "transliteration": "ahamāvāhayiṣyāmi daṇḍasaṃjñaṃ balotkaṭam || daṇḍa śīghramihābhyehi mahābalaparākrama || 12 ||",
+      "hash": "ee13d0177fb70cb3baf721df193506baa6d796513d74164b0ad81ee8ee529405"
+    },
+    {
+      "verse": "13",
+      "verseId": "9.105.13",
+      "text": "अहमावाहयिष्यामि पिङ्गलं सुमहाबलम् ॥ लोकसाक्षिस्त्वमभ्येहि पिङ्गलाय महाबल ॥ १३ ॥",
+      "transliteration": "ahamāvāhayiṣyāmi piṅgalaṃ sumahābalam || lokasākṣistvamabhyehi piṅgalāya mahābala || 13 ||",
+      "hash": "5b7c47058977d433ab3bf18d0c2009378074b33bd885ad235aa75120280d7352"
+    },
+    {
+      "verse": "14",
+      "verseId": "9.105.14",
+      "text": "ध्वजमावाहयिष्यामि चित्रं सूर्यसमप्रभम् ॥ धर्म शीघ्रं त्वमभ्येहि सूर्यध्वजगताच्युत ॥ १४ ॥",
+      "transliteration": "dhvajamāvāhayiṣyāmi citraṃ sūryasamaprabham || dharma śīghraṃ tvamabhyehi sūryadhvajagatācyuta || 14 ||",
+      "hash": "f751493baf64a8b896db60b92f035024fde215bddfb8070debab7a77640f55a8"
+    },
+    {
+      "verse": "15",
+      "verseId": "9.105.15",
+      "text": "देवीमावाहयिष्यामि सूर्यभां कामरूपिणीम् ॥ देवि त्वं तूर्णमागच्छ सर्वलोकनमस्कृते ॥ १५ ॥",
+      "transliteration": "devīmāvāhayiṣyāmi sūryabhāṃ kāmarūpiṇīm || devi tvaṃ tūrṇamāgaccha sarvalokanamaskṛte || 15 ||",
+      "hash": "d3a68a63d43eff7e9a73ee4a5777a12a59b417188cf71cc7dc42102b9e732d5c"
+    },
+    {
+      "verse": "16",
+      "verseId": "9.105.16",
+      "text": "राज्ञीमावाहयिष्यामि सूर्यपत्नीं सुरूपिणीम् ॥ आगच्छ वरदे राज्ञि जगद्धारिणि पूजिते ॥ १६ ॥",
+      "transliteration": "rājñīmāvāhayiṣyāmi sūryapatnīṃ surūpiṇīm || āgaccha varade rājñi jagaddhāriṇi pūjite || 16 ||",
+      "hash": "41e85a469b7c3402a6a6498fb20293b08056a7e51b13f173d19d979285ca7519"
+    },
+    {
+      "verse": "17",
+      "verseId": "9.105.17",
+      "text": "अहमावाहयिष्यामि सूर्यपत्नीं सुवर्चसाम् ॥ ध्याये देवि त्वमागच्छ कृताकृतविचारिणि ॥ १७ ॥",
+      "transliteration": "ahamāvāhayiṣyāmi sūryapatnīṃ suvarcasām || dhyāye devi tvamāgaccha kṛtākṛtavicāriṇi || 17 ||",
+      "hash": "9658a3ffb2a8f6727f3e940a0db631f9445824d0336342a738962c00b015ab4d"
+    },
+    {
+      "verse": "19",
+      "verseId": "9.105.19",
+      "text": "अहमावाहयिष्यामि दशचन्द्रमसो हयान् ॥ सर्वे शीघ्रमिहायान्तु चन्द्राश्वाः कामरूपिणः ॥ ॥ अहमावाहयिष्यामि कान्तिं त्रिदशवल्लभाम् ॥ कान्ते शीघ्रं त्वमभ्येहि शशाङ्कदयिते शुभे ॥ १९ ॥",
+      "transliteration": "ahamāvāhayiṣyāmi daśacandramaso hayān || sarve śīghramihāyāntu candrāśvāḥ kāmarūpiṇaḥ || || ahamāvāhayiṣyāmi kāntiṃ tridaśavallabhām || kānte śīghraṃ tvamabhyehi śaśāṅkadayite śubhe || 19 ||",
+      "hash": "17fce39bc38fe932bffbf1b0b0507570f51dc668ce5184a118695f86ac448d50"
+    },
+    {
+      "verse": "20",
+      "verseId": "9.105.20",
+      "text": "शोभामावाहयिष्यामि काङ्क्षितां भुवनेश्वरीम् ॥ शोभे शीघ्रं त्वमभ्येहि सर्वलोकैकसुन्दरि ॥ २० ॥",
+      "transliteration": "śobhāmāvāhayiṣyāmi kāṅkṣitāṃ bhuvaneśvarīm || śobhe śīghraṃ tvamabhyehi sarvalokaikasundari || 20 ||",
+      "hash": "fe17c386c1f4382bdc8ed808131322c4383f89913e6612c49ced60ba89c9f466"
+    },
+    {
+      "verse": "22",
+      "verseId": "9.105.22",
+      "text": "दिनमावाहयिष्यामि समस्तध्वान्तनाशकम् ॥ दिन शीघ्रं त्वमभ्येहि दर्शिताखिलमण्डल ॥ ॥ रात्रिमावाहयिष्यामि सर्वभूतसुखावहाम् ॥ रात्रि देवि त्वमभ्येहि सर्वभूतवरप्रदे ॥ २२ ॥",
+      "transliteration": "dinamāvāhayiṣyāmi samastadhvāntanāśakam || dina śīghraṃ tvamabhyehi darśitākhilamaṇḍala || || rātrimāvāhayiṣyāmi sarvabhūtasukhāvahām || rātri devi tvamabhyehi sarvabhūtavaraprade || 22 ||",
+      "hash": "5bfe7206f190c24ec4cb2e18601b551422c2a582f44871ea7a9c5aca1a990b84"
+    },
+    {
+      "verse": "23",
+      "verseId": "9.105.23",
+      "text": "सन्ध्यामावाहयिष्यामि देवीं ब्राह्मणपूजिताम् ॥ आगच्छ वरदे सन्ध्ये सर्वभूतनमस्कृते ॥ २३ ॥",
+      "transliteration": "sandhyāmāvāhayiṣyāmi devīṃ brāhmaṇapūjitām || āgaccha varade sandhye sarvabhūtanamaskṛte || 23 ||",
+      "hash": "82edb25e34deb8df038d40207968fb5e87a9f4c55f7e57754cb38cf7380d9e86"
+    },
+    {
+      "verse": "24",
+      "verseId": "9.105.24",
+      "text": "स्वाहामावाहयिष्यामि वह्नेर्भागं विभावरीम् ॥ स्वाहेभ्येहि महाभागे वरदे कामरूपिणि ॥ २४ ॥",
+      "transliteration": "svāhāmāvāhayiṣyāmi vahnerbhāgaṃ vibhāvarīm || svāhebhyehi mahābhāge varade kāmarūpiṇi || 24 ||",
+      "hash": "140b76250f6135b2eee4a78bd5cf058732119c3667a840c53058e2a08f5764aa"
+    },
+    {
+      "verse": "25",
+      "verseId": "9.105.25",
+      "text": "वेदानावाहयिष्यामि शुभरूपधरानहम् ॥ आयान्तु वाहनत्वेन धूम्रकेतुव्यवस्थिताः ॥ २५ ॥",
+      "transliteration": "vedānāvāhayiṣyāmi śubharūpadharānaham || āyāntu vāhanatvena dhūmraketuvyavasthitāḥ || 25 ||",
+      "hash": "2bbe189716eb7a9962e4e2d32e963190d969254555d3c210bec5478d5ce7c163"
+    },
+    {
+      "verse": "26",
+      "verseId": "9.105.26",
+      "text": "आवाहयिष्ये महिषं महाबलपराक्रमम् ॥ आगच्छेह महाभाग सर्वदुष्टनिबर्हण ॥ २६ ॥",
+      "transliteration": "āvāhayiṣye mahiṣaṃ mahābalaparākramam || āgaccheha mahābhāga sarvaduṣṭanibarhaṇa || 26 ||",
+      "hash": "3ebce5d74d7ca1b5d96d035898b76c0e8ea85504539a3cf25a91beb9c4a19294"
+    },
+    {
+      "verse": "27",
+      "verseId": "9.105.27",
+      "text": "दण्डमावाहयिष्यामि सर्ववाहनपूजितम् ॥ एहि दण्ड महाभाग सर्वसत्त्वविनाशन ॥ २७ ॥",
+      "transliteration": "daṇḍamāvāhayiṣyāmi sarvavāhanapūjitam || ehi daṇḍa mahābhāga sarvasattvavināśana || 27 ||",
+      "hash": "9954d18e43d25f9b49b725c55dc017808916100119cddf9ac5f8efbe8bdaf4c3"
+    },
+    {
+      "verse": "28",
+      "verseId": "9.105.28",
+      "text": "देवीमावाहयिष्यामि धूम्रोर्णां चारुलोचनाम् ॥ आगच्छ देवि धूम्रोर्णे सर्वलोकनमस्कृते ॥ २८ ॥",
+      "transliteration": "devīmāvāhayiṣyāmi dhūmrorṇāṃ cārulocanām || āgaccha devi dhūmrorṇe sarvalokanamaskṛte || 28 ||",
+      "hash": "a75d07a4282d01c90cffbda54e0fea61347e27c808c72577b2f32b997711eb57"
+    },
+    {
+      "verse": "29",
+      "verseId": "9.105.29",
+      "text": "कालमावाहयिष्यामि सर्वत्राहतपूजितम् ॥ कालाभ्येहि महाभाग सर्वसत्त्वभयङ्कर ॥ २९ ॥",
+      "transliteration": "kālamāvāhayiṣyāmi sarvatrāhatapūjitam || kālābhyehi mahābhāga sarvasattvabhayaṅkara || 29 ||",
+      "hash": "ce63108491048629990a21d82229b6241af25cb8e86524ecd26545189e87b360"
+    },
+    {
+      "verse": "30",
+      "verseId": "9.105.30",
+      "text": "मृत्युमावाहयिष्यामि देवीं सर्वहरामहम् ॥ देवि मृत्यो त्वमभ्येहि सर्वगे कामरूपिणि ॥ ३० ॥",
+      "transliteration": "mṛtyumāvāhayiṣyāmi devīṃ sarvaharāmaham || devi mṛtyo tvamabhyehi sarvage kāmarūpiṇi || 30 ||",
+      "hash": "1b6873983a4ff6018ae56f031da5731521d9851f97130384d50b8dc54e604c52"
+    },
+    {
+      "verse": "31",
+      "verseId": "9.105.31",
+      "text": "आवाहयामि वरदं चित्रगुप्तं सुखप्रदम् ॥ चित्रगुप्त समभ्येहि सर्वत्रसमदर्शन ॥ ३१ ॥",
+      "transliteration": "āvāhayāmi varadaṃ citraguptaṃ sukhapradam || citragupta samabhyehi sarvatrasamadarśana || 31 ||",
+      "hash": "72ed0bcef6e2e01bf5da789011b744dd54e6f58d52f25944d278819a9eb9abe2"
+    },
+    {
+      "verse": "32",
+      "verseId": "9.105.32",
+      "text": "अहमावाहयिष्यामि विरूपाक्षं महाबलम् ॥ विरूपाक्ष समभ्येहि निशाचरगणेश्वर ॥ ३२ ॥",
+      "transliteration": "ahamāvāhayiṣyāmi virūpākṣaṃ mahābalam || virūpākṣa samabhyehi niśācaragaṇeśvara || 32 ||",
+      "hash": "12b8e8ee461bf8804d26a5959e84fa7646691b22a1bed5332b625f806e903100"
+    },
+    {
+      "verse": "33",
+      "verseId": "9.105.33",
+      "text": "उष्ट्रमावाहयिष्यामि महामोहमिति श्रुतम् ॥ उष्ट्राभ्येहि महाभाग महाग्रीव महागते ॥ ३३ ॥",
+      "transliteration": "uṣṭramāvāhayiṣyāmi mahāmohamiti śrutam || uṣṭrābhyehi mahābhāga mahāgrīva mahāgate || 33 ||",
+      "hash": "7e87ab645f2afaeba1a34b690807d7afd6f3de0a8c4c6e43df32246adf73ad12"
+    },
+    {
+      "verse": "34",
+      "verseId": "9.105.34",
+      "text": "गौरीमावाहयिष्यामि जलाधिपतिसुन्दरीम् ॥ एहि गौरि महादेवि वरदे कामरूपिणि ॥ ३४ ॥",
+      "transliteration": "gaurīmāvāhayiṣyāmi jalādhipatisundarīm || ehi gauri mahādevi varade kāmarūpiṇi || 34 ||",
+      "hash": "d90352ff9bb3fc8ada6a94b2a4303cb678ade5bae97702434617114ffff3f096"
+    },
+    {
+      "verse": "35",
+      "verseId": "9.105.35",
+      "text": "हंसानावाहयिष्यामि समुद्रेण सुपूजितान् ॥ आयान्तु वरदा हंसा रसाचारा विहङ्गमाः ॥ ३५ ॥",
+      "transliteration": "haṃsānāvāhayiṣyāmi samudreṇa supūjitān || āyāntu varadā haṃsā rasācārā vihaṅgamāḥ || 35 ||",
+      "hash": "f798688787224ed15540ba01b73c976c243a3f955c8fcd80e8bbe7045aa2b31a"
+    },
+    {
+      "verse": "36",
+      "verseId": "9.105.36",
+      "text": "पाशमावाहयिष्यामि सर्वाकर्षणतत्परम् ॥ पाशाभ्येहि महाभाग सर्वसत्त्ववशङ्कर ॥ ३६ ॥",
+      "transliteration": "pāśamāvāhayiṣyāmi sarvākarṣaṇatatparam || pāśābhyehi mahābhāga sarvasattvavaśaṅkara || 36 ||",
+      "hash": "833d7068724831340f37a7ec866ec54c9bf6f26bccbd150d6237ccc7323d4566"
+    },
+    {
+      "verse": "37",
+      "verseId": "9.105.37",
+      "text": "गङ्गामावाहयिष्यामि सर्वकल्मषनाशिनीम् ॥ गङ्गे शीघ्रं त्वमभ्येहि पीयूषसदृशोदके ॥ ३७ ॥",
+      "transliteration": "gaṅgāmāvāhayiṣyāmi sarvakalmaṣanāśinīm || gaṅge śīghraṃ tvamabhyehi pīyūṣasadṛśodake || 37 ||",
+      "hash": "a4ecc8a0aaa3e63c35c6a5b7ab542e4ec6011bcff909b7d8268c3ee1b0a83225"
+    },
+    {
+      "verse": "38",
+      "verseId": "9.105.38",
+      "text": "अहमावाहयिष्यामि यमुनां च यमानुजाम् ॥ आगच्छ यमुने देवि सर्वकल्मषनाशिनि ॥ ३८ ॥",
+      "transliteration": "ahamāvāhayiṣyāmi yamunāṃ ca yamānujām || āgaccha yamune devi sarvakalmaṣanāśini || 38 ||",
+      "hash": "cbf9b809967b74aae6ba79f7913e5142fdbd93b31090468d60b00b3c4cb81dcc"
+    },
+    {
+      "verse": "39",
+      "verseId": "9.105.39",
+      "text": "शिवामावाहयिष्यामि वायोः पत्नीं प्रभावतीम् ॥ शिवेभ्येहि महाभागे वरदे कामरूपिणि ॥ ३९ ॥",
+      "transliteration": "śivāmāvāhayiṣyāmi vāyoḥ patnīṃ prabhāvatīm || śivebhyehi mahābhāge varade kāmarūpiṇi || 39 ||",
+      "hash": "4d2385b2344db94c298d113d5d2c37067244a8bca5f27d92dddb1777b08c0976"
+    },
+    {
+      "verse": "40",
+      "verseId": "9.105.40",
+      "text": "अहमावाहयिष्यामि शिबिकां परमायताम् ॥ शिबिके त्वमिहाभ्येहि सर्वसत्त्वसुखङ्करि ॥ ४० ॥",
+      "transliteration": "ahamāvāhayiṣyāmi śibikāṃ paramāyatām || śibike tvamihābhyehi sarvasattvasukhaṅkari || 40 ||",
+      "hash": "ac32537aa20c268798e35f1dc61b69e422b378a0859f85768e1d17b290782dfe"
+    },
+    {
+      "verse": "41",
+      "verseId": "9.105.41",
+      "text": "नरमावाहयिष्यामि नराधिपतिवाहनम् ॥ नर शीघ्रं त्वमभ्येहि तथा नृपतिनायक ॥ ४१ ॥",
+      "transliteration": "naramāvāhayiṣyāmi narādhipativāhanam || nara śīghraṃ tvamabhyehi tathā nṛpatināyaka || 41 ||",
+      "hash": "82522a43b14bd32f8a43ba299953c885f99c6d0a49279400d7e40b3bfea87cef"
+    },
+    {
+      "verse": "42",
+      "verseId": "9.105.42",
+      "text": "शङ्खमावाहयिष्यामि निधिप्रवरमुत्तमम् ॥ शीघ्रं शङ्ख त्वमभ्येहि धनाधिपतिवल्लभ ॥ ४२ ॥",
+      "transliteration": "śaṅkhamāvāhayiṣyāmi nidhipravaramuttamam || śīghraṃ śaṅkha tvamabhyehi dhanādhipativallabha || 42 ||",
+      "hash": "5fb24059d23813a0598291dc9bfaaf990d320bbd55de29db535c482108216750"
+    },
+    {
+      "verse": "43",
+      "verseId": "9.105.43",
+      "text": "पद्ममावाहयिष्यामि निधिप्रवरमुत्तमम् ॥ पद्म शीघ्रं त्वमभ्येहि महाविभवकारक ॥ ४३ ॥",
+      "transliteration": "padmamāvāhayiṣyāmi nidhipravaramuttamam || padma śīghraṃ tvamabhyehi mahāvibhavakāraka || 43 ||",
+      "hash": "bd30cdc0991b9f67e6acd1f8b3ce95c107a18f43964fe8234541a88659435fd1"
+    },
+    {
+      "verse": "44",
+      "verseId": "9.105.44",
+      "text": "देवीमावाहयिष्यामि पार्वतीं हरवल्लभाम् ॥ देवि शीघ्रं त्वमभ्येहि महाविभवकारिके ॥ ४४ ॥",
+      "transliteration": "devīmāvāhayiṣyāmi pārvatīṃ haravallabhām || devi śīghraṃ tvamabhyehi mahāvibhavakārike || 44 ||",
+      "hash": "cf98f9764d616483ae0d97f1910ab6bdf815a7622d7462952ec78e75d0b1d8b1"
+    },
+    {
+      "verse": "45",
+      "verseId": "9.105.45",
+      "text": "अहमावाहयिष्यामि जयन्तं शक्रनन्दनम् ॥ जयन्त शीघ्रमभ्येहि सर्वासुरविमर्दन ॥ ४५ ॥",
+      "transliteration": "ahamāvāhayiṣyāmi jayantaṃ śakranandanam || jayanta śīghramabhyehi sarvāsuravimardana || 45 ||",
+      "hash": "7c2ec7f29bd92456f942c822b4a9d44409ecbcc4c649b93e803fb1703215c07d"
+    },
+    {
+      "verse": "46",
+      "verseId": "9.105.46",
+      "text": "आवाहयिष्ये वरदं पुष्करं कामगं शुभम् ॥ पुष्कर त्वमिहाभ्येहि सर्वज्ञानप्रकाशक ॥ ४६ ॥",
+      "transliteration": "āvāhayiṣye varadaṃ puṣkaraṃ kāmagaṃ śubham || puṣkara tvamihābhyehi sarvajñānaprakāśaka || 46 ||",
+      "hash": "ad2a67008172f7ddb124aea6a10812c5a92eed1d81cce3c1f12acead2681675d"
+    },
+    {
+      "verse": "47",
+      "verseId": "9.105.47",
+      "text": "ज्योत्स्नामावाहविष्यामि त्रैलोक्यस्यैकसुन्दरि ॥ आगच्छ वरदे ज्योत्स्ने सर्वभूतसुखङ्करि ॥ ४७ ॥",
+      "transliteration": "jyotsnāmāvāhaviṣyāmi trailokyasyaikasundari || āgaccha varade jyotsne sarvabhūtasukhaṅkari || 47 ||",
+      "hash": "621c61a599774629273624aba077c83505d2f7351618771b4189c4930c4e4243"
+    },
+    {
+      "verse": "48",
+      "verseId": "9.105.48",
+      "text": "अहमावाहयिष्यामि त्वामेव नलकूबरम् ॥ समभ्येहि महाभाग धनदस्यात्मसम्भव ॥ ४८ ॥",
+      "transliteration": "ahamāvāhayiṣyāmi tvāmeva nalakūbaram || samabhyehi mahābhāga dhanadasyātmasambhava || 48 ||",
+      "hash": "6e35b0f1211ab9126f9b2113d770a0057aa64cd945fe78cd38e568b9bf8ecaa3"
+    },
+    {
+      "verse": "49",
+      "verseId": "9.105.49",
+      "text": "आवाहयिष्यामि तथा रविपुत्रं यमाग्रजम् ॥ सूर्यपुत्र समभ्येहि भक्तकल्याणकारक ॥ ४९ ॥",
+      "transliteration": "āvāhayiṣyāmi tathā raviputraṃ yamāgrajam || sūryaputra samabhyehi bhaktakalyāṇakāraka || 49 ||",
+      "hash": "ae984115096044fe7201b2bf0c09b5acafa30bbd5c382c2efab68204fa049b45"
+    },
+    {
+      "verse": "50",
+      "verseId": "9.105.50",
+      "text": "धर्ममावाहयिष्यामि सर्वलोकसुखावहम् ॥ धर्माभ्येहि महाभाग जगतां परिपालक ॥ ५० ॥",
+      "transliteration": "dharmamāvāhayiṣyāmi sarvalokasukhāvaham || dharmābhyehi mahābhāga jagatāṃ paripālaka || 50 ||",
+      "hash": "9f92383f6ec68a5133847d99c991ba84b136c769f343f94a0d1d5119965842c5"
+    },
+    {
+      "verse": "51",
+      "verseId": "9.105.51",
+      "text": "अर्थमावाहयिष्यामि सर्वलोकसुखावहम् ॥ अर्थभ्येहि महाभाग सर्वबाधाविनाशक ॥ ५१ ॥",
+      "transliteration": "arthamāvāhayiṣyāmi sarvalokasukhāvaham || arthabhyehi mahābhāga sarvabādhāvināśaka || 51 ||",
+      "hash": "005b5b1153253dbd3965be0af99e08f970365cc27a1b46d478a7952f7ae83b4e"
+    },
+    {
+      "verse": "52",
+      "verseId": "9.105.52",
+      "text": "काममावाहयिष्यामि फलं सर्वस्य कारण ॥ काम शीघ्रं त्वम भ्येहि सर्वप्राणिहृदि स्थित ॥ ५२ ॥",
+      "transliteration": "kāmamāvāhayiṣyāmi phalaṃ sarvasya kāraṇa || kāma śīghraṃ tvama bhyehi sarvaprāṇihṛdi sthita || 52 ||",
+      "hash": "48d83dfd25e7adffea858085ad6a57af6b364a22c38fb421a296f087996e458a"
+    },
+    {
+      "verse": "53",
+      "verseId": "9.105.53",
+      "text": "रात्रिमावाहयिष्यामि देवीं सर्वजगत्प्रियाम् ॥ अभ्येहि वरदे देवि रति त्वमपराजिते ॥ ५३ ॥",
+      "transliteration": "rātrimāvāhayiṣyāmi devīṃ sarvajagatpriyām || abhyehi varade devi rati tvamaparājite || 53 ||",
+      "hash": "7d1ff3b872c6a720ec4b2fdada1f6555d6a0e9720f8356ef881ec596a524132b"
+    },
+    {
+      "verse": "54",
+      "verseId": "9.105.54",
+      "text": "निद्रामावाहयिष्यामि सर्वलोकसुखप्रदाम् ॥ आगच्छ वरदे निद्रे त्रैलोक्यपरिमोहिनि ॥ ५४ ॥",
+      "transliteration": "nidrāmāvāhayiṣyāmi sarvalokasukhapradām || āgaccha varade nidre trailokyaparimohini || 54 ||",
+      "hash": "d93da3689f874fbcb5f0df2ed7a17c48461b240317c5b1dcabcb67bffb34757f"
+    },
+    {
+      "verse": "55",
+      "verseId": "9.105.55",
+      "text": "आवाहयिष्ये वरदां महादेवीं सरस्वतीम् ॥ शीघ्रं देवि त्वमभ्येहि सर्वकामवरप्रदे ॥ ५५ ॥",
+      "transliteration": "āvāhayiṣye varadāṃ mahādevīṃ sarasvatīm || śīghraṃ devi tvamabhyehi sarvakāmavaraprade || 55 ||",
+      "hash": "839fbf7e09083426d3937790fa0979d7d40911b0f5ed5b28ba860513b783d364"
+    },
+    {
+      "verse": "56",
+      "verseId": "9.105.56",
+      "text": "अहमावाहयिष्यामि तथा धन्वतरिं प्रभुम् ॥ धन्वन्तरे त्वमभ्येहि क्षीरोदार्णवसम्भव ॥ ५६ ॥",
+      "transliteration": "ahamāvāhayiṣyāmi tathā dhanvatariṃ prabhum || dhanvantare tvamabhyehi kṣīrodārṇavasambhava || 56 ||",
+      "hash": "dc9bde15ef6722306b157d3472ea790c4d0c2657bf28c2dfd06fe8cafe001004"
+    },
+    {
+      "verse": "57",
+      "verseId": "9.105.57",
+      "text": "अहमावाहयिष्यामि उच्चैःश्रवसमश्वपम् ॥ हयराज समभ्येहि क्षीरोदार्णवसंभव ॥ ५७ ॥",
+      "transliteration": "ahamāvāhayiṣyāmi uccaiḥśravasamaśvapam || hayarāja samabhyehi kṣīrodārṇavasaṃbhava || 57 ||",
+      "hash": "3374e0ba5b07553e641b876f04c72ceff1dd426c7980f7a0111ba4ef8b1db0f7"
+    },
+    {
+      "verse": "58",
+      "verseId": "9.105.58",
+      "text": "येषामावाहनं प्रोक्तं तेषां मन्त्रमिदं पठेत् ॥ अश्विनौ प्रणतः स्तौमि दर्भपाणिरतन्द्रितः ॥ ५८ ॥",
+      "transliteration": "yeṣāmāvāhanaṃ proktaṃ teṣāṃ mantramidaṃ paṭhet || aśvinau praṇataḥ staumi darbhapāṇiratandritaḥ || 58 ||",
+      "hash": "26668c8e4386afac49086f42e83a583eba2c3109335516c7efe56e9b0b0cdff3"
+    },
+    {
+      "verse": "59",
+      "verseId": "9.105.59",
+      "text": "आवाहनानां च गणं तथोक्तं महाशुभं पापहरं पवित्रम् ॥ आवाहिताः सन्निहितास्त्ववश्यं देवा भवन्त्युत्तमवंशजाताः ॥ ५९ ॥",
+      "transliteration": "āvāhanānāṃ ca gaṇaṃ tathoktaṃ mahāśubhaṃ pāpaharaṃ pavitram || āvāhitāḥ sannihitāstvavaśyaṃ devā bhavantyuttamavaṃśajātāḥ || 59 ||",
+      "hash": "6ae87eeecffdf8e954a68d9053b249d43779cd8e8964bd48ff56004a6ab62642"
+    }
+  ],
+  "colophon": "इति श्रीविष्णुधर्मोत्तरे तृतीये खण्डे मार्कण्डेयवज्रसंवादे लोकाद्यावाहनवर्णनो नाम पञ्चोत्तरशततमोऽध्यायः ॥ १०५ ॥"
+}
