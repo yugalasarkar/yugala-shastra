@@ -198,7 +198,7 @@ export function Header({
                 titleSa: 'श्रीमद्देवीभागवतमहापुराणम्',
                 titleEn: 'Śrīmad Devī Bhāgavatam',
                 path: '/devi-bhagavatam',
-                badge: '१८,९९५ श्लोकाः',
+                badge: '१८,९९२ श्लोकाः',
                 isAttested: false,
                 grantha: deviBhagavatam,
                 isActive: selectedGranthaId === 'devi-bhagavatam',

@@ -1873,7 +1873,7 @@ await writeFile('dist/llms.txt', `# Yugala Shastra — Sacred Sanskrit Scripture
 - [Mahābhārata (18 Parvas + Harivaṃśaparva)](${origin}/mahabharata)
 - [Śrīmad Vālmīki Rāmāyaṇa (6 Kāṇḍas, 534 Sargas, 18,262 Ślokas)](${origin}/ramayana)
 - [Śrīmad Bhāgavatam (12 Skandhas)](${origin}/srimad-bhagavatam)
-- [Śrīmad Devī Bhāgavatam Mahāpurāṇam (Yugala Edition · 12 Skandhas + Māhātmyam, 323 Adhyāyas, 18,995 Ślokas)](${origin}/devi-bhagavatam)
+- [Śrīmad Devī Bhāgavatam Mahāpurāṇam (Yugala Edition · 12 Skandhas + Māhātmyam, 323 Adhyāyas, 18,992 Ślokas)](${origin}/devi-bhagavatam)
 - [Śrī Padma Mahāpurāṇa (7 Khaṇḍas)](${origin}/padma-purana)
 - [Śrī Viṣṇu Mahāpurāṇam + Viṣṇudharmottara](${origin}/visnu-purana)
 - [Śrī Brahma-vaivarta Mahāpurāṇa](${origin}/brahmavaivarta-purana)

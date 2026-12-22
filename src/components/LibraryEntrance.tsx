@@ -40,7 +40,7 @@ const ALL_EDITIONS: ShelfEdition[] = [
     categoryLabel: 'पुराणानि',
     nameSa: 'श्रीमद्देवीभागवतमहापुराणम्',
     nameEn: 'Śrīmad Devī Bhāgavatam',
-    verses: '१८,९९५ श्लोकाः · १२ स्कन्धाः + माहात्म्यम्',
+    verses: '१८,९९२ श्लोकाः · १२ स्कन्धाः + माहात्म्यम्',
     isAttested: false,
   },
   {
