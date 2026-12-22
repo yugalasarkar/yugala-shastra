@@ -1,0 +1,807 @@
+{
+  "khanda": 12,
+  "adhyaya": 38,
+  "title": "योगगतौ विघ्नोत्पत्तिवर्णनं",
+  "titleIast": "yogagatau vighnotpattivarṇanaṃ",
+  "totalVerses": 159,
+  "totalSyllables": 2551,
+  "traditionalGranthaCount": 79.7,
+  "verses": [
+    {
+      "verse": "1",
+      "text": "उपमन्युरुवाच\nआलस्यं व्याधयस्तीव्राः प्रमादः स्थानसंशयः ॥ १ ॥",
+      "transliteration": "upamanyuruvāca\nālasyaṃ vyādhayastīvrāḥ pramādaḥ sthānasaṃśayaḥ / / 1 / /"
+    },
+    {
+      "verse": "2",
+      "text": "अनवस्थितचित्तत्वमश्रद्धा भ्रांतिदर्शनम् ॥ १ ॥",
+      "transliteration": "anavasthitacittatvamaśraddhā bhrāṃtidarśanam / / 1 / /"
+    },
+    {
+      "verse": "3",
+      "text": "दुःखानि दौर्मनस्यं च विषयेषु च लोलता ॥ २ ॥",
+      "transliteration": "duḥkhāni daurmanasyaṃ ca viṣayeṣu ca lolatā / / 2 / /"
+    },
+    {
+      "verse": "4",
+      "text": "दशैते युञ्जतां पुंसामन्तरायाः प्रकीर्तिताः ॥ २ ॥",
+      "transliteration": "daśaite yuñjatāṃ puṃsāmantarāyāḥ prakīrtitāḥ / / 2 / /"
+    },
+    {
+      "verse": "5",
+      "text": "आलस्यमलसत्त्वं तु योगिनां देहचेतनोः ॥ ३ ॥",
+      "transliteration": "ālasyamalasattvaṃ tu yogināṃ dehacetanoḥ / / 3 / /"
+    },
+    {
+      "verse": "6",
+      "text": "धातुवैषम्यजा दोषा व्याधयः कर्मदोषजाः ॥ ३ ॥",
+      "transliteration": "dhātuvaiṣamyajā doṣā vyādhayaḥ karmadoṣajāḥ / / 3 / /"
+    },
+    {
+      "verse": "7",
+      "text": "प्रमादो नाम योगस्य साधना नाम भावना ॥ ४ ॥",
+      "transliteration": "pramādo nāma yogasya sādhanā nāma bhāvanā / / 4 / /"
+    },
+    {
+      "verse": "8",
+      "text": "इदं वेत्युभयाक्रान्तं विज्ञानं स्थानसंशयः ॥ ४ ॥",
+      "transliteration": "idaṃ vetyubhayākrāntaṃ vijñānaṃ sthānasaṃśayaḥ / / 4 / /"
+    },
+    {
+      "verse": "9",
+      "text": "अप्रतिष्ठा हि मनसस्त्वनवस्थितिरुच्यते ॥ ५ ॥",
+      "transliteration": "apratiṣṭhā hi manasastvanavasthitirucyate / / 5 / /"
+    },
+    {
+      "verse": "10",
+      "text": "अश्रद्धा भावरहिता वृत्तिर्वै योगवर्त्मनि ॥ ५ ॥",
+      "transliteration": "aśraddhā bhāvarahitā vṛttirvai yogavartmani / / 5 / /"
+    },
+    {
+      "verse": "11",
+      "text": "विपर्यस्ता मतिर्या सा भ्रांतिरित्यभिधीयते ॥ ६ ॥",
+      "transliteration": "viparyastā matiryā sā bhrāṃtirityabhidhīyate / / 6 / /"
+    },
+    {
+      "verse": "12",
+      "text": "दुःखमज्ञानजं पुंसां चित्तस्याध्यात्मिकं विदुः ॥ ६ ॥",
+      "transliteration": "duḥkhamajñānajaṃ puṃsāṃ cittasyādhyātmikaṃ viduḥ / / 6 / /"
+    },
+    {
+      "verse": "13",
+      "text": "आधिभौतिकमंगोत्थं यच्च दुःखं पुरा कृतैः ॥ ७ ॥",
+      "transliteration": "ādhibhautikamaṃgotthaṃ yacca duḥkhaṃ purā kṛtaiḥ / / 7 / /"
+    },
+    {
+      "verse": "14",
+      "text": "आधिदैविकमाख्यातमशन्यस्त्रविषादिकम् ॥ ७ ॥",
+      "transliteration": "ādhidaivikamākhyātamaśanyastraviṣādikam / / 7 / /"
+    },
+    {
+      "verse": "15",
+      "text": "इच्छाविघातजं मोक्षं दौर्मनस्यं प्रचक्षते ॥ ८ ॥",
+      "transliteration": "icchāvighātajaṃ mokṣaṃ daurmanasyaṃ pracakṣate / / 8 / /"
+    },
+    {
+      "verse": "16",
+      "text": "विषयेषु विचित्रेषु विभ्रमस्तत्र लोलता ॥ ८ ॥",
+      "transliteration": "viṣayeṣu vicitreṣu vibhramastatra lolatā / / 8 / /"
+    },
+    {
+      "verse": "17",
+      "text": "शान्तेष्वेतेषु विघ्नेषु योगासक्तस्य योगिनः ॥ ९ ॥",
+      "transliteration": "śānteṣveteṣu vighneṣu yogāsaktasya yoginaḥ / / 9 / /"
+    },
+    {
+      "verse": "18",
+      "text": "उपसर्गाः प्रवर्तंते दिव्यास्ते सिद्धिसूचकाः ॥ ९ ॥",
+      "transliteration": "upasargāḥ pravartaṃte divyāste siddhisūcakāḥ / / 9 / /"
+    },
+    {
+      "verse": "19",
+      "text": "प्रतिभा श्रवणं वार्ता दर्शनास्वादवेदनाः ॥ १० ॥",
+      "transliteration": "pratibhā śravaṇaṃ vārtā darśanāsvādavedanāḥ / / 10 / /"
+    },
+    {
+      "verse": "20",
+      "text": "उपसर्गाः षडित्येते व्यये योगस्य सिद्धयः ॥ १० ॥",
+      "transliteration": "upasargāḥ ṣaḍityete vyaye yogasya siddhayaḥ / / 10 / /"
+    },
+    {
+      "verse": "21",
+      "text": "सूक्ष्मे व्यवहिते ऽतीते विप्रकृष्टे त्वनागते ॥ ११ ॥",
+      "transliteration": "sūkṣme vyavahite 'tīte viprakṛṣṭe tvanāgate / / 11 / /"
+    },
+    {
+      "verse": "22",
+      "text": "प्रतिभा कथ्यते यो ऽर्थे प्रतिभासो यथातथम् ॥ ११ ॥",
+      "transliteration": "pratibhā kathyate yo 'rthe pratibhāso yathātatham / / 11 / /"
+    },
+    {
+      "verse": "23",
+      "text": "श्रवणं सर्वशब्दानां श्रवणे चाप्रयत्नतः ॥ १२ ॥",
+      "transliteration": "śravaṇaṃ sarvaśabdānāṃ śravaṇe cāprayatnataḥ / / 12 / /"
+    },
+    {
+      "verse": "24",
+      "text": "वार्त्ता वार्त्तासु विज्ञानं सर्वेषामेव देहिनाम् ॥ १२ ॥",
+      "transliteration": "vārttā vārttāsu vijñānaṃ sarveṣāmeva dehinām / / 12 / /"
+    },
+    {
+      "verse": "25",
+      "text": "दर्शनं नाम दिव्यानां दर्शनं चाप्रयत्नतः ॥ १३ ॥",
+      "transliteration": "darśanaṃ nāma divyānāṃ darśanaṃ cāprayatnataḥ / / 13 / /"
+    },
+    {
+      "verse": "26",
+      "text": "तथास्वादश्च दिव्येषु रसेष्वास्वाद उच्यते ॥ १३ ॥",
+      "transliteration": "tathāsvādaśca divyeṣu raseṣvāsvāda ucyate / / 13 / /"
+    },
+    {
+      "verse": "27",
+      "text": "स्पर्शनाधिगमस्तद्वद्वेदना नाम विश्रुता ॥ १४ ॥",
+      "transliteration": "sparśanādhigamastadvadvedanā nāma viśrutā / / 14 / /"
+    },
+    {
+      "verse": "28",
+      "text": "गन्धादीनां च दिव्यानामाब्रह्मभुवनाधिपाः ॥ १४ ॥",
+      "transliteration": "gandhādīnāṃ ca divyānāmābrahmabhuvanādhipāḥ / / 14 / /"
+    },
+    {
+      "verse": "29",
+      "text": "संतिष्ठन्ते च रत्नानि प्रयच्छंति बहूनि च ॥ १५ ॥",
+      "transliteration": "saṃtiṣṭhante ca ratnāni prayacchaṃti bahūni ca / / 15 / /"
+    },
+    {
+      "verse": "30",
+      "text": "स्वच्छन्दमधुरा वाणी विविधास्यात्प्रवर्तते ॥ १५ ॥",
+      "transliteration": "svacchandamadhurā vāṇī vividhāsyātpravartate / / 15 / /"
+    },
+    {
+      "verse": "31",
+      "text": "रसायनानि सर्वाणि दिव्याश्चौषधयस्तथा ॥ १६ ॥",
+      "transliteration": "rasāyanāni sarvāṇi divyāścauṣadhayastathā / / 16 / /"
+    },
+    {
+      "verse": "32",
+      "text": "सिध्यंति प्रणिपत्यैनं दिशंति सुरयोषितः ॥ १६ ॥",
+      "transliteration": "sidhyaṃti praṇipatyainaṃ diśaṃti surayoṣitaḥ / / 16 / /"
+    },
+    {
+      "verse": "33",
+      "text": "योगसिद्ध्यैकदेशे ऽपि दृष्टे मोक्षे भवेन्मतिः ॥ १७ ॥",
+      "transliteration": "yogasiddhyaikadeśe 'pi dṛṣṭe mokṣe bhavenmatiḥ / / 17 / /"
+    },
+    {
+      "verse": "34",
+      "text": "दृष्टमेतन्मया यद्वत्तद्वन्मोक्षो भवेदिति ॥ १७ ॥",
+      "transliteration": "dṛṣṭametanmayā yadvattadvanmokṣo bhavediti / / 17 / /"
+    },
+    {
+      "verse": "35",
+      "text": "कृशता स्थूलता बाल्यं वार्धक्यं चैव यौवनम् ॥ १८ ॥",
+      "transliteration": "kṛśatā sthūlatā bālyaṃ vārdhakyaṃ caiva yauvanam / / 18 / /"
+    },
+    {
+      "verse": "36",
+      "text": "नानाचातिस्वरूपं च चतुर्णां देहधारणम् ॥ १८ ॥",
+      "transliteration": "nānācātisvarūpaṃ ca caturṇāṃ dehadhāraṇam / / 18 / /"
+    },
+    {
+      "verse": "37",
+      "text": "पार्थिवांशं विना नित्यं सुरभिर्गन्धसंग्रहः ॥ १९ ॥",
+      "transliteration": "pārthivāṃśaṃ vinā nityaṃ surabhirgandhasaṃgrahaḥ / / 19 / /"
+    },
+    {
+      "verse": "38",
+      "text": "एवमष्टगुणं प्राहुः पैशाचं पार्थिवं पदम् ॥ १९ ॥",
+      "transliteration": "evamaṣṭaguṇaṃ prāhuḥ paiśācaṃ pārthivaṃ padam / / 19 / /"
+    },
+    {
+      "verse": "39",
+      "text": "जले निवसनं चैव भूम्यामेवं विनिर्गमः ॥ २० ॥",
+      "transliteration": "jale nivasanaṃ caiva bhūmyāmevaṃ vinirgamaḥ / / 20 / /"
+    },
+    {
+      "verse": "40",
+      "text": "इच्छेच्छक्तः स्वयं पातुं समुद्रमपि नातुरः ॥ २० ॥",
+      "transliteration": "icchecchaktaḥ svayaṃ pātuṃ samudramapi nāturaḥ / / 20 / /"
+    },
+    {
+      "verse": "41",
+      "text": "यत्रेच्छति जगत्यस्मिंस्तत्रैव जलदर्शनम् ॥ २१ ॥",
+      "transliteration": "yatrecchati jagatyasmiṃstatraiva jaladarśanam / / 21 / /"
+    },
+    {
+      "verse": "42",
+      "text": "विना कुम्भादिकं पाणौ जलसञ्चयधारणम् ॥ २१ ॥",
+      "transliteration": "vinā kumbhādikaṃ pāṇau jalasañcayadhāraṇam / / 21 / /"
+    },
+    {
+      "verse": "43",
+      "text": "यद्वस्तु विरसञ्चापि भोक्तुमिच्छति तत्क्षणात् ॥ २२ ॥",
+      "transliteration": "yadvastu virasañcāpi bhoktumicchati tatkṣaṇāt / / 22 / /"
+    },
+    {
+      "verse": "44",
+      "text": "रसादिकं भवेच्चान्यत्त्रयाणां देहधारणम् ॥ २२ ॥",
+      "transliteration": "rasādikaṃ bhaveccānyattrayāṇāṃ dehadhāraṇam / / 22 / /"
+    },
+    {
+      "verse": "45",
+      "text": "निर्व्रणत्वं शरीरस्य पार्थिवैश्च समन्वितम् ॥ २३ ॥",
+      "transliteration": "nirvraṇatvaṃ śarīrasya pārthivaiśca samanvitam / / 23 / /"
+    },
+    {
+      "verse": "46",
+      "text": "तदिदं षोडशगुणमाप्यमैश्वर्यमद्भुतम् ॥ २३ ॥",
+      "transliteration": "tadidaṃ ṣoḍaśaguṇamāpyamaiśvaryamadbhutam / / 23 / /"
+    },
+    {
+      "verse": "47",
+      "text": "शरीरादग्निनिर्माणं तत्तापभयवर्जनम् ॥ २४ ॥",
+      "transliteration": "śarīrādagninirmāṇaṃ tattāpabhayavarjanam / / 24 / /"
+    },
+    {
+      "verse": "48",
+      "text": "शक्तिर्जगदिदं दग्धुं यदीच्छेदप्रयत्नतः ॥ २४ ॥",
+      "transliteration": "śaktirjagadidaṃ dagdhuṃ yadīcchedaprayatnataḥ / / 24 / /"
+    },
+    {
+      "verse": "49",
+      "text": "स्थापनं वानलस्या ऽप्सु पाणौ पावकधारणम् ॥ २५ ॥",
+      "transliteration": "sthāpanaṃ vānalasyā 'psu pāṇau pāvakadhāraṇam / / 25 / /"
+    },
+    {
+      "verse": "50",
+      "text": "दग्धे सर्गे यथापूर्वं मुखे चान्नादिपाचनम् ॥ २५ ॥",
+      "transliteration": "dagdhe sarge yathāpūrvaṃ mukhe cānnādipācanam / / 25 / /"
+    },
+    {
+      "verse": "51",
+      "text": "द्वाभ्यां देहविनिर्माणमाप्यैश्वर्यसमन्वितम् ॥ २५ ॥",
+      "transliteration": "dvābhyāṃ dehavinirmāṇamāpyaiśvaryasamanvitam / / 25 / /"
+    },
+    {
+      "verse": "52",
+      "text": "एतच्चतुर्विंशतिधा तैजसं परिचक्षते ॥ २६ ॥",
+      "transliteration": "etaccaturviṃśatidhā taijasaṃ paricakṣate / / 26 / /"
+    },
+    {
+      "verse": "53",
+      "text": "मनोजवत्वं भूतानां क्षणादन्तःप्रवेशनम् ॥ २६ ॥",
+      "transliteration": "manojavatvaṃ bhūtānāṃ kṣaṇādantaḥpraveśanam / / 26 / /"
+    },
+    {
+      "verse": "54",
+      "text": "पर्वतादिमहाभारधारणञ्चाप्रयत्नतः ॥ २७ ॥",
+      "transliteration": "parvatādimahābhāradhāraṇañcāprayatnataḥ / / 27 / /"
+    },
+    {
+      "verse": "55",
+      "text": "गुरुत्वञ्च लघुत्वञ्च पाणावनिलधारणम् ॥ २७ ॥",
+      "transliteration": "gurutvañca laghutvañca pāṇāvaniladhāraṇam / / 27 / /"
+    },
+    {
+      "verse": "56",
+      "text": "अंगुल्यग्रनिपाताद्यैर्भूमेरपि च कम्पनम् ॥ २८ ॥",
+      "transliteration": "aṃgulyagranipātādyairbhūmerapi ca kampanam / / 28 / /"
+    },
+    {
+      "verse": "57",
+      "text": "एकेन देहनिष्पत्तिर्युक्तं भोगैश्च तैजसैः ॥ २८ ॥",
+      "transliteration": "ekena dehaniṣpattiryuktaṃ bhogaiśca taijasaiḥ / / 28 / /"
+    },
+    {
+      "verse": "58",
+      "text": "द्वात्रिंशद्गुणमैश्वर्यं मारुतं कवयो विदुः ॥ २९ ॥",
+      "transliteration": "dvātriṃśadguṇamaiśvaryaṃ mārutaṃ kavayo viduḥ / / 29 / /"
+    },
+    {
+      "verse": "59",
+      "text": "छायाहीनविनिष्पत्तिरिन्द्रियाणामदर्शनम् ॥ २९ ॥",
+      "transliteration": "chāyāhīnaviniṣpattirindriyāṇāmadarśanam / / 29 / /"
+    },
+    {
+      "verse": "60",
+      "text": "खेचरत्वं यथाकाममिन्द्रियार्थसमन्वयः ॥ ३० ॥",
+      "transliteration": "khecaratvaṃ yathākāmamindriyārthasamanvayaḥ / / 30 / /"
+    },
+    {
+      "verse": "61",
+      "text": "आकाशलंघनं चैव स्वदेहे तन्निवेशनम् ॥ ३० ॥",
+      "transliteration": "ākāśalaṃghanaṃ caiva svadehe tanniveśanam / / 30 / /"
+    },
+    {
+      "verse": "62",
+      "text": "आकाशपिण्डीकरणमशरीरत्वमेव च ॥ ३१ ॥",
+      "transliteration": "ākāśapiṇḍīkaraṇamaśarīratvameva ca / / 31 / /"
+    },
+    {
+      "verse": "63",
+      "text": "अनिलैश्वर्यसंयुक्तं चत्वारिंशद्गुणं महत् ॥ ३१ ॥",
+      "transliteration": "anilaiśvaryasaṃyuktaṃ catvāriṃśadguṇaṃ mahat / / 31 / /"
+    },
+    {
+      "verse": "64",
+      "text": "ऐन्द्रमैश्वर्यमाख्यातमाम्बरं तत्प्रचक्षते ॥ ३२ ॥",
+      "transliteration": "aindramaiśvaryamākhyātamāmbaraṃ tatpracakṣate / / 32 / /"
+    },
+    {
+      "verse": "65",
+      "text": "यथाकामोपलब्धिश्च यथाकामविनिर्गमः ॥ ३२ ॥",
+      "transliteration": "yathākāmopalabdhiśca yathākāmavinirgamaḥ / / 32 / /"
+    },
+    {
+      "verse": "66",
+      "text": "सर्वस्याभिभवश्चैव सर्वगुह्यार्थदर्शनम् ॥ ३३ ॥",
+      "transliteration": "sarvasyābhibhavaścaiva sarvaguhyārthadarśanam / / 33 / /"
+    },
+    {
+      "verse": "67",
+      "text": "कर्मानुरूपनिर्माणं वशित्वं प्रियदर्शनम् ॥ ३३ ॥",
+      "transliteration": "karmānurūpanirmāṇaṃ vaśitvaṃ priyadarśanam / / 33 / /"
+    },
+    {
+      "verse": "68",
+      "text": "संसारदर्शनं चैव भोगैरैन्द्रैस्समन्वितम् ॥ ३४ ॥",
+      "transliteration": "saṃsāradarśanaṃ caiva bhogairaindraissamanvitam / / 34 / /"
+    },
+    {
+      "verse": "69",
+      "text": "एतच्चांद्रमसैश्वर्यं मानसं गुणतो ऽधिकम् ॥ ३४ ॥",
+      "transliteration": "etaccāṃdramasaiśvaryaṃ mānasaṃ guṇato 'dhikam / / 34 / /"
+    },
+    {
+      "verse": "70",
+      "text": "छेदनं ताडनं चैव बंधनं मोचनं तथा ॥ ३५ ॥",
+      "transliteration": "chedanaṃ tāḍanaṃ caiva baṃdhanaṃ mocanaṃ tathā / / 35 / /"
+    },
+    {
+      "verse": "71",
+      "text": "ग्रहणं सर्वभूतानां संसारवशवर्तिनाम् ॥ ३५ ॥",
+      "transliteration": "grahaṇaṃ sarvabhūtānāṃ saṃsāravaśavartinām / / 35 / /"
+    },
+    {
+      "verse": "72",
+      "text": "प्रसादश्चापि सर्वेषां मृत्युकालजयस्तथा ॥ ३६ ॥",
+      "transliteration": "prasādaścāpi sarveṣāṃ mṛtyukālajayastathā / / 36 / /"
+    },
+    {
+      "verse": "73",
+      "text": "आभिमानिकमैश्वर्यं प्राजापत्यं प्रचक्षते ॥ ३६ ॥",
+      "transliteration": "ābhimānikamaiśvaryaṃ prājāpatyaṃ pracakṣate / / 36 / /"
+    },
+    {
+      "verse": "74",
+      "text": "एतच्चान्द्रमसैर्भोगैः षट्पञ्चाशद्गुणं महत् ॥ ३७ ॥",
+      "transliteration": "etaccāndramasairbhogaiḥ ṣaṭpañcāśadguṇaṃ mahat / / 37 / /"
+    },
+    {
+      "verse": "75",
+      "text": "सर्गः संकल्पमात्रेण त्राणं संहरणं तथा ॥ ३७ ॥",
+      "transliteration": "sargaḥ saṃkalpamātreṇa trāṇaṃ saṃharaṇaṃ tathā / / 37 / /"
+    },
+    {
+      "verse": "76",
+      "text": "स्वाधिकारश्च सर्वेषां भूतचित्तप्रवर्तनम् ॥ ३८ ॥",
+      "transliteration": "svādhikāraśca sarveṣāṃ bhūtacittapravartanam / / 38 / /"
+    },
+    {
+      "verse": "77",
+      "text": "असादृश्यं च सर्वस्य निर्माणं जगतः पृथक् ॥ ३८ ॥",
+      "transliteration": "asādṛśyaṃ ca sarvasya nirmāṇaṃ jagataḥ pṛthak / / 38 / /"
+    },
+    {
+      "verse": "78",
+      "text": "शुभाशुभस्य करणं प्राजापत्यैश्च संयुतम् ॥ ३९ ॥",
+      "transliteration": "śubhāśubhasya karaṇaṃ prājāpatyaiśca saṃyutam / / 39 / /"
+    },
+    {
+      "verse": "79",
+      "text": "चतुष्षष्ठिगुणं ब्राह्ममैश्वर्यं च प्रचक्षते ॥ ३९ ॥",
+      "transliteration": "catuṣṣaṣṭhiguṇaṃ brāhmamaiśvaryaṃ ca pracakṣate / / 39 / /"
+    },
+    {
+      "verse": "80",
+      "text": "बौद्धादस्मात्परं गौणमैश्वर्यं प्राकृतं विदुः ॥ ४० ॥",
+      "transliteration": "bauddhādasmātparaṃ gauṇamaiśvaryaṃ prākṛtaṃ viduḥ / / 40 / /"
+    },
+    {
+      "verse": "81",
+      "text": "वैष्णवं तत्समाख्यातं तस्यैव भुवनस्थितिः ॥ ४० ॥",
+      "transliteration": "vaiṣṇavaṃ tatsamākhyātaṃ tasyaiva bhuvanasthitiḥ / / 40 / /"
+    },
+    {
+      "verse": "82",
+      "text": "ब्रह्मणा तत्पदं सर्वं वक्तुमन्यैर्न शक्यते ॥ ४० ॥",
+      "transliteration": "brahmaṇā tatpadaṃ sarvaṃ vaktumanyairna śakyate / / 40 / /"
+    },
+    {
+      "verse": "83",
+      "text": "तत्पौरुषं च गौणं च गणेशं पदमैश्वरम् ॥ ४१ ॥",
+      "transliteration": "tatpauruṣaṃ ca gauṇaṃ ca gaṇeśaṃ padamaiśvaram / / 41 / /"
+    },
+    {
+      "verse": "84",
+      "text": "विष्णुना तत्पदं किंचिज्ज्ञातुमन्यैर्न शक्यते ॥ ४१ ॥",
+      "transliteration": "viṣṇunā tatpadaṃ kiṃcijjñātumanyairna śakyate / / 41 / /"
+    },
+    {
+      "verse": "85",
+      "text": "विज्ञानसिद्धयश्चैव सर्वा एवौपसर्गिकाः ॥ ४२ ॥",
+      "transliteration": "vijñānasiddhayaścaiva sarvā evaupasargikāḥ / / 42 / /"
+    },
+    {
+      "verse": "86",
+      "text": "निरोद्धव्या प्रयत्नेन वैराग्येण परेण तु ॥ ४२ ॥",
+      "transliteration": "niroddhavyā prayatnena vairāgyeṇa pareṇa tu / / 42 / /"
+    },
+    {
+      "verse": "87",
+      "text": "प्रतिभासेष्वशुद्धेषु गुणेष्वासक्तचेतसः ॥ ४३ ॥",
+      "transliteration": "pratibhāseṣvaśuddheṣu guṇeṣvāsaktacetasaḥ / / 43 / /"
+    },
+    {
+      "verse": "88",
+      "text": "न सिध्येत्परमैश्वर्यमभयं सार्वकामिकम् ॥ ४३ ॥",
+      "transliteration": "na sidhyetparamaiśvaryamabhayaṃ sārvakāmikam / / 43 / /"
+    },
+    {
+      "verse": "89",
+      "text": "तस्माद्गुणांश्च भोगांश्च देवासुरमहीभृताम् ॥ ४४ ॥",
+      "transliteration": "tasmādguṇāṃśca bhogāṃśca devāsuramahībhṛtām / / 44 / /"
+    },
+    {
+      "verse": "90",
+      "text": "तृणवद्यस्त्यजेत्तस्य योगसिद्धिः परा भवेत् ॥ ४४ ॥",
+      "transliteration": "tṛṇavadyastyajettasya yogasiddhiḥ parā bhavet / / 44 / /"
+    },
+    {
+      "verse": "91",
+      "text": "अथवानुग्रहेच्छायां जगतो विचरेन्मुनिः ॥ ४५ ॥",
+      "transliteration": "athavānugrahecchāyāṃ jagato vicarenmuniḥ / / 45 / /"
+    },
+    {
+      "verse": "92",
+      "text": "यथाकामंगुणान्भोगान्भुक्त्वा मुक्तिं प्रयास्यति ॥ ४५ ॥",
+      "transliteration": "yathākāmaṃguṇānbhogānbhuktvā muktiṃ prayāsyati / / 45 / /"
+    },
+    {
+      "verse": "93",
+      "text": "अथ प्रयोगं योगस्य वक्ष्ये शृणु समाहितः ॥ ४६ ॥",
+      "transliteration": "atha prayogaṃ yogasya vakṣye śṛṇu samāhitaḥ / / 46 / /"
+    },
+    {
+      "verse": "94",
+      "text": "शुभे काले शुभे देशे शिवक्षेत्रादिके पुनः ॥ ४६ ॥",
+      "transliteration": "śubhe kāle śubhe deśe śivakṣetrādike punaḥ / / 46 / /"
+    },
+    {
+      "verse": "95",
+      "text": "विजने जंतुरहिते निःशब्दे बाधवर्जिते ॥ ४६ ॥",
+      "transliteration": "vijane jaṃturahite niḥśabde bādhavarjite / / 46 / /"
+    },
+    {
+      "verse": "96",
+      "text": "सुप्रलिप्ते स्थले सौम्ये गन्धधूपादिवासिते ॥ ४७ ॥",
+      "transliteration": "supralipte sthale saumye gandhadhūpādivāsite / / 47 / /"
+    },
+    {
+      "verse": "97",
+      "text": "मुक्तपुष्पसमाकीर्णे वितानादि विचित्रिते ॥ ४७ ॥",
+      "transliteration": "muktapuṣpasamākīrṇe vitānādi vicitrite / / 47 / /"
+    },
+    {
+      "verse": "98",
+      "text": "कुशपुष्पसमित्तोयफलमूलसमन्विते ॥ ४८ ॥",
+      "transliteration": "kuśapuṣpasamittoyaphalamūlasamanvite / / 48 / /"
+    },
+    {
+      "verse": "99",
+      "text": "नाग्न्यभ्याशे जलाभ्याशे शुष्कपर्णचये ऽपि वा ॥ ४८ ॥",
+      "transliteration": "nāgnyabhyāśe jalābhyāśe śuṣkaparṇacaye 'pi vā / / 48 / /"
+    },
+    {
+      "verse": "100",
+      "text": "न दंशमशकाकीर्णे सर्पश्वापदसंकुले ॥ ४९ ॥",
+      "transliteration": "na daṃśamaśakākīrṇe sarpaśvāpadasaṃkule / / 49 / /"
+    },
+    {
+      "verse": "101",
+      "text": "न च दुष्टमृगाकीर्णे न भये दुर्जनावृते ॥ ४९ ॥",
+      "transliteration": "na ca duṣṭamṛgākīrṇe na bhaye durjanāvṛte / / 49 / /"
+    },
+    {
+      "verse": "102",
+      "text": "श्मशाने चैत्यवल्मीके जीर्णागारे चतुष्पथे ॥ ५० ॥",
+      "transliteration": "śmaśāne caityavalmīke jīrṇāgāre catuṣpathe / / 50 / /"
+    },
+    {
+      "verse": "103",
+      "text": "नदीनदसमुद्राणां तीरे रथ्यांतरे ऽपि वा ॥ ५० ॥",
+      "transliteration": "nadīnadasamudrāṇāṃ tīre rathyāṃtare 'pi vā / / 50 / /"
+    },
+    {
+      "verse": "104",
+      "text": "न जीर्णोद्यानगोष्ठादौ नानिष्टे न च निंदिते ॥ ५१ ॥",
+      "transliteration": "na jīrṇodyānagoṣṭhādau nāniṣṭe na ca niṃdite / / 51 / /"
+    },
+    {
+      "verse": "105",
+      "text": "नाजीर्णाम्लरसोद्गारे न च विण्मूत्रदूषिते ॥ ५१ ॥",
+      "transliteration": "nājīrṇāmlarasodgāre na ca viṇmūtradūṣite / / 51 / /"
+    },
+    {
+      "verse": "106",
+      "text": "नच्छर्द्यामातिसारे वा नातिभुक्तौ श्रमान्विते ॥ ५२ ॥",
+      "transliteration": "nacchardyāmātisāre vā nātibhuktau śramānvite / / 52 / /"
+    },
+    {
+      "verse": "107",
+      "text": "न चातिचिंताकुलितो न चातिक्षुत्पिपासितः ॥ ५२ ॥",
+      "transliteration": "na cāticiṃtākulito na cātikṣutpipāsitaḥ / / 52 / /"
+    },
+    {
+      "verse": "108",
+      "text": "नापि स्वगुरुकर्मादौ प्रसक्तो योगमाचरेत् ॥ ५३ ॥",
+      "transliteration": "nāpi svagurukarmādau prasakto yogamācaret / / 53 / /"
+    },
+    {
+      "verse": "109",
+      "text": "युक्ताहारविहारश्च युक्तचेष्टश्च कर्मसु ॥ ५३ ॥",
+      "transliteration": "yuktāhāravihāraśca yuktaceṣṭaśca karmasu / / 53 / /"
+    },
+    {
+      "verse": "110",
+      "text": "युक्तनिद्राप्रबोधश्च सर्वायासविवर्जितः ॥ ५४ ॥",
+      "transliteration": "yuktanidrāprabodhaśca sarvāyāsavivarjitaḥ / / 54 / /"
+    },
+    {
+      "verse": "111",
+      "text": "आसनं मृदुलं रम्यं विपुलं सुसमं शुचि ॥ ५४ ॥",
+      "transliteration": "āsanaṃ mṛdulaṃ ramyaṃ vipulaṃ susamaṃ śuci / / 54 / /"
+    },
+    {
+      "verse": "112",
+      "text": "पद्मकस्वस्तिकादीनामभ्यसेदासनेषु च ॥ ५५ ॥",
+      "transliteration": "padmakasvastikādīnāmabhyasedāsaneṣu ca / / 55 / /"
+    },
+    {
+      "verse": "113",
+      "text": "अभिवंद्य स्वगुर्वंतानभिवाद्याननुक्रमात् ॥ ५५ ॥",
+      "transliteration": "abhivaṃdya svagurvaṃtānabhivādyānanukramāt / / 55 / /"
+    },
+    {
+      "verse": "114",
+      "text": "ऋजुग्रीवशिरोवक्षा नातिष्ठेच्छिष्टलोचनः ॥ ५६ ॥",
+      "transliteration": "ṛjugrīvaśirovakṣā nātiṣṭhecchiṣṭalocanaḥ / / 56 / /"
+    },
+    {
+      "verse": "115",
+      "text": "किंचिदुन्नामितशिरा दंतैर्दंतान्न संस्पृशेत् ॥ ५६ ॥",
+      "transliteration": "kiṃcidunnāmitaśirā daṃtairdaṃtānna saṃspṛśet / / 56 / /"
+    },
+    {
+      "verse": "116",
+      "text": "दंताग्रसंस्थिता जिह्वामचलां सन्निवेश्य च ॥ ५७ ॥",
+      "transliteration": "daṃtāgrasaṃsthitā jihvāmacalāṃ sanniveśya ca / / 57 / /"
+    },
+    {
+      "verse": "117",
+      "text": "पार्ष्णिभ्यां वृषणौ रक्षंस्तथा प्रजननं पुनः ॥ ५७ ॥",
+      "transliteration": "pārṣṇibhyāṃ vṛṣaṇau rakṣaṃstathā prajananaṃ punaḥ / / 57 / /"
+    },
+    {
+      "verse": "118",
+      "text": "ऊर्वोरुपरि संस्थाप्य बाहू तिर्यगयत्नतः ॥ ५८ ॥",
+      "transliteration": "ūrvorupari saṃsthāpya bāhū tiryagayatnataḥ / / 58 / /"
+    },
+    {
+      "verse": "119",
+      "text": "दक्षिणं करपृष्ठं तु न्यस्य वामतलोपरि ॥ ५८ ॥",
+      "transliteration": "dakṣiṇaṃ karapṛṣṭhaṃ tu nyasya vāmatalopari / / 58 / /"
+    },
+    {
+      "verse": "120",
+      "text": "उन्नाम्य शनकैः पृष्ठमुरो विष्टभ्य चाग्रतः ॥ ५९ ॥",
+      "transliteration": "unnāmya śanakaiḥ pṛṣṭhamuro viṣṭabhya cāgrataḥ / / 59 / /"
+    },
+    {
+      "verse": "121",
+      "text": "संप्रेक्ष्य नासिकाग्रं स्वं दिशश्चानवलोकयन् ॥ ५९ ॥",
+      "transliteration": "saṃprekṣya nāsikāgraṃ svaṃ diśaścānavalokayan / / 59 / /"
+    },
+    {
+      "verse": "122",
+      "text": "संभृतप्राणसंचारः पाषाण इव निश्चलः ॥ ६० ॥",
+      "transliteration": "saṃbhṛtaprāṇasaṃcāraḥ pāṣāṇa iva niścalaḥ / / 60 / /"
+    },
+    {
+      "verse": "123",
+      "text": "स्वदेहायतनस्यांतर्विचिंत्य शिवमंबया ॥ ६० ॥",
+      "transliteration": "svadehāyatanasyāṃtarviciṃtya śivamaṃbayā / / 60 / /"
+    },
+    {
+      "verse": "124",
+      "text": "हृत्पद्मपीठिकामध्ये ध्यानयज्ञेन पूजयेत् ॥ ६१ ॥",
+      "transliteration": "hṛtpadmapīṭhikāmadhye dhyānayajñena pūjayet / / 61 / /"
+    },
+    {
+      "verse": "125",
+      "text": "मूले नासाग्रतो नाभौ कंठे वा तालुरंध्रयोः ॥ ६१ ॥",
+      "transliteration": "mūle nāsāgrato nābhau kaṃṭhe vā tāluraṃdhrayoḥ / / 61 / /"
+    },
+    {
+      "verse": "126",
+      "text": "भ्रूमध्ये द्वारदेशे वा ललाटे मूर्ध्नि वा स्मरेत् ॥ ६२ ॥",
+      "transliteration": "bhrūmadhye dvāradeśe vā lalāṭe mūrdhni vā smaret / / 62 / /"
+    },
+    {
+      "verse": "127",
+      "text": "परिकल्प्य यथान्यायं शिवयोः परमासनम् ॥ ६२ ॥",
+      "transliteration": "parikalpya yathānyāyaṃ śivayoḥ paramāsanam / / 62 / /"
+    },
+    {
+      "verse": "128",
+      "text": "तत्र सावरणं वापि निरावरणमेव वा ॥ ६३ ॥",
+      "transliteration": "tatra sāvaraṇaṃ vāpi nirāvaraṇameva vā / / 63 / /"
+    },
+    {
+      "verse": "129",
+      "text": "द्विदले षोडशारे वा द्वादशारे यथाविधि ॥ ६३ ॥",
+      "transliteration": "dvidale ṣoḍaśāre vā dvādaśāre yathāvidhi / / 63 / /"
+    },
+    {
+      "verse": "130",
+      "text": "दशारे वा षडस्रे वा चतुरस्रे शिवं स्मरेत् ॥ ६४ ॥",
+      "transliteration": "daśāre vā ṣaḍasre vā caturasre śivaṃ smaret / / 64 / /"
+    },
+    {
+      "verse": "131",
+      "text": "भ्रुवोरंतरतः पद्मं द्विदलं तडिदुज्ज्वलम् ॥ ६४ ॥",
+      "transliteration": "bhruvoraṃtarataḥ padmaṃ dvidalaṃ taḍidujjvalam / / 64 / /"
+    },
+    {
+      "verse": "132",
+      "text": "भ्रूमध्यस्थारविन्दस्य क्रमाद्वै दक्षिणोत्तरे ॥ ६५ ॥",
+      "transliteration": "bhrūmadhyasthāravindasya kramādvai dakṣiṇottare / / 65 / /"
+    },
+    {
+      "verse": "133",
+      "text": "विद्युत्समानवर्णे च पर्णे वर्णावसानके ॥ ६५ ॥",
+      "transliteration": "vidyutsamānavarṇe ca parṇe varṇāvasānake / / 65 / /"
+    },
+    {
+      "verse": "134",
+      "text": "षोडशारस्य पत्राणि स्वराः षोडश तानि वै ॥ ६६ ॥",
+      "transliteration": "ṣoḍaśārasya patrāṇi svarāḥ ṣoḍaśa tāni vai / / 66 / /"
+    },
+    {
+      "verse": "135",
+      "text": "पूर्वादीनि क्रमादेतत्पद्मं कन्दस्य मूलतः ॥ ६६ ॥",
+      "transliteration": "pūrvādīni kramādetatpadmaṃ kandasya mūlataḥ / / 66 / /"
+    },
+    {
+      "verse": "136",
+      "text": "ककारादिटकारांता वर्णाः पर्णान्यनुक्रमात् ॥ ६७ ॥",
+      "transliteration": "kakārādiṭakārāṃtā varṇāḥ parṇānyanukramāt / / 67 / /"
+    },
+    {
+      "verse": "137",
+      "text": "भानुवर्णस्य पद्मस्य ध्येयं तद्१ हृदयान्तरे ॥ ६७ ॥",
+      "transliteration": "bhānuvarṇasya padmasya dhyeyaṃ tad1 hṛdayāntare / / 67 / /"
+    },
+    {
+      "verse": "138",
+      "text": "गोक्षीरधवलस्योक्ता डादिफान्ता यथाक्रमम् ॥ ६८ ॥",
+      "transliteration": "gokṣīradhavalasyoktā ḍādiphāntā yathākramam / / 68 / /"
+    },
+    {
+      "verse": "139",
+      "text": "अधो दलस्याम्बुजस्य एतस्य २ च दलानि षट् ॥ ६८ ॥",
+      "transliteration": "adho dalasyāmbujasya etasya 2 ca dalāni ṣaṭ / / 68 / /"
+    },
+    {
+      "verse": "140",
+      "text": "विधूमांगारवर्णस्य वर्णा वाद्याश्च लान्तिमाः ॥ ६९ ॥",
+      "transliteration": "vidhūmāṃgāravarṇasya varṇā vādyāśca lāntimāḥ / / 69 / /"
+    },
+    {
+      "verse": "141",
+      "text": "मूलाधारारविंदस्य हेमाभस्य यथाक्रमम् ॥ ६९ ॥",
+      "transliteration": "mūlādhārāraviṃdasya hemābhasya yathākramam / / 69 / /"
+    },
+    {
+      "verse": "142",
+      "text": "वकारादिसकारान्ता वर्णाः पर्णमयाः स्थिताः ॥ ६९ ॥",
+      "transliteration": "vakārādisakārāntā varṇāḥ parṇamayāḥ sthitāḥ / / 69 / /"
+    },
+    {
+      "verse": "143",
+      "text": "एतेष्वथारविंदेषु यत्रैवाभिरतं मनः ॥ ७० ॥",
+      "transliteration": "eteṣvathāraviṃdeṣu yatraivābhirataṃ manaḥ / / 70 / /"
+    },
+    {
+      "verse": "144",
+      "text": "तत्रैव देवं देवीं च चिंतयेद्धीरया धिया ॥ ७० ॥",
+      "transliteration": "tatraiva devaṃ devīṃ ca ciṃtayeddhīrayā dhiyā / / 70 / /"
+    },
+    {
+      "verse": "145",
+      "text": "अंगुष्ठमात्रममलं दीप्यमानं समंततः ॥ ७१ ॥",
+      "transliteration": "aṃguṣṭhamātramamalaṃ dīpyamānaṃ samaṃtataḥ / / 71 / /"
+    },
+    {
+      "verse": "146",
+      "text": "शुद्धदीपशिखाकारं स्वशक्त्या पूर्णमण्डितम् ॥ ७१ ॥",
+      "transliteration": "śuddhadīpaśikhākāraṃ svaśaktyā pūrṇamaṇḍitam / / 71 / /"
+    },
+    {
+      "verse": "147",
+      "text": "इन्दुरेखासमाकारं तारारूपमथापि वा ॥ ७२ ॥",
+      "transliteration": "indurekhāsamākāraṃ tārārūpamathāpi vā / / 72 / /"
+    },
+    {
+      "verse": "148",
+      "text": "नीवारशूकस्सदृशं बिससुत्राभमेव वा ॥ ७२ ॥",
+      "transliteration": "nīvāraśūkassadṛśaṃ bisasutrābhameva vā / / 72 / /"
+    },
+    {
+      "verse": "149",
+      "text": "कदम्बगोलकाकारं तुषारकणिकोपमम् ॥ ७३ ॥",
+      "transliteration": "kadambagolakākāraṃ tuṣārakaṇikopamam / / 73 / /"
+    },
+    {
+      "verse": "150",
+      "text": "क्षित्यादितत्त्वविजयं ध्याता यद्यपि वाञ्छति ॥ ७३ ॥",
+      "transliteration": "kṣityāditattvavijayaṃ dhyātā yadyapi vāñchati / / 73 / /"
+    },
+    {
+      "verse": "151",
+      "text": "तत्तत्तत्त्वाधिपामेव मूर्तिं स्थूलां विचिंतयेत् ॥ ७४ ॥",
+      "transliteration": "tattattattvādhipāmeva mūrtiṃ sthūlāṃ viciṃtayet / / 74 / /"
+    },
+    {
+      "verse": "152",
+      "text": "सदाशिवांता ब्रह्माद्यभवाद्याश्चाष्टमूर्तयः ॥ ७४ ॥",
+      "transliteration": "sadāśivāṃtā brahmādyabhavādyāścāṣṭamūrtayaḥ / / 74 / /"
+    },
+    {
+      "verse": "153",
+      "text": "शिवस्य मूर्तयः स्थूलाः शिवशास्त्रे विनिश्चिताः ॥ ७५ ॥",
+      "transliteration": "śivasya mūrtayaḥ sthūlāḥ śivaśāstre viniścitāḥ / / 75 / /"
+    },
+    {
+      "verse": "154",
+      "text": "घोरा मिश्रा प्रशान्ताश्च मूर्तयस्ता मुनीश्वरैः ॥ ७५ ॥",
+      "transliteration": "ghorā miśrā praśāntāśca mūrtayastā munīśvaraiḥ / / 75 / /"
+    },
+    {
+      "verse": "155",
+      "text": "फलाभिलाषरहितैश्चिन्त्याश्चिन्ताविशारदैः ॥ ७६ ॥",
+      "transliteration": "phalābhilāṣarahitaiścintyāścintāviśāradaiḥ / / 76 / /"
+    },
+    {
+      "verse": "156",
+      "text": "घोराश्चेच्चिंतिताः कुर्युः पापरोगपरिक्षयम् ॥ ७६ ॥",
+      "transliteration": "ghorāścecciṃtitāḥ kuryuḥ pāparogaparikṣayam / / 76 / /"
+    },
+    {
+      "verse": "157",
+      "text": "चिरेण मिश्रे सौम्ये तु न सद्यो न चिरादपि ॥ ७७ ॥",
+      "transliteration": "cireṇa miśre saumye tu na sadyo na cirādapi / / 77 / /"
+    },
+    {
+      "verse": "158",
+      "text": "सौम्ये मुक्तिर्विशेषेण शांतिः प्रज्ञा प्रसिध्यति ॥ ७७ ॥",
+      "transliteration": "saumye muktirviśeṣeṇa śāṃtiḥ prajñā prasidhyati / / 77 / /"
+    },
+    {
+      "verse": "159",
+      "text": "सिध्यंति सिद्धयश्चात्र क्रमशो नात्र संशयः ॥ ७८ ॥",
+      "transliteration": "sidhyaṃti siddhayaścātra kramaśo nātra saṃśayaḥ / / 78 / /"
+    }
+  ],
+  "colophon": "इति श्रीशिवमहापुराणे सप्तम्यां वायवीयसंहितायामुत्तरखण्डे योगगतौ विघ्नोत्पत्तिवर्णनं नामाष्टत्रिंशोऽध्यायः ॥"
+}

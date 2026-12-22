@@ -1,0 +1,452 @@
+{
+  "khanda": 4,
+  "khandaName": "रुद्रसंहिता · पार्वतीखण्डः (५५ अध्यायाः)",
+  "khandaIast": "Rudra Saṃhitā · Pārvatīkhaṇḍaḥ (55 Adhyāyas)",
+  "description": "द्वितीया संहिता (तृतीयः खण्डः) — हिमवद्गृहे पार्वतीजन्म, कामदहनं, उमातपः, शिव-पार्वतीविवाहः, कैलासगमनं च (५५ अध्यायाः)",
+  "totalAdhyayas": 55,
+  "totalVerses": 2676,
+  "totalSyllables": 89444,
+  "traditionalGranthaCount": 2795.1,
+  "adhyayas": [
+    {
+      "adhyaya": 1,
+      "title": "तृतीये पार्वतीखण्डे हिमाचलविवाहवर्णनं",
+      "titleIast": "tṛtīye pārvatīkhaṇḍe himācalavivāhavarṇanaṃ",
+      "totalVerses": 31,
+      "totalSyllables": 1077,
+      "traditionalGranthaCount": 33.7
+    },
+    {
+      "adhyaya": 2,
+      "title": "तृतीये पार्वतीखंडे पूर्वगतिवर्णनं",
+      "titleIast": "tṛtīye pārvatīkhaṃḍe pūrvagativarṇanaṃ",
+      "totalVerses": 42,
+      "totalSyllables": 1390,
+      "traditionalGranthaCount": 43.4
+    },
+    {
+      "adhyaya": 3,
+      "title": "अध्यायः ३",
+      "titleIast": "Adhyāyaḥ 3",
+      "totalVerses": 39,
+      "totalSyllables": 1329,
+      "traditionalGranthaCount": 41.5
+    },
+    {
+      "adhyaya": 4,
+      "title": "तृतीये पार्वतीखंडे देवसान्त्वनं",
+      "titleIast": "tṛtīye pārvatīkhaṃḍe devasāntvanaṃ",
+      "totalVerses": 49,
+      "totalSyllables": 1620,
+      "traditionalGranthaCount": 50.6
+    },
+    {
+      "adhyaya": 5,
+      "title": "अध्यायः ५",
+      "titleIast": "Adhyāyaḥ 5",
+      "totalVerses": 50,
+      "totalSyllables": 1710,
+      "traditionalGranthaCount": 53.4
+    },
+    {
+      "adhyaya": 6,
+      "title": "तृतीये पार्वतीखण्डे पार्वतीजन्मवर्णनं",
+      "titleIast": "tṛtīye pārvatīkhaṇḍe pārvatījanmavarṇanaṃ",
+      "totalVerses": 54,
+      "totalSyllables": 1766,
+      "traditionalGranthaCount": 55.2
+    },
+    {
+      "adhyaya": 7,
+      "title": "अध्यायः ७",
+      "titleIast": "Adhyāyaḥ 7",
+      "totalVerses": 25,
+      "totalSyllables": 804,
+      "traditionalGranthaCount": 25.1
+    },
+    {
+      "adhyaya": 8,
+      "title": "तृतीये पार्वतीखंडे नारदहिमालयसंवादवर्णनं",
+      "titleIast": "tṛtīye pārvatīkhaṃḍe nāradahimālayasaṃvādavarṇanaṃ",
+      "totalVerses": 56,
+      "totalSyllables": 1880,
+      "traditionalGranthaCount": 58.8
+    },
+    {
+      "adhyaya": 9,
+      "title": "तृतीये पार्वतीखण्डे स्वप्नवर्ण्णनपू० संक्षेपशिवचरितवर्णनं",
+      "titleIast": "tṛtīye pārvatīkhaṇḍe svapnavarṇṇanapū0 saṃkṣepaśivacaritavarṇanaṃ",
+      "totalVerses": 36,
+      "totalSyllables": 1201,
+      "traditionalGranthaCount": 37.5
+    },
+    {
+      "adhyaya": 10,
+      "title": "तृतीये पार्वतीखण्डे भौमोत्पत्तिशिवलीलावर्णनं",
+      "titleIast": "tṛtīye pārvatīkhaṇḍe bhaumotpattiśivalīlāvarṇanaṃ",
+      "totalVerses": 28,
+      "totalSyllables": 916,
+      "traditionalGranthaCount": 28.6
+    },
+    {
+      "adhyaya": 11,
+      "title": "शिवशैलसमागमवर्णनं",
+      "titleIast": "śivaśailasamāgamavarṇanaṃ",
+      "totalVerses": 40,
+      "totalSyllables": 1388,
+      "traditionalGranthaCount": 43.4
+    },
+    {
+      "adhyaya": 12,
+      "title": "तृतीये पार्वतीखण्डे शिवहिमाचलसम्वादवर्णनं",
+      "titleIast": "tṛtīye pārvatīkhaṇḍe śivahimācalasamvādavarṇanaṃ",
+      "totalVerses": 36,
+      "totalSyllables": 1263,
+      "traditionalGranthaCount": 39.5
+    },
+    {
+      "adhyaya": 13,
+      "title": "तृतीये पार्वतीखंडे पार्वतीपरमेश्वरसंवादवर्णनं",
+      "titleIast": "tṛtīye pārvatīkhaṃḍe pārvatīparameśvarasaṃvādavarṇanaṃ",
+      "totalVerses": 60,
+      "totalSyllables": 1994,
+      "traditionalGranthaCount": 62.3
+    },
+    {
+      "adhyaya": 14,
+      "title": "तृतीये पार्वतीखण्डे तारकोत्पत्तौ वज्रांगोत्पत्तितपोवर्णनं",
+      "titleIast": "tṛtīye pārvatīkhaṇḍe tārakotpattau vajrāṃgotpattitapovarṇanaṃ",
+      "totalVerses": 42,
+      "totalSyllables": 1422,
+      "traditionalGranthaCount": 44.4
+    },
+    {
+      "adhyaya": 15,
+      "title": "अध्यायः १५",
+      "titleIast": "Adhyāyaḥ 15",
+      "totalVerses": 56,
+      "totalSyllables": 1802,
+      "traditionalGranthaCount": 56.3
+    },
+    {
+      "adhyaya": 16,
+      "title": "तृतीये पार्वतीखण्ड देवसांत्वनवर्णनं",
+      "titleIast": "tṛtīye pārvatīkhaṇḍa devasāṃtvanavarṇanaṃ",
+      "totalVerses": 46,
+      "totalSyllables": 1501,
+      "traditionalGranthaCount": 46.9
+    },
+    {
+      "adhyaya": 17,
+      "title": "तृतीये पार्वतीखण्डे शक्र कामसंवादवर्णनं",
+      "titleIast": "tṛtīye pārvatīkhaṇḍe śakra kāmasaṃvādavarṇanaṃ",
+      "totalVerses": 43,
+      "totalSyllables": 1416,
+      "traditionalGranthaCount": 44.2
+    },
+    {
+      "adhyaya": 18,
+      "title": "अध्यायः १८",
+      "titleIast": "Adhyāyaḥ 18",
+      "totalVerses": 45,
+      "totalSyllables": 1453,
+      "traditionalGranthaCount": 45.4
+    },
+    {
+      "adhyaya": 19,
+      "title": "तृतीये पार्वतीखण्डे कामनाशवर्णनं",
+      "titleIast": "tṛtīye pārvatīkhaṇḍe kāmanāśavarṇanaṃ",
+      "totalVerses": 51,
+      "totalSyllables": 1734,
+      "traditionalGranthaCount": 54.2
+    },
+    {
+      "adhyaya": 20,
+      "title": "तृतीये पार्वतीखंडे वडवानलचरितं",
+      "titleIast": "tṛtīye pārvatīkhaṃḍe vaḍavānalacaritaṃ",
+      "totalVerses": 23,
+      "totalSyllables": 760,
+      "traditionalGranthaCount": 23.8
+    },
+    {
+      "adhyaya": 21,
+      "title": "तृतीये पार्वतीखण्डे नारदोपदेशो",
+      "titleIast": "tṛtīye pārvatīkhaṇḍe nāradopadeśo",
+      "totalVerses": 41,
+      "totalSyllables": 1361,
+      "traditionalGranthaCount": 42.5
+    },
+    {
+      "adhyaya": 22,
+      "title": "अध्यायः २२",
+      "titleIast": "Adhyāyaḥ 22",
+      "totalVerses": 71,
+      "totalSyllables": 2322,
+      "traditionalGranthaCount": 72.6
+    },
+    {
+      "adhyaya": 23,
+      "title": "तुतीये पार्वतीखंडे पार्वतीसांत्वनशिवदेवदर्शनवर्णनं",
+      "titleIast": "tutīye pārvatīkhaṃḍe pārvatīsāṃtvanaśivadevadarśanavarṇanaṃ",
+      "totalVerses": 48,
+      "totalSyllables": 1732,
+      "traditionalGranthaCount": 54.1
+    },
+    {
+      "adhyaya": 24,
+      "title": "तृतीये पार्वतीखण्डे पार्वतीविवाहस्वीकारो",
+      "titleIast": "tṛtīye pārvatīkhaṇḍe pārvatīvivāhasvīkāro",
+      "totalVerses": 76,
+      "totalSyllables": 2590,
+      "traditionalGranthaCount": 80.9
+    },
+    {
+      "adhyaya": 25,
+      "title": "तृतीये पार्वतीखंडे सप्तर्षिंकृतपरीक्षावर्णनो",
+      "titleIast": "tṛtīye pārvatīkhaṃḍe saptarṣiṃkṛtaparīkṣāvarṇano",
+      "totalVerses": 71,
+      "totalSyllables": 2434,
+      "traditionalGranthaCount": 76.1
+    },
+    {
+      "adhyaya": 26,
+      "title": "तृतीये पार्वतीखण्डे शिवाजटिलसंवादो",
+      "titleIast": "tṛtīye pārvatīkhaṇḍe śivājaṭilasaṃvādo",
+      "totalVerses": 44,
+      "totalSyllables": 1460,
+      "traditionalGranthaCount": 45.6
+    },
+    {
+      "adhyaya": 27,
+      "title": "तृतीये पार्वतीखंडे ब्रह्मचारिप्रतारणवाक्यवर्णनं",
+      "titleIast": "tṛtīye pārvatīkhaṃḍe brahmacāripratāraṇavākyavarṇanaṃ",
+      "totalVerses": 39,
+      "totalSyllables": 1278,
+      "traditionalGranthaCount": 39.9
+    },
+    {
+      "adhyaya": 28,
+      "title": "तृतीये पार्वतीखंडे पार्वत्याश्शिवरूपदर्शनं",
+      "titleIast": "tṛtīye pārvatīkhaṃḍe pārvatyāśśivarūpadarśanaṃ",
+      "totalVerses": 49,
+      "totalSyllables": 1627,
+      "traditionalGranthaCount": 50.8
+    },
+    {
+      "adhyaya": 29,
+      "title": "तृतीये पार्वतीखण्डे शिवाशिवसम्वादवर्णनं",
+      "titleIast": "tṛtīye pārvatīkhaṇḍe śivāśivasamvādavarṇanaṃ",
+      "totalVerses": 42,
+      "totalSyllables": 1415,
+      "traditionalGranthaCount": 44.2
+    },
+    {
+      "adhyaya": 30,
+      "title": "तृतीये पार्वतीखंडे पार्वतीप्रत्यागमनमहोत्सववर्णनं",
+      "titleIast": "tṛtīye pārvatīkhaṃḍe pārvatīpratyāgamanamahotsavavarṇanaṃ",
+      "totalVerses": 54,
+      "totalSyllables": 1739,
+      "traditionalGranthaCount": 54.3
+    },
+    {
+      "adhyaya": 31,
+      "title": "तृतीये पार्वतीखण्डे शिवमायावर्णनं",
+      "titleIast": "tṛtīye pārvatīkhaṇḍe śivamāyāvarṇanaṃ",
+      "totalVerses": 52,
+      "totalSyllables": 1753,
+      "traditionalGranthaCount": 54.8
+    },
+    {
+      "adhyaya": 32,
+      "title": "सप्तर्ष्यागमनवर्णनं",
+      "titleIast": "saptarṣyāgamanavarṇanaṃ",
+      "totalVerses": 65,
+      "totalSyllables": 2136,
+      "traditionalGranthaCount": 66.8
+    },
+    {
+      "adhyaya": 33,
+      "title": "अध्यायः ३३",
+      "titleIast": "Adhyāyaḥ 33",
+      "totalVerses": 61,
+      "totalSyllables": 2127,
+      "traditionalGranthaCount": 66.5
+    },
+    {
+      "adhyaya": 34,
+      "title": "तृतीये पार्वतीखण्डेऽनरण्यचरितवर्णनं",
+      "titleIast": "tṛtīye pārvatīkhaṇḍe 'naraṇyacaritavarṇanaṃ",
+      "totalVerses": 39,
+      "totalSyllables": 1278,
+      "traditionalGranthaCount": 39.9
+    },
+    {
+      "adhyaya": 35,
+      "title": "तृतीये पार्वतीखण्डे पद्मापिप्पलादचरितवर्णनं",
+      "titleIast": "tṛtīye pārvatīkhaṇḍe padmāpippalādacaritavarṇanaṃ",
+      "totalVerses": 62,
+      "totalSyllables": 2054,
+      "traditionalGranthaCount": 64.2
+    },
+    {
+      "adhyaya": 36,
+      "title": "तृतीये पार्वतीखंडे सप्तऋषिवचनं",
+      "titleIast": "tṛtīye pārvatīkhaṃḍe saptaṛṣivacanaṃ",
+      "totalVerses": 34,
+      "totalSyllables": 1159,
+      "traditionalGranthaCount": 36.2
+    },
+    {
+      "adhyaya": 37,
+      "title": "तृतीये पावतीखण्डे लग्नपत्रसंप्रेषणसामग्रीसंग्रहशैलागमनवर्णनं",
+      "titleIast": "tṛtīye pāvatīkhaṇḍe lagnapatrasaṃpreṣaṇasāmagrīsaṃgrahaśailāgamanavarṇanaṃ",
+      "totalVerses": 50,
+      "totalSyllables": 1626,
+      "traditionalGranthaCount": 50.8
+    },
+    {
+      "adhyaya": 38,
+      "title": "तृतीये पार्वतीखण्डे मण्डपादिरचनावर्णनं",
+      "titleIast": "tṛtīye pārvatīkhaṇḍe maṇḍapādiracanāvarṇanaṃ",
+      "totalVerses": 39,
+      "totalSyllables": 1314,
+      "traditionalGranthaCount": 41.1
+    },
+    {
+      "adhyaya": 39,
+      "title": "तृतीये पार्वतीखण्डे देवनिमन्त्रण देवागमन शिवयात्रावर्णनं",
+      "titleIast": "tṛtīye pārvatīkhaṇḍe devanimantraṇa devāgamana śivayātrāvarṇanaṃ",
+      "totalVerses": 60,
+      "totalSyllables": 2052,
+      "traditionalGranthaCount": 64.1
+    },
+    {
+      "adhyaya": 40,
+      "title": "तृतीये पार्वतीखण्डे यात्रावर्णनं",
+      "titleIast": "tṛtīye pārvatīkhaṇḍe yātrāvarṇanaṃ",
+      "totalVerses": 56,
+      "totalSyllables": 1854,
+      "traditionalGranthaCount": 57.9
+    },
+    {
+      "adhyaya": 41,
+      "title": "तृतीये पार्वतीखण्डे मण्डपरचनावर्णनं",
+      "titleIast": "tṛtīye pārvatīkhaṇḍe maṇḍaparacanāvarṇanaṃ",
+      "totalVerses": 54,
+      "totalSyllables": 1903,
+      "traditionalGranthaCount": 59.5
+    },
+    {
+      "adhyaya": 42,
+      "title": "देवगिरिमेलवर्णनं",
+      "titleIast": "devagirimelavarṇanaṃ",
+      "totalVerses": 31,
+      "totalSyllables": 996,
+      "traditionalGranthaCount": 31.1
+    },
+    {
+      "adhyaya": 43,
+      "title": "तृतीये पार्वतीखण्डे शिवाद्भुतलीलावर्णनं",
+      "titleIast": "tṛtīye pārvatīkhaṇḍe śivādbhutalīlāvarṇanaṃ",
+      "totalVerses": 65,
+      "totalSyllables": 2120,
+      "traditionalGranthaCount": 66.2
+    },
+    {
+      "adhyaya": 44,
+      "title": "तृतीये पार्वती खण्डे मेनाप्रबोधवर्णनो",
+      "titleIast": "tṛtīye pārvatī khaṇḍe menāprabodhavarṇano",
+      "totalVerses": 99,
+      "totalSyllables": 3405,
+      "traditionalGranthaCount": 106.4
+    },
+    {
+      "adhyaya": 45,
+      "title": "तृतीये पार्वतीखण्डे शिवसुन्दरस्वरूपपुरवास्युत्सववर्णनं",
+      "titleIast": "tṛtīye pārvatīkhaṇḍe śivasundarasvarūpapuravāsyutsavavarṇanaṃ",
+      "totalVerses": 46,
+      "totalSyllables": 1505,
+      "traditionalGranthaCount": 47.0
+    },
+    {
+      "adhyaya": 46,
+      "title": "तृतीये पार्वतीखण्डे वरागमादिवर्णनं",
+      "titleIast": "tṛtīye pārvatīkhaṇḍe varāgamādivarṇanaṃ",
+      "totalVerses": 36,
+      "totalSyllables": 1156,
+      "traditionalGranthaCount": 36.1
+    },
+    {
+      "adhyaya": 47,
+      "title": "तृतीये पार्वतीखण्डे शिव हिमगिरिगृहाभ्यन्तरगमनोत्सववर्णनं",
+      "titleIast": "tṛtīye pārvatīkhaṇḍe śiva himagirigṛhābhyantaragamanotsavavarṇanaṃ",
+      "totalVerses": 55,
+      "totalSyllables": 1805,
+      "traditionalGranthaCount": 56.4
+    },
+    {
+      "adhyaya": 48,
+      "title": "तृतीये पार्वतीखण्डे कन्यादानवर्णनं",
+      "titleIast": "tṛtīye pārvatīkhaṇḍe kanyādānavarṇanaṃ",
+      "totalVerses": 56,
+      "totalSyllables": 1890,
+      "traditionalGranthaCount": 59.1
+    },
+    {
+      "adhyaya": 49,
+      "title": "तृतीये पार्वतीखण्डे विधिमोहवर्णनं",
+      "titleIast": "tṛtīye pārvatīkhaṇḍe vidhimohavarṇanaṃ",
+      "totalVerses": 46,
+      "totalSyllables": 1526,
+      "traditionalGranthaCount": 47.7
+    },
+    {
+      "adhyaya": 50,
+      "title": "अध्यायः ५०",
+      "titleIast": "Adhyāyaḥ 50",
+      "totalVerses": 44,
+      "totalSyllables": 1533,
+      "traditionalGranthaCount": 47.9
+    },
+    {
+      "adhyaya": 51,
+      "title": "तृतीये पार्वतीखण्डे कामसंजीवनवर्णनं",
+      "titleIast": "tṛtīye pārvatīkhaṇḍe kāmasaṃjīvanavarṇanaṃ",
+      "totalVerses": 43,
+      "totalSyllables": 1443,
+      "traditionalGranthaCount": 45.1
+    },
+    {
+      "adhyaya": 52,
+      "title": "तृतीये पार्वतीखण्डे वरवर्गभोजनशिवशयनवर्णनं",
+      "titleIast": "tṛtīye pārvatīkhaṇḍe varavargabhojanaśivaśayanavarṇanaṃ",
+      "totalVerses": 39,
+      "totalSyllables": 1296,
+      "traditionalGranthaCount": 40.5
+    },
+    {
+      "adhyaya": 53,
+      "title": "तृतीये पार्वती खण्डे शिवयात्रावर्णनं",
+      "titleIast": "tṛtīye pārvatī khaṇḍe śivayātrāvarṇanaṃ",
+      "totalVerses": 37,
+      "totalSyllables": 1209,
+      "traditionalGranthaCount": 37.8
+    },
+    {
+      "adhyaya": 54,
+      "title": "तृतीये पार्वतीखण्डे पतिव्रताधर्म वर्णनं",
+      "titleIast": "tṛtīye pārvatīkhaṇḍe pativratādharma varṇanaṃ",
+      "totalVerses": 82,
+      "totalSyllables": 2686,
+      "traditionalGranthaCount": 83.9
+    },
+    {
+      "adhyaya": 55,
+      "title": "तृतीये पार्वतीखण्डे शिवकैलासगमनवर्णनं",
+      "titleIast": "tṛtīye pārvatīkhaṇḍe śivakailāsagamanavarṇanaṃ",
+      "totalVerses": 38,
+      "totalSyllables": 1234,
+      "traditionalGranthaCount": 38.6
+    }
+  ]
+}

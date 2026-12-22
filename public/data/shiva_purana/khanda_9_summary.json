@@ -1,0 +1,420 @@
+{
+  "khanda": 9,
+  "khandaName": "उमासंहिता (५१ अध्यायाः)",
+  "khandaIast": "Umā Saṃhitā (51 Adhyāyas)",
+  "description": "पञ्चमी संहिता — कृष्ण-उपमन्युसंवादः, पाशुपतज्ञानं, नरक-कर्मविपाकवर्णनं, दान-धर्म-सप्तसागर-भगवतीमाहात्म्यं च (५१ अध्यायाः)",
+  "totalAdhyayas": 51,
+  "totalVerses": 2656,
+  "totalSyllables": 88274,
+  "traditionalGranthaCount": 2758.6,
+  "adhyayas": [
+    {
+      "adhyaya": 1,
+      "title": "कृष्णोपमन्युसंवादे स्वगतिवर्णनं",
+      "titleIast": "kṛṣṇopamanyusaṃvāde svagativarṇanaṃ",
+      "totalVerses": 71,
+      "totalSyllables": 2376,
+      "traditionalGranthaCount": 74.2
+    },
+    {
+      "adhyaya": 2,
+      "title": "सनत्कुमारव्याससंवादे उपमन्यूपदेशो",
+      "titleIast": "sanatkumāravyāsasaṃvāde upamanyūpadeśo",
+      "totalVerses": 52,
+      "totalSyllables": 1693,
+      "traditionalGranthaCount": 52.9
+    },
+    {
+      "adhyaya": 3,
+      "title": "अध्यायः ३",
+      "titleIast": "Adhyāyaḥ 3",
+      "totalVerses": 78,
+      "totalSyllables": 2607,
+      "traditionalGranthaCount": 81.5
+    },
+    {
+      "adhyaya": 4,
+      "title": "शिवमायाप्रभाववर्णनं",
+      "titleIast": "śivamāyāprabhāvavarṇanaṃ",
+      "totalVerses": 39,
+      "totalSyllables": 1271,
+      "traditionalGranthaCount": 39.7
+    },
+    {
+      "adhyaya": 5,
+      "title": "महापातकवर्णनं",
+      "titleIast": "mahāpātakavarṇanaṃ",
+      "totalVerses": 41,
+      "totalSyllables": 1304,
+      "traditionalGranthaCount": 40.8
+    },
+    {
+      "adhyaya": 6,
+      "title": "पापभेदवर्णनं",
+      "titleIast": "pāpabhedavarṇanaṃ",
+      "totalVerses": 57,
+      "totalSyllables": 1865,
+      "traditionalGranthaCount": 58.3
+    },
+    {
+      "adhyaya": 7,
+      "title": "नरकलोकमार्गयमदूतस्वरूपवर्णनं",
+      "titleIast": "narakalokamārgayamadūtasvarūpavarṇanaṃ",
+      "totalVerses": 59,
+      "totalSyllables": 1896,
+      "traditionalGranthaCount": 59.2
+    },
+    {
+      "adhyaya": 8,
+      "title": "नरकलोकवर्णनं",
+      "titleIast": "narakalokavarṇanaṃ",
+      "totalVerses": 43,
+      "totalSyllables": 1486,
+      "traditionalGranthaCount": 46.4
+    },
+    {
+      "adhyaya": 9,
+      "title": "अध्यायः ९",
+      "titleIast": "Adhyāyaḥ 9",
+      "totalVerses": 46,
+      "totalSyllables": 1480,
+      "traditionalGranthaCount": 46.2
+    },
+    {
+      "adhyaya": 10,
+      "title": "नरकगतिभोगवर्णनं",
+      "titleIast": "narakagatibhogavarṇanaṃ",
+      "totalVerses": 57,
+      "totalSyllables": 1831,
+      "traditionalGranthaCount": 57.2
+    },
+    {
+      "adhyaya": 11,
+      "title": "अध्यायः ११",
+      "titleIast": "Adhyāyaḥ 11",
+      "totalVerses": 52,
+      "totalSyllables": 1726,
+      "traditionalGranthaCount": 53.9
+    },
+    {
+      "adhyaya": 12,
+      "title": "तपोमाहात्म्यवर्णनं",
+      "titleIast": "tapomāhātmyavarṇanaṃ",
+      "totalVerses": 53,
+      "totalSyllables": 1749,
+      "traditionalGranthaCount": 54.7
+    },
+    {
+      "adhyaya": 13,
+      "title": "अध्यायः १३",
+      "titleIast": "Adhyāyaḥ 13",
+      "totalVerses": 42,
+      "totalSyllables": 1363,
+      "traditionalGranthaCount": 42.6
+    },
+    {
+      "adhyaya": 14,
+      "title": "सामान्यदानवर्णनं",
+      "titleIast": "sāmānyadānavarṇanaṃ",
+      "totalVerses": 32,
+      "totalSyllables": 1075,
+      "traditionalGranthaCount": 33.6
+    },
+    {
+      "adhyaya": 15,
+      "title": "ब्रह्माण्डकथने पाताललोकवर्णनं",
+      "titleIast": "brahmāṇḍakathane pātālalokavarṇanaṃ",
+      "totalVerses": 33,
+      "totalSyllables": 1143,
+      "traditionalGranthaCount": 35.7
+    },
+    {
+      "adhyaya": 16,
+      "title": "ब्रह्माण्डवर्णने नरकोद्धारवर्णनं",
+      "titleIast": "brahmāṇḍavarṇane narakoddhāravarṇanaṃ",
+      "totalVerses": 40,
+      "totalSyllables": 1289,
+      "traditionalGranthaCount": 40.3
+    },
+    {
+      "adhyaya": 17,
+      "title": "ब्रह्माण्डकथने जम्बूद्वीपवर्षवर्णनं",
+      "titleIast": "brahmāṇḍakathane jambūdvīpavarṣavarṇanaṃ",
+      "totalVerses": 43,
+      "totalSyllables": 1414,
+      "traditionalGranthaCount": 44.2
+    },
+    {
+      "adhyaya": 18,
+      "title": "ब्रह्माण्डकथने सप्तदीपवर्णनं",
+      "titleIast": "brahmāṇḍakathane saptadīpavarṇanaṃ",
+      "totalVerses": 73,
+      "totalSyllables": 2509,
+      "traditionalGranthaCount": 78.4
+    },
+    {
+      "adhyaya": 19,
+      "title": "अध्यायः १९",
+      "titleIast": "Adhyāyaḥ 19",
+      "totalVerses": 44,
+      "totalSyllables": 1430,
+      "traditionalGranthaCount": 44.7
+    },
+    {
+      "adhyaya": 20,
+      "title": "मनुविशेषकथनं",
+      "titleIast": "manuviśeṣakathanaṃ",
+      "totalVerses": 53,
+      "totalSyllables": 1742,
+      "traditionalGranthaCount": 54.4
+    },
+    {
+      "adhyaya": 21,
+      "title": "रणफलवर्णनं",
+      "titleIast": "raṇaphalavarṇanaṃ",
+      "totalVerses": 38,
+      "totalSyllables": 1242,
+      "traditionalGranthaCount": 38.8
+    },
+    {
+      "adhyaya": 22,
+      "title": "देहोत्पत्तिवर्णनं",
+      "titleIast": "dehotpattivarṇanaṃ",
+      "totalVerses": 50,
+      "totalSyllables": 1643,
+      "traditionalGranthaCount": 51.3
+    },
+    {
+      "adhyaya": 23,
+      "title": "संसारचिकित्सायां देहा शुचित्वबाल्याद्यवस्थादुःखवर्णनं",
+      "titleIast": "saṃsāracikitsāyāṃ dehā śucitvabālyādyavasthāduḥkhavarṇanaṃ",
+      "totalVerses": 65,
+      "totalSyllables": 2125,
+      "traditionalGranthaCount": 66.4
+    },
+    {
+      "adhyaya": 24,
+      "title": "स्त्रीस्वभाववर्णनं",
+      "titleIast": "strīsvabhāvavarṇanaṃ",
+      "totalVerses": 37,
+      "totalSyllables": 1259,
+      "traditionalGranthaCount": 39.3
+    },
+    {
+      "adhyaya": 25,
+      "title": "कालज्ञानवर्णनं",
+      "titleIast": "kālajñānavarṇanaṃ",
+      "totalVerses": 74,
+      "totalSyllables": 2425,
+      "traditionalGranthaCount": 75.8
+    },
+    {
+      "adhyaya": 26,
+      "title": "कालवंचनवर्णनं",
+      "titleIast": "kālavaṃcanavarṇanaṃ",
+      "totalVerses": 54,
+      "totalSyllables": 1857,
+      "traditionalGranthaCount": 58.0
+    },
+    {
+      "adhyaya": 27,
+      "title": "कालवंचनशिवप्राप्तिवर्णनं",
+      "titleIast": "kālavaṃcanaśivaprāptivarṇanaṃ",
+      "totalVerses": 39,
+      "totalSyllables": 1459,
+      "traditionalGranthaCount": 45.6
+    },
+    {
+      "adhyaya": 28,
+      "title": "छायापुरुषदर्शनवर्णनं",
+      "titleIast": "chāyāpuruṣadarśanavarṇanaṃ",
+      "totalVerses": 30,
+      "totalSyllables": 1018,
+      "traditionalGranthaCount": 31.8
+    },
+    {
+      "adhyaya": 29,
+      "title": "अध्यायः २९",
+      "titleIast": "Adhyāyaḥ 29",
+      "totalVerses": 28,
+      "totalSyllables": 924,
+      "traditionalGranthaCount": 28.9
+    },
+    {
+      "adhyaya": 30,
+      "title": "सर्गवर्णनं",
+      "titleIast": "sargavarṇanaṃ",
+      "totalVerses": 53,
+      "totalSyllables": 1749,
+      "traditionalGranthaCount": 54.7
+    },
+    {
+      "adhyaya": 31,
+      "title": "सर्गवर्णनं",
+      "titleIast": "sargavarṇanaṃ",
+      "totalVerses": 39,
+      "totalSyllables": 1275,
+      "traditionalGranthaCount": 39.8
+    },
+    {
+      "adhyaya": 32,
+      "title": "कश्यपवंशवर्णनं",
+      "titleIast": "kaśyapavaṃśavarṇanaṃ",
+      "totalVerses": 51,
+      "totalSyllables": 1683,
+      "traditionalGranthaCount": 52.6
+    },
+    {
+      "adhyaya": 33,
+      "title": "सर्गवर्णनं",
+      "titleIast": "sargavarṇanaṃ",
+      "totalVerses": 31,
+      "totalSyllables": 1014,
+      "traditionalGranthaCount": 31.7
+    },
+    {
+      "adhyaya": 34,
+      "title": "सर्वमन्वतरानुर्कार्तनं",
+      "titleIast": "sarvamanvatarānurkārtanaṃ",
+      "totalVerses": 76,
+      "totalSyllables": 2475,
+      "traditionalGranthaCount": 77.3
+    },
+    {
+      "adhyaya": 35,
+      "title": "मन्वन्तरकीर्तने वैवस्वतवर्णनं",
+      "titleIast": "manvantarakīrtane vaivasvatavarṇanaṃ",
+      "totalVerses": 42,
+      "totalSyllables": 1391,
+      "traditionalGranthaCount": 43.5
+    },
+    {
+      "adhyaya": 36,
+      "title": "अध्यायः ३६",
+      "titleIast": "Adhyāyaḥ 36",
+      "totalVerses": 60,
+      "totalSyllables": 1996,
+      "traditionalGranthaCount": 62.4
+    },
+    {
+      "adhyaya": 37,
+      "title": "अध्यायः ३७",
+      "titleIast": "Adhyāyaḥ 37",
+      "totalVerses": 59,
+      "totalSyllables": 1917,
+      "traditionalGranthaCount": 59.9
+    },
+    {
+      "adhyaya": 38,
+      "title": "सत्यव्रतादिसगरपर्यंत वंशवर्णनं",
+      "titleIast": "satyavratādisagaraparyaṃta vaṃśavarṇanaṃ",
+      "totalVerses": 57,
+      "totalSyllables": 1862,
+      "traditionalGranthaCount": 58.2
+    },
+    {
+      "adhyaya": 39,
+      "title": "वैवस्वतवंशोद्भवराजवर्णनं",
+      "titleIast": "vaivasvatavaṃśodbhavarājavarṇanaṃ",
+      "totalVerses": 46,
+      "totalSyllables": 1482,
+      "traditionalGranthaCount": 46.3
+    },
+    {
+      "adhyaya": 40,
+      "title": "अध्यायः ४०",
+      "titleIast": "Adhyāyaḥ 40",
+      "totalVerses": 60,
+      "totalSyllables": 1992,
+      "traditionalGranthaCount": 62.2
+    },
+    {
+      "adhyaya": 41,
+      "title": "अध्यायः ४१",
+      "titleIast": "Adhyāyaḥ 41",
+      "totalVerses": 53,
+      "totalSyllables": 1726,
+      "traditionalGranthaCount": 53.9
+    },
+    {
+      "adhyaya": 42,
+      "title": "पितृकल्पे पितृभाववर्णनं",
+      "titleIast": "pitṛkalpe pitṛbhāvavarṇanaṃ",
+      "totalVerses": 22,
+      "totalSyllables": 748,
+      "traditionalGranthaCount": 23.4
+    },
+    {
+      "adhyaya": 43,
+      "title": "अध्यायः ४३",
+      "titleIast": "Adhyāyaḥ 43",
+      "totalVerses": 8,
+      "totalSyllables": 267,
+      "traditionalGranthaCount": 8.3
+    },
+    {
+      "adhyaya": 44,
+      "title": "व्यासोत्पत्तिवर्णनं",
+      "titleIast": "vyāsotpattivarṇanaṃ",
+      "totalVerses": 139,
+      "totalSyllables": 4550,
+      "traditionalGranthaCount": 142.2
+    },
+    {
+      "adhyaya": 45,
+      "title": "मधुकैटभवधे महाकालिकावतारवर्णनं",
+      "titleIast": "madhukaiṭabhavadhe mahākālikāvatāravarṇanaṃ",
+      "totalVerses": 77,
+      "totalSyllables": 2555,
+      "traditionalGranthaCount": 79.8
+    },
+    {
+      "adhyaya": 46,
+      "title": "महिषासुरवधोपाख्याने महालक्ष्म्यवतारवर्णनं",
+      "titleIast": "mahiṣāsuravadhopākhyāne mahālakṣmyavatāravarṇanaṃ",
+      "totalVerses": 63,
+      "totalSyllables": 2032,
+      "traditionalGranthaCount": 63.5
+    },
+    {
+      "adhyaya": 47,
+      "title": "धूम्रलोचन चण्डमुण्डरक्तबीजवधो",
+      "titleIast": "dhūmralocana caṇḍamuṇḍaraktabījavadho",
+      "totalVerses": 64,
+      "totalSyllables": 2139,
+      "traditionalGranthaCount": 66.8
+    },
+    {
+      "adhyaya": 48,
+      "title": "अध्यायः ४८",
+      "titleIast": "Adhyāyaḥ 48",
+      "totalVerses": 50,
+      "totalSyllables": 2269,
+      "traditionalGranthaCount": 70.9
+    },
+    {
+      "adhyaya": 49,
+      "title": "अध्यायः ४९",
+      "titleIast": "Adhyāyaḥ 49",
+      "totalVerses": 43,
+      "totalSyllables": 1392,
+      "traditionalGranthaCount": 43.5
+    },
+    {
+      "adhyaya": 50,
+      "title": "शताक्ष्याद्यवतारवर्णनं",
+      "titleIast": "śatākṣyādyavatāravarṇanaṃ",
+      "totalVerses": 52,
+      "totalSyllables": 1687,
+      "traditionalGranthaCount": 52.7
+    },
+    {
+      "adhyaya": 51,
+      "title": "क्रियायोगनिरूपणं",
+      "titleIast": "kriyāyoganirūpaṇaṃ",
+      "totalVerses": 88,
+      "totalSyllables": 2872,
+      "traditionalGranthaCount": 89.8
+    }
+  ]
+}

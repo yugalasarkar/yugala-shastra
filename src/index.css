@@ -162,6 +162,16 @@ button:disabled { cursor: default; }
   --folio-shadow: #8b1e2d;
   --chapter-cover: #f7eae5;
 }
+.site-shell[data-book="shiva-purana"] {
+  --orange-ink: #1d3557;
+  --cover-paper: #f2f5fa;
+  --cover-edge: #c69c46;
+  --folio-surface: radial-gradient(ellipse at 36% 10%, #f5f8fd, #d5dfed 64%, #aec0d8);
+  --folio-panel: radial-gradient(ellipse at 45% 21%, #eef3fb, #cbd7e8 61%, #9eb3cc);
+  --folio-highlight: #f8faff;
+  --folio-shadow: #1d3557;
+  --chapter-cover: #e9eff7;
+}
 .page-width { width: min(100% - clamp(2rem, 8vw, 8rem), 76rem); margin-inline: auto; }
 .site-main { flex: 1; padding-block: clamp(1.5rem, 4vw, 3.75rem) 5rem; }
 .site-header { background: var(--paper-bright); border-bottom: 1px solid var(--rule); position: relative; z-index: 10; }

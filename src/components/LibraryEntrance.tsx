@@ -44,6 +44,15 @@ const ALL_EDITIONS: ShelfEdition[] = [
     isAttested: false,
   },
   {
+    id: 'shiva-purana',
+    category: 'purana',
+    categoryLabel: 'पुराणानि',
+    nameSa: 'शिवमहापुराणम्',
+    nameEn: 'Śrī Śiva Mahāpurāṇam',
+    verses: '२४,७२१ श्लोकाः · ७ संहिताः (४६४ अध्यायाः)',
+    isAttested: false,
+  },
+  {
     id: 'brahmavaivarta-purana',
     category: 'purana',
     categoryLabel: 'पुराणानि',

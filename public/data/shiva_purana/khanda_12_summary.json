@@ -1,0 +1,340 @@
+{
+  "khanda": 12,
+  "khandaName": "वायवीयसंहिता · उत्तरभागः (४१ अध्यायाः)",
+  "khandaIast": "Vāyavīya Saṃhitā · Uttarabhāgaḥ (41 Adhyāyas)",
+  "description": "सप्तमी संहिता (उत्तरखण्डः) — उपमन्यु-श्रीकृष्णसंवादः, पाशुपतव्रतं, शिवदीक्षा, न्यास-होम-ध्यानविधयः, ग्रन्थफलश्रुतिश्च (४१ अध्यायाः)",
+  "totalAdhyayas": 41,
+  "totalVerses": 2523,
+  "totalSyllables": 76746,
+  "traditionalGranthaCount": 2398.3,
+  "adhyayas": [
+    {
+      "adhyaya": 1,
+      "title": "अध्यायः १",
+      "titleIast": "Adhyāyaḥ 1",
+      "totalVerses": 27,
+      "totalSyllables": 896,
+      "traditionalGranthaCount": 28.0
+    },
+    {
+      "adhyaya": 2,
+      "title": "अध्यायः २",
+      "titleIast": "Adhyāyaḥ 2",
+      "totalVerses": 60,
+      "totalSyllables": 1967,
+      "traditionalGranthaCount": 61.5
+    },
+    {
+      "adhyaya": 3,
+      "title": "अध्यायः ३",
+      "titleIast": "Adhyāyaḥ 3",
+      "totalVerses": 33,
+      "totalSyllables": 1063,
+      "traditionalGranthaCount": 33.2
+    },
+    {
+      "adhyaya": 4,
+      "title": "गौरीशंकरविभूतियोगो",
+      "titleIast": "gaurīśaṃkaravibhūtiyogo",
+      "totalVerses": 88,
+      "totalSyllables": 2875,
+      "traditionalGranthaCount": 89.8
+    },
+    {
+      "adhyaya": 5,
+      "title": "पशुपतित्वज्ञानयोगो",
+      "titleIast": "paśupatitvajñānayogo",
+      "totalVerses": 37,
+      "totalSyllables": 1248,
+      "traditionalGranthaCount": 39.0
+    },
+    {
+      "adhyaya": 6,
+      "title": "शिवतत्त्ववर्णनं",
+      "titleIast": "śivatattvavarṇanaṃ",
+      "totalVerses": 31,
+      "totalSyllables": 1012,
+      "traditionalGranthaCount": 31.6
+    },
+    {
+      "adhyaya": 7,
+      "title": "शिवतत्त्वकथनं",
+      "titleIast": "śivatattvakathanaṃ",
+      "totalVerses": 40,
+      "totalSyllables": 1287,
+      "traditionalGranthaCount": 40.2
+    },
+    {
+      "adhyaya": 8,
+      "title": "शिवतत्त्वज्ञाने व्यासावतारवर्णनं",
+      "titleIast": "śivatattvajñāne vyāsāvatāravarṇanaṃ",
+      "totalVerses": 50,
+      "totalSyllables": 1672,
+      "traditionalGranthaCount": 52.2
+    },
+    {
+      "adhyaya": 9,
+      "title": "शिवस्य योगावतारवर्णनं",
+      "titleIast": "śivasya yogāvatāravarṇanaṃ",
+      "totalVerses": 28,
+      "totalSyllables": 908,
+      "traditionalGranthaCount": 28.4
+    },
+    {
+      "adhyaya": 10,
+      "title": "शिवभक्तिवर्णनं",
+      "titleIast": "śivabhaktivarṇanaṃ",
+      "totalVerses": 75,
+      "totalSyllables": 2358,
+      "traditionalGranthaCount": 73.7
+    },
+    {
+      "adhyaya": 11,
+      "title": "अध्यायः ११",
+      "titleIast": "Adhyāyaḥ 11",
+      "totalVerses": 56,
+      "totalSyllables": 1806,
+      "traditionalGranthaCount": 56.4
+    },
+    {
+      "adhyaya": 12,
+      "title": "पञ्चाक्षरमाहात्म्यवर्णनं",
+      "titleIast": "pañcākṣaramāhātmyavarṇanaṃ",
+      "totalVerses": 38,
+      "totalSyllables": 1260,
+      "traditionalGranthaCount": 39.4
+    },
+    {
+      "adhyaya": 13,
+      "title": "पञ्चाक्षरमाहात्म्यवर्णनं",
+      "titleIast": "pañcākṣaramāhātmyavarṇanaṃ",
+      "totalVerses": 60,
+      "totalSyllables": 1956,
+      "traditionalGranthaCount": 61.1
+    },
+    {
+      "adhyaya": 14,
+      "title": "अध्यायः १४",
+      "titleIast": "Adhyāyaḥ 14",
+      "totalVerses": 77,
+      "totalSyllables": 2476,
+      "traditionalGranthaCount": 77.4
+    },
+    {
+      "adhyaya": 15,
+      "title": "दीक्षाविधाने गुरुमाहात्म्यं",
+      "titleIast": "dīkṣāvidhāne gurumāhātmyaṃ",
+      "totalVerses": 151,
+      "totalSyllables": 2428,
+      "traditionalGranthaCount": 75.9
+    },
+    {
+      "adhyaya": 16,
+      "title": "अध्यायः १६",
+      "titleIast": "Adhyāyaḥ 16",
+      "totalVerses": 78,
+      "totalSyllables": 2503,
+      "traditionalGranthaCount": 78.2
+    },
+    {
+      "adhyaya": 17,
+      "title": "शिवदीक्षाविधानवर्णनं",
+      "titleIast": "śivadīkṣāvidhānavarṇanaṃ",
+      "totalVerses": 45,
+      "totalSyllables": 1445,
+      "traditionalGranthaCount": 45.2
+    },
+    {
+      "adhyaya": 18,
+      "title": "षडध्वशुद्ध्यादिकथनं",
+      "titleIast": "ṣaḍadhvaśuddhyādikathanaṃ",
+      "totalVerses": 63,
+      "totalSyllables": 2023,
+      "traditionalGranthaCount": 63.2
+    },
+    {
+      "adhyaya": 19,
+      "title": "अध्यायः १९",
+      "titleIast": "Adhyāyaḥ 19",
+      "totalVerses": 27,
+      "totalSyllables": 871,
+      "traditionalGranthaCount": 27.2
+    },
+    {
+      "adhyaya": 20,
+      "title": "अध्यायः २०",
+      "titleIast": "Adhyāyaḥ 20",
+      "totalVerses": 30,
+      "totalSyllables": 967,
+      "traditionalGranthaCount": 30.2
+    },
+    {
+      "adhyaya": 21,
+      "title": "नित्यनैमित्तिककर्मवर्णनं",
+      "titleIast": "nityanaimittikakarmavarṇanaṃ",
+      "totalVerses": 43,
+      "totalSyllables": 1404,
+      "traditionalGranthaCount": 43.9
+    },
+    {
+      "adhyaya": 22,
+      "title": "शिवशास्त्रोक्तनित्यनैमित्तिककर्मवर्णनं",
+      "titleIast": "śivaśāstroktanityanaimittikakarmavarṇanaṃ",
+      "totalVerses": 62,
+      "totalSyllables": 1990,
+      "traditionalGranthaCount": 62.2
+    },
+    {
+      "adhyaya": 23,
+      "title": "पूजाविधानव्याख्यानवर्णनं",
+      "titleIast": "pūjāvidhānavyākhyānavarṇanaṃ",
+      "totalVerses": 23,
+      "totalSyllables": 727,
+      "traditionalGranthaCount": 22.7
+    },
+    {
+      "adhyaya": 24,
+      "title": "शास्त्रोक्तशिवपूजनवर्णनं",
+      "titleIast": "śāstroktaśivapūjanavarṇanaṃ",
+      "totalVerses": 72,
+      "totalSyllables": 2311,
+      "traditionalGranthaCount": 72.2
+    },
+    {
+      "adhyaya": 25,
+      "title": "शिवशास्त्रोक्तपूजनवर्णनं",
+      "titleIast": "śivaśāstroktapūjanavarṇanaṃ",
+      "totalVerses": 65,
+      "totalSyllables": 2119,
+      "traditionalGranthaCount": 66.2
+    },
+    {
+      "adhyaya": 26,
+      "title": "सांगोपांगपूजाविधानवर्णनं",
+      "titleIast": "sāṃgopāṃgapūjāvidhānavarṇanaṃ",
+      "totalVerses": 35,
+      "totalSyllables": 1143,
+      "traditionalGranthaCount": 35.7
+    },
+    {
+      "adhyaya": 27,
+      "title": "अग्निकार्यवर्णनं",
+      "titleIast": "agnikāryavarṇanaṃ",
+      "totalVerses": 74,
+      "totalSyllables": 2392,
+      "traditionalGranthaCount": 74.8
+    },
+    {
+      "adhyaya": 28,
+      "title": "नित्यनैमित्तिकविधिवर्णनं",
+      "titleIast": "nityanaimittikavidhivarṇanaṃ",
+      "totalVerses": 35,
+      "totalSyllables": 1110,
+      "traditionalGranthaCount": 34.7
+    },
+    {
+      "adhyaya": 29,
+      "title": "काम्यकर्मवर्णनं",
+      "titleIast": "kāmyakarmavarṇanaṃ",
+      "totalVerses": 40,
+      "totalSyllables": 1277,
+      "traditionalGranthaCount": 39.9
+    },
+    {
+      "adhyaya": 30,
+      "title": "शैवानां काम्यकवर्णनं",
+      "titleIast": "śaivānāṃ kāmyakavarṇanaṃ",
+      "totalVerses": 103,
+      "totalSyllables": 3327,
+      "traditionalGranthaCount": 104.0
+    },
+    {
+      "adhyaya": 31,
+      "title": "शिवमहास्तोत्रवर्णनं",
+      "titleIast": "śivamahāstotravarṇanaṃ",
+      "totalVerses": 189,
+      "totalSyllables": 6119,
+      "traditionalGranthaCount": 191.2
+    },
+    {
+      "adhyaya": 32,
+      "title": "ऐहिकसिद्धिकर्मवर्णनं",
+      "titleIast": "aihikasiddhikarmavarṇanaṃ",
+      "totalVerses": 86,
+      "totalSyllables": 2775,
+      "traditionalGranthaCount": 86.7
+    },
+    {
+      "adhyaya": 33,
+      "title": "आमुष्मिककर्मविधिवर्णनं",
+      "titleIast": "āmuṣmikakarmavidhivarṇanaṃ",
+      "totalVerses": 18,
+      "totalSyllables": 599,
+      "traditionalGranthaCount": 18.7
+    },
+    {
+      "adhyaya": 34,
+      "title": "हरिविधिमोहवर्णनं",
+      "titleIast": "harividhimohavarṇanaṃ",
+      "totalVerses": 43,
+      "totalSyllables": 1380,
+      "traditionalGranthaCount": 43.1
+    },
+    {
+      "adhyaya": 35,
+      "title": "हरिविधिमोहनिवारणं",
+      "titleIast": "harividhimohanivāraṇaṃ",
+      "totalVerses": 85,
+      "totalSyllables": 2742,
+      "traditionalGranthaCount": 85.7
+    },
+    {
+      "adhyaya": 36,
+      "title": "प्रतिष्ठाविधिवर्णनं",
+      "titleIast": "pratiṣṭhāvidhivarṇanaṃ",
+      "totalVerses": 70,
+      "totalSyllables": 2268,
+      "traditionalGranthaCount": 70.9
+    },
+    {
+      "adhyaya": 37,
+      "title": "वायुनैमिषेयर्षिसंवादे उत्तरखण्डे योगगतिवर्णनं",
+      "titleIast": "vāyunaimiṣeyarṣisaṃvāde uttarakhaṇḍe yogagativarṇanaṃ",
+      "totalVerses": 67,
+      "totalSyllables": 2173,
+      "traditionalGranthaCount": 67.9
+    },
+    {
+      "adhyaya": 38,
+      "title": "योगगतौ विघ्नोत्पत्तिवर्णनं",
+      "titleIast": "yogagatau vighnotpattivarṇanaṃ",
+      "totalVerses": 159,
+      "totalSyllables": 2551,
+      "traditionalGranthaCount": 79.7
+    },
+    {
+      "adhyaya": 39,
+      "title": "शैवयोगवर्णनं",
+      "titleIast": "śaivayogavarṇanaṃ",
+      "totalVerses": 60,
+      "totalSyllables": 1959,
+      "traditionalGranthaCount": 61.2
+    },
+    {
+      "adhyaya": 40,
+      "title": "नैमिषर्षियात्रावर्णनं",
+      "titleIast": "naimiṣarṣiyātrāvarṇanaṃ",
+      "totalVerses": 49,
+      "totalSyllables": 1602,
+      "traditionalGranthaCount": 50.1
+    },
+    {
+      "adhyaya": 41,
+      "title": "व्यासोपदेशश्रीशिवमहापुराणमाहात्म्यवर्णनं",
+      "titleIast": "vyāsopadeśaśrīśivamahāpurāṇamāhātmyavarṇanaṃ",
+      "totalVerses": 51,
+      "totalSyllables": 1757,
+      "traditionalGranthaCount": 54.9
+    }
+  ]
+}

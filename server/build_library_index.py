@@ -321,6 +321,28 @@ if dbp_dir:
                 add('https://book.yugala.org' + path + '/' + quote(vid),
                     f'{label} {part}.{ch}.{number}', text + '\n' + v.get('transliteration', ''), 'verse', label)
 
+# Full Śrī Śiva Mahāpurāṇam (7 canonical Saṃhitās + Māhātmyam = 464 chapters)
+shv_dirs = [archive/'shiva_purana', project/'public/data/shiva_purana']
+shv_dir = next((d for d in shv_dirs if d.exists()), None)
+if shv_dir:
+    for file in sorted(shv_dir.glob('khanda_*/adhyaya_*.json')):
+        part = int(file.parent.name.split('_')[-1])
+        ch = int(file.stem.split('_')[-1])
+        data = json.loads(file.read_text())
+        rows = data.get('verses', [])
+        path = f'/shiva-purana/{part}/{ch}'
+        label = 'Śrī Śiva Mahāpurāṇam'
+        chapter(path, f'{label} {part}.{ch}', rows)
+        seen = {}
+        for i, v in enumerate(rows):
+            number = str(v.get('verse', i + 1))
+            seen[number] = seen.get(number, 0) + 1
+            vid = number if seen[number] == 1 else number + '~' + str(seen[number])
+            text = v.get('text', '')
+            if text:
+                add('https://book.yugala.org' + path + '/' + quote(vid),
+                    f'{label} {part}.{ch}.{number}', text + '\n' + v.get('transliteration', ''), 'verse', label)
+
 # Additional live archive books (Ṛgveda Saṃhitā, Īśāvāsya, Kaṭha, Upadeśāmṛta)
 for folder, slug, label in [
     ('rgveda', 'rgveda-sakala', 'Ṛgveda Saṃhitā'),

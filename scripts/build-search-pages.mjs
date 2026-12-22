@@ -39,6 +39,7 @@ const books = {
   ramayana: ['Śrīmad Vālmīki Rāmāyaṇa', 'श्रीमद्वाल्मीकीयरामायणम्', 'Valmiki Ramayana, Ramayan, Adikavya'],
   'srimad-bhagavatam': ['Śrīmad Bhāgavatam', 'श्रीमद्भागवतमहापुराणम्', 'Srimad Bhagavatam'],
   'devi-bhagavatam': ['Śrīmad Devī Bhāgavatam Mahāpurāṇam', 'श्रीमद्देवीभागवतमहापुराणम्', 'Devi Bhagavatam, Srimad Devi Bhagavatam, Devi Gita, Prakritikhanda'],
+  'shiva-purana': ['Śrī Śiva Mahāpurāṇam', 'शिवमहापुराणम्', 'Shiva Purana, Siva Purana, Shiva Mahapurana, Vidyeshvara, Rudra, Shatarudra, Kotirudra, Uma, Kailasa, Vayaviya'],
   'brahmavaivarta-purana': ['Brahma-vaivarta Mahāpurāṇa', 'श्रीब्रह्मवैवर्तमहापुराणम्', 'Brahma-vaivarta Purana'],
   'narada-purana': ['Śrī Nāradīya Mahāpurāṇa', 'श्रीनारदीयमहापुराणम्', 'Narada Purana'],
   'garga-samhita': ['Śrī Garga Saṃhitā', 'श्रीगर्गसंहिता', 'Garga Samhita'],
@@ -67,6 +68,7 @@ const BOOK_COVERS = {
   'ramayana': '/book-art/ramayana-cover.webp',
   'srimad-bhagavatam': '/book-art/srimad-bhagavatam-cover.webp',
   'devi-bhagavatam': '/book-art/devi-bhagavatam-cover.webp',
+  'shiva-purana': '/book-art/shiva-purana-cover.webp',
   'brahmavaivarta-purana': '/book-art/brahmavaivarta-purana-cover.webp',
   'narada-purana': '/book-art/narada-purana-cover.webp',
   'garga-samhita': '/book-art/garga-samhita-cover.webp',
@@ -201,6 +203,7 @@ const shelfBooks = [
   ['ramayana', 'Śrīmad Vālmīki Rāmāyaṇa', 'श्रीमद्वाल्मीकीयरामायणम्', 'इतिहासः · आदिकाव्यम्'],
   ['srimad-bhagavatam', 'Śrīmad Bhāgavatam', 'श्रीमद्भागवतमहापुराणम्', 'पुराणानि'],
   ['devi-bhagavatam', 'Śrīmad Devī Bhāgavatam Mahāpurāṇam', 'श्रीमद्देवीभागवतमहापुराणम्', 'पुराणानि'],
+  ['shiva-purana', 'Śrī Śiva Mahāpurāṇam', 'शिवमहापुराणम्', 'पुराणानि'],
   ['brahmavaivarta-purana', 'Brahma-vaivarta Purāṇa', 'श्रीब्रह्मवैवर्तमहापुराणम्', 'पुराणानि'],
   ['narada-purana', 'Śrī Nāradīya Purāṇa', 'श्रीनारदीयमहापुराणम्', 'पुराणानि'],
   ['padma-purana', 'Śrī Padma Purāṇa', 'श्रीपद्ममहापुराणम्', 'पुराणानि'],
@@ -762,6 +765,8 @@ async function originalVerses(book, section, chapter, searchRows, urlPrefix) {
     ? `brahmanda_purana/khanda_${section}`
     : book === 'devi-bhagavatam'
     ? `devi_bhagavatam/khanda_${section}`
+    : book === 'shiva-purana'
+    ? `shiva_purana/khanda_${section}`
     : book === 'vayu-purana'
     ? `vayu_purana/khanda_${section}`
     : book === 'ananga-manjari-samputika'
@@ -1874,6 +1879,7 @@ await writeFile('dist/llms.txt', `# Yugala Shastra — Sacred Sanskrit Scripture
 - [Śrīmad Vālmīki Rāmāyaṇa (6 Kāṇḍas, 534 Sargas, 18,262 Ślokas)](${origin}/ramayana)
 - [Śrīmad Bhāgavatam (12 Skandhas)](${origin}/srimad-bhagavatam)
 - [Śrīmad Devī Bhāgavatam Mahāpurāṇam (Yugala Edition · 12 Skandhas + Māhātmyam, 323 Adhyāyas, 18,992 Ślokas)](${origin}/devi-bhagavatam)
+- [Śrī Śiva Mahāpurāṇam (Yugala Edition · 7 Saṃhitās + Māhātmyam, 464 Adhyāyas, 24,721 Ślokas)](${origin}/shiva-purana)
 - [Śrī Padma Mahāpurāṇa (7 Khaṇḍas)](${origin}/padma-purana)
 - [Śrī Viṣṇu Mahāpurāṇam + Viṣṇudharmottara](${origin}/visnu-purana)
 - [Śrī Brahma-vaivarta Mahāpurāṇa](${origin}/brahmavaivarta-purana)

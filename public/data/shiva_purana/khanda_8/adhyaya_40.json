@@ -1,0 +1,517 @@
+{
+  "khanda": 8,
+  "adhyaya": 40,
+  "title": "व्याधेश्वरमाहात्म्ये शिवरात्रिव्रतमाहात्म्यवर्णनं",
+  "titleIast": "vyādheśvaramāhātmye śivarātrivratamāhātmyavarṇanaṃ",
+  "totalVerses": 101,
+  "totalSyllables": 3349,
+  "traditionalGranthaCount": 104.7,
+  "verses": [
+    {
+      "verse": "1",
+      "text": "ऋषय ऊचुः ॥\nसूत ते वचनं श्रुत्वा परानन्दं वयं गताः ॥\nविस्तरात्कथय प्रीत्या तदेव व्रतमुत्तमम् ॥ १ ॥",
+      "transliteration": "ṛṣaya ūcuḥ / / sūta te vacanaṃ śrutvā parānandaṃ vayaṃ gatāḥ / / vistarātkathaya prītyā tadeva vratamuttamam / / 1 / /"
+    },
+    {
+      "verse": "2",
+      "text": "कृतं पुरा तु केनेह सूतैतद्व्रतमुत्तमम् ॥\nकृत्वाप्यज्ञानतश्चैव प्राप्तं किं फलमुत्तमम् ॥ २ ॥",
+      "transliteration": "kṛtaṃ purā tu keneha sūtaitadvratamuttamam / / kṛtvāpyajñānataścaiva prāptaṃ kiṃ phalamuttamam / / 2 / /"
+    },
+    {
+      "verse": "3",
+      "text": "सूत उवाच ॥\nश्रूयतामृषयस्सर्वे कथयामि पुरातनम्॥\nइतिहासं निषादस्य सर्वपापप्रणाशनम् ॥ ३ ॥",
+      "transliteration": "sūta uvāca / / śrūyatāmṛṣayassarve kathayāmi purātanam / / itihāsaṃ niṣādasya sarvapāpapraṇāśanam / / 3 / /"
+    },
+    {
+      "verse": "4",
+      "text": "पुरा कश्चिद्वने भिल्लो नाम्ना ह्यासीद्गुरुद्रुहः॥\nकुटुम्बी बलवान्क्रूरः क्रूरकर्मपरायणः ॥ ४ ॥",
+      "transliteration": "purā kaścidvane bhillo nāmnā hyāsīdgurudruhaḥ / / kuṭumbī balavānkrūraḥ krūrakarmaparāyaṇaḥ / / 4 / /"
+    },
+    {
+      "verse": "5",
+      "text": "निरन्तरं वने गत्वा मृगान्हन्ति स्म नित्यशः ॥\nचौर्य्यं च विविधं तत्र करोति स्म वने वसन् ॥ ५ ॥",
+      "transliteration": "nirantaraṃ vane gatvā mṛgānhanti sma nityaśaḥ / / cauryyaṃ ca vividhaṃ tatra karoti sma vane vasan / / 5 / /"
+    },
+    {
+      "verse": "6",
+      "text": "बाल्यादारभ्य तेनेह कृतं किंचिच्छुभं नहि ॥\nमहान्कालो व्यतीयाय वने तस्य दुरात्मनः ॥ ६ ॥",
+      "transliteration": "bālyādārabhya teneha kṛtaṃ kiṃcicchubhaṃ nahi / / mahānkālo vyatīyāya vane tasya durātmanaḥ / / 6 / /"
+    },
+    {
+      "verse": "7",
+      "text": "कदाचिच्छिवरात्रिश्च प्राप्तासीत्तत्र शोभना ॥\nन दुरात्मा स्म जानाति महद्वननिवासकृत् ॥ ७ ॥",
+      "transliteration": "kadācicchivarātriśca prāptāsīttatra śobhanā / / na durātmā sma jānāti mahadvananivāsakṛt / / 7 / /"
+    },
+    {
+      "verse": "8",
+      "text": "एतस्मिन्समये भिल्लो मात्रा पित्रा स्त्रिया तथा॥\nप्रार्थितश्च क्षुधाऽविष्टैर्भक्ष्यं देहि वनेचर॥ ८ ॥",
+      "transliteration": "etasminsamaye bhillo mātrā pitrā striyā tathā / / prārthitaśca kṣudhā 'viṣṭairbhakṣyaṃ dehi vanecara / / 8 / /"
+    },
+    {
+      "verse": "9",
+      "text": "इति संप्रार्थितः सोऽपि धनुरादाय सत्वरम्॥\nजगाम मृगहिंसार्थं बभ्राम सकलं वनम्॥ ९ ॥",
+      "transliteration": "iti saṃprārthitaḥ so 'pi dhanurādāya satvaram / / jagāma mṛgahiṃsārthaṃ babhrāma sakalaṃ vanam / / 9 / /"
+    },
+    {
+      "verse": "10",
+      "text": "दैवयोगात्तदा तेन न प्राप्तं किंचिदेव हि॥\nअस्तप्राप्तस्तदा सूर्यस्स वै दुःखमुपागतः ॥ १० ॥",
+      "transliteration": "daivayogāttadā tena na prāptaṃ kiṃcideva hi / / astaprāptastadā sūryassa vai duḥkhamupāgataḥ / / 10 / /"
+    },
+    {
+      "verse": "11",
+      "text": "किं कर्तव्यं क्व गंतव्यं न प्राप्तं मेऽद्य किंचन॥\nबालाश्च ये गृहे तेषां किं पित्रोश्च भविष्यति ॥ ११ ॥",
+      "transliteration": "kiṃ kartavyaṃ kva gaṃtavyaṃ na prāptaṃ me 'dya kiṃcana / / bālāśca ye gṛhe teṣāṃ kiṃ pitrośca bhaviṣyati / / 11 / /"
+    },
+    {
+      "verse": "12",
+      "text": "मदीयं वै कलत्रं च तस्याः किंचिद्भविष्यति॥\nकिंचिद्गृहीत्वा हि मया गंतव्यं नान्यथा भवेत्॥ १२ ॥",
+      "transliteration": "madīyaṃ vai kalatraṃ ca tasyāḥ kiṃcidbhaviṣyati / / kiṃcidgṛhītvā hi mayā gaṃtavyaṃ nānyathā bhavet / / 12 / /"
+    },
+    {
+      "verse": "13",
+      "text": "इत्थं विचार्य स व्याधो जलाशय समीपगः॥\nजलावतरणं यत्र तत्र गत्वा स्वयं स्थितः ॥ १३ ॥",
+      "transliteration": "itthaṃ vicārya sa vyādho jalāśaya samīpagaḥ / / jalāvataraṇaṃ yatra tatra gatvā svayaṃ sthitaḥ / / 13 / /"
+    },
+    {
+      "verse": "14",
+      "text": "अवश्यमत्र कश्चिद्वै जीवश्चैवागमिष्यति॥\nतं हत्वा स्वगृहं प्रीत्या यास्यामि कृतकार्यकः ॥ १४ ॥",
+      "transliteration": "avaśyamatra kaścidvai jīvaścaivāgamiṣyati / / taṃ hatvā svagṛhaṃ prītyā yāsyāmi kṛtakāryakaḥ / / 14 / /"
+    },
+    {
+      "verse": "15",
+      "text": "इति मत्वा स वै वृक्षमेकं बिल्वेतिसंज्ञकम्॥\nसमारुह्य स्थितस्तत्र जलमादाय भिल्लकः ॥ १५ ॥",
+      "transliteration": "iti matvā sa vai vṛkṣamekaṃ bilvetisaṃjñakam / / samāruhya sthitastatra jalamādāya bhillakaḥ / / 15 / /"
+    },
+    {
+      "verse": "16",
+      "text": "कदा यास्यति कश्चिद्वै कदा हन्यामहं पुनः॥\nइति बुद्धिं समास्थाय स्थितोऽसौ क्षुत्तृषान्वितः ॥ १६ ॥",
+      "transliteration": "kadā yāsyati kaścidvai kadā hanyāmahaṃ punaḥ / / iti buddhiṃ samāsthāya sthito 'sau kṣuttṛṣānvitaḥ / / 16 / /"
+    },
+    {
+      "verse": "17",
+      "text": "तद्रात्रौ प्रथमे यामे मृगी त्वेका समागता ॥\nतृषार्ता चकिता सा च प्रोत्फालं कुर्वती तदा ॥ १७ ॥",
+      "transliteration": "tadrātrau prathame yāme mṛgī tvekā samāgatā / / tṛṣārtā cakitā sā ca protphālaṃ kurvatī tadā / / 17 / /"
+    },
+    {
+      "verse": "18",
+      "text": "तां दृष्ट्वा च तदा तेन तद्वधार्थमथो शरः ॥\nसंहृष्टेन द्रुतं विष्णो धनुषि स्वे हि संदधे ॥ १८ ॥",
+      "transliteration": "tāṃ dṛṣṭvā ca tadā tena tadvadhārthamatho śaraḥ / / saṃhṛṣṭena drutaṃ viṣṇo dhanuṣi sve hi saṃdadhe / / 18 / /"
+    },
+    {
+      "verse": "19",
+      "text": "इत्येवं कुर्वतस्तस्य जलं बिल्वदलानि च ॥\nपतितानि ह्यधस्तत्र शिवलिंगमभूत्ततः ॥ १९ ॥",
+      "transliteration": "ityevaṃ kurvatastasya jalaṃ bilvadalāni ca / / patitāni hyadhastatra śivaliṃgamabhūttataḥ / / 19 / /"
+    },
+    {
+      "verse": "20",
+      "text": "यामस्य प्रथमस्यैव पूजा जाता शिवस्य च ॥\nतन्महिम्ना हि तस्यैव पातकं गलितन्तदा ॥ २० ॥",
+      "transliteration": "yāmasya prathamasyaiva pūjā jātā śivasya ca / / tanmahimnā hi tasyaiva pātakaṃ galitantadā / / 20 / /"
+    },
+    {
+      "verse": "21",
+      "text": "तत्रत्यं चैव तच्छब्दं श्रुत्वा सा हरिणी भिया ॥\nव्याधं दृष्ट्वा व्याकुला हि वचनं चेदमब्रवीत्॥ २१ ॥",
+      "transliteration": "tatratyaṃ caiva tacchabdaṃ śrutvā sā hariṇī bhiyā / / vyādhaṃ dṛṣṭvā vyākulā hi vacanaṃ cedamabravīt / / 21 / /"
+    },
+    {
+      "verse": "22",
+      "text": "मृग्युवाच ॥\nकिं कर्तुमिच्छसि व्याध सत्यं वद ममाग्रतः ॥\nतच्छुत्वा हरिणीवाक्यं व्याधो वचनमब्रवीत् ॥ २२ ॥",
+      "transliteration": "mṛgyuvāca / / kiṃ kartumicchasi vyādha satyaṃ vada mamāgrataḥ / / tacchutvā hariṇīvākyaṃ vyādho vacanamabravīt / / 22 / /"
+    },
+    {
+      "verse": "23",
+      "text": "व्याध उवाच॥\nकुटुम्बं क्षुधितं मेऽद्य हत्वा त्वां तर्पयाम्यहम्॥\nदारुणं तद्वचश्श्रुत्वा दृष्ट्वा तं दुर्द्धरं खलम्॥ २३ ॥",
+      "transliteration": "vyādha uvāca / / kuṭumbaṃ kṣudhitaṃ me 'dya hatvā tvāṃ tarpayāmyaham / / dāruṇaṃ tadvacaśśrutvā dṛṣṭvā taṃ durddharaṃ khalam / / 23 / /"
+    },
+    {
+      "verse": "24",
+      "text": "किं करोमि क्व गच्छामि ह्युपायं रचयाम्यहम् ॥\nइत्थं विचार्यं सा तत्र वचनं चेदमब्रवीत् ॥ २४ ॥",
+      "transliteration": "kiṃ karomi kva gacchāmi hyupāyaṃ racayāmyaham / / itthaṃ vicāryaṃ sā tatra vacanaṃ cedamabravīt / / 24 / /"
+    },
+    {
+      "verse": "25",
+      "text": "मृग्युवाच ॥\nमन्मांसेन सुखं ते स्याद्देहस्यानर्थकारिणः ॥\nअधिकं किं महत्पुण्यं धन्याहं नात्र संशयः ॥ २५ ॥",
+      "transliteration": "mṛgyuvāca / / manmāṃsena sukhaṃ te syāddehasyānarthakāriṇaḥ / / adhikaṃ kiṃ mahatpuṇyaṃ dhanyāhaṃ nātra saṃśayaḥ / / 25 / /"
+    },
+    {
+      "verse": "26",
+      "text": "उपकारकरस्यैव यत्पुण्यं जायते त्विह ॥\nतत्पुण्यं शक्यते नैव वक्तुं वर्षशतैरपि ॥ २५ ॥",
+      "transliteration": "upakārakarasyaiva yatpuṇyaṃ jāyate tviha / / tatpuṇyaṃ śakyate naiva vaktuṃ varṣaśatairapi / / 25 / /"
+    },
+    {
+      "verse": "27",
+      "text": "परं तु शिशवो मेऽद्य वर्तंते स्वाश्रमेऽखिलाः ॥\nभगिन्यै तान्समर्प्यैव प्रायास्ये स्वामिनेऽथ वा ॥ २७ ॥",
+      "transliteration": "paraṃ tu śiśavo me 'dya vartaṃte svāśrame 'khilāḥ / / bhaginyai tānsamarpyaiva prāyāsye svāmine 'tha vā / / 27 / /"
+    },
+    {
+      "verse": "28",
+      "text": "न मे मिथ्यावचस्त्वं हि विजानीहि वनेचर ॥\nआयास्येह पुनश्चेह समीपं ते न संशयः ॥ २८ ॥",
+      "transliteration": "na me mithyāvacastvaṃ hi vijānīhi vanecara / / āyāsyeha punaśceha samīpaṃ te na saṃśayaḥ / / 28 / /"
+    },
+    {
+      "verse": "29",
+      "text": "स्थिता सत्येन धरणी सत्येनैव च वारिधिः ॥\nसत्येन जलधाराश्च सत्ये सर्वम्प्रतिष्ठितम् ॥ २९ ॥",
+      "transliteration": "sthitā satyena dharaṇī satyenaiva ca vāridhiḥ / / satyena jaladhārāśca satye sarvampratiṣṭhitam / / 29 / /"
+    },
+    {
+      "verse": "30",
+      "text": "सूत उवाच ॥\nइत्युक्तोऽपि तया व्याधो न मेने तद्वचो यदा॥\nतदा सुविस्मिता भीता वचनं साब्रवीत्पुनः ॥ ३० ॥",
+      "transliteration": "sūta uvāca / / ityukto 'pi tayā vyādho na mene tadvaco yadā / / tadā suvismitā bhītā vacanaṃ sābravītpunaḥ / / 30 / /"
+    },
+    {
+      "verse": "31",
+      "text": "मृग्युवाच ॥\nशृणु व्याध प्रवक्ष्यामि शपथं हि करोम्यहम् ॥\nआगच्छेयं यथा ते न समीपं स्वगृहाद्गता ॥ ३१ ॥",
+      "transliteration": "mṛgyuvāca / / śṛṇu vyādha pravakṣyāmi śapathaṃ hi karomyaham / / āgaccheyaṃ yathā te na samīpaṃ svagṛhādgatā / / 31 / /"
+    },
+    {
+      "verse": "32",
+      "text": "ब्राह्मणो वेदविक्रेता सन्ध्याहीनस्त्रिकालकम्॥\nस्त्रियस्स्वस्वामिनो ह्याज्ञां समुल्लंघ्य क्रियान्विताः ॥ ३२ ॥",
+      "transliteration": "brāhmaṇo vedavikretā sandhyāhīnastrikālakam / / striyassvasvāmino hyājñāṃ samullaṃghya kriyānvitāḥ / / 32 / /"
+    },
+    {
+      "verse": "33",
+      "text": "कृतघ्ने चैव यत्पापं तत्पापं विमुखे हरे ॥\nद्रोहिणश्चैव यत्पापं तत्पापं धर्मलंघने ॥ ३३ ॥",
+      "transliteration": "kṛtaghne caiva yatpāpaṃ tatpāpaṃ vimukhe hare / / drohiṇaścaiva yatpāpaṃ tatpāpaṃ dharmalaṃghane / / 33 / /"
+    },
+    {
+      "verse": "34",
+      "text": "विश्वासघातके तच्च तथा वै छलकर्तरि ॥\nतेन पापेन लिम्पामि यद्यहं नागमे पुनः ॥ ३४ ॥",
+      "transliteration": "viśvāsaghātake tacca tathā vai chalakartari / / tena pāpena limpāmi yadyahaṃ nāgame punaḥ / / 34 / /"
+    },
+    {
+      "verse": "35",
+      "text": "इत्याद्यनेकशपथान्मृगी कृत्वा स्थिता यदा ॥\nतदा व्याधस्य विश्वस्य गच्छेति गृहमब्रवीत् ॥ ३५ ॥",
+      "transliteration": "ityādyanekaśapathānmṛgī kṛtvā sthitā yadā / / tadā vyādhasya viśvasya gaccheti gṛhamabravīt / / 35 / /"
+    },
+    {
+      "verse": "36",
+      "text": "मृगी हृष्टाजलं पीत्वा गता स्वाश्रममण्डलम् ॥\nतावच्च प्रथमो यामस्तस्य निद्रां विना गतः ॥ ३६ ॥",
+      "transliteration": "mṛgī hṛṣṭājalaṃ pītvā gatā svāśramamaṇḍalam / / tāvacca prathamo yāmastasya nidrāṃ vinā gataḥ / / 36 / /"
+    },
+    {
+      "verse": "37",
+      "text": "तदीया भगिनी या वै मृगी च परिभाविता ॥\nतस्या मार्गं विचिन्वन्ती ह्याजगाम जलार्थिनी ॥ ३७ ॥",
+      "transliteration": "tadīyā bhaginī yā vai mṛgī ca paribhāvitā / / tasyā mārgaṃ vicinvantī hyājagāma jalārthinī / / 37 / /"
+    },
+    {
+      "verse": "38",
+      "text": "तां दृष्ट्वा च स्वयं भिल्लोऽकार्षीद्बाणस्य कर्षणम् ॥\nपूर्ववज्जलपत्राणि पतितानि शिवोपरि ॥ ३८ ॥",
+      "transliteration": "tāṃ dṛṣṭvā ca svayaṃ bhillo 'kārṣīdbāṇasya karṣaṇam / / pūrvavajjalapatrāṇi patitāni śivopari / / 38 / /"
+    },
+    {
+      "verse": "39",
+      "text": "यामस्य च द्वितीयस्य तेन शंभोर्महात्मनः ॥\nपूजा जाता प्रसंगेन व्याधस्य सुखदायिनी ॥ ३९ ॥",
+      "transliteration": "yāmasya ca dvitīyasya tena śaṃbhormahātmanaḥ / / pūjā jātā prasaṃgena vyādhasya sukhadāyinī / / 39 / /"
+    },
+    {
+      "verse": "40",
+      "text": "मृगी सा प्राह तं दृष्ट्वा किं करोषि वनेचर ॥\nपूर्ववत्कथितं तेन तच्छ्रुत्वाह मृगी पुनः ॥ ४० ॥",
+      "transliteration": "mṛgī sā prāha taṃ dṛṣṭvā kiṃ karoṣi vanecara / / pūrvavatkathitaṃ tena tacchrutvāha mṛgī punaḥ / / 40 / /"
+    },
+    {
+      "verse": "41",
+      "text": "मृग्युवाच ॥\nधन्याहं श्रूयतां व्याध सफलं देहधारणम् ॥\nअनित्येन शरीरेण ह्युपकारो भविष्यति ॥ ४१ ॥",
+      "transliteration": "mṛgyuvāca / / dhanyāhaṃ śrūyatāṃ vyādha saphalaṃ dehadhāraṇam / / anityena śarīreṇa hyupakāro bhaviṣyati / / 41 / /"
+    },
+    {
+      "verse": "42",
+      "text": "परन्तु मम बालाश्च गृहे तिष्ठन्ति चार्भकाः ॥\nभर्त्रे तांश्च समर्प्यैव ह्यागमिष्याम्यहं पुनः ॥ ४२ ॥",
+      "transliteration": "parantu mama bālāśca gṛhe tiṣṭhanti cārbhakāḥ / / bhartre tāṃśca samarpyaiva hyāgamiṣyāmyahaṃ punaḥ / / 42 / /"
+    },
+    {
+      "verse": "43",
+      "text": "व्याध उवाच ॥\nत्वया चोक्तं न मन्येहं हन्मि त्वां नात्र संशयः ॥\nतच्छुत्वा हरिणी प्राह शपथं कुर्वती हरे ॥ ४३ ॥",
+      "transliteration": "vyādha uvāca / / tvayā coktaṃ na manyehaṃ hanmi tvāṃ nātra saṃśayaḥ / / tacchutvā hariṇī prāha śapathaṃ kurvatī hare / / 43 / /"
+    },
+    {
+      "verse": "44",
+      "text": "मृग्युवाच ॥\nशृणु व्याध प्रवक्ष्यामि नागच्छेयं पुनर्यदि ॥\nवाचा विचलितो यस्तु सुकृतं तेन हारितम् ॥ ४४ ॥",
+      "transliteration": "mṛgyuvāca / / śṛṇu vyādha pravakṣyāmi nāgaccheyaṃ punaryadi / / vācā vicalito yastu sukṛtaṃ tena hāritam / / 44 / /"
+    },
+    {
+      "verse": "45",
+      "text": "परिणीता स्त्रियं हित्वा गच्छत्यन्यां च यः पुमान् ॥\nवेदधर्मं समुल्लंघ्य कल्पितेन च यो व्रजेत् ॥ ४५ ॥",
+      "transliteration": "pariṇītā striyaṃ hitvā gacchatyanyāṃ ca yaḥ pumān / / vedadharmaṃ samullaṃghya kalpitena ca yo vrajet / / 45 / /"
+    },
+    {
+      "verse": "46",
+      "text": "विष्णुभक्तिसमायुक्तः शिवनिन्दां करोति यः ॥\nपित्रोः क्षयाहमासाद्य शून्यं चैवाक्रमेदिह ॥ ४६ ॥",
+      "transliteration": "viṣṇubhaktisamāyuktaḥ śivanindāṃ karoti yaḥ / / pitroḥ kṣayāhamāsādya śūnyaṃ caivākramediha / / 46 / /"
+    },
+    {
+      "verse": "47",
+      "text": "कृत्वा च पारतापं हि करोति वचनं पुनः ॥\nतेन पापेन लिंपामि नागच्छेयं पुनर्यदि ॥ ४७ ॥",
+      "transliteration": "kṛtvā ca pāratāpaṃ hi karoti vacanaṃ punaḥ / / tena pāpena liṃpāmi nāgaccheyaṃ punaryadi / / 47 / /"
+    },
+    {
+      "verse": "48",
+      "text": "सूत उवाच ॥।\nइत्युक्तश्च तया व्याधो गच्छेत्याह मृगीं च सः ॥\nसा मृगी च जलं पीत्वा हृष्टाऽगच्छत्स्वमाश्रमम् ॥ ४८ ॥",
+      "transliteration": "sūta uvāca / / / ityuktaśca tayā vyādho gacchetyāha mṛgīṃ ca saḥ / / sā mṛgī ca jalaṃ pītvā hṛṣṭā 'gacchatsvamāśramam / / 48 / /"
+    },
+    {
+      "verse": "49",
+      "text": "तावद्द्वितीयो यामो वै तस्य निद्रां विना गतः ॥\nएतस्मिन्समये तत्र प्राप्ते यामे तृतीयके ॥ ४९ ॥",
+      "transliteration": "tāvaddvitīyo yāmo vai tasya nidrāṃ vinā gataḥ / / etasminsamaye tatra prāpte yāme tṛtīyake / / 49 / /"
+    },
+    {
+      "verse": "50",
+      "text": "ज्ञात्वा विलंबं चकितस्तदन्वेषणतत्परः ॥।\nतद्यामे मृगमद्राक्षीज्जलमार्गगतं ततः ॥ ५० ॥",
+      "transliteration": "jñātvā vilaṃbaṃ cakitastadanveṣaṇatatparaḥ / / / tadyāme mṛgamadrākṣījjalamārgagataṃ tataḥ / / 50 / /"
+    },
+    {
+      "verse": "51",
+      "text": "पुष्टं मृगं च तं दृष्ट्वा हृष्टो वनचरस्स वै ॥\nशरं धनुषि संधाय हन्तुं तं हि प्रचक्रमे ॥ ५१ ॥",
+      "transliteration": "puṣṭaṃ mṛgaṃ ca taṃ dṛṣṭvā hṛṣṭo vanacarassa vai / / śaraṃ dhanuṣi saṃdhāya hantuṃ taṃ hi pracakrame / / 51 / /"
+    },
+    {
+      "verse": "52",
+      "text": "तदैवं कुर्वतस्तस्य बिल्वपत्राणि कानिचित् ॥\nतत्प्रारब्धवशाद्विष्णो पतितानि शिवोपरि ॥ ५२ ॥",
+      "transliteration": "tadaivaṃ kurvatastasya bilvapatrāṇi kānicit / / tatprārabdhavaśādviṣṇo patitāni śivopari / / 52 / /"
+    },
+    {
+      "verse": "53",
+      "text": "तेन तृतीययामस्य तद्रात्रौ तस्य भाग्यतः ॥\nपूजा जाता शिवस्यैव कृपालुत्वं प्रदर्शितम् ॥ ५३ ॥",
+      "transliteration": "tena tṛtīyayāmasya tadrātrau tasya bhāgyataḥ / / pūjā jātā śivasyaiva kṛpālutvaṃ pradarśitam / / 53 / /"
+    },
+    {
+      "verse": "54",
+      "text": "श्रुत्वा तत्र च तं शब्दं किं करोषीति प्राह सः ॥\nकुटुम्बार्थमहं हन्मि त्वां व्याधश्चेति सोब्रवीत् ॥ ५४ ॥",
+      "transliteration": "śrutvā tatra ca taṃ śabdaṃ kiṃ karoṣīti prāha saḥ / / kuṭumbārthamahaṃ hanmi tvāṃ vyādhaśceti sobravīt / / 54 / /"
+    },
+    {
+      "verse": "55",
+      "text": "तच्छ्रुत्वा व्याधवचनं हरिणो हृष्टमानसः ॥\nद्रुतमेव च तं व्याधं वचनं चेदमब्रवीत् ॥ ५५ ॥",
+      "transliteration": "tacchrutvā vyādhavacanaṃ hariṇo hṛṣṭamānasaḥ / / drutameva ca taṃ vyādhaṃ vacanaṃ cedamabravīt / / 55 / /"
+    },
+    {
+      "verse": "56",
+      "text": "हरिण उवाच ॥\nधन्योहं पुष्टिमानद्य भवत्तृप्तिर्भविष्यति ॥\nयस्यांगं नोपकाराय तस्य सर्वं वृथा गतम् ॥ ५६ ॥",
+      "transliteration": "hariṇa uvāca / / dhanyohaṃ puṣṭimānadya bhavattṛptirbhaviṣyati / / yasyāṃgaṃ nopakārāya tasya sarvaṃ vṛthā gatam / / 56 / /"
+    },
+    {
+      "verse": "57",
+      "text": "यो वै सामर्थ्ययुक्तश्च नोपकारं करोति वै ॥\nतत्सामर्थ्यं भवेद्व्यर्थं परत्र नरकं व्रजेत् ॥ ५७ ॥",
+      "transliteration": "yo vai sāmarthyayuktaśca nopakāraṃ karoti vai / / tatsāmarthyaṃ bhavedvyarthaṃ paratra narakaṃ vrajet / / 57 / /"
+    },
+    {
+      "verse": "58",
+      "text": "परन्तु बालकान् स्वांश्च समर्प्य जननीं शिशून् ॥\nआश्वास्याप्यथ तान् सर्वानागमिष्याम्यहं पुनः ॥ ५८ ॥",
+      "transliteration": "parantu bālakān svāṃśca samarpya jananīṃ śiśūn / / āśvāsyāpyatha tān sarvānāgamiṣyāmyahaṃ punaḥ / / 58 / /"
+    },
+    {
+      "verse": "59",
+      "text": "इत्युक्तस्तेन स व्याधो विस्मितोतीव चेतसि ॥\nमनाक् शुद्धमनानष्टपापपुंजो वचोऽब्रवीत् ॥ ५९ ॥",
+      "transliteration": "ityuktastena sa vyādho vismitotīva cetasi / / manāk śuddhamanānaṣṭapāpapuṃjo vaco 'bravīt / / 59 / /"
+    },
+    {
+      "verse": "60",
+      "text": "व्याध उवाच ॥\nये ये समागताश्चात्र तेते सर्वे त्वया यथा ॥\nकथयित्वा गता ह्यत्र नायान्त्यद्यापि वंचकाः ॥ ६० ॥",
+      "transliteration": "vyādha uvāca / / ye ye samāgatāścātra tete sarve tvayā yathā / / kathayitvā gatā hyatra nāyāntyadyāpi vaṃcakāḥ / / 60 / /"
+    },
+    {
+      "verse": "61",
+      "text": "त्वं चापि संकटे प्राप्तो व्यलीकं च गमिष्यसि ॥\nमम सञ्जीवनं चाद्य भविष्यति कथं मृग ॥ ६१ ॥",
+      "transliteration": "tvaṃ cāpi saṃkaṭe prāpto vyalīkaṃ ca gamiṣyasi / / mama sañjīvanaṃ cādya bhaviṣyati kathaṃ mṛga / / 61 / /"
+    },
+    {
+      "verse": "62",
+      "text": "मृग उवाच ॥\nशृणु व्याध प्रवक्ष्यामि नानृतं विद्यते मयि ॥\nसत्येन सर्वं ब्रह्माण्डं तिष्ठत्येव चराचरम् ॥ ६२ ॥",
+      "transliteration": "mṛga uvāca / / śṛṇu vyādha pravakṣyāmi nānṛtaṃ vidyate mayi / / satyena sarvaṃ brahmāṇḍaṃ tiṣṭhatyeva carācaram / / 62 / /"
+    },
+    {
+      "verse": "63",
+      "text": "यस्य वाणी व्यलीका हि तत्पुण्यं गलितं क्षणात् ॥\nतथापि शृणु वै सत्यां प्रतिज्ञां मम भिल्लक ॥ ६३ ॥",
+      "transliteration": "yasya vāṇī vyalīkā hi tatpuṇyaṃ galitaṃ kṣaṇāt / / tathāpi śṛṇu vai satyāṃ pratijñāṃ mama bhillaka / / 63 / /"
+    },
+    {
+      "verse": "64",
+      "text": "सन्ध्यायां मैथुने घस्रे शिवरात्र्यां च भोजने ॥\nकूटसाक्ष्ये न्यासहारे संध्याहीने द्विजे तथा ॥ ६४ ॥",
+      "transliteration": "sandhyāyāṃ maithune ghasre śivarātryāṃ ca bhojane / / kūṭasākṣye nyāsahāre saṃdhyāhīne dvije tathā / / 64 / /"
+    },
+    {
+      "verse": "65",
+      "text": "शिवहीनं मुखं यस्य नोपकर्ता क्षमोऽपि सन् ॥\nपर्वणि श्रीफलस्यैव त्रोटनेऽभक्ष्यभक्षणे ॥ ६५ ॥",
+      "transliteration": "śivahīnaṃ mukhaṃ yasya nopakartā kṣamo 'pi san / / parvaṇi śrīphalasyaiva troṭane 'bhakṣyabhakṣaṇe / / 65 / /"
+    },
+    {
+      "verse": "66",
+      "text": "असंपूज्य शिवं भस्मरहितश्चान्नभुक् च यः ॥\nएतेषां पातकं मे स्यान्नागच्छेयं पुनर्यदि ॥ ६६ ॥",
+      "transliteration": "asaṃpūjya śivaṃ bhasmarahitaścānnabhuk ca yaḥ / / eteṣāṃ pātakaṃ me syānnāgaccheyaṃ punaryadi / / 66 / /"
+    },
+    {
+      "verse": "67",
+      "text": "शिव उवाच ॥\nइति श्रुत्वा वचस्तस्य गच्छ शीघ्रं समाव्रज ॥\nस व्याधेनैवमुक्तस्तु जलं पीत्वा गतो मृगः ॥ ६७ ॥",
+      "transliteration": "śiva uvāca / / iti śrutvā vacastasya gaccha śīghraṃ samāvraja / / sa vyādhenaivamuktastu jalaṃ pītvā gato mṛgaḥ / / 67 / /"
+    },
+    {
+      "verse": "68",
+      "text": "ते सर्वे मिलितास्तत्र स्वाश्रमे कृतसुप्रणाः ॥\nवृत्तांतं चैव तं सर्वं श्रुत्वा सम्यक् परस्परम्॥ ६८ ॥",
+      "transliteration": "te sarve militāstatra svāśrame kṛtasupraṇāḥ / / vṛttāṃtaṃ caiva taṃ sarvaṃ śrutvā samyak parasparam / / 68 / /"
+    },
+    {
+      "verse": "69",
+      "text": "गन्तव्यं निश्चयेनेति सत्यपाशेन यंत्रिताः ॥\nआश्वास्य बालकांस्तत्र गन्तुमुत्कण्ठितास्तदा ॥ ६९ ॥",
+      "transliteration": "gantavyaṃ niścayeneti satyapāśena yaṃtritāḥ / / āśvāsya bālakāṃstatra gantumutkaṇṭhitāstadā / / 69 / /"
+    },
+    {
+      "verse": "70",
+      "text": "मृगी ज्येष्ठा च या तत्र स्वामिनं वाक्यमब्रवीत् ॥\nत्वां विना बालका ह्यत्र कथं स्थास्यंति वै मृग ॥ ७० ॥",
+      "transliteration": "mṛgī jyeṣṭhā ca yā tatra svāminaṃ vākyamabravīt / / tvāṃ vinā bālakā hyatra kathaṃ sthāsyaṃti vai mṛga / / 70 / /"
+    },
+    {
+      "verse": "71",
+      "text": "प्रथमं तु मया तत्र प्रतिज्ञा च कृता प्रभो ॥\nतस्मान्मया च गन्तव्यं भवद्भ्यां स्थीयतामिह ॥ ७१ ॥",
+      "transliteration": "prathamaṃ tu mayā tatra pratijñā ca kṛtā prabho / / tasmānmayā ca gantavyaṃ bhavadbhyāṃ sthīyatāmiha / / 71 / /"
+    },
+    {
+      "verse": "72",
+      "text": "इति तद्वचनं श्रुत्वा कनिष्ठा वाक्यमब्रवीत् ॥\nअहं त्वत्सेविका चाद्य गच्छामि स्थीयतां त्वया॥ ७२ ॥",
+      "transliteration": "iti tadvacanaṃ śrutvā kaniṣṭhā vākyamabravīt / / ahaṃ tvatsevikā cādya gacchāmi sthīyatāṃ tvayā / / 72 / /"
+    },
+    {
+      "verse": "73",
+      "text": "तच्छ्रुत्वा च मृगः प्राह गम्यते तत्र वै मया ॥\nभवत्यौ तिष्ठतां चात्र मातृतः शिशुरक्षणम्॥ ७३ ॥",
+      "transliteration": "tacchrutvā ca mṛgaḥ prāha gamyate tatra vai mayā / / bhavatyau tiṣṭhatāṃ cātra mātṛtaḥ śiśurakṣaṇam / / 73 / /"
+    },
+    {
+      "verse": "74",
+      "text": "तत्स्वामिवचनं श्रुत्वा मेनाते तन्न धर्मतः ॥\nप्रोचुः प्रीत्या स्वभर्तारं वैधव्ये जीवितं च धिक् ॥ ७४ ॥",
+      "transliteration": "tatsvāmivacanaṃ śrutvā menāte tanna dharmataḥ / / procuḥ prītyā svabhartāraṃ vaidhavye jīvitaṃ ca dhik / / 74 / /"
+    },
+    {
+      "verse": "75",
+      "text": "बालानाश्वास्य तांस्तत्र समर्प्य सहवासिनः ॥\nगतास्ते सर्व एवाशु यत्रास्ते व्याधसत्तमः ॥ ७५ ॥",
+      "transliteration": "bālānāśvāsya tāṃstatra samarpya sahavāsinaḥ / / gatāste sarva evāśu yatrāste vyādhasattamaḥ / / 75 / /"
+    },
+    {
+      "verse": "76",
+      "text": "ते बाला अपि सर्वे वै विलोक्यानुसमागताः ॥\nएतेषां या गतिः स्याद्वै ह्यस्माकं सा भवत्विति ॥ ७६ ॥",
+      "transliteration": "te bālā api sarve vai vilokyānusamāgatāḥ / / eteṣāṃ yā gatiḥ syādvai hyasmākaṃ sā bhavatviti / / 76 / /"
+    },
+    {
+      "verse": "77",
+      "text": "तान् दृष्ट्वा हर्षितो व्याधो बाणं धनुषि संदधे ॥\nपुनश्च जलपत्राणि पतितानि शिवोपरि ॥ ७७ ॥",
+      "transliteration": "tān dṛṣṭvā harṣito vyādho bāṇaṃ dhanuṣi saṃdadhe / / punaśca jalapatrāṇi patitāni śivopari / / 77 / /"
+    },
+    {
+      "verse": "78",
+      "text": "तेन जाता चतुर्थस्य पूजा यामस्य वै शुभा ॥\nतस्य पापन्तदा सर्वं भस्मसादभवत् क्षणात् ॥ ७८ ॥",
+      "transliteration": "tena jātā caturthasya pūjā yāmasya vai śubhā / / tasya pāpantadā sarvaṃ bhasmasādabhavat kṣaṇāt / / 78 / /"
+    },
+    {
+      "verse": "79",
+      "text": "मृगी मृगी मृगश्चोचुश्शीघ्रं वै व्याधसत्तम ॥\nअस्माकं सार्थकं देहं कुरु त्वं हि कृपां कुरु ॥ ७९ ॥",
+      "transliteration": "mṛgī mṛgī mṛgaścocuśśīghraṃ vai vyādhasattama / / asmākaṃ sārthakaṃ dehaṃ kuru tvaṃ hi kṛpāṃ kuru / / 79 / /"
+    },
+    {
+      "verse": "80",
+      "text": "शिव उवाच ॥\nइति तेषां वचश्श्रुत्वा व्याधो विस्मयमागतः ॥\nशिवपूजाप्रभावेण ज्ञानं दुर्लभमाप्तवान् ॥ ८० ॥",
+      "transliteration": "śiva uvāca / / iti teṣāṃ vacaśśrutvā vyādho vismayamāgataḥ / / śivapūjāprabhāveṇa jñānaṃ durlabhamāptavān / / 80 / /"
+    },
+    {
+      "verse": "81",
+      "text": "एते धन्या मृगाश्चैव ज्ञानहीनास्सुसंमताः ॥\nस्वीयेनैव शरीरेण परोपकरणे रताः ॥ ८१ ॥",
+      "transliteration": "ete dhanyā mṛgāścaiva jñānahīnāssusaṃmatāḥ / / svīyenaiva śarīreṇa paropakaraṇe ratāḥ / / 81 / /"
+    },
+    {
+      "verse": "82",
+      "text": "मानुष्यं जन्म संप्राप्य साधितं किं मयाधुना ॥\nपरकायं च संपीड्य शरीरं पोषितं मया ॥ ८२ ॥",
+      "transliteration": "mānuṣyaṃ janma saṃprāpya sādhitaṃ kiṃ mayādhunā / / parakāyaṃ ca saṃpīḍya śarīraṃ poṣitaṃ mayā / / 82 / /"
+    },
+    {
+      "verse": "83",
+      "text": "कुटुम्बं पोषितं नित्यं कृत्वा पापान्यनेकशः ॥\nएवं पापानि हा कृत्वा का गतिर्मे भविष्यति ॥ २३ ॥",
+      "transliteration": "kuṭumbaṃ poṣitaṃ nityaṃ kṛtvā pāpānyanekaśaḥ / / evaṃ pāpāni hā kṛtvā kā gatirme bhaviṣyati / / 23 / /"
+    },
+    {
+      "verse": "84",
+      "text": "कां वा गतिं गमिष्यामि पातकं जन्मतः कृतम् ॥\nइदानीं चिंतयाम्येवं धिग्धिक् च जीवनं मम ॥ ८४ ॥",
+      "transliteration": "kāṃ vā gatiṃ gamiṣyāmi pātakaṃ janmataḥ kṛtam / / idānīṃ ciṃtayāmyevaṃ dhigdhik ca jīvanaṃ mama / / 84 / /"
+    },
+    {
+      "verse": "85",
+      "text": "इति ज्ञानं समापन्नो बाणं संवारयंस्तदा ॥\nगम्यतां च मृगश्रेष्ठा धन्याः स्थ इति चाब्रवीत् ॥ ८५ ॥",
+      "transliteration": "iti jñānaṃ samāpanno bāṇaṃ saṃvārayaṃstadā / / gamyatāṃ ca mṛgaśreṣṭhā dhanyāḥ stha iti cābravīt / / 85 / /"
+    },
+    {
+      "verse": "86",
+      "text": "शिव उवाच ॥\nइत्युक्ते च तदा तेन प्रसन्नश्शंकरस्तदा ॥\nपूजितं च स्वरूपं हि दर्शयामास संमतम् ॥ ८६ ॥",
+      "transliteration": "śiva uvāca / / ityukte ca tadā tena prasannaśśaṃkarastadā / / pūjitaṃ ca svarūpaṃ hi darśayāmāsa saṃmatam / / 86 / /"
+    },
+    {
+      "verse": "87",
+      "text": "संस्पृश्य कृपया शंभुस्तं व्याधं प्रीतितोऽब्रवीत् ॥\nवरं ब्रूहि प्रसन्नोऽस्मि व्रतेनानेन भिल्लक ॥ ८७ ॥",
+      "transliteration": "saṃspṛśya kṛpayā śaṃbhustaṃ vyādhaṃ prītito 'bravīt / / varaṃ brūhi prasanno 'smi vratenānena bhillaka / / 87 / /"
+    },
+    {
+      "verse": "88",
+      "text": "व्याधोऽपि शिवरूपं च दृष्ट्वा मुक्तोऽभवत्क्षणात्॥\nपपात शिवपादाग्रे सर्वं प्राप्तमिति बुवन् ॥ ८८ ॥",
+      "transliteration": "vyādho 'pi śivarūpaṃ ca dṛṣṭvā mukto 'bhavatkṣaṇāt / / papāta śivapādāgre sarvaṃ prāptamiti buvan / / 88 / /"
+    },
+    {
+      "verse": "89",
+      "text": "शिवोऽपि सुप्रन्नात्मा नाम दत्वा गुहेति च ॥\nविलोक्य तं कृपादृष्ट्या तस्मै दिव्यान्वरानदात् ॥।८९॥\nशिव उवाच ॥\nशृणु व्याधाद्य भोगांस्त्वं भुंक्ष्व दिव्यान्यथेप्सितान् ॥\nराजधानीं समाश्रित्य शृंगवेरपुरे पराम् ॥ ९० ॥",
+      "transliteration": "śivo 'pi suprannātmā nāma datvā guheti ca / / vilokya taṃ kṛpādṛṣṭyā tasmai divyānvarānadāt / / / 89 / / śiva uvāca / / śṛṇu vyādhādya bhogāṃstvaṃ bhuṃkṣva divyānyathepsitān / / rājadhānīṃ samāśritya śṛṃgaverapure parām / / 90 / /"
+    },
+    {
+      "verse": "90",
+      "text": "अनपाया वंशवृद्धिश्श्लाघनीयः सुरैरपि ॥\nगृहे रामस्तव व्याध समायास्यति निश्चितम् ॥ ९१ ॥",
+      "transliteration": "anapāyā vaṃśavṛddhiśślāghanīyaḥ surairapi / / gṛhe rāmastava vyādha samāyāsyati niścitam / / 91 / /"
+    },
+    {
+      "verse": "91",
+      "text": "करिष्यति त्वया मैत्री मद्भक्तस्नेहकारकः ॥\nमत्सेवासक्तचेतास्त्वं मुक्तिं यास्यसि दुर्लभाम् ॥ ९२ ॥",
+      "transliteration": "kariṣyati tvayā maitrī madbhaktasnehakārakaḥ / / matsevāsaktacetāstvaṃ muktiṃ yāsyasi durlabhām / / 92 / /"
+    },
+    {
+      "verse": "92",
+      "text": "एतस्मिन्नंतरे ते तु कृत्वा शंकरदर्शनम् ॥\nसर्वे प्रणम्य सन्मुक्तिं मृगयोनेः प्रपेदिरे ॥ ९३ ॥",
+      "transliteration": "etasminnaṃtare te tu kṛtvā śaṃkaradarśanam / / sarve praṇamya sanmuktiṃ mṛgayoneḥ prapedire / / 93 / /"
+    },
+    {
+      "verse": "93",
+      "text": "विमानं च समारुह्य दिव्यदेहा गतास्तदा ॥\nशिवदर्शनमात्रेण शापान्मुक्ता दिवं गताः ॥ ९४ ॥",
+      "transliteration": "vimānaṃ ca samāruhya divyadehā gatāstadā / / śivadarśanamātreṇa śāpānmuktā divaṃ gatāḥ / / 94 / /"
+    },
+    {
+      "verse": "94",
+      "text": "व्याधेश्वरः शिवो जातः पर्वते ह्यर्बुदाचले ॥\nदर्शनात्पूजनात्सद्यो भुक्तिमुक्तिप्रदायकः ॥ ९५ ॥",
+      "transliteration": "vyādheśvaraḥ śivo jātaḥ parvate hyarbudācale / / darśanātpūjanātsadyo bhuktimuktipradāyakaḥ / / 95 / /"
+    },
+    {
+      "verse": "95",
+      "text": "व्याधोपि तद्दिनान्नूनं भोगान्स सुरसत्तम ॥\nभुक्त्वा रामकृपां प्राप्य शिवसायुज्यमाप्तवान् ॥ ९६ ॥",
+      "transliteration": "vyādhopi taddinānnūnaṃ bhogānsa surasattama / / bhuktvā rāmakṛpāṃ prāpya śivasāyujyamāptavān / / 96 / /"
+    },
+    {
+      "verse": "96",
+      "text": "अज्ञानात्स व्रतञ्चैतत्कृत्वा सायुज्यमाप्तवान् ॥\nकिं पुनर्भक्तिसंपन्ना यान्ति तन्मयतां शुभाम्॥ ९७ ॥",
+      "transliteration": "ajñānātsa vratañcaitatkṛtvā sāyujyamāptavān / / kiṃ punarbhaktisaṃpannā yānti tanmayatāṃ śubhām / / 97 / /"
+    },
+    {
+      "verse": "97",
+      "text": "विचार्य्य सर्वशास्त्राणि धर्मांश्चैवाप्यनेकशः॥\nशिवरात्रिव्रतमिदं सर्वोत्कृष्टं प्रकीर्तितम्॥ ९८ ॥",
+      "transliteration": "vicāryya sarvaśāstrāṇi dharmāṃścaivāpyanekaśaḥ / / śivarātrivratamidaṃ sarvotkṛṣṭaṃ prakīrtitam / / 98 / /"
+    },
+    {
+      "verse": "98",
+      "text": "व्रतानि विविधान्यत्र तीर्थानि विविधानि च ॥\nदानानि च विचित्राणि मखाश्च विविधास्तथा ॥ ९९ ॥",
+      "transliteration": "vratāni vividhānyatra tīrthāni vividhāni ca / / dānāni ca vicitrāṇi makhāśca vividhāstathā / / 99 / /"
+    },
+    {
+      "verse": "99",
+      "text": "तपांसि विविधान्येव जपाश्चैवाप्य नेकशः ॥\nनैतेन समतां यान्ति शिवरात्रिव्रतेन च ॥ १०० ॥",
+      "transliteration": "tapāṃsi vividhānyeva japāścaivāpya nekaśaḥ / / naitena samatāṃ yānti śivarātrivratena ca / / 100 / /"
+    },
+    {
+      "verse": "100",
+      "text": "तस्माच्छुभतरं चैतत्कर्तव्यं हितमीप्सुभिः ॥\nशिवरात्रिव्रतन्दिव्यं भुक्ति मुक्तिप्रदं सदा ॥ १०१ ॥",
+      "transliteration": "tasmācchubhataraṃ caitatkartavyaṃ hitamīpsubhiḥ / / śivarātrivratandivyaṃ bhukti muktipradaṃ sadā / / 101 / /"
+    },
+    {
+      "verse": "101",
+      "text": "एतत्सर्वं समाख्यातं शिवरात्रिव्रतं शुभम् ॥\nव्रतराजेति विख्यातं किमन्यच्छ्रोतुमिच्छसि ॥ १०२ ॥",
+      "transliteration": "etatsarvaṃ samākhyātaṃ śivarātrivrataṃ śubham / / vratarājeti vikhyātaṃ kimanyacchrotumicchasi / / 102 / /"
+    }
+  ],
+  "colophon": "इति श्रीशिवमहापुराणे चतुर्थ्यां कोटिरुद्रसंहितायां व्याधेश्वरमाहात्म्ये शिवरात्रिव्रतमाहात्म्यवर्णनं नाम चत्वारिंशोऽध्यायः ॥"
+}

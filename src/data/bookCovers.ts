@@ -30,6 +30,12 @@ export const bookCovers: Record<string, { src: string; alt: string; width?: numb
     width: 864,
     height: 1152,
   },
+  'shiva-purana': {
+    src: '/book-art/shiva-purana-cover.webp',
+    alt: 'Śrī Śiva Mahāpurāṇam (शिवमहापुराणम्) — Yugala Edition golden manuscript cover featuring Bhagavān Śiva with crescent moon, cobra, triśūla-ḍamaru, and Nandi',
+    width: 864,
+    height: 1152,
+  },
   'brahmavaivarta-purana': { src: '/book-art/brahmavaivarta-purana-cover.webp', alt: 'Śrī Brahma-vaivarta Mahāpurāṇa — devotional cover with Śrī Rādhā and Śrī Kṛṣṇa in the lotus lake' },
   'narada-purana': {
     src: '/book-art/narada-purana-cover.webp',

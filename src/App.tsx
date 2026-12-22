@@ -198,7 +198,7 @@ export default function App() {
           if (!current) return;
           setLoadedAdhyayas(getAdhyayasForKhanda(selectedKhanda, selectedGrantha?.id));
         });
-    } else if (selectedGrantha?.id === 'srimad-bhagavatam' || selectedGrantha?.id === 'devi-bhagavatam' || selectedGrantha?.id === 'ramayana' || selectedGrantha?.id === 'brahmavaivarta-purana' || selectedGrantha?.id === 'narada-purana' || selectedGrantha?.id === 'garga-samhita' || selectedGrantha?.id === 'brahma-samhita' || selectedGrantha?.id === 'gita-govinda' || selectedGrantha?.id === 'lalita-madhava' || selectedGrantha?.id === 'madhava-mahotsava' || isMirabaiCollection(selectedGrantha?.id) || selectedGrantha?.id === 'padma-purana' || selectedGrantha?.id === 'visnu-purana' || selectedGrantha?.id === 'vishnudharma' || selectedGrantha?.id === 'brahma-purana' || selectedGrantha?.id === 'matsya-purana' || selectedGrantha?.id === 'brahmanda-purana' || selectedGrantha?.id === 'vayu-purana' || selectedGrantha?.id === 'ananga-manjari-samputika' || selectedGrantha?.id === 'caitanya-caritamrta' || selectedGrantha?.id === 'kalisantaranopanisad' || selectedGrantha?.id === 'isavasya-up' || selectedGrantha?.id === 'katha-up' || selectedGrantha?.id === 'upadesamrta' || isKalisantaranaYajurvedaSection(selectedGrantha?.id, selectedKhanda.id) || isRgvedaSamhitaSection(selectedGrantha?.id, selectedKhanda.id)) {
+    } else if (selectedGrantha?.id === 'srimad-bhagavatam' || selectedGrantha?.id === 'devi-bhagavatam' || selectedGrantha?.id === 'shiva-purana' || selectedGrantha?.id === 'ramayana' || selectedGrantha?.id === 'brahmavaivarta-purana' || selectedGrantha?.id === 'narada-purana' || selectedGrantha?.id === 'garga-samhita' || selectedGrantha?.id === 'brahma-samhita' || selectedGrantha?.id === 'gita-govinda' || selectedGrantha?.id === 'lalita-madhava' || selectedGrantha?.id === 'madhava-mahotsava' || isMirabaiCollection(selectedGrantha?.id) || selectedGrantha?.id === 'padma-purana' || selectedGrantha?.id === 'visnu-purana' || selectedGrantha?.id === 'vishnudharma' || selectedGrantha?.id === 'brahma-purana' || selectedGrantha?.id === 'matsya-purana' || selectedGrantha?.id === 'brahmanda-purana' || selectedGrantha?.id === 'vayu-purana' || selectedGrantha?.id === 'ananga-manjari-samputika' || selectedGrantha?.id === 'caitanya-caritamrta' || selectedGrantha?.id === 'kalisantaranopanisad' || selectedGrantha?.id === 'isavasya-up' || selectedGrantha?.id === 'katha-up' || selectedGrantha?.id === 'upadesamrta' || isKalisantaranaYajurvedaSection(selectedGrantha?.id, selectedKhanda.id) || isRgvedaSamhitaSection(selectedGrantha?.id, selectedKhanda.id)) {
       const partId = selectedKhanda.id || 1;
       const summaryUrl = selectedGrantha.id === 'srimad-bhagavatam'
         ? `/data/bhagavatam/skandha_${partId}_summary.json`
@@ -250,6 +250,8 @@ export default function App() {
         ? `/data/brahmanda_purana/khanda_${partId}_summary.json`
         : selectedGrantha.id === 'devi-bhagavatam'
         ? `/data/devi_bhagavatam/khanda_${partId}_summary.json`
+        : selectedGrantha.id === 'shiva-purana'
+        ? `/data/shiva_purana/khanda_${partId}_summary.json`
         : selectedGrantha.id === 'vayu-purana'
         ? `/data/vayu_purana/khanda_${partId}_summary.json`
         : `/data/vishnudharma/khanda_${partId}_summary.json`;
@@ -296,7 +298,7 @@ export default function App() {
     const part = selectedKhanda.id;
 
     async function loadVerses(): Promise<Verse[]> {
-      if (book !== 'mahabharata' && book !== 'ramayana' && book !== harivamshaId && book !== 'srimad-bhagavatam' && book !== 'devi-bhagavatam' && book !== 'brahmavaivarta-purana' && book !== 'narada-purana' && book !== 'garga-samhita' && book !== 'brahma-samhita' && book !== 'gita-govinda' && book !== 'lalita-madhava' && book !== 'madhava-mahotsava' && !isMirabaiCollection(book) && book !== 'padma-purana' && book !== 'visnu-purana' && book !== 'vishnudharma' && book !== 'brahma-purana' && book !== 'matsya-purana' && book !== 'brahmanda-purana' && book !== 'vayu-purana' && book !== 'ananga-manjari-samputika' && book !== 'caitanya-caritamrta' && book !== 'kalisantaranopanisad' && book !== 'isavasya-up' && book !== 'katha-up' && book !== 'upadesamrta' && !isKalisantaranaYajurvedaSection(book, part) && !isRgvedaSamhitaSection(book, part)) {
+      if (book !== 'mahabharata' && book !== 'ramayana' && book !== harivamshaId && book !== 'srimad-bhagavatam' && book !== 'devi-bhagavatam' && book !== 'shiva-purana' && book !== 'brahmavaivarta-purana' && book !== 'narada-purana' && book !== 'garga-samhita' && book !== 'brahma-samhita' && book !== 'gita-govinda' && book !== 'lalita-madhava' && book !== 'madhava-mahotsava' && !isMirabaiCollection(book) && book !== 'padma-purana' && book !== 'visnu-purana' && book !== 'vishnudharma' && book !== 'brahma-purana' && book !== 'matsya-purana' && book !== 'brahmanda-purana' && book !== 'vayu-purana' && book !== 'ananga-manjari-samputika' && book !== 'caitanya-caritamrta' && book !== 'kalisantaranopanisad' && book !== 'isavasya-up' && book !== 'katha-up' && book !== 'upadesamrta' && !isKalisantaranaYajurvedaSection(book, part) && !isRgvedaSamhitaSection(book, part)) {
         return getVersesForAdhyaya(book, part, selectedAdhyaya);
       }
 
@@ -341,6 +343,8 @@ export default function App() {
         ? `brahmanda_purana/khanda_${part}`
         : book === 'devi-bhagavatam'
         ? `devi_bhagavatam/khanda_${part}`
+        : book === 'shiva-purana'
+        ? `shiva_purana/khanda_${part}`
         : book === 'vayu-purana'
         ? `vayu_purana/khanda_${part}`
         : book === 'ananga-manjari-samputika'
