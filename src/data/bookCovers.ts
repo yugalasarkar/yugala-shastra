@@ -67,6 +67,12 @@ export const bookCovers: Record<string, { src: string; alt: string; width?: numb
     width: 864,
     height: 1152,
   },
+  'brahmanda-purana': {
+    src: '/book-art/brahmanda-purana-cover.webp',
+    alt: 'Śrī Brahmāṇḍa Mahāpurāṇam (श्रीब्रह्माण्डपुराणम्) — Yugala Edition golden manuscript cover featuring Śrī Lakṣmī-Nārāyaṇa',
+    width: 864,
+    height: 1152,
+  },
   'ananga-manjari-samputika': {
     src: '/book-art/ananga-manjari-samputika-cover.webp?v=2',
     alt: 'Śrī-Śrī Anaṅga-Mañjarī-Sampuṭikā (श्रीअनङ्गमञ्जरी सम्पुटिका) — illuminated emerald-and-gold book cover depicting Śrīmatī Rādhārāṇī holding her vīṇā beside Śrī Kṛṣṇa beneath red blossoms by a lotus pond',

@@ -97,6 +97,14 @@ const ALL_EDITIONS: ShelfEdition[] = [
     verses: '१४,००० श्लोकाः · २९१ अध्यायाः',
   },
   {
+    id: 'brahmanda-purana',
+    category: 'purana',
+    categoryLabel: 'पुराणानि',
+    nameSa: 'श्रीब्रह्माण्डपुराणम्',
+    nameEn: 'Śrī Brahmāṇḍa Mahāpurāṇam',
+    verses: '१३,६४१ श्लोकाः · १५६ अध्यायाः',
+  },
+  {
     id: vayuId,
     category: 'purana',
     categoryLabel: 'पुराणानि',

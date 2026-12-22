@@ -22,6 +22,7 @@ const names: Record<string, string> = {
   'vishnudharma': 'Śrī Viṣṇudharmāḥ',
   'brahma-purana': 'Brahma Mahāpurāṇam',
   'matsya-purana': 'Matsya Mahāpurāṇam',
+  'brahmanda-purana': 'Brahmāṇḍa Mahāpurāṇam',
   'kalisantaranopanisad': 'Śrī Kalisantaraṇopaniṣad',
   [vayuId]: 'Vāyu Purāṇa',
   [lakshmiId]: 'Lakṣmī Tantra',
@@ -50,6 +51,7 @@ const aliases: Record<string, string[]> = {
   'vishnudharma': ['Vishnudharma', 'Vishnudharmah', 'Visnudharma', 'Viṣṇudharma', 'Viṣṇudharmāḥ', 'विष्णुधर्मः', 'विष्णुधर्माः', 'श्रीविष्णुधर्माः'],
   'brahma-purana': ['Brahma Purana', 'Brahma Mahapurana', 'Brahma Purāṇa', 'Brahma Mahāpurāṇam', 'Adibrahma', 'Adi Brahma Purana', 'BrP', 'ब्रह्मपुराणम्', 'श्रीब्रह्ममहापुराणम्', 'ब्रह्ममहापुराणम्', 'आदिब्राह्मम्', 'गौतमीमाहात्म्यम्'],
   'matsya-purana': ['Matsya Purana', 'Matsya Mahapurana', 'Matsya Purāṇa', 'Matsya Mahāpurāṇam', 'Matsya', 'MP', 'मत्स्यपुराणम्', 'श्रीमत्स्यमहापुराणम्', 'मत्स्यमहापुराणम्'],
+  'brahmanda-purana': ['Brahmanda Purana', 'Brahmanda Mahapurana', 'Brahmāṇḍa Purāṇa', 'Brahmāṇḍa Mahāpurāṇam', 'Brahmanda', 'BndP', 'ब्रह्माण्डपुराणम्', 'श्रीब्रह्माण्डपुराणम्', 'ब्रह्माण्डमहापुराणम्', 'ललितोपाख्यानम्'],
   'kalisantaranopanisad': ['Kalisantaranopanisad', 'Kalisantaraṇopaniṣad', 'Kalisantarana Upanishad', 'Kali Santarana Upanisad', 'कलिसन्तरणोपनिषत्', 'कलिसन्तरणोपनिषद्', 'श्रीकलिसन्तरणोपनिषत्'],
   [harivamshaId]: ['Harivamsa', 'Harivamsha', 'Harivamshaparva', 'Harivamsha Purana', 'Harivansh'],
 };

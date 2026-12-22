@@ -19,7 +19,7 @@ export function chapterResources(l: LibraryLocation) {
   const path = libraryPath({ ...l, verse: undefined });
   const image = chapterIllustration(l);
   const art = image?.src.startsWith('/chapter-art/') ? [image.src] : [];
-  if (l.bookId === "mahabharata" || l.bookId === "ramayana" || l.bookId === "harivamsa-purana" || l.bookId === "srimad-bhagavatam" || l.bookId === "brahmavaivarta-purana" || l.bookId === "narada-purana" || l.bookId === "garga-samhita" || l.bookId === "brahma-samhita" || l.bookId === "gita-govinda" || l.bookId === "lalita-madhava" || l.bookId === "madhava-mahotsava" || l.bookId === "padma-purana" || l.bookId === "visnu-purana" || l.bookId === "vishnudharma" || l.bookId === "brahma-purana" || l.bookId === "matsya-purana" || l.bookId === "vayu-purana" || l.bookId === "ananga-manjari-samputika" || l.bookId === "caitanya-caritamrta" || l.bookId === "kalisantaranopanisad" || l.bookId === "katha-up" || isKalisantaranaYajurvedaSection(l.bookId, l.khandaId) || isRgvedaSamhitaSection(l.bookId, l.khandaId)) {
+  if (l.bookId === "mahabharata" || l.bookId === "ramayana" || l.bookId === "harivamsa-purana" || l.bookId === "srimad-bhagavatam" || l.bookId === "brahmavaivarta-purana" || l.bookId === "narada-purana" || l.bookId === "garga-samhita" || l.bookId === "brahma-samhita" || l.bookId === "gita-govinda" || l.bookId === "lalita-madhava" || l.bookId === "madhava-mahotsava" || l.bookId === "padma-purana" || l.bookId === "visnu-purana" || l.bookId === "vishnudharma" || l.bookId === "brahma-purana" || l.bookId === "matsya-purana" || l.bookId === "brahmanda-purana" || l.bookId === "vayu-purana" || l.bookId === "ananga-manjari-samputika" || l.bookId === "caitanya-caritamrta" || l.bookId === "kalisantaranopanisad" || l.bookId === "katha-up" || isKalisantaranaYajurvedaSection(l.bookId, l.khandaId) || isRgvedaSamhitaSection(l.bookId, l.khandaId)) {
     const folder =
       l.bookId === "mahabharata"
         ? "mahabharata/parva_"
@@ -51,6 +51,8 @@ export function chapterResources(l: LibraryLocation) {
         ? "brahma_purana/khanda_"
         : l.bookId === "matsya-purana"
         ? "matsya_purana/khanda_"
+        : l.bookId === "brahmanda-purana"
+        ? "brahmanda_purana/khanda_"
         : l.bookId === "vayu-purana"
         ? "vayu_purana/khanda_"
         : l.bookId === "ananga-manjari-samputika"

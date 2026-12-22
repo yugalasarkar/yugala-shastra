@@ -1,0 +1,603 @@
+{
+  "khanda": 2,
+  "khandaName": "मध्यभागः — उपोद्घातपादः (७४ अध्यायाः)",
+  "khandaIast": "Madhyabhāgaḥ — Upodghātapāda (74 Adhyāyas)",
+  "totalAdhyayas": 74,
+  "totalVerses": 5780,
+  "totalSyllables": 192287,
+  "traditionalGranthaCount": 6009.0,
+  "adhyayas": [
+    {
+      "adhyaya": 1,
+      "title": "ऋषिसर्गवर्णनं",
+      "titleIast": "ṛṣisargavarṇanaṃ",
+      "totalVerses": 125,
+      "summary": "ऋषिसर्गवर्णनं · १२५ श्लोकाः",
+      "colophon": "॥ इति श्रीब्रह्माण्डे महापुराणे वायुप्रोक्ते मध्यभागे तृतीय उपोद्घातपादे ऋषिसर्गवर्णनं नाम प्रथमोऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 2,
+      "title": "प्रजापतिवंशानुकीर्त्तनं",
+      "titleIast": "prajāpativaṃśānukīrttanaṃ",
+      "totalVerses": 32,
+      "summary": "प्रजापतिवंशानुकीर्त्तनं · ३२ श्लोकाः",
+      "colophon": "॥ इति श्रीब्रह्माण्डे महापुराणे वायुप्रोक्ते मध्यभागे तृतीय उपोद्घातपादे प्रजापतिवंशानुकीर्त्तनं नाम द्वितीयोऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 3,
+      "title": "स्वयंभूत्रैगुण्यस्वरूपवर्णनं",
+      "titleIast": "svayaṃbhūtraiguṇyasvarūpavarṇanaṃ",
+      "totalVerses": 129,
+      "summary": "स्वयंभूत्रैगुण्यस्वरूपवर्णनं · १२९ श्लोकाः",
+      "colophon": "॥ इति श्रीब्रह्माण्डे महापुराणे वायुप्रोक्ते मध्यभागे तृतीय उपोद्घातपादे स्वयंभूत्रैगुण्यस्वरूपवर्णनं नाम तृतीयोऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 4,
+      "title": "अध्यायः ४",
+      "titleIast": "adhyāyaḥ 4",
+      "totalVerses": 36,
+      "summary": "अध्यायः ४ · ३६ श्लोकाः",
+      "colophon": ""
+    },
+    {
+      "adhyaya": 5,
+      "title": "अध्यायः ५",
+      "titleIast": "adhyāyaḥ 5",
+      "totalVerses": 106,
+      "summary": "अध्यायः ५ · १०६ श्लोकाः",
+      "colophon": "॥ इति श्रीब्रह्माण्डे महापुराणे वायुप्रोक्ते मध्यमभागे तृतीय उपोद्घातपादे ॥"
+    },
+    {
+      "adhyaya": 6,
+      "title": "दनुवंशकीर्त्तनं",
+      "titleIast": "danuvaṃśakīrttanaṃ",
+      "totalVerses": 39,
+      "summary": "दनुवंशकीर्त्तनं · ३९ श्लोकाः",
+      "colophon": "॥ इति श्रीब्रह्माण्डे महापुराणे वायुप्रोक्ते मध्यमभागे तृतीय उपोद्घातपादे दनुवंशकीर्त्तनं नाम षष्ठोऽध्याय ॥"
+    },
+    {
+      "adhyaya": 7,
+      "title": "काश्यपेयवर्णनं",
+      "titleIast": "kāśyapeyavarṇanaṃ",
+      "totalVerses": 477,
+      "summary": "काश्यपेयवर्णनं · ४७७ श्लोकाः",
+      "colophon": "॥ इति श्रीब्रह्माण्डे महापुराणे वायुप्रोक्ते मध्यभागे तृतीय उपोद्घातपादे काश्यपेयवर्णनं नाम सप्तमोऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 8,
+      "title": "अध्यायः ८",
+      "titleIast": "adhyāyaḥ 8",
+      "totalVerses": 102,
+      "summary": "अध्यायः ८ · १०२ श्लोकाः",
+      "colophon": ""
+    },
+    {
+      "adhyaya": 9,
+      "title": "अध्यायः ९",
+      "titleIast": "adhyāyaḥ 9",
+      "totalVerses": 75,
+      "summary": "अध्यायः ९ · ७५ श्लोकाः",
+      "colophon": ""
+    },
+    {
+      "adhyaya": 10,
+      "title": "अध्यायः १०",
+      "titleIast": "adhyāyaḥ 10",
+      "totalVerses": 118,
+      "summary": "अध्यायः १० · ११८ श्लोकाः",
+      "colophon": ""
+    },
+    {
+      "adhyaya": 11,
+      "title": "समिद्वर्णन",
+      "titleIast": "samidvarṇana",
+      "totalVerses": 116,
+      "summary": "समिद्वर्णन · ११६ श्लोकाः",
+      "colophon": "॥ इति श्रीब्रह्माण्डे महापुराणे वायुप्रोक्ते मध्यभागे तृतीये उपोद्घातपादे श्राद्धकल्पे समिद्वर्णन नामैकादशोऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 12,
+      "title": "अध्यायः १२",
+      "titleIast": "adhyāyaḥ 12",
+      "totalVerses": 44,
+      "summary": "अध्यायः १२ · ४४ श्लोकाः",
+      "colophon": "॥ इति श्रीब्रह्माण्डे महापुराणे वायुप्रोक्ते मध्यभागे तृतीये उपोद्घातपादे श्राद्धकल्पे द्वादशोऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 13,
+      "title": "अध्यायः १३",
+      "titleIast": "adhyāyaḥ 13",
+      "totalVerses": 142,
+      "summary": "अध्यायः १३ · १४२ श्लोकाः",
+      "colophon": ""
+    },
+    {
+      "adhyaya": 14,
+      "title": "अध्यायः १४",
+      "titleIast": "adhyāyaḥ 14",
+      "totalVerses": 116,
+      "summary": "अध्यायः १४ · ११६ श्लोकाः",
+      "colophon": ""
+    },
+    {
+      "adhyaya": 15,
+      "title": "अध्यायः १५",
+      "titleIast": "adhyāyaḥ 15",
+      "totalVerses": 67,
+      "summary": "अध्यायः १५ · ६७ श्लोकाः",
+      "colophon": ""
+    },
+    {
+      "adhyaya": 16,
+      "title": "दानप्रशंसा",
+      "titleIast": "dānapraśaṃsā",
+      "totalVerses": 59,
+      "summary": "दानप्रशंसा · ५९ श्लोकाः",
+      "colophon": "॥ इति श्रीब्रह्माण्डे महापुराणे वायुप्रोक्ते मध्यभागे तृतीय उपोद्घातपादे श्राद्धकल्पे दानप्रशंसा नाम षोडशोऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 17,
+      "title": "तिथिश्राद्धवर्णनं",
+      "titleIast": "tithiśrāddhavarṇanaṃ",
+      "totalVerses": 22,
+      "summary": "तिथिश्राद्धवर्णनं · २२ श्लोकाः",
+      "colophon": "॥ इति श्रीब्रह्माण्डे महापुराणे वायुप्रोक्ते मध्यभागे तृतीय उपोद्घातपादे श्राद्धकल्पे तिथिश्राद्धवर्णनं नाम सप्तदशोऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 18,
+      "title": "अध्यायः १८",
+      "titleIast": "adhyāyaḥ 18",
+      "totalVerses": 15,
+      "summary": "अध्यायः १८ · १५ श्लोकाः",
+      "colophon": ""
+    },
+    {
+      "adhyaya": 19,
+      "title": "ब्रह्मणपरीक्षा",
+      "titleIast": "brahmaṇaparīkṣā",
+      "totalVerses": 72,
+      "summary": "ब्रह्मणपरीक्षा · ७२ श्लोकाः",
+      "colophon": "॥ इति श्रीब्रह्माण्डे महापुराणे वायुप्रोक्ते मध्यभागे तृतीय उपोद्घातपादे श्राद्धकल्पे ब्रह्मणपरीक्षा नाम एकोनविंशोऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 20,
+      "title": "श्राद्धकल्पो",
+      "titleIast": "śrāddhakalpo",
+      "totalVerses": 23,
+      "summary": "श्राद्धकल्पो · २३ श्लोकाः",
+      "colophon": "॥ इति श्रीब्रह्माण्डे महापुराणे वायुप्रोक्ते मध्यभागे तृतीय उपोद्घातपादे श्राद्धकल्पो नाम विंशतितमोऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 21,
+      "title": "अध्यायः २१",
+      "titleIast": "adhyāyaḥ 21",
+      "totalVerses": 79,
+      "summary": "अध्यायः २१ · ७९ श्लोकाः",
+      "colophon": ""
+    },
+    {
+      "adhyaya": 22,
+      "title": "अध्यायः २२",
+      "titleIast": "adhyāyaḥ 22",
+      "totalVerses": 81,
+      "summary": "अध्यायः २२ · ८१ श्लोकाः",
+      "colophon": ""
+    },
+    {
+      "adhyaya": 23,
+      "title": "त्रयो",
+      "titleIast": "trayo",
+      "totalVerses": 81,
+      "summary": "त्रयो · ८१ श्लोकाः",
+      "colophon": "॥ इति श्रीब्रह्माण्डे महापुराणे वायुप्रोक्ते मध्यभागे तृतीय उपोद्घातपादे त्रयोविंशतितमोऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 24,
+      "title": "अध्यायः २४",
+      "titleIast": "adhyāyaḥ 24",
+      "totalVerses": 88,
+      "summary": "अध्यायः २४ · ८८ श्लोकाः",
+      "colophon": ""
+    },
+    {
+      "adhyaya": 25,
+      "title": "अध्यायः २५",
+      "titleIast": "adhyāyaḥ 25",
+      "totalVerses": 91,
+      "summary": "अध्यायः २५ · ९१ श्लोकाः",
+      "colophon": "॥ इति श्रीब्रह्माण्डे महापुराणे वायुप्रोक्ते मध्यभागे तृतीय उपोद्घातपादेर्ऽजुनोपाख्याने भार्गवचरिते पञ्चविंशतितमोऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 26,
+      "title": "अध्यायः २६",
+      "titleIast": "adhyāyaḥ 26",
+      "totalVerses": 62,
+      "summary": "अध्यायः २६ · ६२ श्लोकाः",
+      "colophon": "॥ इति श्रीब्रह्माण्डे महापुराणे वायुप्रोक्ते मध्यभागे तृतीय उपोद्घातपादेर्ऽजुनोपाख्याने षड्विंशतितमोऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 27,
+      "title": "अध्यायः २७",
+      "titleIast": "adhyāyaḥ 27",
+      "totalVerses": 45,
+      "summary": "अध्यायः २७ · ४५ श्लोकाः",
+      "colophon": "॥ इति श्रीब्रह्माण्डे महापुराणे वायुप्रोक्ते मध्यभागे तृतीय उपोद्घातपादेर्ऽजुनोपाख्याने सप्तविंशतितमोऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 28,
+      "title": "अध्यायः २८",
+      "titleIast": "adhyāyaḥ 28",
+      "totalVerses": 75,
+      "summary": "अध्यायः २८ · ७५ श्लोकाः",
+      "colophon": "॥ इति श्रीब्रह्माण्डे महापुराणे वोयुप्रोक्ते मध्यभागे तृतीय उपोद्घातपादेऽष्टाविंशतितमोऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 29,
+      "title": "अध्यायः २९",
+      "titleIast": "adhyāyaḥ 29",
+      "totalVerses": 24,
+      "summary": "अध्यायः २९ · २४ श्लोकाः",
+      "colophon": "॥ इति श्रीब्रह्माण्डे महापुराणे वायुप्रोक्ते मध्यमभागे तृतीय उपोद्घातपादेर्ऽजुनोपाख्याने एकोनत्रिंशत्तमोऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 30,
+      "title": "भार्गवचरिते",
+      "titleIast": "bhārgavacarite",
+      "totalVerses": 75,
+      "summary": "भार्गवचरिते · ७५ श्लोकाः",
+      "colophon": "॥ इति श्रीब्रह्माण्डे महापुराणे वायुप्रोक्ते मध्याभागे तृतीय उपोद्घातपादे भार्गवचरिते त्रिंशत्तमोऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 31,
+      "title": "भार्गवचरिते एक",
+      "titleIast": "bhārgavacarite eka",
+      "totalVerses": 39,
+      "summary": "भार्गवचरिते एक · ३९ श्लोकाः",
+      "colophon": "॥ इति श्रीब्रह्माण्डे महापुराणे वायुप्रोक्ते मध्यभागे तृतीय उपोद्घातपादे भार्गवचरिते एकत्रिंशत्तमोऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 32,
+      "title": "अध्यायः ३२",
+      "titleIast": "adhyāyaḥ 32",
+      "totalVerses": 61,
+      "summary": "अध्यायः ३२ · ६१ श्लोकाः",
+      "colophon": ""
+    },
+    {
+      "adhyaya": 33,
+      "title": "भार्गवचरिते त्रयस्",
+      "titleIast": "bhārgavacarite trayas",
+      "totalVerses": 37,
+      "summary": "भार्गवचरिते त्रयस् · ३७ श्लोकाः",
+      "colophon": "॥ इति श्रीब्रह्माण्डे महापुराणे वायुप्रोक्ते मध्यमभागे तृतीय उपोद्घातपादे भार्गवचरिते त्रयस्त्रिंशत्तमोऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 34,
+      "title": "भार्गवचरिते चतुस्",
+      "titleIast": "bhārgavacarite catus",
+      "totalVerses": 53,
+      "summary": "भार्गवचरिते चतुस् · ५३ श्लोकाः",
+      "colophon": "॥ इति श्रीब्रह्माण्डे महापुराणे वायुप्रोक्ते मध्यभागे तृतीय उपोद्घातपादे भार्गवचरिते चतुस्त्रिंशत्तमोऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 35,
+      "title": "भार्गवच रिते पञ्च",
+      "titleIast": "bhārgavaca rite pañca",
+      "totalVerses": 59,
+      "summary": "भार्गवच रिते पञ्च · ५९ श्लोकाः",
+      "colophon": "॥ इति श्रीब्रह्माण्डे महापुराणे वायुप्रोक्ते मध्यमभागे तृतीय उपोद्घातपादे भार्गवच रिते पञ्चत्रिंशत्तमोऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 36,
+      "title": "भार्गवचरिते षट्",
+      "titleIast": "bhārgavacarite ṣaṭ",
+      "totalVerses": 60,
+      "summary": "भार्गवचरिते षट् · ६० श्लोकाः",
+      "colophon": "॥ इति श्रीब्रह्माण्डे महापुराणे वायुप्रोक्ते मध्यभागे तृतीय उपोद्घातपादे भार्गवचरिते षट्त्रिंशत्तमोऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 37,
+      "title": "अध्यायः ३७",
+      "titleIast": "adhyāyaḥ 37",
+      "totalVerses": 33,
+      "summary": "अध्यायः ३७ · ३३ श्लोकाः",
+      "colophon": ""
+    },
+    {
+      "adhyaya": 38,
+      "title": "भार्गवचरिते अष्टा",
+      "titleIast": "bhārgavacarite aṣṭā",
+      "totalVerses": 50,
+      "summary": "भार्गवचरिते अष्टा · ५० श्लोकाः",
+      "colophon": "॥ इति श्रीब्रह्माण्डे महापुराणे वायुप्रोक्ते मध्यम भागे तृतीय उपोद्घातपादे भार्गवचरिते अष्टात्रिंशत्तमोऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 39,
+      "title": "भार्गवचरिते",
+      "titleIast": "bhārgavacarite",
+      "totalVerses": 52,
+      "summary": "भार्गवचरिते · ५२ श्लोकाः",
+      "colophon": "॥ इति श्रीब्रह्माण्डे महापुराणे वायुप्रोक्ते मध्यभागे तृतीय उपोद्घातपादे भार्गवचरिते एकोनचत्वारिंशत्तमोऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 40,
+      "title": "भार्गवचरिते कार्त्तवीर्यवधो",
+      "titleIast": "bhārgavacarite kārttavīryavadho",
+      "totalVerses": 66,
+      "summary": "भार्गवचरिते कार्त्तवीर्यवधो · ६६ श्लोकाः",
+      "colophon": "॥ इति श्रीब्रह्माण्डे महापुराणे वायुप्रोक्ते मध्यमभागे तृतीय उपोद्घातपादे भार्गवचरिते कार्त्तवीर्यवधो नाम चत्वारिंशत्तमोऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 41,
+      "title": "अध्यायः ४१",
+      "titleIast": "adhyāyaḥ 41",
+      "totalVerses": 55,
+      "summary": "अध्यायः ४१ · ५५ श्लोकाः",
+      "colophon": ""
+    },
+    {
+      "adhyaya": 42,
+      "title": "भार्गवचरिते द्वि",
+      "titleIast": "bhārgavacarite dvi",
+      "totalVerses": 53,
+      "summary": "भार्गवचरिते द्वि · ५३ श्लोकाः",
+      "colophon": "॥ इति श्रीब्रह्माण्डे महापुराणे वायुप्रोक्ते मध्यभागे तृतीय उपोद्घातपादे भार्गवचरिते द्विचत्वारिंशत्तमोऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 43,
+      "title": "भार्गवचरिते त्रि",
+      "titleIast": "bhārgavacarite tri",
+      "totalVerses": 31,
+      "summary": "भार्गवचरिते त्रि · ३१ श्लोकाः",
+      "colophon": "॥ इति श्री ब्रह्माण्डे महापुराणे वायुप्रोक्ते मध्यमाभागे तृतीय उपोद्घातपादे भार्गवचरिते त्रिचत्वारिंशत्तमोऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 44,
+      "title": "सगरोपाख्याने भार्गवचरिते चतुश्",
+      "titleIast": "sagaropākhyāne bhārgavacarite catuś",
+      "totalVerses": 37,
+      "summary": "सगरोपाख्याने भार्गवचरिते चतुश् · ३७ श्लोकाः",
+      "colophon": "॥ इति श्रीब्रह्माण्डे महापुराणे वायुप्रोक्ते मध्यमभागे तृतीय उपोद्घातपादे सगरोपाख्याने भार्गवचरिते चतुश्चत्वारिंशत्तमोऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 45,
+      "title": "अध्यायः ४५",
+      "titleIast": "adhyāyaḥ 45",
+      "totalVerses": 17,
+      "summary": "अध्यायः ४५ · १७ श्लोकाः",
+      "colophon": "॥ इति श्रीब्रह्माण्डे महापुराणे वायुप्रोक्ते मध्यमभागे सगरोपाख्याने भार्गवचरिते पञ्चचत्वारिंशत्तमोध्यायः ॥"
+    },
+    {
+      "adhyaya": 46,
+      "title": "अध्यायः ४६",
+      "titleIast": "adhyāyaḥ 46",
+      "totalVerses": 36,
+      "summary": "अध्यायः ४६ · ३६ श्लोकाः",
+      "colophon": ""
+    },
+    {
+      "adhyaya": 47,
+      "title": "सगरोपाख्याने वसिष्ठगमनं",
+      "titleIast": "sagaropākhyāne vasiṣṭhagamanaṃ",
+      "totalVerses": 98,
+      "summary": "सगरोपाख्याने वसिष्ठगमनं · ९८ श्लोकाः",
+      "colophon": "॥ इति श्रीब्रह्माण्डे महापुराणे वायुप्रोक्ते मध्यमभागे तृतीय उपोद्घातपादे सगरोपाख्याने वसिष्ठगमनं नाम सप्तचत्वारिंशत्तमोऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 48,
+      "title": "अध्यायः ४८",
+      "titleIast": "adhyāyaḥ 48",
+      "totalVerses": 47,
+      "summary": "अध्यायः ४८ · ४७ श्लोकाः",
+      "colophon": ""
+    },
+    {
+      "adhyaya": 49,
+      "title": "अध्यायः ४९",
+      "titleIast": "adhyāyaḥ 49",
+      "totalVerses": 65,
+      "summary": "अध्यायः ४९ · ६५ श्लोकाः",
+      "colophon": ""
+    },
+    {
+      "adhyaya": 50,
+      "title": "अध्यायः ५०",
+      "titleIast": "adhyāyaḥ 50",
+      "totalVerses": 57,
+      "summary": "अध्यायः ५० · ५७ श्लोकाः",
+      "colophon": ""
+    },
+    {
+      "adhyaya": 51,
+      "title": "अध्यायः ५१",
+      "titleIast": "adhyāyaḥ 51",
+      "totalVerses": 68,
+      "summary": "अध्यायः ५१ · ६८ श्लोकाः",
+      "colophon": ""
+    },
+    {
+      "adhyaya": 52,
+      "title": "अध्यायः ५२",
+      "titleIast": "adhyāyaḥ 52",
+      "totalVerses": 42,
+      "summary": "अध्यायः ५२ · ४२ श्लोकाः",
+      "colophon": ""
+    },
+    {
+      "adhyaya": 53,
+      "title": "अध्यायः ५३",
+      "titleIast": "adhyāyaḥ 53",
+      "totalVerses": 51,
+      "summary": "अध्यायः ५३ · ५१ श्लोकाः",
+      "colophon": ""
+    },
+    {
+      "adhyaya": 54,
+      "title": "अध्यायः ५४",
+      "titleIast": "adhyāyaḥ 54",
+      "totalVerses": 56,
+      "summary": "अध्यायः ५४ · ५६ श्लोकाः",
+      "colophon": ""
+    },
+    {
+      "adhyaya": 55,
+      "title": "अध्यायः ५५",
+      "titleIast": "adhyāyaḥ 55",
+      "totalVerses": 26,
+      "summary": "अध्यायः ५५ · २६ श्लोकाः",
+      "colophon": ""
+    },
+    {
+      "adhyaya": 56,
+      "title": "गङ्गानयनं",
+      "titleIast": "gaṅgānayanaṃ",
+      "totalVerses": 56,
+      "summary": "गङ्गानयनं · ५६ श्लोकाः",
+      "colophon": "॥ इति श्रीब्रह्माण्डे महापुराणे वायुप्रोक्ते मध्यमाभागे तृतीय उपोद्घातपादे गङ्गानयनं नाम षट्पञ्चशत्तमोऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 57,
+      "title": "अध्यायः ५७",
+      "titleIast": "adhyāyaḥ 57",
+      "totalVerses": 75,
+      "summary": "अध्यायः ५७ · ७५ श्लोकाः",
+      "colophon": ""
+    },
+    {
+      "adhyaya": 58,
+      "title": "अध्यायः ५८",
+      "titleIast": "adhyāyaḥ 58",
+      "totalVerses": 37,
+      "summary": "अध्यायः ५८ · ३७ श्लोकाः",
+      "colophon": ""
+    },
+    {
+      "adhyaya": 59,
+      "title": "अध्यायः ५९",
+      "titleIast": "adhyāyaḥ 59",
+      "totalVerses": 85,
+      "summary": "अध्यायः ५९ · ८५ श्लोकाः",
+      "colophon": ""
+    },
+    {
+      "adhyaya": 60,
+      "title": "अध्यायः ६०",
+      "titleIast": "adhyāyaḥ 60",
+      "totalVerses": 28,
+      "summary": "अध्यायः ६० · २८ श्लोकाः",
+      "colophon": ""
+    },
+    {
+      "adhyaya": 61,
+      "title": "अध्यायः ६१",
+      "titleIast": "adhyāyaḥ 61",
+      "totalVerses": 52,
+      "summary": "अध्यायः ६१ · ५२ श्लोकाः",
+      "colophon": ""
+    },
+    {
+      "adhyaya": 62,
+      "title": "अध्यायः ६२",
+      "titleIast": "adhyāyaḥ 62",
+      "totalVerses": 44,
+      "summary": "अध्यायः ६२ · ४४ श्लोकाः",
+      "colophon": ""
+    },
+    {
+      "adhyaya": 63,
+      "title": "अध्यायः ६३",
+      "titleIast": "adhyāyaḥ 63",
+      "totalVerses": 215,
+      "summary": "अध्यायः ६३ · २१५ श्लोकाः",
+      "colophon": ""
+    },
+    {
+      "adhyaya": 64,
+      "title": "अध्यायः ६४",
+      "titleIast": "adhyāyaḥ 64",
+      "totalVerses": 24,
+      "summary": "अध्यायः ६४ · २४ श्लोकाः",
+      "colophon": ""
+    },
+    {
+      "adhyaya": 65,
+      "title": "अध्यायः ६५",
+      "titleIast": "adhyāyaḥ 65",
+      "totalVerses": 49,
+      "summary": "अध्यायः ६५ · ४९ श्लोकाः",
+      "colophon": ""
+    },
+    {
+      "adhyaya": 66,
+      "title": "अध्यायः ६६",
+      "titleIast": "adhyāyaḥ 66",
+      "totalVerses": 87,
+      "summary": "अध्यायः ६६ · ८७ श्लोकाः",
+      "colophon": ""
+    },
+    {
+      "adhyaya": 67,
+      "title": "अध्यायः ६७",
+      "titleIast": "adhyāyaḥ 67",
+      "totalVerses": 105,
+      "summary": "अध्यायः ६७ · १०५ श्लोकाः",
+      "colophon": ""
+    },
+    {
+      "adhyaya": 68,
+      "title": "अध्यायः ६८",
+      "titleIast": "adhyāyaḥ 68",
+      "totalVerses": 103,
+      "summary": "अध्यायः ६८ · १०३ श्लोकाः",
+      "colophon": ""
+    },
+    {
+      "adhyaya": 69,
+      "title": "भार्गवचरिते कार्त्तवीर्यसंभवो",
+      "titleIast": "bhārgavacarite kārttavīryasaṃbhavo",
+      "totalVerses": 56,
+      "summary": "भार्गवचरिते कार्त्तवीर्यसंभवो · ५६ श्लोकाः",
+      "colophon": "॥ इति श्रीब्रह्माण्डे महोपुराणे वायुप्रोक्ते मध्यमभागे तृतीय उपोद्घातपादे भार्गवचरिते कार्त्तवीर्यसंभवो नाम एकोनसप्ततितमोऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 70,
+      "title": "अध्यायः ७०",
+      "titleIast": "adhyāyaḥ 70",
+      "totalVerses": 49,
+      "summary": "अध्यायः ७० · ४९ श्लोकाः",
+      "colophon": "इति श्रीब्रह्माण्डे महापुराणे वायुप्रोक्ते मध्यमभागे तृतीय उपोद्घातपादे सप्ततितमोऽध्यायः ॥ ७० ॥"
+    },
+    {
+      "adhyaya": 71,
+      "title": "अध्यायः ७१",
+      "titleIast": "adhyāyaḥ 71",
+      "totalVerses": 262,
+      "summary": "अध्यायः ७१ · २६२ श्लोकाः",
+      "colophon": ""
+    },
+    {
+      "adhyaya": 72,
+      "title": "अध्यायः ७२",
+      "titleIast": "adhyāyaḥ 72",
+      "totalVerses": 191,
+      "summary": "अध्यायः ७२ · १९१ श्लोकाः",
+      "colophon": ""
+    },
+    {
+      "adhyaya": 73,
+      "title": "अध्यायः ७३",
+      "titleIast": "adhyāyaḥ 73",
+      "totalVerses": 122,
+      "summary": "अध्यायः ७३ · १२२ श्लोकाः",
+      "colophon": ""
+    },
+    {
+      "adhyaya": 74,
+      "title": "अध्यायः ७४",
+      "titleIast": "adhyāyaḥ 74",
+      "totalVerses": 275,
+      "summary": "अध्यायः ७४ · २७५ श्लोकाः",
+      "colophon": ""
+    }
+  ]
+}

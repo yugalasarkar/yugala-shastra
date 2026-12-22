@@ -755,6 +755,8 @@ async function originalVerses(book, section, chapter, searchRows, urlPrefix) {
     ? `brahma_purana/khanda_${section}`
     : book === 'matsya-purana'
     ? `matsya_purana/khanda_${section}`
+    : book === 'brahmanda-purana'
+    ? `brahmanda_purana/khanda_${section}`
     : book === 'vayu-purana'
     ? `vayu_purana/khanda_${section}`
     : book === 'ananga-manjari-samputika'
@@ -1873,7 +1875,8 @@ await writeFile('dist/llms.txt', `# Yugala Shastra — Sacred Sanskrit Scripture
 - [Śrī Viṣṇudharmāḥ](${origin}/vishnudharma)
 - [Śrī Brahma Mahāpurāṇam (Yugala Edition · 246 Adhyāyas, 13,821 Ślokas)](${origin}/brahma-purana)
 - [Śrī Matsya Mahāpurāṇam (Yugala Edition · 291 Adhyāyas, 14,000 Ślokas)](${origin}/matsya-purana)
-- [Vāyu Purāṇa (Prakriyāpāda)](${origin}/vayu-purana)
+- [Śrī Brahmāṇḍa Mahāpurāṇam (Yugala Edition · 156 Adhyāyas, 13,641 Ślokas)](${origin}/brahmanda-purana)
+- [Śrī Vāyu Mahāpurāṇam (Yugala Edition · 406 Adhyāyas, 24,553 Ślokas)](${origin}/vayu-purana)
 
 ## Pāñcarātra & Rasaśāstra
 - [Śrī Brahma-saṃhitā (Adhyāya V, 62 Ślokas)](${origin}/brahma-samhita)

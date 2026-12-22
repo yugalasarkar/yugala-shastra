@@ -16,7 +16,7 @@ export async function chapterVerses(
   signal?: AbortSignal,
 ): Promise<Verse[]> {
   const { bookId, khandaId = 1, chapter = 1 } = location;
-  if (bookId !== "mahabharata" && bookId !== "ramayana" && bookId !== "harivamsa-purana" && bookId !== "srimad-bhagavatam" && bookId !== "brahmavaivarta-purana" && bookId !== "narada-purana" && bookId !== "garga-samhita" && bookId !== "brahma-samhita" && bookId !== "gita-govinda" && bookId !== "lalita-madhava" && bookId !== "madhava-mahotsava" && bookId !== "meera-sudha-sindhu" && bookId !== "meera-brihat-padavali-1" && bookId !== "meera-brihat-padavali-2" && bookId !== "padma-purana" && bookId !== "visnu-purana" && bookId !== "vishnudharma" && bookId !== "brahma-purana" && bookId !== "matsya-purana" && bookId !== "vayu-purana" && bookId !== "ananga-manjari-samputika" && bookId !== "caitanya-caritamrta" && bookId !== "kalisantaranopanisad" && bookId !== "katha-up" && !isKalisantaranaYajurvedaSection(bookId, khandaId) && !isRgvedaSamhitaSection(bookId, khandaId))
+  if (bookId !== "mahabharata" && bookId !== "ramayana" && bookId !== "harivamsa-purana" && bookId !== "srimad-bhagavatam" && bookId !== "brahmavaivarta-purana" && bookId !== "narada-purana" && bookId !== "garga-samhita" && bookId !== "brahma-samhita" && bookId !== "gita-govinda" && bookId !== "lalita-madhava" && bookId !== "madhava-mahotsava" && bookId !== "meera-sudha-sindhu" && bookId !== "meera-brihat-padavali-1" && bookId !== "meera-brihat-padavali-2" && bookId !== "padma-purana" && bookId !== "visnu-purana" && bookId !== "vishnudharma" && bookId !== "brahma-purana" && bookId !== "matsya-purana" && bookId !== "brahmanda-purana" && bookId !== "vayu-purana" && bookId !== "ananga-manjari-samputika" && bookId !== "caitanya-caritamrta" && bookId !== "kalisantaranopanisad" && bookId !== "katha-up" && !isKalisantaranaYajurvedaSection(bookId, khandaId) && !isRgvedaSamhitaSection(bookId, khandaId))
     return getVersesForAdhyaya(bookId, khandaId, chapter);
   const folder =
     bookId === "mahabharata"
@@ -55,6 +55,8 @@ export async function chapterVerses(
       ? `brahma_purana/khanda_${khandaId}`
       : bookId === "matsya-purana"
       ? `matsya_purana/khanda_${khandaId}`
+      : bookId === "brahmanda-purana"
+      ? `brahmanda_purana/khanda_${khandaId}`
       : bookId === "vayu-purana"
       ? `vayu_purana/khanda_${khandaId}`
       : bookId === "ananga-manjari-samputika"

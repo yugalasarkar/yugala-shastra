@@ -99,6 +99,7 @@ export function Header({
   const vishnudharma = CANON_GRANTHAS.purana?.find((b) => b.id === 'vishnudharma');
   const brahmaPurana = CANON_GRANTHAS.purana?.find((b) => b.id === 'brahma-purana');
   const matsyaPurana = CANON_GRANTHAS.purana?.find((b) => b.id === 'matsya-purana');
+  const brahmandaPurana = CANON_GRANTHAS.purana?.find((b) => b.id === 'brahmanda-purana');
   const vayu = CANON_GRANTHAS.purana?.find((b) => b.id === vayuId);
   const garga = CANON_GRANTHAS.pancaratra?.find((b) => b.id === 'garga-samhita');
   const brahma = CANON_GRANTHAS.pancaratra?.find((b) => b.id === 'brahma-samhita');
@@ -283,6 +284,19 @@ export function Header({
                 badge: '१४,००० श्लोकाः',
                 grantha: matsyaPurana,
                 isActive: selectedGranthaId === 'matsya-purana',
+              },
+            ]
+          : []),
+        ...(brahmandaPurana
+          ? [
+              {
+                id: 'brahmanda-purana',
+                titleSa: 'श्रीब्रह्माण्डपुराणम्',
+                titleEn: 'Śrī Brahmāṇḍa Mahāpurāṇam',
+                path: '/brahmanda-purana',
+                badge: '१३,६४१ श्लोकाः',
+                grantha: brahmandaPurana,
+                isActive: selectedGranthaId === 'brahmanda-purana',
               },
             ]
           : []),

@@ -30,6 +30,7 @@ export function bookImprint(bookId?: string) {
   if (bookId === 'brahmavaivarta-purana') return { path: lotus, ink: '#8f2d56' };
   if (bookId === 'brahma-purana') return { path: lotus, ink: '#8a5a1b' };
   if (bookId === 'matsya-purana') return { path: conch, ink: '#17385f' };
+  if (bookId === 'brahmanda-purana') return { path: lotus, ink: '#7c5514' };
   if (bookId === 'narada-purana') return { path: conch, ink: '#841f27' };
   if (bookId === 'garga-samhita') return { path: lotus, ink: '#8d1925' };
   return { path: lotus, ink: '#243f58' };

@@ -142,6 +142,16 @@ button:disabled { cursor: default; }
   --folio-shadow: #17385f;
   --chapter-cover: #e8f0fa;
 }
+.site-shell[data-book="brahmanda-purana"] {
+  --orange-ink: #7c5514;
+  --cover-paper: #fcf7eb;
+  --cover-edge: #c89d3c;
+  --folio-surface: radial-gradient(ellipse at 36% 10%, #fffaf0, #f0dfb6 64%, #d8ba76);
+  --folio-panel: radial-gradient(ellipse at 45% 21%, #fef7e6, #e9d29c 61%, #cfa95f);
+  --folio-highlight: #fffdf6;
+  --folio-shadow: #7c5514;
+  --chapter-cover: #f8efd9;
+}
 .page-width { width: min(100% - clamp(2rem, 8vw, 8rem), 76rem); margin-inline: auto; }
 .site-main { flex: 1; padding-block: clamp(1.5rem, 4vw, 3.75rem) 5rem; }
 .site-header { background: var(--paper-bright); border-bottom: 1px solid var(--rule); position: relative; z-index: 10; }

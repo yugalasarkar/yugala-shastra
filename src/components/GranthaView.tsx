@@ -59,6 +59,7 @@ const bookNames: Record<string, string> = {
   'vishnudharma': 'Śrī Viṣṇudharmāḥ',
   'brahma-purana': 'Śrī Brahma Mahāpurāṇam',
   'matsya-purana': 'Śrī Matsya Mahāpurāṇam',
+  'brahmanda-purana': 'Śrī Brahmāṇḍa Mahāpurāṇam',
   'ananga-manjari-samputika': 'Śrī-Śrī Anaṅga-Mañjarī-Sampuṭikā',
   'kalisantaranopanisad': 'Śrī Kalisantaraṇopaniṣad',
   'isavasya-up': 'Śrī Īśāvāsya Upaniṣad (Īśopaniṣad)',
@@ -279,6 +280,7 @@ export function GranthaView({
               : grantha.id === 'narada-purana' ? 'Read the complete Śrī Nāradīya Mahāpurāṇa (Pūrvabhāga 125 chapters + Uttarabhāga 82 chapters, 18,574 ślokas) in pure Devanāgarī Sanskrit & IAST.'
               : grantha.id === 'brahma-purana' ? 'Read the complete Śrī Brahma Mahāpurāṇam (Yugala Edition · 246 Adhyāyas including Gautamī-Māhātmya, 13,821 ślokas) in pure Devanāgarī Sanskrit & IAST.'
               : grantha.id === 'matsya-purana' ? 'Read the complete Śrī Matsya Mahāpurāṇam (Yugala Edition · 291 Adhyāyas, 14,000 ślokas, including Hemadharādāna Ch. 284 and full Anukramaṇikā Ch. 291) in pure Devanāgarī Sanskrit & IAST.'
+              : grantha.id === 'brahmanda-purana' ? 'Read the complete Śrī Brahmāṇḍa Mahāpurāṇam (Yugala Edition · 156 Adhyāyas across Pūrva, Madhya & Uttara Bhāgas, 13,641 ślokas / 14,245.6 granthas, including restored 2.70.3–49 and full Lalitopākhyāna) in pure Devanāgarī Sanskrit & IAST.'
               : 'Explore the Sanskrit text and its IAST transliteration.'}
           </p>
           <div className="cover-actions">
