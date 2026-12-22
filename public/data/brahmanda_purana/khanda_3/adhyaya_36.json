@@ -5,7 +5,7 @@
   "adhyaya": 36,
   "title": "अध्यायः ३६",
   "titleIast": "adhyāyaḥ 36",
-  "totalVerses": 94,
+  "totalVerses": 95,
   "verses": [
     {
       "verse": "1",
@@ -567,12 +567,17 @@
     },
     {
       "verse": "94",
+      "text": "सर्वेप्सितप्रदा चैता निर्गर्वा योगिनीश्वराः ॥ ९५ ॥",
+      "transliteration": "sarvepsitapradā caitā nirgarvā yoginīśvarāḥ // 95 //"
+    },
+    {
+      "verse": "95",
       "verseId": "3.36.94",
       "text": "मालिनी चक्रिणी प्रोक्ता मुद्रा सर्वमहाङ्कुशा ।\nइति चिन्तामणि गृहे सर्वज्ञाद्यन्तरावधि ।\nचक्राणि कानिचित्प्रोक्तान्यन्यान्यपि मुने शृणु ॥ ९६ ॥",
       "transliteration": "mālinī cakriṇī proktā mudrā sarvamahāṅkuśā /\niti cintāmaṇi gṛhe sarvajñādyantarāvadhi /\ncakrāṇi kānicitproktānyanyānyapi mune śṛṇu // 96 //"
     }
   ],
   "colophon": "इति श्रीब्रह्माण्डमहापुराणे उत्तरभागे हयग्रीवागस्त्यसंवादे ललितोपाख्याने चिन्तामणिगृहान्तरकथनं नाम षट्त्रिंशोऽध्यायः ॥",
-  "totalSyllables": 3222,
-  "traditionalGranthaCount": 100.7
+  "totalSyllables": 3238,
+  "traditionalGranthaCount": 101.2
 }

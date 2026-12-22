@@ -5,7 +5,7 @@
   "adhyaya": 13,
   "title": "अध्यायः १३",
   "titleIast": "adhyāyaḥ 13",
-  "totalVerses": 142,
+  "totalVerses": 143,
   "verses": [
     {
       "verse": "1",
@@ -585,282 +585,287 @@
     },
     {
       "verse": "97",
+      "text": "अदृश्यः सर्वभूतानां देववच्चरते महीम् ॥ ९७ ॥",
+      "transliteration": "adṛśyaḥ sarvabhūtānāṃ devavaccarate mahīm // 97 //"
+    },
+    {
+      "verse": "98",
       "verseId": "2.13.97",
       "text": "काश्यपस्य महातीर्थं कालसर्पिरिति श्रुतम् ।\nतत्र श्राद्धानि देयानि नित्यमक्षयमिच्छता ॥ ९८ ॥",
       "transliteration": "kāśyapasya mahātīrthaṃ kālasarpiriti śrutam /\ntatra śrāddhāni deyāni nityamakṣayamicchatā // 98 //"
     },
     {
-      "verse": "98",
+      "verse": "99",
       "verseId": "2.13.98",
       "text": "देवदारुवने वापि धारायास्तु निदर्शनम् ।\nनिर्धूतानि तु पापानि दृश्यन्ते सुकृतात्मनाम् ॥ ९९ ॥",
       "transliteration": "devadāruvane vāpi dhārāyāstu nidarśanam /\nnirdhūtāni tu pāpāni dṛśyante sukṛtātmanām // 99 //"
     },
     {
-      "verse": "99",
+      "verse": "100",
       "verseId": "2.13.99",
       "text": "भागीरथ्यां प्रयागे तु नित्यमक्षयमुच्यते ।\nकालञ्जरे दशार्णायां नैमिषे कुरुजाङ्गले ॥ १०० ॥",
       "transliteration": "bhāgīrathyāṃ prayāge tu nityamakṣayamucyate /\nkālañjare daśārṇāyāṃ naimiṣe kurujāṅgale // 100 //"
     },
     {
-      "verse": "100",
+      "verse": "101",
       "verseId": "2.13.100",
       "text": "वाराणस्यां नगर्यां च देयं श्राद्धं प्रयत्नतः ।\nतत्र योगेश्वरो नित्यं तस्यां दत्तमथाक्षयम् ॥ १०१ ॥",
       "transliteration": "vārāṇasyāṃ nagaryāṃ ca deyaṃ śrāddhaṃ prayatnataḥ /\ntatra yogeśvaro nityaṃ tasyāṃ dattamathākṣayam // 101 //"
     },
     {
-      "verse": "101",
+      "verse": "102",
       "verseId": "2.13.101",
       "text": "गत्वा चैतानि पूर्तः स्याच्छ्राद्धमक्षय्यमेव च ।\nजबो होमस्तथा ध्यानं यत्किञ्चित्सुकृतं भवेत् ॥ १०२ ॥",
       "transliteration": "gatvā caitāni pūrtaḥ syācchrāddhamakṣayyameva ca /\njabo homastathā dhyānaṃ yatkiñcitsukṛtaṃ bhavet // 102 //"
     },
     {
-      "verse": "102",
+      "verse": "103",
       "verseId": "2.13.102",
       "text": "लौहित्ये वैतरण्यां चस्वर्गवेद्यां तथैव च ।\nसा तु देवी समुद्रान्ते दृश्यते चैव नामभिः ॥ १०३ ॥",
       "transliteration": "lauhitye vaitaraṇyāṃ casvargavedyāṃ tathaiva ca /\nsā tu devī samudrānte dṛśyate caiva nāmabhiḥ // 103 //"
     },
     {
-      "verse": "103",
+      "verse": "104",
       "verseId": "2.13.103",
       "text": "गयायां धर्मवृष्ठे तु सरसि ब्रह्मणस्तथा ।\nगयां गृध्रवटे चैव श्राद्धं दत्तं महाफलम् ॥ १०४ ॥",
       "transliteration": "gayāyāṃ dharmavṛṣṭhe tu sarasi brahmaṇastathā /\ngayāṃ gṛdhravaṭe caiva śrāddhaṃ dattaṃ mahāphalam // 104 //"
     },
     {
-      "verse": "104",
+      "verse": "105",
       "verseId": "2.13.104",
       "text": "हिमं च पतते तत्र समन्तात्पञ्चयो जनम् ।\nभरतस्याश्रमे पुण्येऽरण्यं पुण्यतमं स्मृतम् ॥ १०५ ॥",
       "transliteration": "himaṃ ca patate tatra samantātpañcayo janam /\nbharatasyāśrame puṇye 'raṇyaṃ puṇyatamaṃ smṛtam // 105 //"
     },
     {
-      "verse": "105",
+      "verse": "106",
       "verseId": "2.13.105",
       "text": "मतङ्गस्य वनं तत्र दृश्यते सर्वमानुषैः ।\nस्थापितं धर्मसर्वस्वं लोकस्यास्य निदर्शनम् ॥ १०६ ॥",
       "transliteration": "mataṅgasya vanaṃ tatra dṛśyate sarvamānuṣaiḥ /\nsthāpitaṃ dharmasarvasvaṃ lokasyāsya nidarśanam // 106 //"
     },
     {
-      "verse": "106",
+      "verse": "107",
       "verseId": "2.13.106",
       "text": "यद्दण्डकवनं पुण्यं पुण्यकृद्भिर्निषेवितम् ।\nयस्मिन्प्राहुर्विशल्येति तीर्थं सद्यो निदर्शनम् ॥ १०७ ॥",
       "transliteration": "yaddaṇḍakavanaṃ puṇyaṃ puṇyakṛdbhirniṣevitam /\nyasminprāhurviśalyeti tīrthaṃ sadyo nidarśanam // 107 //"
     },
     {
-      "verse": "107",
+      "verse": "108",
       "verseId": "2.13.107",
       "text": "तुलामानैस्तथा चापि शास्त्रैश्च विविधैस्तथा ।\nउन्मच्चन्ति तथा लग्न ये वै पापकृतो जनाः ॥ १०८ ॥",
       "transliteration": "tulāmānaistathā cāpi śāstraiśca vividhaistathā /\nunmaccanti tathā lagna ye vai pāpakṛto janāḥ // 108 //"
     },
     {
-      "verse": "108",
+      "verse": "109",
       "verseId": "2.13.108",
       "text": "तृतीयायां तथा पादे निराधायां तु मण्डले ।\nमहाह्रदे च कौशिक्यां दत्तं श्राद्धं महाफलम् ॥ १०९ ॥",
       "transliteration": "tṛtīyāyāṃ tathā pāde nirādhāyāṃ tu maṇḍale /\nmahāhrade ca kauśikyāṃ dattaṃ śrāddhaṃ mahāphalam // 109 //"
     },
     {
-      "verse": "109",
+      "verse": "110",
       "verseId": "2.13.109",
       "text": "मुण्डपृष्टे पदं न्यस्तं महादेवेन धीमता ।\nबहुदेवयुगांस्तप्त्वा तपस्तीव्रं सुदश्चरम् ॥ ११० ॥",
       "transliteration": "muṇḍapṛṣṭe padaṃ nyastaṃ mahādevena dhīmatā /\nbahudevayugāṃstaptvā tapastīvraṃ sudaścaram // 110 //"
     },
     {
-      "verse": "110",
+      "verse": "111",
       "verseId": "2.13.110",
       "text": "अल्पेनाप्यत्र कालेन नरो धर्मपरायणः ।\nपाप्मानमुत्सृजत्याशु जीर्णां त्वचमिवोरगः ॥ १११ ॥",
       "transliteration": "alpenāpyatra kālena naro dharmaparāyaṇaḥ /\npāpmānamutsṛjatyāśu jīrṇāṃ tvacamivoragaḥ // 111 //"
     },
     {
-      "verse": "111",
+      "verse": "112",
       "verseId": "2.13.111",
       "text": "सिद्धानां प्रीतिजननं पपानां च भयङ्करम् ।\nलेलिहानैर्महाघोरै रक्ष्यते सुमहोरगैः ॥ ११२ ॥",
       "transliteration": "siddhānāṃ prītijananaṃ papānāṃ ca bhayaṅkaram /\nlelihānairmahāghorai rakṣyate sumahoragaiḥ // 112 //"
     },
     {
-      "verse": "112",
+      "verse": "113",
       "verseId": "2.13.112",
       "text": "नाम्ना कनकनन्दीति तीर्थं जगति विश्रुतम् ।\nउदीच्यां मुण्डपृष्टस्य ब्रह्मर्षिगणसेवितम् ॥ ११३ ॥",
       "transliteration": "nāmnā kanakanandīti tīrthaṃ jagati viśrutam /\nudīcyāṃ muṇḍapṛṣṭasya brahmarṣigaṇasevitam // 113 //"
     },
     {
-      "verse": "113",
+      "verse": "114",
       "verseId": "2.13.113",
       "text": "तत्र स्नात्वा दिवंयान्ति स्वशरीरेण मानवाः ।\nदत्तं वापि सदा श्राद्धमक्षय्यं समुदाहृतम् ॥ ११४ ॥",
       "transliteration": "tatra snātvā divaṃyānti svaśarīreṇa mānavāḥ /\ndattaṃ vāpi sadā śrāddhamakṣayyaṃ samudāhṛtam // 114 //"
     },
     {
-      "verse": "114",
+      "verse": "115",
       "verseId": "2.13.114",
       "text": "ऋणैस्त्रिभिस्ततः स्नात्वा निष्क्रीणाति नरस्तनुम् ।\nमानसे सरसि स्नात्वा श्राद्धंनिर्वर्त्तयेत्ततः ॥ ११५ ॥",
       "transliteration": "ṛṇaistribhistataḥ snātvā niṣkrīṇāti narastanum /\nmānase sarasi snātvā śrāddhaṃnirvarttayettataḥ // 115 //"
     },
     {
-      "verse": "115",
+      "verse": "116",
       "verseId": "2.13.115",
       "text": "तीरे तु सरसस्तस्य देवस्या यतनं महत् ।\nआरुह्य तु जपंस्तत्र सिद्धो याति दिवं ततः ॥ ११६ ॥",
       "transliteration": "tīre tu sarasastasya devasyā yatanaṃ mahat /\nāruhya tu japaṃstatra siddho yāti divaṃ tataḥ // 116 //"
     },
     {
-      "verse": "116",
+      "verse": "117",
       "verseId": "2.13.116",
       "text": "उत्तरं मानसं गत्वासिद्धिं प्राप्नोत्यनुत्तमाम् ।\nस्नात्वा तस्मिन्सरश्रेष्ठे दृश्यते महादद्भुतम् ॥ ११७ ॥",
       "transliteration": "uttaraṃ mānasaṃ gatvāsiddhiṃ prāpnotyanuttamām /\nsnātvā tasminsaraśreṣṭhe dṛśyate mahādadbhutam // 117 //"
     },
     {
-      "verse": "117",
+      "verse": "118",
       "verseId": "2.13.117",
       "text": "दिवश्च्युता महाभागा ह्यन्तरिक्षे विराजते ।\nगङ्गा त्रिपथगा देवी विष्णुपादाच्च्युता सती ॥ ११८ ॥",
       "transliteration": "divaścyutā mahābhāgā hyantarikṣe virājate /\ngaṅgā tripathagā devī viṣṇupādāccyutā satī // 118 //"
     },
     {
-      "verse": "118",
+      "verse": "119",
       "verseId": "2.13.118",
       "text": "आकाशे दृश्यते तत्र तोरणं सूर्यसन्निभम् ।\nजांबूनदमयं पुण्यं स्वगद्वारमिवायतम् ॥ ११९ ॥",
       "transliteration": "ākāśe dṛśyate tatra toraṇaṃ sūryasannibham /\njāṃbūnadamayaṃ puṇyaṃ svagadvāramivāyatam // 119 //"
     },
     {
-      "verse": "119",
+      "verse": "120",
       "verseId": "2.13.119",
       "text": "ततः प्रवर्त्तते भूयः सर्वसागरमण्डिका ।\nपावनी सर्वभूतानां धर्मज्ञानां विशेषतः ॥ १२० ॥",
       "transliteration": "tataḥ pravarttate bhūyaḥ sarvasāgaramaṇḍikā /\npāvanī sarvabhūtānāṃ dharmajñānāṃ viśeṣataḥ // 120 //"
     },
     {
-      "verse": "120",
+      "verse": "121",
       "verseId": "2.13.120",
       "text": "चन्द्रभागा च सिद्धुश्च शुभे मानससंभवे ।\nसागरं पश्चिमं यातो दिव्यः सिंधुनदो वरः ॥ १२१ ॥",
       "transliteration": "candrabhāgā ca siddhuśca śubhe mānasasaṃbhave /\nsāgaraṃ paścimaṃ yāto divyaḥ siṃdhunado varaḥ // 121 //"
     },
     {
-      "verse": "121",
+      "verse": "122",
       "verseId": "2.13.121",
       "text": "पर्वतो हिमवान्नाम नानाधातुविभूषितः ।\nआयतो वै सहस्राणि योजनानां बहुनि तु ॥ १२२ ॥",
       "transliteration": "parvato himavānnāma nānādhātuvibhūṣitaḥ /\nāyato vai sahasrāṇi yojanānāṃ bahuni tu // 122 //"
     },
     {
-      "verse": "122",
+      "verse": "123",
       "verseId": "2.13.122",
       "text": "सिद्धचारणसंकीर्णा देवर्षिगणसेविता ।\nतत्र पुष्करिणी रम्या सुषुम्णा नाम नामतः ॥ १२३ ॥",
       "transliteration": "siddhacāraṇasaṃkīrṇā devarṣigaṇasevitā /\ntatra puṣkariṇī ramyā suṣumṇā nāma nāmataḥ // 123 //"
     },
     {
-      "verse": "123",
+      "verse": "124",
       "verseId": "2.13.123",
       "text": "दशवर्षसहस्राणि तस्यां स्नातस्तु जीवति ।\nश्राद्धं भवति चानन्तं तत्र दत्तं महोदयम् ॥ १२४ ॥",
       "transliteration": "daśavarṣasahasrāṇi tasyāṃ snātastu jīvati /\nśrāddhaṃ bhavati cānantaṃ tatra dattaṃ mahodayam // 124 //"
     },
     {
-      "verse": "124",
+      "verse": "125",
       "verseId": "2.13.124",
       "text": "तारयेच्च सदा श्राद्धे दशपूर्वान्दशापरान् ।\nसर्वत्र हिमवान्पुण्यो गङ्गा पुण्या समन्ततः ॥ १२५ ॥",
       "transliteration": "tārayecca sadā śrāddhe daśapūrvāndaśāparān /\nsarvatra himavānpuṇyo gaṅgā puṇyā samantataḥ // 125 //"
     },
     {
-      "verse": "125",
+      "verse": "126",
       "verseId": "2.13.125",
       "text": "समुद्रगाः समुद्राश्च सर्वे पुण्याः समन्ततः ।\nएवमादिषु चान्येषु श्राद्धं निर्वर्तयेद्बुधः ॥ १२६ ॥",
       "transliteration": "samudragāḥ samudrāśca sarve puṇyāḥ samantataḥ /\nevamādiṣu cānyeṣu śrāddhaṃ nirvartayedbudhaḥ // 126 //"
     },
     {
-      "verse": "126",
+      "verse": "127",
       "verseId": "2.13.126",
       "text": "पुतो भवति वै स्नात्वा हुत्वा दत्त्वा तथैव च ।\nशेलसानुषु शृङ्गेषु कन्दरेषु गुहासु च ॥ १२७ ॥",
       "transliteration": "puto bhavati vai snātvā hutvā dattvā tathaiva ca /\nśelasānuṣu śṛṅgeṣu kandareṣu guhāsu ca // 127 //"
     },
     {
-      "verse": "127",
+      "verse": "128",
       "verseId": "2.13.127",
       "text": "उपह्वरनितंबेषु तथा प्रस्रवणेषु च ।\nपुलिनेष्वापगानां च तथैव प्रभवेषु च ॥ १२८ ॥",
       "transliteration": "upahvaranitaṃbeṣu tathā prasravaṇeṣu ca /\npulineṣvāpagānāṃ ca tathaiva prabhaveṣu ca // 128 //"
     },
     {
-      "verse": "128",
+      "verse": "129",
       "verseId": "2.13.128",
       "text": "महोदधौ गवां गोष्टे संगमेषु वनेषु च ।\nसुसंमृष्टोपलिप्तेषु त्दृद्येषु सुरभिष्वथ ॥ १२९ ॥",
       "transliteration": "mahodadhau gavāṃ goṣṭe saṃgameṣu vaneṣu ca /\nsusaṃmṛṣṭopalipteṣu tdṛdyeṣu surabhiṣvatha // 129 //"
     },
     {
-      "verse": "129",
+      "verse": "130",
       "verseId": "2.13.129",
       "text": "गोमयेनोपलिप्तेषु विविक्तेषु गृहेषु च ।\nकुर्याच्छ्राद्धमथैतेषु नित्यमेव यथाविधि ॥ १३० ॥",
       "transliteration": "gomayenopalipteṣu vivikteṣu gṛheṣu ca /\nkuryācchrāddhamathaiteṣu nityameva yathāvidhi // 130 //"
     },
     {
-      "verse": "130",
+      "verse": "131",
       "verseId": "2.13.130",
       "text": "प्राग्दक्षिणां दिशं गत्वा सर्वकामचिकीर्षया ।\nएवमेतेषु सर्वेषु श्राद्धं कुर्यादतन्द्रितः ॥ १३१ ॥",
       "transliteration": "prāgdakṣiṇāṃ diśaṃ gatvā sarvakāmacikīrṣayā /\nevameteṣu sarveṣu śrāddhaṃ kuryādatandritaḥ // 131 //"
     },
     {
-      "verse": "131",
+      "verse": "132",
       "verseId": "2.13.131",
       "text": "एतेष्वेव तु मेधावी ब्राह्मीं सिद्धिमवाप्नुयात् ।\nत्रैवर्णविहितैः स्थाने धर्मे वर्णाश्रमे रतैः ॥ १३२ ॥",
       "transliteration": "eteṣveva tu medhāvī brāhmīṃ siddhimavāpnuyāt /\ntraivarṇavihitaiḥ sthāne dharme varṇāśrame rataiḥ // 132 //"
     },
     {
-      "verse": "132",
+      "verse": "133",
       "verseId": "2.13.132",
       "text": "कौपस्थानं च संत्यागात्प्राप्यते पितृपूजनम् ।\nतीर्थान्यनुसरन्वीरः श्रद्दधानः समाहितः ॥ १३३ ॥",
       "transliteration": "kaupasthānaṃ ca saṃtyāgātprāpyate pitṛpūjanam /\ntīrthānyanusaranvīraḥ śraddadhānaḥ samāhitaḥ // 133 //"
     },
     {
-      "verse": "133",
+      "verse": "134",
       "verseId": "2.13.133",
       "text": "कृतपापोऽपि शुध्येत किं पुनः शुभकर्मकृत् ।\nतिर्यग्योनिं न गच्छेच्च कुदेशे च न जायते ॥ १३४ ॥",
       "transliteration": "kṛtapāpo 'pi śudhyeta kiṃ punaḥ śubhakarmakṛt /\ntiryagyoniṃ na gacchecca kudeśe ca na jāyate // 134 //"
     },
     {
-      "verse": "134",
+      "verse": "135",
       "verseId": "2.13.134",
       "text": "स्वर्गी भवति विप्रो वै मोक्षोपायं च विन्दति ।\nअश्रद्दधानः पापायुर्नास्तिकोऽच्छिन्नसंशयः ॥ १३५ ॥",
       "transliteration": "svargī bhavati vipro vai mokṣopāyaṃ ca vindati /\naśraddadhānaḥ pāpāyurnāstiko 'cchinnasaṃśayaḥ // 135 //"
     },
     {
-      "verse": "135",
+      "verse": "136",
       "verseId": "2.13.135",
       "text": "हेतुनिष्ठश्च पञ्चैते न तीर्थे फलभागिनः ।\nगुरुतीर्थे परा सिद्धिस्तीर्थानां परमं पदम् ॥ १३६ ॥",
       "transliteration": "hetuniṣṭhaśca pañcaite na tīrthe phalabhāginaḥ /\ngurutīrthe parā siddhistīrthānāṃ paramaṃ padam // 136 //"
     },
     {
-      "verse": "136",
+      "verse": "137",
       "verseId": "2.13.136",
       "text": "ध्यानं तीर्थं परं तस्माद्ब्रह्मतीर्थं सनातनम् ।\nउपवासात्परं ध्यानमिन्द्रियाणां निवर्त्तनम् ॥ १३७ ॥",
       "transliteration": "dhyānaṃ tīrthaṃ paraṃ tasmādbrahmatīrthaṃ sanātanam /\nupavāsātparaṃ dhyānamindriyāṇāṃ nivarttanam // 137 //"
     },
     {
-      "verse": "137",
+      "verse": "138",
       "verseId": "2.13.137",
       "text": "उपवासनिबद्धैर्हि प्राणैरेव पुनः पुनः ।\nप्राणापानौ वशे कृत्वा वशगानीन्दियाणि च ॥ १३८ ॥",
       "transliteration": "upavāsanibaddhairhi prāṇaireva punaḥ punaḥ /\nprāṇāpānau vaśe kṛtvā vaśagānīndiyāṇi ca // 138 //"
     },
     {
-      "verse": "138",
+      "verse": "139",
       "verseId": "2.13.138",
       "text": "बुद्धिं मनसि संयम्य सर्वेषां तु निवर्त्तनम् ।\nप्रत्याहारं कृतं विद्धि मोक्षोपायमसंशयम् ॥ १३९ ॥",
       "transliteration": "buddhiṃ manasi saṃyamya sarveṣāṃ tu nivarttanam /\npratyāhāraṃ kṛtaṃ viddhi mokṣopāyamasaṃśayam // 139 //"
     },
     {
-      "verse": "139",
+      "verse": "140",
       "verseId": "2.13.139",
       "text": "इन्द्रियाणां मनो घोरं बुद्ध्यादीनां विवर्त्तनम् ।\nअना हारो क्षयं याति विद्यादनशनं तपः ॥ १४० ॥",
       "transliteration": "indriyāṇāṃ mano ghoraṃ buddhyādīnāṃ vivarttanam /\nanā hāro kṣayaṃ yāti vidyādanaśanaṃ tapaḥ // 140 //"
     },
     {
-      "verse": "140",
+      "verse": "141",
       "verseId": "2.13.140",
       "text": "निग्रहे बुद्धिमन्सोरन्यबुद्धिर्न जायते ।\nक्षीणेषु सर्वदोषेषु क्षीणेष्वेवेन्द्रियेषु च ॥ १४१ ॥",
       "transliteration": "nigrahe buddhimansoranyabuddhirna jāyate /\nkṣīṇeṣu sarvadoṣeṣu kṣīṇeṣvevendriyeṣu ca // 141 //"
     },
     {
-      "verse": "141",
+      "verse": "142",
       "verseId": "2.13.141",
       "text": "परिनिर्वाति शुद्धात्मा यथा वह्निरनिधनः ।\nकारणेभ्यो गुणेभ्यश्च व्यक्ताव्यक्ताच्च कुत्स्नशः ॥ १४२ ॥",
       "transliteration": "parinirvāti śuddhātmā yathā vahniranidhanaḥ /\nkāraṇebhyo guṇebhyaśca vyaktāvyaktācca kutsnaśaḥ // 142 //"
     },
     {
-      "verse": "142",
+      "verse": "143",
       "verseId": "2.13.142",
       "text": "नियोजयति क्षेत्रज्ञं तेभ्योयोगेन योगवित् ।\nतस्य नास्ति गतिः स्थानं व्यक्ताव्यक्ते च सर्वशः ।\nन सन्नासन्न सदसन्नैव किञ्चिदवस्थितः ॥ १४३ ॥",
       "transliteration": "niyojayati kṣetrajñaṃ tebhyoyogena yogavit /\ntasya nāsti gatiḥ sthānaṃ vyaktāvyakte ca sarvaśaḥ /\nna sannāsanna sadasannaiva kiñcidavasthitaḥ // 143 //"
     }
   ],
   "colophon": "इति श्रीब्रह्माण्डे महापुराणे वायुप्रोक्ते मध्यभागे तृतीय उपोद्घातपादे श्राद्धकल्पे पुण्यदेशानुकीर्त्तनं नाम त्रयोदशोऽध्यायः ॥",
-  "totalSyllables": 4586,
-  "traditionalGranthaCount": 143.3
+  "totalSyllables": 4602,
+  "traditionalGranthaCount": 143.8
 }

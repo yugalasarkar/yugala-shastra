@@ -5,7 +5,7 @@
   "adhyaya": 26,
   "title": "अध्यायः २६",
   "titleIast": "adhyāyaḥ 26",
-  "totalVerses": 64,
+  "totalVerses": 66,
   "verses": [
     {
       "verse": "1",
@@ -225,174 +225,184 @@
     },
     {
       "verse": "37",
+      "text": "वायोः स्पर्शश्च देवेश वपुश्चन्द्रमसस्तथा ॥ ३७ ॥",
+      "transliteration": "vāyoḥ sparśaśca deveśa vapuścandramasastathā // 37 //"
+    },
+    {
+      "verse": "38",
+      "text": "बुद्धौ ज्ञानं च देवेश प्रकृतेर्बीजमेव च ॥ ३८ ॥",
+      "transliteration": "buddhau jñānaṃ ca deveśa prakṛterbījameva ca // 38 //"
+    },
+    {
+      "verse": "39",
       "verseId": "1.26.37",
       "text": "संहर्त्ता सर्वलोकानां कालो मृत्युमयोंऽतकः ।\nत्वं धारयसि लोकांस्त्रींस्त्वमेव सृजसि प्रभो ॥ ३९ ॥",
       "transliteration": "saṃharttā sarvalokānāṃ kālo mṛtyumayoṃ'takaḥ /\ntvaṃ dhārayasi lokāṃstrīṃstvameva sṛjasi prabho // 39 //"
     },
     {
-      "verse": "38",
+      "verse": "40",
       "verseId": "1.26.38",
       "text": "पूर्वेण वदनेन त्वमिन्द्रत्वं प्रकरोषि वै ।\nदक्षिणेन तु वक्त्रेण लोकान्संक्षिपसे पुनः ॥ ४० ॥",
       "transliteration": "pūrveṇa vadanena tvamindratvaṃ prakaroṣi vai /\ndakṣiṇena tu vaktreṇa lokānsaṃkṣipase punaḥ // 40 //"
     },
     {
-      "verse": "39",
+      "verse": "41",
       "verseId": "1.26.39",
       "text": "पश्चिमेन तु वक्त्रेण वरुणस्थो न संशयः ।\nउत्तरेण तु वक्त्रेण सोमस्त्वं देवसत्तमः ॥ ४१ ॥",
       "transliteration": "paścimena tu vaktreṇa varuṇastho na saṃśayaḥ /\nuttareṇa tu vaktreṇa somastvaṃ devasattamaḥ // 41 //"
     },
     {
-      "verse": "40",
+      "verse": "42",
       "verseId": "1.26.40",
       "text": "एकधा बहुधा देव लोकानां प्रभवाप्ययः ।\nआदित्या वसवो रुद्रा मरुतश्च सहाश्विनः ॥ ४२ ॥",
       "transliteration": "ekadhā bahudhā deva lokānāṃ prabhavāpyayaḥ /\nādityā vasavo rudrā marutaśca sahāśvinaḥ // 42 //"
     },
     {
-      "verse": "41",
+      "verse": "43",
       "verseId": "1.26.41",
       "text": "साध्या विद्याधरा नागाश्चारणाश्च तपोधनाः ।\nवालखिल्या महात्मानस्तपः सिद्धाश्च सुव्रताः ॥ ४३ ॥",
       "transliteration": "sādhyā vidyādharā nāgāścāraṇāśca tapodhanāḥ /\nvālakhilyā mahātmānastapaḥ siddhāśca suvratāḥ // 43 //"
     },
     {
-      "verse": "42",
+      "verse": "44",
       "verseId": "1.26.42",
       "text": "त्वत्तः प्रसूता देवेश ये चान्ये नियतव्रताः ।\nउमा सीता सिनीवाली कुहूर्गायत्र्य एव च ॥ ४४ ॥",
       "transliteration": "tvattaḥ prasūtā deveśa ye cānye niyatavratāḥ /\numā sītā sinīvālī kuhūrgāyatrya eva ca // 44 //"
     },
     {
-      "verse": "43",
+      "verse": "45",
       "verseId": "1.26.43",
       "text": "लक्ष्मीः कीर्त्तिर्धृतिर्मेधा लज्जा कान्तिर्वपुः स्वधा ।\nतुष्टिः पुष्टिः क्रिया चैव वाचां देवी सरस्वती ।\nत्वत्तः प्रसूता देवेश संध्या रात्रिस्तथैव च ॥ ४५ ॥",
       "transliteration": "lakṣmīḥ kīrttirdhṛtirmedhā lajjā kāntirvapuḥ svadhā /\ntuṣṭiḥ puṣṭiḥ kriyā caiva vācāṃ devī sarasvatī /\ntvattaḥ prasūtā deveśa saṃdhyā rātristathaiva ca // 45 //"
     },
     {
-      "verse": "44",
+      "verse": "46",
       "verseId": "1.26.44",
       "text": "सूर्यायुतानामयुतप्रभाव नमोऽस्तु ते चन्द्रसहस्रगौर ।\nनमोऽस्तु ते वज्रपिनाकधारिणे नमोस्तु ते देव हिरण्यवाससे ॥ ४६ ॥",
       "transliteration": "sūryāyutānāmayutaprabhāva namo 'stu te candrasahasragaura /\nnamo 'stu te vajrapinākadhāriṇe namostu te deva hiraṇyavāsase // 46 //"
     },
     {
-      "verse": "45",
+      "verse": "47",
       "verseId": "1.26.45",
       "text": "नमोस्तु ते भस्मविभूषिताङ्ग नमोऽस्तु ते कामशरीरनाशन ।\nनमोऽस्तु ते देव हिरण्यरेतसे नमोऽस्तु ते देव हिरण्यवाससे ॥ ४७ ॥",
       "transliteration": "namostu te bhasmavibhūṣitāṅga namo 'stu te kāmaśarīranāśana /\nnamo 'stu te deva hiraṇyaretase namo 'stu te deva hiraṇyavāsase // 47 //"
     },
     {
-      "verse": "46",
+      "verse": "48",
       "verseId": "1.26.46",
       "text": "नमोऽस्तु ते देव हिरण्ययोने नमोऽस्तु ते देव हिरण्यनाभ ।\nनमोऽस्तु ते देव हिरण्यरेतसे नमोऽस्तु ते नेत्रसहस्रचित्र ॥ ४८ ॥",
       "transliteration": "namo 'stu te deva hiraṇyayone namo 'stu te deva hiraṇyanābha /\nnamo 'stu te deva hiraṇyaretase namo 'stu te netrasahasracitra // 48 //"
     },
     {
-      "verse": "47",
+      "verse": "49",
       "verseId": "1.26.47",
       "text": "नमोऽस्तु ते देव हिरण्यवर्ण नमोऽस्तु ते देव हिरण्यकेश ।\nनमोऽस्तु ते देव हिरण्यवीर नमोऽस्तु ते देव हिरण्यदायिने ॥ ४९ ॥",
       "transliteration": "namo 'stu te deva hiraṇyavarṇa namo 'stu te deva hiraṇyakeśa /\nnamo 'stu te deva hiraṇyavīra namo 'stu te deva hiraṇyadāyine // 49 //"
     },
     {
-      "verse": "48",
+      "verse": "50",
       "verseId": "1.26.48",
       "text": "नमोऽस्तु ते देव हिरण्यनाथ नमोऽश्तुते देव हिरण्यनाद ।\nनमोऽस्तु ते देव पिनाकपाणे नमोऽश्तुते ते शङ्कर नीलकण्ठ ॥ ५० ॥",
       "transliteration": "namo 'stu te deva hiraṇyanātha namo 'śtute deva hiraṇyanāda /\nnamo 'stu te deva pinākapāṇe namo 'śtute te śaṅkara nīlakaṇṭha // 50 //"
     },
     {
-      "verse": "49",
+      "verse": "51",
       "verseId": "1.26.49",
       "text": "एवं संस्तूयमानस्तु व्यक्तो भूत्वा महामतिः ।\nदेवदेवो जगद्योनिः सूर्य कोटिसमप्रभः ॥ ५१ ॥",
       "transliteration": "evaṃ saṃstūyamānastu vyakto bhūtvā mahāmatiḥ /\ndevadevo jagadyoniḥ sūrya koṭisamaprabhaḥ // 51 //"
     },
     {
-      "verse": "50",
+      "verse": "52",
       "verseId": "1.26.50",
       "text": "आबभाषे कृपाविष्टो महादेवो महाद्युतिः ।\nवक्त्रकोटिसहस्रेण ग्रसमान इवांबरम् ॥ ५२ ॥",
       "transliteration": "ābabhāṣe kṛpāviṣṭo mahādevo mahādyutiḥ /\nvaktrakoṭisahasreṇa grasamāna ivāṃbaram // 52 //"
     },
     {
-      "verse": "51",
+      "verse": "53",
       "verseId": "1.26.51",
       "text": "कंबुग्रीवः सुज ठरो नानाभूषणभूषितः ।\nनानारत्नविचित्राङ्गो नानामाल्यानुलेपनः ॥ ५३ ॥",
       "transliteration": "kaṃbugrīvaḥ suja ṭharo nānābhūṣaṇabhūṣitaḥ /\nnānāratnavicitrāṅgo nānāmālyānulepanaḥ // 53 //"
     },
     {
-      "verse": "52",
+      "verse": "54",
       "verseId": "1.26.52",
       "text": "पिनाकपाणिर्भगवान्सुरपूज्यस्त्रिशूलधृक् ।\nव्यालय ज्ञोपवीती च सुराणामभयङ्करः ॥ ५४ ॥",
       "transliteration": "pinākapāṇirbhagavānsurapūjyastriśūladhṛk /\nvyālaya jñopavītī ca surāṇāmabhayaṅkaraḥ // 54 //"
     },
     {
-      "verse": "53",
+      "verse": "55",
       "verseId": "1.26.53",
       "text": "दुन्दुभिस्वरनिर्घोषः पर्जन्यनिनदोपमः ।\nमुक्तो हासस्तदा तेन सर्वमापूरयञ्जगत् ॥ ५५ ॥",
       "transliteration": "dundubhisvaranirghoṣaḥ parjanyaninadopamaḥ /\nmukto hāsastadā tena sarvamāpūrayañjagat // 55 //"
     },
     {
-      "verse": "54",
+      "verse": "56",
       "verseId": "1.26.54",
       "text": "तेन शब्देन महता चावां भीतौ महात्मनः ।\nअथोवाच महादेवः प्रीतोऽहं सुरसत्तमौ ॥ ५६ ॥",
       "transliteration": "tena śabdena mahatā cāvāṃ bhītau mahātmanaḥ /\nathovāca mahādevaḥ prīto 'haṃ surasattamau // 56 //"
     },
     {
-      "verse": "55",
+      "verse": "57",
       "verseId": "1.26.55",
       "text": "पश्यतां च महायोगं भयं सर्व प्रमुच्यताम् ।\nयुवां प्रसूतौ गात्रेभ्यो मम पूर्वं सनातनौ ॥ ५७ ॥",
       "transliteration": "paśyatāṃ ca mahāyogaṃ bhayaṃ sarva pramucyatām /\nyuvāṃ prasūtau gātrebhyo mama pūrvaṃ sanātanau // 57 //"
     },
     {
-      "verse": "56",
+      "verse": "58",
       "verseId": "1.26.56",
       "text": "यं मे दक्षिणो बाहुर्ब्रह्मा लोकपितामहः ।\nवामो बाहुश्च मे विष्णुर्नित्यं युद्धेष्वनिर्जितः ॥ ५८ ॥",
       "transliteration": "yaṃ me dakṣiṇo bāhurbrahmā lokapitāmahaḥ /\nvāmo bāhuśca me viṣṇurnityaṃ yuddheṣvanirjitaḥ // 58 //"
     },
     {
-      "verse": "57",
+      "verse": "59",
       "verseId": "1.26.57",
       "text": "प्रीतोऽहं युवयोः सम्यग्वरं दद्यां यथैप्सितम् ।\nततः प्रहृष्टमनसौ प्रणतौ पादयोः प्रभोः ॥ ५९ ॥",
       "transliteration": "prīto 'haṃ yuvayoḥ samyagvaraṃ dadyāṃ yathaipsitam /\ntataḥ prahṛṣṭamanasau praṇatau pādayoḥ prabhoḥ // 59 //"
     },
     {
-      "verse": "58",
+      "verse": "60",
       "verseId": "1.26.58",
       "text": "अब्रूतां च महादेवं प्रसादाभिमुखं स्थितम् ।\nयदि प्रीतिः समुत्पन्ना यदि देयो वरश्च ते ।\nभक्तिर्भवतु नौ नित्यं त्वयि देव सुरेश्वर ॥ ६० ॥",
       "transliteration": "abrūtāṃ ca mahādevaṃ prasādābhimukhaṃ sthitam /\nyadi prītiḥ samutpannā yadi deyo varaśca te /\nbhaktirbhavatu nau nityaṃ tvayi deva sureśvara // 60 //"
     },
     {
-      "verse": "59",
+      "verse": "61",
       "verseId": "1.26.59",
       "text": "देवदेव उवाच\nएवमस्तु महाभागौ सृजतां विपुलाः प्रजाः ।\nएवमुक्त्वा स भगवांस्तत्रैवातरधाद्विभुः ॥ ६१ ॥",
       "transliteration": "devadeva uvāca\nevamastu mahābhāgau sṛjatāṃ vipulāḥ prajāḥ /\nevamuktvā sa bhagavāṃstatraivātaradhādvibhuḥ // 61 //"
     },
     {
-      "verse": "60",
+      "verse": "62",
       "verseId": "1.26.60",
       "text": "एष एव मयोक्तो वः प्रभावस्तस्य धीमतः ।\nएतद्धि परमं ज्ञानमव्यक्तं शिवसंज्ञितम् ॥ ६२ ॥",
       "transliteration": "eṣa eva mayokto vaḥ prabhāvastasya dhīmataḥ /\netaddhi paramaṃ jñānamavyaktaṃ śivasaṃjñitam // 62 //"
     },
     {
-      "verse": "61",
+      "verse": "63",
       "verseId": "1.26.61",
       "text": "एतत्सूक्ष्ममचिन्त्यं च पश्यन्ति ज्ञानचक्षुषः ।\nतस्मै देवाधिदेवाय नमस्कारं प्रकुर्महे ।\nमहादेव नमस्तेऽस्तु महेश्वर नमोऽस्तु ते ॥ ६३ ॥",
       "transliteration": "etatsūkṣmamacintyaṃ ca paśyanti jñānacakṣuṣaḥ /\ntasmai devādhidevāya namaskāraṃ prakurmahe /\nmahādeva namaste 'stu maheśvara namo 'stu te // 63 //"
     },
     {
-      "verse": "62",
+      "verse": "64",
       "verseId": "1.26.62",
       "text": "सूत उवाच\nएतच्छ्रुत्वा गताः सर्वे सुराः स्वं स्वं निवेशनम् ।\nनमस्कारं प्रकुर्वाणाः शङ्कराय महात्मने ॥ ६४ ॥",
       "transliteration": "sūta uvāca\netacchrutvā gatāḥ sarve surāḥ svaṃ svaṃ niveśanam /\nnamaskāraṃ prakurvāṇāḥ śaṅkarāya mahātmane // 64 //"
     },
     {
-      "verse": "63",
+      "verse": "65",
       "verseId": "1.26.63",
       "text": "इमं स्तवं पठिद्यस्तु चेश्वरस्य महात्मनः ।\nकामांश्च लभते सर्वान् पापेभ्यश्च प्रमुच्यते ॥ ६५ ॥",
       "transliteration": "imaṃ stavaṃ paṭhidyastu ceśvarasya mahātmanaḥ /\nkāmāṃśca labhate sarvān pāpebhyaśca pramucyate // 65 //"
     },
     {
-      "verse": "64",
+      "verse": "66",
       "verseId": "1.26.64",
       "text": "एतत्सर्वं तदा तेन न विष्णुना प्रभविष्णुना ।\nमहादेवप्रसादेन ह्युक्तं ब्रह्म सनातनम् ।\nएतद्वः सर्वमाख्यातं मया माहेश्वरं बलम् ॥ ६६ ॥",
       "transliteration": "etatsarvaṃ tadā tena na viṣṇunā prabhaviṣṇunā /\nmahādevaprasādena hyuktaṃ brahma sanātanam /\netadvaḥ sarvamākhyātaṃ mayā māheśvaraṃ balam // 66 //"
     }
   ],
   "colophon": "॥ इति श्रीब्रह्माण्डे महापुराणे वायुप्रोक्ते पूर्वभागे द्वितीयेऽनुषङ्गपादे लिङ्गोत्पत्तिकथनं नाम षड्विंशतितमोऽध्यायः ॥",
-  "totalSyllables": 2234,
-  "traditionalGranthaCount": 69.8
+  "totalSyllables": 2266,
+  "traditionalGranthaCount": 70.8
 }

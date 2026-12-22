@@ -5,7 +5,7 @@
   "adhyaya": 42,
   "title": "अध्यायः ४२",
   "titleIast": "adhyāyaḥ 42",
-  "totalVerses": 17,
+  "totalVerses": 18,
   "verses": [
     {
       "verse": "1",
@@ -69,48 +69,53 @@
     },
     {
       "verse": "11",
+      "text": "इयं महाङ्कुशा मुद्रा सर्वकार्यार्थसाधिका ॥ ११ ॥",
+      "transliteration": "iyaṃ mahāṅkuśā mudrā sarvakāryārthasādhikā // 11 //"
+    },
+    {
+      "verse": "12",
       "verseId": "3.42.11",
       "text": "सव्यं दक्षिणादेशे तु दक्षिणं सव्यदेशतः ।\nबाहू कृत्वा तु देवर्षे हस्तौ सम्परिवर्त्य च ॥\nकनिष्ठानामिके युक्ते क्रमेणानेन तापस ।\nतर्जनीभ्यां समाक्रान्ते सर्वोर्ध्वमपि मध्यमे ॥ १३ ॥",
       "transliteration": "savyaṃ dakṣiṇādeśe tu dakṣiṇaṃ savyadeśataḥ /\nbāhū kṛtvā tu devarṣe hastau samparivartya ca //\nkaniṣṭhānāmike yukte krameṇānena tāpasa /\ntarjanībhyāṃ samākrānte sarvordhvamapi madhyame // 13 //"
     },
     {
-      "verse": "12",
+      "verse": "13",
       "verseId": "3.42.12",
       "text": "लोपामुद्रापतेङ्गुष्ठौ कारयेत्सकलावपि ।\nइयं तु खेचरी नाम मुद्रा सर्वोत्तमोत्तमा ।\nएतद्विज्ञानमात्रेण योगिनीनां प्रियो भवेत् ॥ १४ ॥",
       "transliteration": "lopāmudrāpateṅguṣṭhau kārayetsakalāvapi /\niyaṃ tu khecarī nāma mudrā sarvottamottamā /\netadvijñānamātreṇa yoginīnāṃ priyo bhavet // 14 //"
     },
     {
-      "verse": "13",
+      "verse": "14",
       "verseId": "3.42.13",
       "text": "परिवर्त्य करौ स्पृष्टावर्धचन्द्रसमाकृती ।\nतर्जन्यङ्गुष्ठयुगलं युगपद्योजयेत्ततः ॥ १५ ॥",
       "transliteration": "parivartya karau spṛṣṭāvardhacandrasamākṛtī /\ntarjanyaṅguṣṭhayugalaṃ yugapadyojayettataḥ // 15 //"
     },
     {
-      "verse": "14",
+      "verse": "15",
       "verseId": "3.42.14",
       "text": "अधः कनिष्ठावष्टब्धमध्यमे विनियोजयेत् ।\nअथैते कुटिले युक्त्वा सर्वाधस्तादनामिके ।\nबीजमुद्रेयमाचिरात्सर्वसिद्धप्रवर्तिनी ॥ १६ ॥",
       "transliteration": "adhaḥ kaniṣṭhāvaṣṭabdhamadhyame viniyojayet /\nathaite kuṭile yuktvā sarvādhastādanāmike /\nbījamudreyamācirātsarvasiddhapravartinī // 16 //"
     },
     {
-      "verse": "15",
+      "verse": "16",
       "verseId": "3.42.15",
       "text": "मध्याग्रे कुटिलाकारे तर्जन्युपरि संस्थिते ।\nअनामिकामध्यगते तथैव हि कनिष्टिके ॥ १७ ॥",
       "transliteration": "madhyāgre kuṭilākāre tarjanyupari saṃsthite /\nanāmikāmadhyagate tathaiva hi kaniṣṭike // 17 //"
     },
     {
-      "verse": "16",
+      "verse": "17",
       "verseId": "3.42.16",
       "text": "सर्वा एकत्र संयोज्य चाङ्गुष्ठपरिपीडिताः ।\nएषा तु प्रथमा मुद्रा योनिमुद्रेति संज्ञिता ॥ १८ ॥",
       "transliteration": "sarvā ekatra saṃyojya cāṅguṣṭhaparipīḍitāḥ /\neṣā tu prathamā mudrā yonimudreti saṃjñitā // 18 //"
     },
     {
-      "verse": "17",
+      "verse": "18",
       "verseId": "3.42.17",
       "text": "एता मुद्रास्तु देवर्षे श्रीदेव्याः प्रीतिहेतवः ।\nपूजाकाले प्रयोक्तव्या यथानुक्रमयोगतः ॥ १९ ॥",
       "transliteration": "etā mudrāstu devarṣe śrīdevyāḥ prītihetavaḥ /\npūjākāle prayoktavyā yathānukramayogataḥ // 19 //"
     }
   ],
   "colophon": "इति श्रीब्रह्माण्डमहापुराणे उत्तरभागे ललितोपाख्याने हयग्रीवागस्त्यसंवादे द्वाचत्वारिंशोऽध्यायः ॥",
-  "totalSyllables": 653,
-  "traditionalGranthaCount": 20.4
+  "totalSyllables": 669,
+  "traditionalGranthaCount": 20.9
 }

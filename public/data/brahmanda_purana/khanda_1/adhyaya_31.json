@@ -5,7 +5,7 @@
   "adhyaya": 31,
   "title": "अध्यायः ३१",
   "titleIast": "adhyāyaḥ 31",
-  "totalVerses": 126,
+  "totalVerses": 127,
   "verses": [
     {
       "verse": "1",
@@ -729,42 +729,47 @@
     },
     {
       "verse": "121",
+      "text": "इत्येत ल्लक्षणं प्रोक्तं युगानां वै समासतः ॥ १२१ ॥",
+      "transliteration": "ityeta llakṣaṇaṃ proktaṃ yugānāṃ vai samāsataḥ // 121 //"
+    },
+    {
+      "verse": "122",
       "verseId": "1.31.121",
       "text": "अतीतानागतानां हि सर्वमन्वन्तरोष्विह ।\nमन्वन्तरेण चैकेन सर्वाण्येवान्तराणि वै ॥ १२२ ॥",
       "transliteration": "atītānāgatānāṃ hi sarvamanvantaroṣviha /\nmanvantareṇa caikena sarvāṇyevāntarāṇi vai // 122 //"
     },
     {
-      "verse": "122",
+      "verse": "123",
       "verseId": "1.31.122",
       "text": "ख्यातानीह विजानीध्वं कल्पं कल्पेन चैव ह ।\nअनागतेषु तद्वच्च तर्कः कार्यो विजानता ॥ १२३ ॥",
       "transliteration": "khyātānīha vijānīdhvaṃ kalpaṃ kalpena caiva ha /\nanāgateṣu tadvacca tarkaḥ kāryo vijānatā // 123 //"
     },
     {
-      "verse": "123",
+      "verse": "124",
       "verseId": "1.31.123",
       "text": "मन्वन्तरेषु सर्वेषु अतीतानागतेष्विह ।\nतुल्याभिमानिनः सर्वे नामरूपैर्भवन्त्युत ॥ १२४ ॥",
       "transliteration": "manvantareṣu sarveṣu atītānāgateṣviha /\ntulyābhimāninaḥ sarve nāmarūpairbhavantyuta // 124 //"
     },
     {
-      "verse": "124",
+      "verse": "125",
       "verseId": "1.31.124",
       "text": "देवा ह्यष्टविधा ये वा इह मन्वन्तरेश्वराः ।\nऋषयो मनवश्चैव सर्वे तुल्याः प्रयोजनैः ॥ १२५ ॥",
       "transliteration": "devā hyaṣṭavidhā ye vā iha manvantareśvarāḥ /\nṛṣayo manavaścaiva sarve tulyāḥ prayojanaiḥ // 125 //"
     },
     {
-      "verse": "125",
+      "verse": "126",
       "verseId": "1.31.125",
       "text": "एवं वर्णाश्रमाणां तु प्रविभागं पुरा युगे ।\nयुगस्वभावांश्च तथा विधत्ते वै सदा प्रभुः ॥ १२६ ॥",
       "transliteration": "evaṃ varṇāśramāṇāṃ tu pravibhāgaṃ purā yuge /\nyugasvabhāvāṃśca tathā vidhatte vai sadā prabhuḥ // 126 //"
     },
     {
-      "verse": "126",
+      "verse": "127",
       "verseId": "1.31.126",
       "text": "वर्णाश्रमविभागाश्च युगानि युगसिद्धयः ।\nअनुषङ्गात्समाख्याताः सृष्टिसर्गं निबोधत ।\nविस्तरेणानुपूर्व्या च स्थितिं वक्ष्ये युगेष्विह ॥ १२७ ॥",
       "transliteration": "varṇāśramavibhāgāśca yugāni yugasiddhayaḥ /\nanuṣaṅgātsamākhyātāḥ sṛṣṭisargaṃ nibodhata /\nvistareṇānupūrvyā ca sthitiṃ vakṣye yugeṣviha // 127 //"
     }
   ],
   "colophon": "॥ इति श्रीब्रह्माण्डे महापुराणे वायुप्रोक्ते पूर्वभागे द्वितीयेऽनुषङ्गपादे चतुर्युगाख्यानं नामैकत्रिंशत्तमोऽध्यायः ॥",
-  "totalSyllables": 4099,
-  "traditionalGranthaCount": 128.1
+  "totalSyllables": 4115,
+  "traditionalGranthaCount": 128.6
 }

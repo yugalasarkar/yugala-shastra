@@ -1875,7 +1875,7 @@ await writeFile('dist/llms.txt', `# Yugala Shastra — Sacred Sanskrit Scripture
 - [Śrī Viṣṇudharmāḥ](${origin}/vishnudharma)
 - [Śrī Brahma Mahāpurāṇam (Yugala Edition · 246 Adhyāyas, 13,821 Ślokas)](${origin}/brahma-purana)
 - [Śrī Matsya Mahāpurāṇam (Yugala Edition · 291 Adhyāyas, 14,000 Ślokas)](${origin}/matsya-purana)
-- [Śrī Brahmāṇḍa Mahāpurāṇam (Yugala Edition · 156 Adhyāyas, 13,641 Ślokas)](${origin}/brahmanda-purana)
+- [Śrī Brahmāṇḍa Mahāpurāṇam (Yugala Edition · 156 Adhyāyas, 13,769 Ślokas)](${origin}/brahmanda-purana)
 - [Śrī Vāyu Mahāpurāṇam (Yugala Edition · 406 Adhyāyas, 24,553 Ślokas)](${origin}/vayu-purana)
 
 ## Pāñcarātra & Rasaśāstra

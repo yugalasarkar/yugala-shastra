@@ -5,7 +5,7 @@
   "adhyaya": 15,
   "title": "अध्यायः १५",
   "titleIast": "adhyāyaḥ 15",
-  "totalVerses": 67,
+  "totalVerses": 68,
   "verses": [
     {
       "verse": "1",
@@ -405,12 +405,17 @@
     },
     {
       "verse": "67",
+      "text": "तस्मात्तेषां सदा भक्तः फलं प्राप्नोति वोत्तमम् ॥ ६७ ॥",
+      "transliteration": "tasmātteṣāṃ sadā bhaktaḥ phalaṃ prāpnoti vottamam // 67 //"
+    },
+    {
+      "verse": "68",
       "verseId": "2.15.67",
       "text": "ऋचश्च यो वेद स वेद वेदान्यजूंषि यो वेद यज्ञम् ।\nसामानि यो वेद स वेद ब्रह्म यो मानसं वेद स वेद सर्वम् ॥ ६८ ॥",
       "transliteration": "ṛcaśca yo veda sa veda vedānyajūṃṣi yo veda yajñam /\nsāmāni yo veda sa veda brahma yo mānasaṃ veda sa veda sarvam // 68 //"
     }
   ],
   "colophon": "इति श्री ब्रह्माण्डे महापुराणे वायुप्रोक्ते मध्यभागे तृतीय उपोद्घातपादे श्राद्धकल्पे ब्राह्मणपरीक्षा नाम पञ्चदशोऽध्यायः ॥",
-  "totalSyllables": 2200,
-  "traditionalGranthaCount": 68.8
+  "totalSyllables": 2216,
+  "traditionalGranthaCount": 69.2
 }

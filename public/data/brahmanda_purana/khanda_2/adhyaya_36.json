@@ -5,7 +5,7 @@
   "adhyaya": 36,
   "title": "भार्गवचरिते षट्",
   "titleIast": "bhārgavacarite ṣaṭ",
-  "totalVerses": 60,
+  "totalVerses": 61,
   "verses": [
     {
       "verse": "1",
@@ -351,24 +351,29 @@
     },
     {
       "verse": "58",
+      "text": "यावन्ति मन्त्रजालानि स्तोत्राणि कवचानि च ॥ ५८ ॥",
+      "transliteration": "yāvanti mantrajālāni stotrāṇi kavacāni ca // 58 //"
+    },
+    {
+      "verse": "59",
       "verseId": "2.36.58",
       "text": "त्रैलोक्ये तानि सर्वाणि सिद्ध्यन्त्येवास्य शीलनात् ।\nवसिष्ठ उवाच\nएवमुक्त्वा महाराज कृष्णप्रेमामृतं स्तवम् ।\nयावद्व्यरसींत्स मुनिस्तावत्स्वर्यानमागतम् ॥ ५९ ॥",
       "transliteration": "trailokye tāni sarvāṇi siddhyantyevāsya śīlanāt /\nvasiṣṭha uvāca\nevamuktvā mahārāja kṛṣṇapremāmṛtaṃ stavam /\nyāvadvyarasīṃtsa munistāvatsvaryānamāgatam // 59 //"
     },
     {
-      "verse": "59",
+      "verse": "60",
       "verseId": "2.36.59",
       "text": "चतुर्भिरद्भुतैः सिद्धैः कामरूपैर्मनोजवैः ।\nअनुयातमथोत्प्लुत्य स्त्रीपुंसौ हरिणौ तदा ।\nअगस्त्यचरणौ नत्वा समारुरुहतुर्मुदा ॥ ६० ॥",
       "transliteration": "caturbhiradbhutaiḥ siddhaiḥ kāmarūpairmanojavaiḥ /\nanuyātamathotplutya strīpuṃsau hariṇau tadā /\nagastyacaraṇau natvā samāruruhaturmudā // 60 //"
     },
     {
-      "verse": "60",
+      "verse": "61",
       "verseId": "2.36.60",
       "text": "दिव्यदेहधरौ भूत्वा संखचक्रादिचिह्नितौ ।\nगतौ च वैष्णवं लोकं सर्व देवन मस्कृतम् ।\nपश्यतां सर्वभूतानां भार्गवागस्त्ययोस्तथा ॥ ६१ ॥",
       "transliteration": "divyadehadharau bhūtvā saṃkhacakrādicihnitau /\ngatau ca vaiṣṇavaṃ lokaṃ sarva devana maskṛtam /\npaśyatāṃ sarvabhūtānāṃ bhārgavāgastyayostathā // 61 //"
     }
   ],
   "colophon": "॥ इति श्रीब्रह्माण्डे महापुराणे वायुप्रोक्ते मध्यभागे तृतीय उपोद्घातपादे भार्गवचरिते षट्त्रिंशत्तमोऽध्यायः ॥",
-  "totalSyllables": 2091,
-  "traditionalGranthaCount": 65.3
+  "totalSyllables": 2107,
+  "traditionalGranthaCount": 65.8
 }

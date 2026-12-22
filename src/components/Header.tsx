@@ -294,7 +294,7 @@ export function Header({
                 titleSa: 'श्रीब्रह्माण्डपुराणम्',
                 titleEn: 'Śrī Brahmāṇḍa Mahāpurāṇam',
                 path: '/brahmanda-purana',
-                badge: '१३,६४१ श्लोकाः',
+                badge: '१३,७६९ श्लोकाः',
                 grantha: brahmandaPurana,
                 isActive: selectedGranthaId === 'brahmanda-purana',
               },

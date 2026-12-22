@@ -5,7 +5,7 @@
   "adhyaya": 4,
   "title": "अध्यायः ४",
   "titleIast": "adhyāyaḥ 4",
-  "totalVerses": 36,
+  "totalVerses": 37,
   "verses": [
     {
       "verse": "1",
@@ -189,42 +189,47 @@
     },
     {
       "verse": "31",
+      "text": "विकुण्ठायां पुनस्ते वै वरिष्ठा जज्ञिरे सुराः ॥ ३१ ॥",
+      "transliteration": "vikuṇṭhāyāṃ punaste vai variṣṭhā jajñire surāḥ // 31 //"
+    },
+    {
+      "verse": "32",
       "verseId": "2.4.31",
       "text": "ततस्ते हरयो देवाः प्राप्ते चारिष्ठवेन्तरे? ।\nवैकुण्ठा नाम ते देवाः पञ्चमस्यान्तरे मानोः ।\nततस्ते वै पुनर्देवा वैकुण्ठाः प्राप्य चाक्षुषम् ॥ ३२ ॥",
       "transliteration": "tataste harayo devāḥ prāpte cāriṣṭhaventare?/\nvaikuṇṭhā nāma te devāḥ pañcamasyāntare mānoḥ /\ntataste vai punardevā vaikuṇṭhāḥ prāpya cākṣuṣam // 32 //"
     },
     {
-      "verse": "32",
+      "verse": "33",
       "verseId": "2.4.32",
       "text": "ततस्ते वै पुनः साध्याः संक्षीणे चाक्षुषेन्तरे ।\nउपस्थिते पुनः सर्गे मनोर्वैवस्वतस्य ह ॥ ३३ ॥",
       "transliteration": "tataste vai punaḥ sādhyāḥ saṃkṣīṇe cākṣuṣentare /\nupasthite punaḥ sarge manorvaivasvatasya ha // 33 //"
     },
     {
-      "verse": "33",
+      "verse": "34",
       "verseId": "2.4.33",
       "text": "अंशेन साध्यास्तेऽदित्यां मारीचात्कश्यपात्पुनः ।\nजज्ञिरे द्वादशादित्या वर्त्तमानेन्तरं सुराः ॥ ३४ ॥",
       "transliteration": "aṃśena sādhyāste 'dityāṃ mārīcātkaśyapātpunaḥ /\njajñire dvādaśādityā varttamānentaraṃ surāḥ // 34 //"
     },
     {
-      "verse": "34",
+      "verse": "35",
       "verseId": "2.4.34",
       "text": "यदा चैते समुत्पन्नाश्चाक्षुषस्यान्तरे मनोः ।\nशप्ताः स्वयंभुवा साध्या जज्ञिरे द्वादशामराः ॥ ३५ ॥",
       "transliteration": "yadā caite samutpannāścākṣuṣasyāntare manoḥ /\nśaptāḥ svayaṃbhuvā sādhyā jajñire dvādaśāmarāḥ // 35 //"
     },
     {
-      "verse": "35",
+      "verse": "36",
       "verseId": "2.4.35",
       "text": "एवं शृणोति यो मर्त्योजयस्तस्य भवेत्सदा ।\nजयानां श्रद्धया युक्तः प्रत्यध्यायं तु गच्छति ॥ ३६ ॥",
       "transliteration": "evaṃ śṛṇoti yo martyojayastasya bhavetsadā /\njayānāṃ śraddhayā yuktaḥ pratyadhyāyaṃ tu gacchati // 36 //"
     },
     {
-      "verse": "36",
+      "verse": "37",
       "verseId": "2.4.36",
       "text": "इत्येता वृत्तयः सप्त देवानां जन्मलक्षणाः ।\nपरिक्रान्ता मया वोऽद्या किं भूयः श्रोतुमिच्छथ ॥ ३७ ॥",
       "transliteration": "ityetā vṛttayaḥ sapta devānāṃ janmalakṣaṇāḥ /\nparikrāntā mayā vo 'dyā kiṃ bhūyaḥ śrotumicchatha // 37 //"
     }
   ],
   "colophon": "इति ब्रह्माण्डे महापुराणे वायुप्रोक्ते मध्यभागे तृतीय उपोद्घातपादे जयाभिव्याहारो नाम चतुर्थोऽध्यायः ॥",
-  "totalSyllables": 1186,
-  "traditionalGranthaCount": 37.1
+  "totalSyllables": 1202,
+  "traditionalGranthaCount": 37.6
 }
