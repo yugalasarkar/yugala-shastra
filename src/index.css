@@ -756,3 +756,39 @@ summary::-webkit-details-marker { display: none; }
 .cite-block { margin-block:.9rem; padding:.75rem .9rem; border:1px solid var(--rule); background:var(--paper); border-radius:.25rem; }
 .cite-header { display:flex; justify-content:space-between; align-items:center; gap:.75rem; margin-bottom:.45rem; }
 .cite-pre { margin:0; white-space:pre-wrap; overflow-wrap:anywhere; font:400 .84rem/1.45 ui-monospace, SFMono-Regular, Menlo, monospace; color:var(--ink); }
+
+.search-options-row { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:.5rem .9rem; margin-top:.55rem; }
+.chip-link { background:none; border:0; padding:0; color:var(--orange-ink); font-size:.875rem; font-weight:600; cursor:pointer; text-decoration:underline; text-underline-offset:.18em; }
+.smart-name-banner { margin-block:.75rem; padding:.8rem .95rem; border:1px solid var(--gold-rule); border-radius:.35rem; background:var(--paper); }
+.smart-name-header { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:.5rem .9rem; margin-bottom:.4rem; }
+.smart-name-header strong { color:var(--orange-ink); font-size:.95rem; }
+.smart-name-toggles { display:flex; flex-wrap:wrap; gap:.65rem 1rem; font-size:.85rem; color:var(--ink-subtle); }
+.smart-name-toggles label { display:inline-flex; align-items:center; gap:.35rem; cursor:pointer; }
+.smart-name-toggles input { width:auto; margin:0; accent-color:var(--orange-ink); }
+.smart-name-excl { margin:.35rem 0 .55rem; font-size:.82rem; color:var(--ink-subtle); line-height:1.45; }
+.smart-name-actions { display:flex; flex-wrap:wrap; gap:.5rem; }
+.chip-btn { display:inline-flex; align-items:center; padding:.28rem .65rem; font-size:.82rem; border:1px solid var(--gold-rule); border-radius:.25rem; background:var(--wash); color:var(--ink); cursor:pointer; text-decoration:none; }
+.chip-btn:hover { border-color:var(--orange-ink); color:var(--orange-ink); }
+.filter-chip-row { display:flex; flex-wrap:wrap; gap:.4rem; margin-block:.55rem; max-height:9.5rem; overflow-y:auto; padding-bottom:.2rem; }
+.filter-chip { display:inline-flex; align-items:center; gap:.35rem; padding:.26rem .6rem; font-size:.82rem; border:1px solid var(--rule); border-radius:999px; background:var(--paper); color:var(--ink); cursor:pointer; }
+.filter-chip small { color:var(--ink-subtle); font-size:.75rem; }
+.filter-chip:hover { border-color:var(--gold-rule); }
+.filter-chip.active { border-color:var(--orange-ink); background:var(--orange-ink); color:#fff; }
+.filter-chip.active small { color:#fff; opacity:.9; }
+.result-meta-line { display:flex !important; flex-wrap:wrap; align-items:center; gap:.35rem .5rem; }
+.tier-badge { display:inline-block; padding:.08rem .45rem; font-size:.72rem; font-weight:600; border-radius:.2rem; border:1px solid var(--gold-rule); color:var(--orange-ink); background:var(--wash); }
+.tier-patronymic { border-color:#8b6f4e; color:#8b6f4e; }
+.tier-epithet { border-color:#6d597a; color:#6d597a; }
+[data-theme="obsidian"] .tier-epithet { border-color:#c9b2d9; color:#c9b2d9; }
+.matched-forms { font-size:.76rem; color:var(--ink-subtle); }
+mark.search-mark { background:#f5d57a; color:#2b1a06; padding:0 .12em; border-radius:.15rem; font-weight:600; }
+[data-theme="obsidian"] mark.search-mark { background:#8a6214; color:#fff6d6; }
+.load-more-wrap { display:flex; justify-content:center; padding:1rem 0 .4rem; }
+.radha-kpi-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(10.5rem, 1fr)); gap:.65rem; margin-block:.85rem; }
+.radha-kpi { padding:.75rem .85rem; border:1px solid var(--gold-rule); border-radius:.35rem; background:var(--paper); text-align:center; }
+.radha-kpi strong { display:block; font-size:1.45rem; color:var(--orange-ink); line-height:1.15; }
+.radha-kpi span { font-size:.78rem; color:var(--ink-subtle); }
+.radha-methodology { margin-block:.65rem; padding:.65rem .85rem; border:1px solid var(--rule); border-radius:.3rem; background:var(--paper); font-size:.86rem; line-height:1.5; }
+.radha-methodology summary { cursor:pointer; font-weight:600; color:var(--orange-ink); }
+.radha-methodology p { margin:.45rem 0 0; }
+.radha-controls { align-items:center; margin-block:.75rem; }

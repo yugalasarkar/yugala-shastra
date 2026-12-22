@@ -14,6 +14,7 @@ from urllib.parse import parse_qs, urlencode, urlsplit
 
 from cryptography.hazmat.primitives import serialization
 from sandhi_panini import expand_search_query, has_devanagari, iast_to_deva, key, split_sandhi_word, vedika_sandhi_collide, call_engine as engine
+from name_search import is_radha_query, query_radha_index, export_radha_citations
 
 DATABASE = os.environ.get('YUGALA_LIBRARY_DB', '/var/lib/yugala-library/search.sqlite')
 EXPORT_SEARCH_ROOT = Path(os.environ.get('YUGALA_VERSE_SEARCH_DIR', '/var/www/book.yugala.org/verse-search'))
@@ -266,71 +267,206 @@ class Handler(BaseHTTPRequestHandler):
                     return
                 self.send(200, export_obj, filename=f'{fname}.signed.json')
 
+            elif parsed.path == '/api/library/radha-index':
+                book_filter = args.get('book', [''])[0].strip()
+                tier_filter = args.get('tier', ['all'])[0].strip().lower()
+                include_epithets = args.get('epithets', ['1'])[0] != '0'
+                include_patronymic = args.get('patronymic', ['0'])[0] == '1'
+                fmt = args.get('format', ['json'])[0].strip().lower()
+                if fmt == 'txt':
+                    text_out, _ = export_radha_citations(
+                        DATABASE,
+                        book=book_filter,
+                        tier=tier_filter,
+                        include_epithets=include_epithets,
+                        include_patronymic=include_patronymic,
+                    )
+                    self.send_text(200, text_out, filename='sri-radha-rani-verified-citations.txt')
+                    return
+                try:
+                    offset = max(0, int(args.get('offset', ['0'])[0]))
+                    limit = max(1, min(200, int(args.get('limit', ['40'])[0])))
+                except ValueError:
+                    offset, limit = 0, 40
+                payload = query_radha_index(
+                    DATABASE,
+                    book=book_filter,
+                    tier=tier_filter,
+                    include_epithets=include_epithets,
+                    include_patronymic=include_patronymic,
+                    offset=offset,
+                    limit=limit,
+                    make_snippet=_make_snippet,
+                )
+                payload['sandhi'] = {'enabled': False, 'terms': [], 'sutras': [], 'splits': []}
+                self.send(200, payload)
+
             elif parsed.path == '/api/library/search':
                 raw_q = args.get('q', [''])[0].strip()
                 term = key(raw_q)
                 use_sandhi = args.get('sandhi', ['1'])[0] != '0'
+                book_filter = args.get('book', [''])[0].strip()
+                tier_filter = args.get('tier', ['all'])[0].strip().lower()
+                include_epithets = args.get('epithets', ['1'])[0] != '0'
+                include_patronymic = args.get('patronymic', ['0'])[0] == '1'
+                try:
+                    offset = max(0, int(args.get('offset', ['0'])[0]))
+                    limit = max(1, min(200, int(args.get('limit', ['40'])[0])))
+                except ValueError:
+                    offset, limit = 0, 40
                 if not 2 <= len(term) <= 120:
                     self.send(400, {'error': 'Use 2 to 120 characters.'})
                     return
 
+                # Smart sacred-name verification mode (Śrī Rādhā Rānī: all vibhakti/compounds/epithets, false-positive excluded)
+                if is_radha_query(raw_q):
+                    payload = query_radha_index(
+                        DATABASE,
+                        book=book_filter,
+                        tier=tier_filter,
+                        include_epithets=include_epithets,
+                        include_patronymic=include_patronymic,
+                        offset=offset,
+                        limit=limit,
+                        make_snippet=_make_snippet,
+                    )
+                    payload['sandhi'] = {'enabled': use_sandhi, 'terms': [], 'sutras': [], 'splits': []}
+                    self.send(200, payload)
+                    return
+
                 sandhi_info = expand_search_query(raw_q) if use_sandhi else {'terms': [], 'sutras': [], 'splits': []}
-                all_terms = [term] + sandhi_info['terms']
                 pattern = '%' + term.replace('\\', '\\\\').replace('%', '\\%').replace('_', '\\_') + '%'
                 results = []
                 seen_urls = set()
-                truncated = False
+                book_counts_map: dict[str, int] = {}
+                total_verses = 0
+                has_more = False
                 with sqlite3.connect('file:' + DATABASE + '?mode=ro', uri=True) as db:
                     db.row_factory = sqlite3.Row
                     has_fts = db.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name='documents_fts'").fetchone() is not None
 
-                    for kind in ['book', 'research', 'verse']:
-                        exact_rows = []
-                        if has_fts and len(term) >= 3:
-                            try:
-                                exact_rows = _fts_query_rows(db, kind, term, 21)
-                            except Exception:
-                                exact_rows = []
-                        if not exact_rows and (kind != 'verse' or len(term) < 3 or not sandhi_info['terms']):
-                            exact_rows = db.execute(
-                                "SELECT url,title,text,kind,book FROM documents WHERE kind=? AND search LIKE ? ESCAPE '\\' ORDER BY id LIMIT 21",
-                                (kind, pattern),
-                            ).fetchall()
-                        truncated |= len(exact_rows) > 20
-                        for row in exact_rows[:20]:
-                            item = dict(row)
-                            if item['url'] in seen_urls:
-                                continue
-                            seen_urls.add(item['url'])
-                            item['text'] = _make_snippet(item['text'], [term])
-                            item['matchedVia'] = 'exact'
-                            results.append(item)
-
-                        # Sandhi & Pāṇini expansion matches for verses when enabled
-                        if kind == 'verse' and use_sandhi and has_fts and sandhi_info['terms']:
-                            sandhi_added = 0
-                            for s_term in sandhi_info['terms']:
-                                if sandhi_added >= 15:
-                                    break
+                    if offset == 0:
+                        for kind in ['book', 'research']:
+                            exact_rows = []
+                            if has_fts and len(term) >= 3:
                                 try:
-                                    s_rows = _fts_query_rows(db, 'verse', s_term, 12)
+                                    exact_rows = _fts_query_rows(db, kind, term, 25)
                                 except Exception:
-                                    s_rows = []
-                                for row in s_rows:
-                                    item = dict(row)
-                                    if item['url'] in seen_urls:
-                                        continue
-                                    seen_urls.add(item['url'])
-                                    item['text'] = _make_snippet(item['text'], s_term.split() + [term])
-                                    item['matchedVia'] = 'sandhi'
-                                    results.append(item)
-                                    sandhi_added += 1
-                                    if sandhi_added >= 15:
-                                        break
+                                    exact_rows = []
+                            if not exact_rows:
+                                exact_rows = db.execute(
+                                    "SELECT url,title,text,kind,book FROM documents WHERE kind=? AND search LIKE ? ESCAPE '\\' ORDER BY id LIMIT 25",
+                                    (kind, pattern),
+                                ).fetchall()
+                            for row in exact_rows[:25]:
+                                item = dict(row)
+                                if item['url'] in seen_urls:
+                                    continue
+                                seen_urls.add(item['url'])
+                                item['text'] = _make_snippet(item['text'], [term])
+                                item['matchedVia'] = 'exact'
+                                item['matchedTerms'] = [raw_q]
+                                results.append(item)
 
+                    # Full verse counts & per-book breakdown (no silent 20-verse cutoff!)
+                    verse_rows_all = []
+                    if has_fts and len(term) >= 3:
+                        words = term.split()
+                        if len(words) >= 2 and all(len(w) >= 3 for w in words):
+                            fts_expr = ' '.join('"' + w.replace('"', '""') + '"' for w in words)
+                        else:
+                            fts_expr = '"' + term.replace('"', '""') + '"'
+                        try:
+                            total_verses = db.execute(
+                                'SELECT count(*) FROM documents_fts WHERE kind = ? AND search MATCH ?',
+                                ('verse', fts_expr),
+                            ).fetchone()[0]
+                            for brow in db.execute(
+                                'SELECT book, count(*) as c FROM documents_fts WHERE kind = ? AND search MATCH ? GROUP BY book ORDER BY c DESC',
+                                ('verse', fts_expr),
+                            ).fetchall():
+                                book_counts_map[brow['book'] or 'Other'] = brow['c']
+                            if book_filter:
+                                verse_rows_all = db.execute(
+                                    'SELECT url,title,text,kind,book FROM documents_fts WHERE kind = ? AND book = ? AND search MATCH ? LIMIT ? OFFSET ?',
+                                    ('verse', book_filter, fts_expr, limit + 1, offset),
+                                ).fetchall()
+                            else:
+                                verse_rows_all = db.execute(
+                                    'SELECT url,title,text,kind,book FROM documents_fts WHERE kind = ? AND search MATCH ? LIMIT ? OFFSET ?',
+                                    ('verse', fts_expr, limit + 1, offset),
+                                ).fetchall()
+                        except Exception:
+                            verse_rows_all = []
+
+                    if total_verses == 0 and not verse_rows_all:
+                        total_verses = db.execute(
+                            "SELECT count(*) FROM documents WHERE kind='verse' AND search LIKE ? ESCAPE '\\'",
+                            (pattern,),
+                        ).fetchone()[0]
+                        for brow in db.execute(
+                            "SELECT book, count(*) as c FROM documents WHERE kind='verse' AND search LIKE ? ESCAPE '\\' GROUP BY book ORDER BY c DESC",
+                            (pattern,),
+                        ).fetchall():
+                            book_counts_map[brow['book'] or 'Other'] = brow['c']
+                        if book_filter:
+                            verse_rows_all = db.execute(
+                                "SELECT url,title,text,kind,book FROM documents WHERE kind='verse' AND book=? AND search LIKE ? ESCAPE '\\' ORDER BY id LIMIT ? OFFSET ?",
+                                (book_filter, pattern, limit + 1, offset),
+                            ).fetchall()
+                        else:
+                            verse_rows_all = db.execute(
+                                "SELECT url,title,text,kind,book FROM documents WHERE kind='verse' AND search LIKE ? ESCAPE '\\' ORDER BY id LIMIT ? OFFSET ?",
+                                (pattern, limit + 1, offset),
+                            ).fetchall()
+
+                    has_more = len(verse_rows_all) > limit
+                    for row in verse_rows_all[:limit]:
+                        item = dict(row)
+                        if item['url'] in seen_urls:
+                            continue
+                        seen_urls.add(item['url'])
+                        item['text'] = _make_snippet(item['text'], [term])
+                        item['matchedVia'] = 'exact'
+                        item['matchedTerms'] = [raw_q]
+                        results.append(item)
+
+                    # Sandhi & Pāṇini expansion matches on first page when enabled
+                    if offset == 0 and use_sandhi and has_fts and sandhi_info['terms']:
+                        sandhi_added = 0
+                        for s_term in sandhi_info['terms']:
+                            if sandhi_added >= 25:
+                                break
+                            try:
+                                s_rows = _fts_query_rows(db, 'verse', s_term, 15)
+                            except Exception:
+                                s_rows = []
+                            for row in s_rows:
+                                item = dict(row)
+                                if book_filter and item['book'] != book_filter:
+                                    continue
+                                if item['url'] in seen_urls:
+                                    continue
+                                seen_urls.add(item['url'])
+                                item['text'] = _make_snippet(item['text'], s_term.split() + [term])
+                                item['matchedVia'] = 'sandhi'
+                                item['matchedTerms'] = s_term.split()
+                                results.append(item)
+                                sandhi_added += 1
+                                if sandhi_added >= 25:
+                                    break
+
+                filtered_total = book_counts_map.get(book_filter, 0) if book_filter else total_verses
+                book_counts = [{'book': b, 'count': c} for b, c in sorted(book_counts_map.items(), key=lambda x: -x[1])]
                 self.send(200, {
+                    'mode': 'standard',
+                    'total': filtered_total,
+                    'offset': offset,
+                    'limit': limit,
+                    'hasMore': has_more,
+                    'truncated': False,
+                    'bookCounts': book_counts,
                     'results': results,
-                    'truncated': truncated,
                     'sandhi': {
                         'enabled': use_sandhi,
                         'terms': sandhi_info['terms'],

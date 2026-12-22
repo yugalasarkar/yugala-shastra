@@ -36,7 +36,6 @@ for ch in sorted({v['chapter_number'] for v in gita}):
         ref=f"{ch}.{v['verse_number']}"
         add('https://book.yugala.org/bhagavad-gita/'+ref.replace('.','/'),'Bhagavad Gītā '+ref,v['text']+'\n'+v.get('transliteration',''),'verse','Bhagavad Gītā')
 for meta_rel, verses_rel in [
-    ('src/data/vayu-prakriyapada.json', 'src/data/vayu-prakriyapada-verses.json'),
     ('src/data/lakshmi-tantram.json', 'src/data/lakshmi-tantram-verses.json'),
 ]:
     book_meta = json.loads((project/meta_rel).read_text())
@@ -245,6 +244,55 @@ if mp_dir:
         rows = data.get('verses', [])
         path = f'/matsya-purana/{part}/{ch}'
         label = 'Śrī Matsya Mahāpurāṇam'
+        chapter(path, f'{label} {part}.{ch}', rows)
+        seen = {}
+        for i, v in enumerate(rows):
+            number = str(v.get('verse', i + 1))
+            seen[number] = seen.get(number, 0) + 1
+            vid = number if seen[number] == 1 else number + '~' + str(seen[number])
+            text = v.get('text', '')
+            if text:
+                add('https://book.yugala.org' + path + '/' + quote(vid),
+                    f'{label} {part}.{ch}.{number}', text + '\n' + v.get('transliteration', ''), 'verse', label)
+
+# Full two-part Śrī Vāyu Mahāpurāṇam (406 chapters: Pūrvārdha 112 + Uttarārdha 294)
+vayu_dirs = [archive/'vayu_purana', project/'public/data/vayu_purana']
+vayu_dir = next((d for d in vayu_dirs if d.exists()), None)
+if vayu_dir:
+    for file in sorted(vayu_dir.glob('khanda_*/adhyaya_*.json')):
+        part = int(file.parent.name.split('_')[-1])
+        ch = int(file.stem.split('_')[-1])
+        data = json.loads(file.read_text())
+        rows = data.get('verses', [])
+        path = f'/vayu-purana/{part}/{ch}'
+        label = 'Śrī Vāyu Mahāpurāṇam'
+        chapter(path, f'{label} {part}.{ch}', rows)
+        seen = {}
+        for i, v in enumerate(rows):
+            number = str(v.get('verse', i + 1))
+            seen[number] = seen.get(number, 0) + 1
+            vid = number if seen[number] == 1 else number + '~' + str(seen[number])
+            text = v.get('text', '')
+            if text:
+                add('https://book.yugala.org' + path + '/' + quote(vid),
+                    f'{label} {part}.{ch}.{number}', text + '\n' + v.get('transliteration', ''), 'verse', label)
+
+# Additional live archive books (Ṛgveda Saṃhitā, Īśāvāsya, Kaṭha, Upadeśāmṛta)
+for folder, slug, label in [
+    ('rgveda', 'rgveda-sakala', 'Ṛgveda Saṃhitā'),
+    ('isavasya', 'isavasya-up', 'Īśāvāsya Upaniṣad'),
+    ('katha', 'katha-up', 'Kaṭha Upaniṣad'),
+    ('upadesamrta', 'upadesamrta', 'Śrī Upadeśāmṛta'),
+]:
+    extra_dir = next((d for d in [archive/folder, project/'public/data'/folder] if d.exists()), None)
+    if not extra_dir:
+        continue
+    for file in sorted(extra_dir.glob('khanda_*/adhyaya_*.json')):
+        part = int(file.parent.name.split('_')[-1])
+        ch = int(file.stem.split('_')[-1])
+        data = json.loads(file.read_text())
+        rows = data.get('verses', [])
+        path = f'/{slug}/{part}/{ch}'
         chapter(path, f'{label} {part}.{ch}', rows)
         seen = {}
         for i, v in enumerate(rows):

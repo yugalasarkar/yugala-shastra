@@ -31,6 +31,7 @@ import { FeedbackDialog } from './components/FeedbackDialog';
 import { VerseLookup } from './components/VerseLookup';
 import { readNotebooks, notebooksKey } from './utils/notebooks';
 import { GlobalSearch } from './components/GlobalSearch';
+import { RadhaIndex } from './components/RadhaIndex';
 import { StudyDesk } from './components/StudyDesk';
 import { OfflineLibrary } from './components/OfflineLibrary';
 import { LibraryUpdates } from './components/LibraryUpdates';
@@ -52,7 +53,7 @@ function gitaHistoryState(location: LibraryLocation) {
 export default function App() {
   const [theme, setTheme] = useState(readTheme);
   const [notebooks, setNotebooks] = useState(readNotebooks);
-  const [workspace, setWorkspace] = useState<'search' | 'study' | 'offline' | 'updates'>();
+  const [workspace, setWorkspace] = useState<'search' | 'study' | 'offline' | 'updates' | 'radha'>();
   const [studyVerse, setStudyVerse] = useState<VerseReference>();
   useEffect(() => {
     try { localStorage.setItem(notebooksKey, JSON.stringify(notebooks)); }
@@ -60,6 +61,15 @@ export default function App() {
   }, [notebooks]);
   useEffect(() => {
     if (new URLSearchParams(location.search).has('q')) setWorkspace('search');
+    if (location.pathname.replace(/\/$/, '') === '/radha-index') {
+      setWorkspace('radha');
+      document.title = 'Śrī Rādhā Rānī · Verified Citation Index | Yugala Shastra';
+    }
+    const onPop = () => {
+      if (location.pathname.replace(/\/$/, '') === '/radha-index') setWorkspace('radha');
+    };
+    window.addEventListener('popstate', onPop);
+    return () => window.removeEventListener('popstate', onPop);
   }, []);
   const [savedVerses, setSavedVerses] = useState(readSavedVerses);
   const [savedOpen, setSavedOpen] = useState(false);
@@ -527,6 +537,7 @@ export default function App() {
 
       <nav className="library-workspace page-width" aria-label="Library workspace">
         <button onClick={() => setWorkspace('search')}><Search size={16} /> Search Yugala</button>
+        <a href="/radha-index" onClick={e => followLink(e, () => { window.history.pushState(null, '', '/radha-index'); setWorkspace('radha'); document.title='Śrī Rādhā Rānī · Verified Citation Index | Yugala Shastra'; })}>श्रीराधा Index</a>
         <button onClick={() => { setStudyVerse(undefined); setWorkspace('study'); }}><BookOpenCheck size={16} /> Study desk</button>
         <button onClick={() => setWorkspace('offline')}><WifiOff size={16} /> Offline library</button>
         <a href="/updates" onClick={e => followLink(e, () => { window.history.pushState(null, '', '/updates'); setWorkspace('updates'); document.title='New in the library | Yugala Shastra'; })}><Newspaper size={16} /> New in the library</a>
@@ -611,7 +622,8 @@ export default function App() {
         onOpen={(verse) => { setSavedOpen(false); navigate(verse); }}
         onStar={toggleBookmark} onReport={setReport} onShare={setActiveCard} onNote={setActiveNote}
       />}
-      {workspace === 'search' && <GlobalSearch onClose={() => setWorkspace(undefined)} onNavigate={navigate} />}
+      {workspace === 'search' && <GlobalSearch onClose={() => setWorkspace(undefined)} onNavigate={navigate} onOpenRadhaIndex={() => { window.history.pushState(null, '', '/radha-index'); setWorkspace('radha'); document.title='Śrī Rādhā Rānī · Verified Citation Index | Yugala Shastra'; }} />}
+      {workspace === 'radha' && <RadhaIndex onClose={() => { setWorkspace(undefined); if (location.pathname.replace(/\/$/, '') === '/radha-index') navigate({ bookId: selectedGrantha.id }, '/'); }} onNavigate={l => { setWorkspace(undefined); navigate(l); }} />}
       {workspace === 'study' && <StudyDesk initial={studyVerse} records={savedVerses} onSave={(verse, note) => updateSavedVerse(verse, { note })} onClose={() => setWorkspace(undefined)} />}
       {workspace === 'offline' && <OfflineLibrary current={viewLevel === 'reader' ? {bookId:selectedGrantha.id,khandaId:selectedKhanda.id,chapter:selectedAdhyaya} : undefined} title={selectedGrantha.title + ' · ' + selectedKhanda.id + '.' + selectedAdhyaya} onClose={() => setWorkspace(undefined)} onNavigate={navigate} />}
       {workspace === 'updates' && <LibraryUpdates onClose={() => { setWorkspace(undefined); if (location.pathname === '/updates') navigate({ bookId:selectedGrantha.id }); }} onNavigate={l => { setWorkspace(undefined); navigate(l); }} />}
