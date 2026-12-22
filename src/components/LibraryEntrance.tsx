@@ -35,6 +35,15 @@ const ALL_EDITIONS: ShelfEdition[] = [
     isAttested: true,
   },
   {
+    id: 'devi-bhagavatam',
+    category: 'purana',
+    categoryLabel: 'पुराणानि',
+    nameSa: 'श्रीमद्देवीभागवतमहापुराणम्',
+    nameEn: 'Śrīmad Devī Bhāgavatam',
+    verses: '१८,९९५ श्लोकाः · १२ स्कन्धाः + माहात्म्यम्',
+    isAttested: false,
+  },
+  {
     id: 'brahmavaivarta-purana',
     category: 'purana',
     categoryLabel: 'पुराणानि',

@@ -152,6 +152,16 @@ button:disabled { cursor: default; }
   --folio-shadow: #7c5514;
   --chapter-cover: #f8efd9;
 }
+.site-shell[data-book="devi-bhagavatam"] {
+  --orange-ink: #8b1e2d;
+  --cover-paper: #fcf5f2;
+  --cover-edge: #c8993b;
+  --folio-surface: radial-gradient(ellipse at 36% 10%, #fff7f4, #f0d7cf 64%, #d6aba0);
+  --folio-panel: radial-gradient(ellipse at 45% 21%, #fdf3ef, #e8c6bc 61%, #c89488);
+  --folio-highlight: #fffaf8;
+  --folio-shadow: #8b1e2d;
+  --chapter-cover: #f7eae5;
+}
 .page-width { width: min(100% - clamp(2rem, 8vw, 8rem), 76rem); margin-inline: auto; }
 .site-main { flex: 1; padding-block: clamp(1.5rem, 4vw, 3.75rem) 5rem; }
 .site-header { background: var(--paper-bright); border-bottom: 1px solid var(--rule); position: relative; z-index: 10; }

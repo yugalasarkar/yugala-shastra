@@ -27,6 +27,7 @@ export function bookImprint(bookId?: string) {
   };
   if (bookId === 'lakshmi-tantram') return { path: lotus, ink: '#7c1c20' };
   if (bookId === 'srimad-bhagavatam') return { path: conch, ink: '#722d42' };
+  if (bookId === 'devi-bhagavatam') return { path: lotus, ink: '#8b1e2d' };
   if (bookId === 'brahmavaivarta-purana') return { path: lotus, ink: '#8f2d56' };
   if (bookId === 'brahma-purana') return { path: lotus, ink: '#8a5a1b' };
   if (bookId === 'matsya-purana') return { path: conch, ink: '#17385f' };

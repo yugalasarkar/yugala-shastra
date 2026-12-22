@@ -92,6 +92,7 @@ export function Header({
   }, []);
 
   const ramayana = CANON_GRANTHAS.itihasa?.find((b) => b.id === 'ramayana');
+  const deviBhagavatam = CANON_GRANTHAS.purana?.find((b) => b.id === 'devi-bhagavatam');
   const brahmavaivarta = CANON_GRANTHAS.purana?.find((b) => b.id === 'brahmavaivarta-purana');
   const naradaPurana = CANON_GRANTHAS.purana?.find((b) => b.id === 'narada-purana');
   const padma = CANON_GRANTHAS.purana?.find((b) => b.id === 'padma-purana');
@@ -190,6 +191,20 @@ export function Header({
           open: onOpenBhagavatam,
           isActive: isBhagavatamActive,
         },
+        ...(deviBhagavatam
+          ? [
+              {
+                id: 'devi-bhagavatam',
+                titleSa: 'श्रीमद्देवीभागवतमहापुराणम्',
+                titleEn: 'Śrīmad Devī Bhāgavatam',
+                path: '/devi-bhagavatam',
+                badge: '१८,९९५ श्लोकाः',
+                isAttested: false,
+                grantha: deviBhagavatam,
+                isActive: selectedGranthaId === 'devi-bhagavatam',
+              },
+            ]
+          : []),
         ...(brahmavaivarta
           ? [
               {

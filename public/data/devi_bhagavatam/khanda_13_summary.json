@@ -1,0 +1,52 @@
+{
+  "khanda": 13,
+  "khandaName": "श्रीमद्देवीभागवतमाहात्म्यम् (५ अध्यायाः)",
+  "khandaIast": "Śrīmad Devī Bhāgavata Māhātmyam (5 Adhyāyas)",
+  "description": "सूत-शौनकसंवादे श्रीमद्देवीभागवतश्रवणमाहात्म्यं, वसुदेवस्य नवाहन-श्रवणं, पुंस्त्वप्राप्तिः, रैवतकथा च (५ अध्यायाः)",
+  "totalAdhyayas": 5,
+  "totalVerses": 384,
+  "totalSyllables": 12841,
+  "traditionalGranthaCount": 401.3,
+  "adhyayas": [
+    {
+      "adhyaya": 1,
+      "title": "देवीभागवतश्रवणमाहाम्यवर्णनं",
+      "titleIast": "devībhāgavataśravaṇamāhāmyavarṇanaṃ",
+      "totalVerses": 50,
+      "totalSyllables": 1739,
+      "traditionalGranthaCount": 54.3
+    },
+    {
+      "adhyaya": 2,
+      "title": "अध्यायः २",
+      "titleIast": "Adhyāyaḥ 2",
+      "totalVerses": 82,
+      "totalSyllables": 2707,
+      "traditionalGranthaCount": 84.6
+    },
+    {
+      "adhyaya": 3,
+      "title": "पुंस्त्वप्राप्तिवर्णनं",
+      "titleIast": "puṃstvaprāptivarṇanaṃ",
+      "totalVerses": 59,
+      "totalSyllables": 1953,
+      "traditionalGranthaCount": 61.0
+    },
+    {
+      "adhyaya": 4,
+      "title": "रैवतनामकमनुपुत्रोत्पत्तिवर्णनं",
+      "titleIast": "raivatanāmakamanuputrotpattivarṇanaṃ",
+      "totalVerses": 91,
+      "totalSyllables": 3040,
+      "traditionalGranthaCount": 95.0
+    },
+    {
+      "adhyaya": 5,
+      "title": "देवीभागवत-श्रवणविधिवर्णनं",
+      "titleIast": "devībhāgavata-śravaṇavidhivarṇanaṃ",
+      "totalVerses": 102,
+      "totalSyllables": 3402,
+      "traditionalGranthaCount": 106.3
+    }
+  ]
+}

@@ -277,7 +277,7 @@ if vayu_dir:
                 add('https://book.yugala.org' + path + '/' + quote(vid),
                     f'{label} {part}.{ch}.{number}', text + '\n' + v.get('transliteration', ''), 'verse', label)
 
-# Full three-part Śrī Brahmāṇḍa Mahāpurāṇam (156 chapters: Pūrva 38 + Madhya 74 + Uttara 44)
+# Full three-part Śrī Brahmāṇḍa Mahāpurāṇam (162 chapters: Pūrva 38 + Madhya 74 + Uttara 50)
 bnd_dirs = [archive/'brahmanda_purana', project/'public/data/brahmanda_purana']
 bnd_dir = next((d for d in bnd_dirs if d.exists()), None)
 if bnd_dir:
@@ -288,6 +288,28 @@ if bnd_dir:
         rows = data.get('verses', [])
         path = f'/brahmanda-purana/{part}/{ch}'
         label = 'Śrī Brahmāṇḍa Mahāpurāṇam'
+        chapter(path, f'{label} {part}.{ch}', rows)
+        seen = {}
+        for i, v in enumerate(rows):
+            number = str(v.get('verse', i + 1))
+            seen[number] = seen.get(number, 0) + 1
+            vid = number if seen[number] == 1 else number + '~' + str(seen[number])
+            text = v.get('text', '')
+            if text:
+                add('https://book.yugala.org' + path + '/' + quote(vid),
+                    f'{label} {part}.{ch}.{number}', text + '\n' + v.get('transliteration', ''), 'verse', label)
+
+# Full Śrīmad Devī Bhāgavatam Mahāpurāṇam (12 Skandhas + Māhātmyam = 323 chapters)
+dbp_dirs = [archive/'devi_bhagavatam', project/'public/data/devi_bhagavatam']
+dbp_dir = next((d for d in dbp_dirs if d.exists()), None)
+if dbp_dir:
+    for file in sorted(dbp_dir.glob('khanda_*/adhyaya_*.json')):
+        part = int(file.parent.name.split('_')[-1])
+        ch = int(file.stem.split('_')[-1])
+        data = json.loads(file.read_text())
+        rows = data.get('verses', [])
+        path = f'/devi-bhagavatam/{part}/{ch}'
+        label = 'Śrīmad Devī Bhāgavatam Mahāpurāṇam'
         chapter(path, f'{label} {part}.{ch}', rows)
         seen = {}
         for i, v in enumerate(rows):

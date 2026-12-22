@@ -24,6 +24,12 @@ export const bookCovers: Record<string, { src: string; alt: string; width?: numb
   'bhagavad-gita': { src: '/book-art/bhagavad-gita-cover.webp', alt: 'Śrīmad Bhagavad Gītā — gold and blue devotional cover' },
   mahabharata: { src: '/book-art/mahabharata-cover.webp', alt: 'Mahābhāratam — illustrated devotional cover' },
   'srimad-bhagavatam': { src: '/book-art/srimad-bhagavatam-cover.webp', alt: 'Śrīmad Bhāgavatam — devotional cover with Śrī Rādhā and Śrī Kṛṣṇa' },
+  'devi-bhagavatam': {
+    src: '/book-art/devi-bhagavatam-cover.webp',
+    alt: 'Śrīmad Devī Bhāgavatam Mahāpurāṇam (श्रीमद्देवीभागवतमहापुराणम्) — Yugala Edition golden manuscript cover depicting Bhagavatī Jagadambā alongside Śrī Rādhā and Śrī Kṛṣṇa',
+    width: 864,
+    height: 1152,
+  },
   'brahmavaivarta-purana': { src: '/book-art/brahmavaivarta-purana-cover.webp', alt: 'Śrī Brahma-vaivarta Mahāpurāṇa — devotional cover with Śrī Rādhā and Śrī Kṛṣṇa in the lotus lake' },
   'narada-purana': {
     src: '/book-art/narada-purana-cover.webp',

@@ -28,7 +28,7 @@ for (const book of [...Object.values(CANON_GRANTHAS).flat(), HARIVAMSHA]) {
     });
     continue;
   }
-  if (manjariWork(book.id) || ["bhagavad-gita", "mahabharata", "ramayana", "srimad-bhagavatam", "brahmavaivarta-purana", "narada-purana", "garga-samhita", "brahma-samhita", "gita-govinda", "lalita-madhava", "madhava-mahotsava", "meera-sudha-sindhu", "meera-brihat-padavali-1", "meera-brihat-padavali-2", "padma-purana", "visnu-purana", "vishnudharma", "brahma-purana", "matsya-purana", "brahmanda-purana", "naradiya-samhita", "vayu-purana", "lakshmi-tantram", "ananga-manjari-samputika", "caitanya-caritamrta", "kalisantaranopanisad", "katha-up", "isavasya-up"].includes(book.id))
+  if (manjariWork(book.id) || ["bhagavad-gita", "mahabharata", "ramayana", "srimad-bhagavatam", "devi-bhagavatam", "brahmavaivarta-purana", "narada-purana", "garga-samhita", "brahma-samhita", "gita-govinda", "lalita-madhava", "madhava-mahotsava", "meera-sudha-sindhu", "meera-brihat-padavali-1", "meera-brihat-padavali-2", "padma-purana", "visnu-purana", "vishnudharma", "brahma-purana", "matsya-purana", "brahmanda-purana", "naradiya-samhita", "vayu-purana", "lakshmi-tantram", "ananga-manjari-samputika", "caitanya-caritamrta", "kalisantaranopanisad", "katha-up", "isavasya-up"].includes(book.id))
     continue;
   // These collections currently expose selected verses. Index their entry chapter once.
   const part = book.khandas[0];

@@ -1,0 +1,787 @@
+{
+  "khanda": 12,
+  "adhyaya": 7,
+  "title": "अध्यायः ७",
+  "titleIast": "Adhyāyaḥ 7",
+  "totalVerses": 155,
+  "totalSyllables": 5046,
+  "traditionalGranthaCount": 157.7,
+  "verses": [
+    {
+      "verse": "1",
+      "text": "नारद उवाच\nश्रुतं सहस्रनामाख्यं श्रीगायत्र्याः फलप्रदम् ।\nस्तोत्रं महोन्नतिकरं महाभाग्यकरं परम् ॥ १ ॥",
+      "transliteration": "nārada uvāca\nśrutaṃ sahasranāmākhyaṃ śrīgāyatryāḥ phalapradam / stotraṃ mahonnatikaraṃ mahābhāgyakaraṃ param / / 1 / /"
+    },
+    {
+      "verse": "2",
+      "text": "अधुना श्रोतुमिच्छामि दीक्षालक्षणमुत्तमम् ।\nविना येन न सिध्येत देवीमन्त्रेऽधिकारिता ॥ २ ॥",
+      "transliteration": "adhunā śrotumicchāmi dīkṣālakṣaṇamuttamam / vinā yena na sidhyeta devīmantre 'dhikāritā / / 2 / /"
+    },
+    {
+      "verse": "3",
+      "text": "ब्राह्मणानां क्षत्रियाणां विशां स्त्रीणां तथैव च ।\nसामान्यविधिना सर्वं विस्तरेण वद प्रभो ॥ ३ ॥",
+      "transliteration": "brāhmaṇānāṃ kṣatriyāṇāṃ viśāṃ strīṇāṃ tathaiva ca / sāmānyavidhinā sarvaṃ vistareṇa vada prabho / / 3 / /"
+    },
+    {
+      "verse": "4",
+      "text": "श्रीनारायण उवाच\nशृणु दीक्षां प्रवक्ष्यामि शिष्याणां भावितात्मनाम् ।\nदेवाग्निगुरुपूजादावधिकारो यया भवेत् ॥ ४ ॥",
+      "transliteration": "śrīnārāyaṇa uvāca\nśṛṇu dīkṣāṃ pravakṣyāmi śiṣyāṇāṃ bhāvitātmanām / devāgnigurupūjādāvadhikāro yayā bhavet / / 4 / /"
+    },
+    {
+      "verse": "5",
+      "text": "दिव्यं ज्ञानं हि या दद्यात्कुर्यात्पापक्षयं तु या ।\nसैव दीक्षेति सम्प्रोक्ता वेदतन्त्रविशारदैः ॥ ५ ॥",
+      "transliteration": "divyaṃ jñānaṃ hi yā dadyātkuryātpāpakṣayaṃ tu yā / saiva dīkṣeti samproktā vedatantraviśāradaiḥ / / 5 / /"
+    },
+    {
+      "verse": "6",
+      "text": "अवश्यं सा तु कर्तव्या यतो बहुफला मता ।\nगुरुशिष्यावुभावत्राप्यतिशुद्धावपेक्षितौ ॥ ६ ॥",
+      "transliteration": "avaśyaṃ sā tu kartavyā yato bahuphalā matā / guruśiṣyāvubhāvatrāpyatiśuddhāvapekṣitau / / 6 / /"
+    },
+    {
+      "verse": "7",
+      "text": "गुरुस्तु विधिवत्प्रातः कृत्यं सर्वं विधाय च ।\nस्नानसन्ध्यादिकं सर्वं यथाविधि विधाय च ॥ ७ ॥",
+      "transliteration": "gurustu vidhivatprātaḥ kṛtyaṃ sarvaṃ vidhāya ca / snānasandhyādikaṃ sarvaṃ yathāvidhi vidhāya ca / / 7 / /"
+    },
+    {
+      "verse": "8",
+      "text": "कमण्डलुकरो मौनी गृहं यायात्सरित्तटात् ।\nयागमण्डपमासाद्य विशेत्तत्रासने वरे ॥ ८ ॥",
+      "transliteration": "kamaṇḍalukaro maunī gṛhaṃ yāyātsarittaṭāt / yāgamaṇḍapamāsādya viśettatrāsane vare / / 8 / /"
+    },
+    {
+      "verse": "9",
+      "text": "आचम्य प्राणानायम्य गन्धपुष्पविमिश्रितम् ।\nसप्तवारास्त्रमन्त्रेण जप्तं वारि सुसाधयेत् ॥ ९ ॥",
+      "transliteration": "ācamya prāṇānāyamya gandhapuṣpavimiśritam / saptavārāstramantreṇa japtaṃ vāri susādhayet / / 9 / /"
+    },
+    {
+      "verse": "10",
+      "text": "वारिणा तेन मतिमानस्त्रमन्त्रं समुच्चरन् ।\nप्रोक्षयेद्‌द्वारमखिलं ततः पूजां समाचरेत् ॥ १० ॥",
+      "transliteration": "vāriṇā tena matimānastramantraṃ samuccaran / prokṣayed‌dvāramakhilaṃ tataḥ pūjāṃ samācaret / / 10 / /"
+    },
+    {
+      "verse": "11",
+      "text": "ऊर्ध्वोदुम्बरके देवं गणनाथं तथा श्रियम् ।\nसरस्वतीं नाममन्त्रैः पूजयेद्‌गन्धपुष्पकैः ॥ ११ ॥",
+      "transliteration": "ūrdhvodumbarake devaṃ gaṇanāthaṃ tathā śriyam / sarasvatīṃ nāmamantraiḥ pūjayed‌gandhapuṣpakaiḥ / / 11 / /"
+    },
+    {
+      "verse": "12",
+      "text": "द्वारदक्षिणशाखायां गङ्‌गां विघ्नेशमर्चयेत् ।\nद्वारस्य वामशाखायां क्षेत्रपालं च सूर्यजाम् ॥ १२ ॥",
+      "transliteration": "dvāradakṣiṇaśākhāyāṃ gaṅ‌gāṃ vighneśamarcayet / dvārasya vāmaśākhāyāṃ kṣetrapālaṃ ca sūryajām / / 12 / /"
+    },
+    {
+      "verse": "13",
+      "text": "देहल्यां पूजयेदस्त्रदेवतामस्त्रमन्त्रतः ।\nसर्वं देवीमयं दृश्यमिति सञ्चिन्त्य सर्वतः ॥ १३ ॥",
+      "transliteration": "dehalyāṃ pūjayedastradevatāmastramantrataḥ / sarvaṃ devīmayaṃ dṛśyamiti sañcintya sarvataḥ / / 13 / /"
+    },
+    {
+      "verse": "14",
+      "text": "दिव्यानुत्सारयेद्विघ्नानस्त्रमन्त्रजपेन तु ।\nअन्तरिक्षगतान्विघ्नान्पादघातैस्तु भूमिगान् ॥ १४ ॥",
+      "transliteration": "divyānutsārayedvighnānastramantrajapena tu / antarikṣagatānvighnānpādaghātaistu bhūmigān / / 14 / /"
+    },
+    {
+      "verse": "15",
+      "text": "वामशाखां स्मृशन्पश्चात्प्रविशेद्दक्षिणाङ्‌घ्रिणा ।\nप्रविश्य कुम्भं संस्थाप्य सामान्यार्घ्यं विधाय च ॥ १५ ॥",
+      "transliteration": "vāmaśākhāṃ smṛśanpaścātpraviśeddakṣiṇāṅ‌ghriṇā / praviśya kumbhaṃ saṃsthāpya sāmānyārghyaṃ vidhāya ca / / 15 / /"
+    },
+    {
+      "verse": "16",
+      "text": "तेन चार्घ्यजलेनापि नैर्ऋत्यां दिशि पूजयेत् ।\nवास्तुनाथं पद्मयोनिं गन्धपुष्पाक्षतादिभिः ॥ १६ ॥",
+      "transliteration": "tena cārghyajalenāpi nairṛtyāṃ diśi pūjayet / vāstunāthaṃ padmayoniṃ gandhapuṣpākṣatādibhiḥ / / 16 / /"
+    },
+    {
+      "verse": "17",
+      "text": "ततः कुर्यात्पञ्चगव्यं तेन चार्घ्योदकेन च ।\nतोरणस्तम्भपर्यन्तं प्रोक्षयेन्मण्डपं गुरुः ॥ १७ ॥",
+      "transliteration": "tataḥ kuryātpañcagavyaṃ tena cārghyodakena ca / toraṇastambhaparyantaṃ prokṣayenmaṇḍapaṃ guruḥ / / 17 / /"
+    },
+    {
+      "verse": "18",
+      "text": "सर्वं देवीमयं चेदं भावयेन्मनसा किल ।\nमूलमन्त्रं जपन्भक्त्या प्रोक्षणं स्याच्छरणुना ॥ १८ ॥",
+      "transliteration": "sarvaṃ devīmayaṃ cedaṃ bhāvayenmanasā kila / mūlamantraṃ japanbhaktyā prokṣaṇaṃ syāccharaṇunā / / 18 / /"
+    },
+    {
+      "verse": "19",
+      "text": "शरमन्त्रं समुच्चार्य ताडयेन्मण्डपक्षमाम् ।\nहुम्मन्त्रं तु समुच्चार्य कुर्यादभ्युक्षणं ततः ॥ १९ ॥",
+      "transliteration": "śaramantraṃ samuccārya tāḍayenmaṇḍapakṣamām / hummantraṃ tu samuccārya kuryādabhyukṣaṇaṃ tataḥ / / 19 / /"
+    },
+    {
+      "verse": "20",
+      "text": "धूपयेदन्तरं धूपैर्विकिरान् विकिरेत्ततः ।\nमार्जयेत्तांस्तु मार्जन्या कुशनिर्मितया पुनः ॥ २० ॥",
+      "transliteration": "dhūpayedantaraṃ dhūpairvikirān vikirettataḥ / mārjayettāṃstu mārjanyā kuśanirmitayā punaḥ / / 20 / /"
+    },
+    {
+      "verse": "21",
+      "text": "ईशानदिशि तत्पुञ्जं कृत्वा संस्थापयेन्मुने ।\nपुण्याहवाचनं कृत्वा दीनानाथांश्च तोषयेत् ॥ २१ ॥",
+      "transliteration": "īśānadiśi tatpuñjaṃ kṛtvā saṃsthāpayenmune / puṇyāhavācanaṃ kṛtvā dīnānāthāṃśca toṣayet / / 21 / /"
+    },
+    {
+      "verse": "22",
+      "text": "विशेन्मृद्वासने पश्चान्नमस्कृत्य गुरुं निजम् ।\nप्राङ्‌मुखो विधिवद्ध्यात्वा देयमन्त्रस्य देवताम् ॥ २२ ॥",
+      "transliteration": "viśenmṛdvāsane paścānnamaskṛtya guruṃ nijam / prāṅ‌mukho vidhivaddhyātvā deyamantrasya devatām / / 22 / /"
+    },
+    {
+      "verse": "23",
+      "text": "भूतशुद्ध्यादिकं कृत्वा पूर्वोक्तेनैव वर्त्मना ।\nऋष्यादिन्यासकं कुर्याद्देयमन्त्रस्य वै मुने ॥ २३ ॥",
+      "transliteration": "bhūtaśuddhyādikaṃ kṛtvā pūrvoktenaiva vartmanā / ṛṣyādinyāsakaṃ kuryāddeyamantrasya vai mune / / 23 / /"
+    },
+    {
+      "verse": "24",
+      "text": "न्यसेन्मुनिं तु शिरसि मुखे छन्दः समीरितम् ।\nदेवतां हृदयाम्भोजे गुह्ये बीजं तु पादयोः ॥ २४ ॥",
+      "transliteration": "nyasenmuniṃ tu śirasi mukhe chandaḥ samīritam / devatāṃ hṛdayāmbhoje guhye bījaṃ tu pādayoḥ / / 24 / /"
+    },
+    {
+      "verse": "25",
+      "text": "शक्तिं विन्यस्य पश्चात्तु तालत्रयरवात्ततः ।\nदिग्बन्धं कारयेत्पश्चाच्छोटिकाभिस्त्रिभिर्नरः ॥ २५ ॥",
+      "transliteration": "śaktiṃ vinyasya paścāttu tālatrayaravāttataḥ / digbandhaṃ kārayetpaścācchoṭikābhistribhirnaraḥ / / 25 / /"
+    },
+    {
+      "verse": "26",
+      "text": "प्राणायामं ततः कृत्वा मूलमन्त्रमनुस्मरन् ।\nमातृकां विन्यसेद्देहे तत्प्रकारस्तथोच्यते ॥ २६ ॥",
+      "transliteration": "prāṇāyāmaṃ tataḥ kṛtvā mūlamantramanusmaran / mātṛkāṃ vinyaseddehe tatprakārastathocyate / / 26 / /"
+    },
+    {
+      "verse": "27",
+      "text": "ॐ अं नम इति प्रोच्य न्यसेच्छिरसि मन्त्रवित् ।\nएवमेव तु सर्वेषु न्यसेक्त्यानेषु वै मुने ॥ २७ ॥",
+      "transliteration": "oṃ aṃ nama iti procya nyasecchirasi mantravit / evameva tu sarveṣu nyasektyāneṣu vai mune / / 27 / /"
+    },
+    {
+      "verse": "28",
+      "text": "मूलमन्त्रं षडङ्‌गं च न्यसेदङ्‌गेषु सत्तमः ।\nअङ्‌गुष्ठादिष्वङ्‌गुलीषु हृदयादिषु च क्रमात् ॥ २८ ॥",
+      "transliteration": "mūlamantraṃ ṣaḍaṅ‌gaṃ ca nyasedaṅ‌geṣu sattamaḥ / aṅ‌guṣṭhādiṣvaṅ‌gulīṣu hṛdayādiṣu ca kramāt / / 28 / /"
+    },
+    {
+      "verse": "29",
+      "text": "नमः स्वाहावषड्युक्तैर्हुंवौषट्फट्पदान्वितैः ।\nप्रणवादियुतैर्मन्त्रैः षड्‌भिरेव षडङ्‌गकम् ॥ २९ ॥",
+      "transliteration": "namaḥ svāhāvaṣaḍyuktairhuṃvauṣaṭphaṭpadānvitaiḥ / praṇavādiyutairmantraiḥ ṣaḍ‌bhireva ṣaḍaṅ‌gakam / / 29 / /"
+    },
+    {
+      "verse": "30",
+      "text": "वर्णन्यासादिकं पश्चान्मूलमन्त्रस्य योजयेत् ।\nस्थानेषु तत्तत्कल्पोक्तेष्विति न्यासविधिः स्मृतः ॥ ३० ॥",
+      "transliteration": "varṇanyāsādikaṃ paścānmūlamantrasya yojayet / sthāneṣu tattatkalpokteṣviti nyāsavidhiḥ smṛtaḥ / / 30 / /"
+    },
+    {
+      "verse": "31",
+      "text": "ततो निजे शरीरेऽस्मिंश्चिन्तयेदासनं शुभम् ।\nदक्षांसे च न्यसेद्धर्मं वामांसे ज्ञानमेव च ॥ ३१ ॥",
+      "transliteration": "tato nije śarīre 'smiṃścintayedāsanaṃ śubham / dakṣāṃse ca nyaseddharmaṃ vāmāṃse jñānameva ca / / 31 / /"
+    },
+    {
+      "verse": "32",
+      "text": "वामोरौ चापि वैराग्यं दक्षोरावथ विन्यसेत् ।\nऐश्वर्यं मुखदेशे तु मुने ध्यायेदधर्मकम् ॥ ३२ ॥",
+      "transliteration": "vāmorau cāpi vairāgyaṃ dakṣorāvatha vinyaset / aiśvaryaṃ mukhadeśe tu mune dhyāyedadharmakam / / 32 / /"
+    },
+    {
+      "verse": "33",
+      "text": "वामपार्श्वे नाभिदेशे दक्षपार्श्वे तथा पुनः ।\nनञादीश्चापि ज्ञानादीन्पूर्वोक्तानेव विन्यसेत् ॥ ३३ ॥",
+      "transliteration": "vāmapārśve nābhideśe dakṣapārśve tathā punaḥ / nañādīścāpi jñānādīnpūrvoktāneva vinyaset / / 33 / /"
+    },
+    {
+      "verse": "34",
+      "text": "पादा धर्मादयः प्रोक्ताः पीठस्य मुनिसत्तम ।\nअधर्माद्यास्तु गात्राणि स्मृतानि मुनिपुङ्‌गवैः ॥ ३४ ॥",
+      "transliteration": "pādā dharmādayaḥ proktāḥ pīṭhasya munisattama / adharmādyāstu gātrāṇi smṛtāni munipuṅ‌gavaiḥ / / 34 / /"
+    },
+    {
+      "verse": "35",
+      "text": "मध्येऽनन्तं हृदि स्थाने न्यसेन्मृद्वासने स्थले ।\nप्रपञ्चपद्मं विमलं तस्मिन्सूर्येन्दुपावकान् ॥ ३५ ॥",
+      "transliteration": "madhye 'nantaṃ hṛdi sthāne nyasenmṛdvāsane sthale / prapañcapadmaṃ vimalaṃ tasminsūryendupāvakān / / 35 / /"
+    },
+    {
+      "verse": "36",
+      "text": "न्यसेत्कलायुतान्मन्त्री सङ्क्षेपात्ता वदाम्यहम् ।\nसूर्यस्य द्वादश कलास्ता इन्दोः षोडश स्मृताः ॥ ३६ ॥",
+      "transliteration": "nyasetkalāyutānmantrī saṅkṣepāttā vadāmyaham / sūryasya dvādaśa kalāstā indoḥ ṣoḍaśa smṛtāḥ / / 36 / /"
+    },
+    {
+      "verse": "37",
+      "text": "दश वह्नेः कलाः प्रोक्तास्ताभिर्युक्तांस्तु तान्स्मरेत् ।\nसत्त्वं रजस्तमश्चैव न्यसेत्तेषामथोपरि ॥ ३७ ॥",
+      "transliteration": "daśa vahneḥ kalāḥ proktāstābhiryuktāṃstu tānsmaret / sattvaṃ rajastamaścaiva nyasetteṣāmathopari / / 37 / /"
+    },
+    {
+      "verse": "38",
+      "text": "आत्मानमन्तरात्मानं परमात्मानमेव च ।\nज्ञानात्मानं न्यसेद्विद्वानित्थं पीठस्य कल्पना ॥ ३८ ॥",
+      "transliteration": "ātmānamantarātmānaṃ paramātmānameva ca / jñānātmānaṃ nyasedvidvānitthaṃ pīṭhasya kalpanā / / 38 / /"
+    },
+    {
+      "verse": "39",
+      "text": "अमुकासनाय नम इति मन्त्रेण साधकः ।\nआसनं पूजयित्वा तु तस्मिन्ध्यायेत्पराम्बिकाम् ॥ ३९ ॥",
+      "transliteration": "amukāsanāya nama iti mantreṇa sādhakaḥ / āsanaṃ pūjayitvā tu tasmindhyāyetparāmbikām / / 39 / /"
+    },
+    {
+      "verse": "40",
+      "text": "कल्पोक्तविधिना मन्त्री देयमन्त्रस्य देवताम् ।\nमानसैरुपचारैश्च पूजयेत्तां यथाविधि ॥ ४० ॥",
+      "transliteration": "kalpoktavidhinā mantrī deyamantrasya devatām / mānasairupacāraiśca pūjayettāṃ yathāvidhi / / 40 / /"
+    },
+    {
+      "verse": "41",
+      "text": "मुद्राः प्रदर्शयेद्विद्वान्कल्पोक्ता मोदकारिकाः ।\nयाभिर्विरचिताभिस्तु मोदो देव्यास्तु जायते ॥ ४१ ॥",
+      "transliteration": "mudrāḥ pradarśayedvidvānkalpoktā modakārikāḥ / yābhirviracitābhistu modo devyāstu jāyate / / 41 / /"
+    },
+    {
+      "verse": "42",
+      "text": "श्रीनारायण उवाच\nततः स्ववामभागाग्रे षट्कोणोपरि वर्तुलम् ।\nचतुरस्रयुतं सम्यङ्‌मध्ये मण्डलमालिखेत् ॥ ४२ ॥",
+      "transliteration": "śrīnārāyaṇa uvāca\ntataḥ svavāmabhāgāgre ṣaṭkoṇopari vartulam / caturasrayutaṃ samyaṅ‌madhye maṇḍalamālikhet / / 42 / /"
+    },
+    {
+      "verse": "43",
+      "text": "मध्ये त्रिकोणं संलिख्य शङ्‌खमुद्रां प्रदर्शयेत् ।\nषडङ्‌गानि च षट्कोणेष्वर्चयेत्कुसुमादिभिः ॥ ४३ ॥",
+      "transliteration": "madhye trikoṇaṃ saṃlikhya śaṅ‌khamudrāṃ pradarśayet / ṣaḍaṅ‌gāni ca ṣaṭkoṇeṣvarcayetkusumādibhiḥ / / 43 / /"
+    },
+    {
+      "verse": "44",
+      "text": "अग्न्यादिषु तु कोणेषु षडङ्‌गार्चनमाचरेत् ।\nआधारपात्रमादाय शङ्‌खस्य मुनिसत्तम ॥ ४४ ॥",
+      "transliteration": "agnyādiṣu tu koṇeṣu ṣaḍaṅ‌gārcanamācaret / ādhārapātramādāya śaṅ‌khasya munisattama / / 44 / /"
+    },
+    {
+      "verse": "45",
+      "text": "अस्त्रमन्त्रेण सम्प्रोक्ष्य स्थापयेत्तत्र मण्डले ।\nमं वह्निमण्डलायोक्त्वा ततो दशकलात्मने ॥ ४५ ॥",
+      "transliteration": "astramantreṇa samprokṣya sthāpayettatra maṇḍale / maṃ vahnimaṇḍalāyoktvā tato daśakalātmane / / 45 / /"
+    },
+    {
+      "verse": "46",
+      "text": "अमुकदेव्या अर्घ्यपात्रस्थानाय नम इत्यपि ।\nमन्त्रोऽयमुक्तः शङ्‌खस्याप्याधारस्थापने बुधैः ॥ ४६ ॥",
+      "transliteration": "amukadevyā arghyapātrasthānāya nama ityapi / mantro 'yamuktaḥ śaṅ‌khasyāpyādhārasthāpane budhaiḥ / / 46 / /"
+    },
+    {
+      "verse": "47",
+      "text": "आधारे पूर्वमारभ्य प्रदक्षिणक्रमेण तु ।\nदश वह्निकलाः पूज्या वह्निमण्डलसंस्थिताः ॥ ४७ ॥",
+      "transliteration": "ādhāre pūrvamārabhya pradakṣiṇakrameṇa tu / daśa vahnikalāḥ pūjyā vahnimaṇḍalasaṃsthitāḥ / / 47 / /"
+    },
+    {
+      "verse": "48",
+      "text": "ततो वै मूलमन्त्रेण प्रोक्षितं शङ्‌खमुत्तमम् ।\nस्थापयेत्तत्र चाधारे मूलमन्त्रमनुस्मरन् ॥ ४८ ॥",
+      "transliteration": "tato vai mūlamantreṇa prokṣitaṃ śaṅ‌khamuttamam / sthāpayettatra cādhāre mūlamantramanusmaran / / 48 / /"
+    },
+    {
+      "verse": "49",
+      "text": "अं सूर्यमण्डलायोक्त्वा द्वादशान्ते कलात्मने ।\nअमुकदेव्यर्घ्यपात्राय नम इत्युच्चरेत्ततः ॥ ४९ ॥",
+      "transliteration": "aṃ sūryamaṇḍalāyoktvā dvādaśānte kalātmane / amukadevyarghyapātrāya nama ityuccarettataḥ / / 49 / /"
+    },
+    {
+      "verse": "50",
+      "text": "शं शङ्‌खाय पदं प्रोच्य नम इत्येतदुच्चरेत् ।\nप्रोक्षयेत्तेन तं शङ्‌खं तस्मिन्द्वादश पूजयेत् ॥ ५० ॥",
+      "transliteration": "śaṃ śaṅ‌khāya padaṃ procya nama ityetaduccaret / prokṣayettena taṃ śaṅ‌khaṃ tasmindvādaśa pūjayet / / 50 / /"
+    },
+    {
+      "verse": "51",
+      "text": "सूर्यस्य द्वादश कलास्तपन्याद्या यथाक्रमम् ।\nविलोममातृकां प्रोच्य मूलमन्त्रं विलोमकम् ॥ ५१ ॥",
+      "transliteration": "sūryasya dvādaśa kalāstapanyādyā yathākramam / vilomamātṛkāṃ procya mūlamantraṃ vilomakam / / 51 / /"
+    },
+    {
+      "verse": "52",
+      "text": "जलैरापूरयेच्छङ्‌खं तत्र चेन्दोः कलां न्यसेत् ।\nॐ सोममण्डलायोक्त्वान्ते षोडशकलात्मने ॥ ५२ ॥",
+      "transliteration": "jalairāpūrayecchaṅ‌khaṃ tatra cendoḥ kalāṃ nyaset / oṃ somamaṇḍalāyoktvānte ṣoḍaśakalātmane / / 52 / /"
+    },
+    {
+      "verse": "53",
+      "text": "अमुकार्घ्यामृतायेति हृन्मन्त्रान्तो मनुः स्मृतः ।\nपूजयेन्मनुना तेन जलं तु सृणिमुद्रया ॥ ५३ ॥",
+      "transliteration": "amukārghyāmṛtāyeti hṛnmantrānto manuḥ smṛtaḥ / pūjayenmanunā tena jalaṃ tu sṛṇimudrayā / / 53 / /"
+    },
+    {
+      "verse": "54",
+      "text": "तीर्थान्यावाह्य तत्रैवाप्यष्टकृत्वो जपेन्मनुम् ।\nषडङ्‌गानि जले न्यस्य हृदा सम्पूजयेदपः ॥ ५४ ॥",
+      "transliteration": "tīrthānyāvāhya tatraivāpyaṣṭakṛtvo japenmanum / ṣaḍaṅ‌gāni jale nyasya hṛdā sampūjayedapaḥ / / 54 / /"
+    },
+    {
+      "verse": "55",
+      "text": "अष्टकृत्वो जपेन्मूलं छादयेन्मत्स्यमुद्रया ।\nततो दक्षिणदिग्भागे शङ्‌खस्य प्रोक्षणीं न्यसेत् ॥ ५५ ॥",
+      "transliteration": "aṣṭakṛtvo japenmūlaṃ chādayenmatsyamudrayā / tato dakṣiṇadigbhāge śaṅ‌khasya prokṣaṇīṃ nyaset / / 55 / /"
+    },
+    {
+      "verse": "56",
+      "text": "शङ्‌खाम्बु किञ्चिन्निक्षिप्य प्रोक्षयेत्तेन सर्वतः ।\nपूजाद्रव्यं निजात्मानं विशुद्धं भावयेत्ततः ॥ ५६ ॥",
+      "transliteration": "śaṅ‌khāmbu kiñcinnikṣipya prokṣayettena sarvataḥ / pūjādravyaṃ nijātmānaṃ viśuddhaṃ bhāvayettataḥ / / 56 / /"
+    },
+    {
+      "verse": "57",
+      "text": "श्रीनारायणाय उवाच\nततः स्वपुरतो वेद्यां सर्वतोभद्रमण्डलम् ।\nसंलिख्य कर्णिकामध्यं पूरयेच्छालितण्डुलैः ॥ ५७ ॥",
+      "transliteration": "śrīnārāyaṇāya uvāca\ntataḥ svapurato vedyāṃ sarvatobhadramaṇḍalam / saṃlikhya karṇikāmadhyaṃ pūrayecchālitaṇḍulaiḥ / / 57 / /"
+    },
+    {
+      "verse": "58",
+      "text": "आस्तीर्य दर्भांस्तत्रैव न्यसेत्कूर्चं सलक्षणम् ।\nआधारशक्तिमारभ्य पीठमन्वन्तमर्चयेत् ॥ ५८ ॥",
+      "transliteration": "āstīrya darbhāṃstatraiva nyasetkūrcaṃ salakṣaṇam / ādhāraśaktimārabhya pīṭhamanvantamarcayet / / 58 / /"
+    },
+    {
+      "verse": "59",
+      "text": "निर्व्रणं कुम्भमादायाप्यस्त्राद्‌भिः क्षालितान्तरम् ।\nतन्तुना वेष्टयेत्तं तु त्रिगुणेनारुणेन च ॥ ५९ ॥",
+      "transliteration": "nirvraṇaṃ kumbhamādāyāpyastrād‌bhiḥ kṣālitāntaram / tantunā veṣṭayettaṃ tu triguṇenāruṇena ca / / 59 / /"
+    },
+    {
+      "verse": "60",
+      "text": "नवरत्नोदरं कूर्चयुतं गन्धादिपूजितम् ।\nस्थापयेत्तत्र पीठे तु तारमन्त्रेण देशिकः ॥ ६० ॥",
+      "transliteration": "navaratnodaraṃ kūrcayutaṃ gandhādipūjitam / sthāpayettatra pīṭhe tu tāramantreṇa deśikaḥ / / 60 / /"
+    },
+    {
+      "verse": "61",
+      "text": "ऐक्यं कुम्भस्य पीठस्य भावयेत्पूरयेत्ततः ।\nमातृकां प्रतिलोमेन जपंस्तीर्थोदकैर्मुने ॥ ६१ ॥",
+      "transliteration": "aikyaṃ kumbhasya pīṭhasya bhāvayetpūrayettataḥ / mātṛkāṃ pratilomena japaṃstīrthodakairmune / / 61 / /"
+    },
+    {
+      "verse": "62",
+      "text": "मूलमन्त्रं च सञ्जप्य पूरयेद्‌देवताधिया ।\nअश्वत्थपनसाम्राणां कोमलैर्नवपल्लवैः ॥ ६२ ॥",
+      "transliteration": "mūlamantraṃ ca sañjapya pūrayed‌devatādhiyā / aśvatthapanasāmrāṇāṃ komalairnavapallavaiḥ / / 62 / /"
+    },
+    {
+      "verse": "63",
+      "text": "छादयेत्कुम्भवदनं चषकं सफलाक्षतम् ।\nसंस्थापयेत मतिमान् वस्त्रयुग्मेन वेष्टयेत् ॥ ६३ ॥",
+      "transliteration": "chādayetkumbhavadanaṃ caṣakaṃ saphalākṣatam / saṃsthāpayeta matimān vastrayugmena veṣṭayet / / 63 / /"
+    },
+    {
+      "verse": "64",
+      "text": "प्राणस्थापनमन्त्रेण प्राणस्थापनमाचरेत् ।\nआवाहनादिमुद्राभिर्मोदयेद्देवतां पराम् ॥ ६४ ॥",
+      "transliteration": "prāṇasthāpanamantreṇa prāṇasthāpanamācaret / āvāhanādimudrābhirmodayeddevatāṃ parām / / 64 / /"
+    },
+    {
+      "verse": "65",
+      "text": "ध्यायेत्तां परमेशानीं कल्पोक्तेन प्रकारतः ।\nस्वागतं कुशलप्रश्नं देव्या अग्रे समुच्चरेत् ॥ ६५ ॥",
+      "transliteration": "dhyāyettāṃ parameśānīṃ kalpoktena prakārataḥ / svāgataṃ kuśalapraśnaṃ devyā agre samuccaret / / 65 / /"
+    },
+    {
+      "verse": "66",
+      "text": "पाद्यं दद्यात्ततोऽप्यर्घ्यं ततश्चाचमनीयकम् ।\nमधुपर्कं च साभ्यङ्‌गं देव्यै स्नानं निवेदयेत् ॥ ६६ ॥",
+      "transliteration": "pādyaṃ dadyāttato 'pyarghyaṃ tataścācamanīyakam / madhuparkaṃ ca sābhyaṅ‌gaṃ devyai snānaṃ nivedayet / / 66 / /"
+    },
+    {
+      "verse": "67",
+      "text": "वाससी च ततो दद्याद्‌रक्ते क्षौमे सुनिर्मले ।\nनानामणिगणाकीर्णानाकल्पान्कल्पयेत्ततः ॥ ६७ ॥",
+      "transliteration": "vāsasī ca tato dadyād‌rakte kṣaume sunirmale / nānāmaṇigaṇākīrṇānākalpānkalpayettataḥ / / 67 / /"
+    },
+    {
+      "verse": "68",
+      "text": "मनुना पुटितैर्वर्णैर्मातृकाया विधानतः ।\nदेव्या अङ्‌गेषु विन्यस्य चन्दनाद्यैः समर्चयेत् ॥ ६८ ॥",
+      "transliteration": "manunā puṭitairvarṇairmātṛkāyā vidhānataḥ / devyā aṅ‌geṣu vinyasya candanādyaiḥ samarcayet / / 68 / /"
+    },
+    {
+      "verse": "69",
+      "text": "गन्धः कालागुरुभवः कर्पूरेण समन्वितः ।\nकाश्मीरं चन्दनं चापि कस्तूरीसहितं मुने ॥ ६९ ॥",
+      "transliteration": "gandhaḥ kālāgurubhavaḥ karpūreṇa samanvitaḥ / kāśmīraṃ candanaṃ cāpi kastūrīsahitaṃ mune / / 69 / /"
+    },
+    {
+      "verse": "70",
+      "text": "कुन्दपुष्पादिपुष्पाणि परदेव्यै समर्पयेत् ।\nधूपोऽगुरुपुरुव्रातोशीरचन्दनशर्कराः ॥ ७० ॥",
+      "transliteration": "kundapuṣpādipuṣpāṇi paradevyai samarpayet / dhūpo 'gurupuruvrātośīracandanaśarkarāḥ / / 70 / /"
+    },
+    {
+      "verse": "71",
+      "text": "मधुमिश्राः स्मृता देव्याः प्रिया धूपात्मना सदा ।\nदीपाननेकान्दत्त्वाथ नैवेद्यं दर्शयेत्सुधीः ॥ ७१ ॥",
+      "transliteration": "madhumiśrāḥ smṛtā devyāḥ priyā dhūpātmanā sadā / dīpānanekāndattvātha naivedyaṃ darśayetsudhīḥ / / 71 / /"
+    },
+    {
+      "verse": "72",
+      "text": "प्रतिद्रव्यं जलं दद्यात्प्रोक्षणीस्थं न चान्यथा ।\nततः कुर्यादङ्‌गपूजां कल्पोक्तावरणानि च ॥ ७२ ॥",
+      "transliteration": "pratidravyaṃ jalaṃ dadyātprokṣaṇīsthaṃ na cānyathā / tataḥ kuryādaṅ‌gapūjāṃ kalpoktāvaraṇāni ca / / 72 / /"
+    },
+    {
+      "verse": "73",
+      "text": "साङ्‌गां देवीमथाभ्यर्च्य वैश्वदेवं ततश्चरेत् ।\nदक्षिणे स्थण्डिलं कृत्वा तत्राधाय हुताशनम् ॥ ७३ ॥",
+      "transliteration": "sāṅ‌gāṃ devīmathābhyarcya vaiśvadevaṃ tataścaret / dakṣiṇe sthaṇḍilaṃ kṛtvā tatrādhāya hutāśanam / / 73 / /"
+    },
+    {
+      "verse": "74",
+      "text": "मूर्तिस्थां देवतां तत्रावाह्य सम्पूज्य च क्रमात् ।\nतारव्याहृतिभिर्हुत्वा मूलमन्त्रेण वै ततः ॥ ७४ ॥",
+      "transliteration": "mūrtisthāṃ devatāṃ tatrāvāhya sampūjya ca kramāt / tāravyāhṛtibhirhutvā mūlamantreṇa vai tataḥ / / 74 / /"
+    },
+    {
+      "verse": "75",
+      "text": "पञ्चविंशतिवारं तु पायसेन ससर्पिषा ।\nहुनेत्पश्चाद्व्याहृतिभिः पुनश्च जुहुयान्मुने ॥ ७५ ॥",
+      "transliteration": "pañcaviṃśativāraṃ tu pāyasena sasarpiṣā / hunetpaścādvyāhṛtibhiḥ punaśca juhuyānmune / / 75 / /"
+    },
+    {
+      "verse": "76",
+      "text": "गन्धाद्यैरर्चयित्वा च देवीं पीठे तु योजयेत् ।\nवह्निं विसृज्य हविषा परितो विकिरेद्‌बलिम् ॥ ७६ ॥",
+      "transliteration": "gandhādyairarcayitvā ca devīṃ pīṭhe tu yojayet / vahniṃ visṛjya haviṣā parito vikired‌balim / / 76 / /"
+    },
+    {
+      "verse": "77",
+      "text": "देवतायाः पार्षदेभ्यो गन्धपुष्पादिसंयुतान् ।\nपञ्चोपचारान्दत्त्वाथ ताम्बूलं छत्रचामरे ॥ ७७ ॥",
+      "transliteration": "devatāyāḥ pārṣadebhyo gandhapuṣpādisaṃyutān / pañcopacārāndattvātha tāmbūlaṃ chatracāmare / / 77 / /"
+    },
+    {
+      "verse": "78",
+      "text": "दद्याद्देव्यै ततो मन्त्रं सहस्रावृत्तितो जपेत् ।\nजपं समर्प्य चैशान्यां विकिरे दिशि संस्थिते ॥ ७८ ॥",
+      "transliteration": "dadyāddevyai tato mantraṃ sahasrāvṛttito japet / japaṃ samarpya caiśānyāṃ vikire diśi saṃsthite / / 78 / /"
+    },
+    {
+      "verse": "79",
+      "text": "कर्करीं स्थापयेत्तस्यां दुर्गामावाह्य पूजयेत् ।\nरक्ष रक्षेति चोच्चार्य नालमुक्तेन वारिणा ॥ ७९ ॥",
+      "transliteration": "karkarīṃ sthāpayettasyāṃ durgāmāvāhya pūjayet / rakṣa rakṣeti coccārya nālamuktena vāriṇā / / 79 / /"
+    },
+    {
+      "verse": "80",
+      "text": "अस्त्रमन्त्रं जपन्देशं सेचयेत्तु प्रदक्षिणम् ।\nकर्करीं स्थापयेत्स्थाने पूजयेच्चास्त्रदेवताम् ॥ ८० ॥",
+      "transliteration": "astramantraṃ japandeśaṃ secayettu pradakṣiṇam / karkarīṃ sthāpayetsthāne pūjayeccāstradevatām / / 80 / /"
+    },
+    {
+      "verse": "81",
+      "text": "पश्चाद्‌गुरुस्तु शिष्येण सह भुञ्जीत वाग्यतः ।\nतस्यां रात्रौ तु तद्वेद्यां निद्रां कुर्यात्प्रयत्नतः ॥ ८१ ॥",
+      "transliteration": "paścād‌gurustu śiṣyeṇa saha bhuñjīta vāgyataḥ / tasyāṃ rātrau tu tadvedyāṃ nidrāṃ kuryātprayatnataḥ / / 81 / /"
+    },
+    {
+      "verse": "82",
+      "text": "श्रीनारायण उवाच\nततः कुण्डस्य संस्कारं स्थण्डिलस्य च वा मुने ।\nप्रवक्ष्यामि समासेन यथाविधि विधानतः ॥ ८२ ॥",
+      "transliteration": "śrīnārāyaṇa uvāca\ntataḥ kuṇḍasya saṃskāraṃ sthaṇḍilasya ca vā mune / pravakṣyāmi samāsena yathāvidhi vidhānataḥ / / 82 / /"
+    },
+    {
+      "verse": "83",
+      "text": "मूलमन्त्रं समुच्चार्य वीक्षयेदस्त्रमन्त्रतः ।\nप्रोक्षयेत्ताडनं कुर्यात्तेनैव कवचेन तु ॥ ८३ ॥",
+      "transliteration": "mūlamantraṃ samuccārya vīkṣayedastramantrataḥ / prokṣayettāḍanaṃ kuryāttenaiva kavacena tu / / 83 / /"
+    },
+    {
+      "verse": "84",
+      "text": "अभ्युक्षणं समुद्दिष्टं तिस्रस्तिस्रस्ततः परम् ।\nप्रागग्रा उदगग्राश्च लिखेल्लेखाः समन्ततः ॥ ८४ ॥",
+      "transliteration": "abhyukṣaṇaṃ samuddiṣṭaṃ tisrastisrastataḥ param / prāgagrā udagagrāśca likhellekhāḥ samantataḥ / / 84 / /"
+    },
+    {
+      "verse": "85",
+      "text": "प्रणवेन समभ्युक्ष्य पीठं देव्याः समर्चयेत् ।\nआधारशक्तिमारभ्य पीठमन्त्रावसानकम् ॥ ८५ ॥",
+      "transliteration": "praṇavena samabhyukṣya pīṭhaṃ devyāḥ samarcayet / ādhāraśaktimārabhya pīṭhamantrāvasānakam / / 85 / /"
+    },
+    {
+      "verse": "86",
+      "text": "तस्मिन्पीठे समावाह्य शिवौ परमकारणौ ।\nगन्धाद्यैरुपचारैश्च पूजयेत्तौ समाहितः ॥ ८६ ॥",
+      "transliteration": "tasminpīṭhe samāvāhya śivau paramakāraṇau / gandhādyairupacāraiśca pūjayettau samāhitaḥ / / 86 / /"
+    },
+    {
+      "verse": "87",
+      "text": "देवीं ध्यायेदृतुस्नातां संसक्तां शङ्‌करेण तु ।\nकामातुरां तयोः क्रीडां किञ्चित्कालं विभावयेत् ॥ ८७ ॥",
+      "transliteration": "devīṃ dhyāyedṛtusnātāṃ saṃsaktāṃ śaṅ‌kareṇa tu / kāmāturāṃ tayoḥ krīḍāṃ kiñcitkālaṃ vibhāvayet / / 87 / /"
+    },
+    {
+      "verse": "88",
+      "text": "अथ वह्निं समादाय पात्रेण पुरतो न्यसेत् ।\nक्रव्यादांशं परित्यज्य पूर्वोक्तैर्वीक्षणादिभिः ॥ ८८ ॥",
+      "transliteration": "atha vahniṃ samādāya pātreṇa purato nyaset / kravyādāṃśaṃ parityajya pūrvoktairvīkṣaṇādibhiḥ / / 88 / /"
+    },
+    {
+      "verse": "89",
+      "text": "संस्कृत्य वह्निं रं बीजमुच्चार्य तदनन्तरम् ।\nचैतन्यं योजयेत्तस्मिन्प्रणवेनाभिमन्त्रयेत् ॥ ८९ ॥",
+      "transliteration": "saṃskṛtya vahniṃ raṃ bījamuccārya tadanantaram / caitanyaṃ yojayettasminpraṇavenābhimantrayet / / 89 / /"
+    },
+    {
+      "verse": "90",
+      "text": "सप्तवारं ततो धेनुमुद्रां सन्दर्शयेद्‌गुरुः ।\nशरेण रक्षितं कृत्वा तनुत्रेणावगुण्ठयेत् ॥ ९० ॥",
+      "transliteration": "saptavāraṃ tato dhenumudrāṃ sandarśayed‌guruḥ / śareṇa rakṣitaṃ kṛtvā tanutreṇāvaguṇṭhayet / / 90 / /"
+    },
+    {
+      "verse": "91",
+      "text": "अर्चितं त्रिः परिभ्राम्य प्रादक्षिण्येन सत्तमः ।\nकुण्डोपरि जपंस्तारं जानुस्पृष्टमहीतलः ॥ ९१ ॥",
+      "transliteration": "arcitaṃ triḥ paribhrāmya prādakṣiṇyena sattamaḥ / kuṇḍopari japaṃstāraṃ jānuspṛṣṭamahītalaḥ / / 91 / /"
+    },
+    {
+      "verse": "92",
+      "text": "शिवबीजधिया देव्या योनौ वह्निं विनिक्षिपेत् ।\nआचामयेत्ततो देवं देवीं च जगदम्बिकाम् ॥ ९२ ॥",
+      "transliteration": "śivabījadhiyā devyā yonau vahniṃ vinikṣipet / ācāmayettato devaṃ devīṃ ca jagadambikām / / 92 / /"
+    },
+    {
+      "verse": "93",
+      "text": "चित्पिङ्‌गल हनदहपचयुग्मं ततः परम् ।\nसर्वज्ञाज्ञापय स्वाहा मन्त्रोऽयं वह्निदीपने ॥ ९३ ॥",
+      "transliteration": "citpiṅ‌gala hanadahapacayugmaṃ tataḥ param / sarvajñājñāpaya svāhā mantro 'yaṃ vahnidīpane / / 93 / /"
+    },
+    {
+      "verse": "94",
+      "text": "अग्निं प्रज्वलितं वन्दे जातवेदं हुताशनम् ।\nसुवर्णवर्णममलं समिद्धं विश्वतोमुखम् ॥ ९४ ॥",
+      "transliteration": "agniṃ prajvalitaṃ vande jātavedaṃ hutāśanam / suvarṇavarṇamamalaṃ samiddhaṃ viśvatomukham / / 94 / /"
+    },
+    {
+      "verse": "95",
+      "text": "मन्त्रेणानेन तं वह्निं स्तुवीत परमादरात् ।\nततो न्यसेद्वह्निमन्त्रं षडङ्‌गं देशिकोत्तमः ॥ ९५ ॥",
+      "transliteration": "mantreṇānena taṃ vahniṃ stuvīta paramādarāt / tato nyasedvahnimantraṃ ṣaḍaṅ‌gaṃ deśikottamaḥ / / 95 / /"
+    },
+    {
+      "verse": "96",
+      "text": "सहस्रार्चिः स्वस्तिपूर्ण उत्तिष्ठपुरुषः स्मृतः ।\nधूमव्यापी सप्तजिह्वो धनुर्धर इति क्रमात् ॥ ९६ ॥",
+      "transliteration": "sahasrārciḥ svastipūrṇa uttiṣṭhapuruṣaḥ smṛtaḥ / dhūmavyāpī saptajihvo dhanurdhara iti kramāt / / 96 / /"
+    },
+    {
+      "verse": "97",
+      "text": "जातियुक्ताः षडङ्‌गाः स्युः पूर्वस्थानेषु विन्यसेत् ।\nध्यायेद्वह्निं हेमवर्णं त्रिनेत्रं पद्मसंस्थितम् ॥ ९७ ॥",
+      "transliteration": "jātiyuktāḥ ṣaḍaṅ‌gāḥ syuḥ pūrvasthāneṣu vinyaset / dhyāyedvahniṃ hemavarṇaṃ trinetraṃ padmasaṃsthitam / / 97 / /"
+    },
+    {
+      "verse": "98",
+      "text": "इष्टशक्तिस्वस्तिकाभीर्धारकं मङ्‌गलं परम् ।\nपरिषिञ्चेत्ततः कुण्डं मेखलोपरि मन्त्रवित् ॥ ९८ ॥",
+      "transliteration": "iṣṭaśaktisvastikābhīrdhārakaṃ maṅ‌galaṃ param / pariṣiñcettataḥ kuṇḍaṃ mekhalopari mantravit / / 98 / /"
+    },
+    {
+      "verse": "99",
+      "text": "दर्भैः परिस्तरेत्पश्चात्परिधीन्विन्यसेदथ ।\nत्रिकोणवृत्तषट्कोणं साष्टपत्रं सभूपुरम् ॥ ९९ ॥",
+      "transliteration": "darbhaiḥ paristaretpaścātparidhīnvinyasedatha / trikoṇavṛttaṣaṭkoṇaṃ sāṣṭapatraṃ sabhūpuram / / 99 / /"
+    },
+    {
+      "verse": "100",
+      "text": "यन्त्रं विभावयेद्वह्नेः पूर्वं वा संलिखेदथ ।\nतन्मध्ये पूजयेद्वह्निं मन्त्रेणानेन वै मुने ॥ १०० ॥",
+      "transliteration": "yantraṃ vibhāvayedvahneḥ pūrvaṃ vā saṃlikhedatha / tanmadhye pūjayedvahniṃ mantreṇānena vai mune / / 100 / /"
+    },
+    {
+      "verse": "101",
+      "text": "वैश्वानर ततो जातवेदः पश्चादिहावह ।\nलोहिताक्षपदं प्रोक्त्वा सर्वकर्माणि साधय ॥ १०१ ॥",
+      "transliteration": "vaiśvānara tato jātavedaḥ paścādihāvaha / lohitākṣapadaṃ proktvā sarvakarmāṇi sādhaya / / 101 / /"
+    },
+    {
+      "verse": "102",
+      "text": "वह्निजायान्तको मन्त्रस्तेन वह्निं तु पूजयेत् ।\nमध्ये षट्स्वपि कोणेषु हिरण्या गगना तथा ॥ १०२ ॥",
+      "transliteration": "vahnijāyāntako mantrastena vahniṃ tu pūjayet / madhye ṣaṭsvapi koṇeṣu hiraṇyā gaganā tathā / / 102 / /"
+    },
+    {
+      "verse": "103",
+      "text": "रक्ता कृष्णा सुप्रभा च बहुरूपातिरक्तिका ।\nपूजयेत्सप्तजिह्वास्ताः केसरेष्वङ्‌गपूजनम् ॥ १०३ ॥",
+      "transliteration": "raktā kṛṣṇā suprabhā ca bahurūpātiraktikā / pūjayetsaptajihvāstāḥ kesareṣvaṅ‌gapūjanam / / 103 / /"
+    },
+    {
+      "verse": "104",
+      "text": "दलेषु पूजयेन्मूर्तीः शक्तिस्वस्तिकधारिणी ।\nजातवेदाः सप्तजिह्वो हव्यवाहन एव च ॥ १०४ ॥",
+      "transliteration": "daleṣu pūjayenmūrtīḥ śaktisvastikadhāriṇī / jātavedāḥ saptajihvo havyavāhana eva ca / / 104 / /"
+    },
+    {
+      "verse": "105",
+      "text": "अश्वोदरजसञ्ज्ञोऽन्यः पुनर्वैश्वानराह्वयः ।\nकौमारतेजाः स्याद्विश्वमुखो देवमुखः स्मृतः ॥ १०५ ॥",
+      "transliteration": "aśvodarajasañjño 'nyaḥ punarvaiśvānarāhvayaḥ / kaumāratejāḥ syādviśvamukho devamukhaḥ smṛtaḥ / / 105 / /"
+    },
+    {
+      "verse": "106",
+      "text": "ताराग्नये पदाद्याः स्युर्नत्यन्ता वह्निमूर्तयः ।\nलोकपालांश्चतुर्दिक्षु वज्राद्यायुधसंयुतान् ॥ १०६ ॥",
+      "transliteration": "tārāgnaye padādyāḥ syurnatyantā vahnimūrtayaḥ / lokapālāṃścaturdikṣu vajrādyāyudhasaṃyutān / / 106 / /"
+    },
+    {
+      "verse": "107",
+      "text": "श्रीनारायण उवाच\nततः स्रुक्स्रुवसंस्कारावाज्यसंस्कार एव च ।\nकृत्वा होमं ततः कुर्यात्स्रुवेणादाय वै घृतम् ॥ १०७ ॥",
+      "transliteration": "śrīnārāyaṇa uvāca\ntataḥ sruksruvasaṃskārāvājyasaṃskāra eva ca / kṛtvā homaṃ tataḥ kuryātsruveṇādāya vai ghṛtam / / 107 / /"
+    },
+    {
+      "verse": "108",
+      "text": "दक्षिणाद्‌घृतभागात्तु वह्नेर्दक्षिणलोचने ।\nजुहुयादग्नये स्वाहेत्येवं वै वामतोऽन्यतः ॥ १०८ ॥",
+      "transliteration": "dakṣiṇād‌ghṛtabhāgāttu vahnerdakṣiṇalocane / juhuyādagnaye svāhetyevaṃ vai vāmato 'nyataḥ / / 108 / /"
+    },
+    {
+      "verse": "109",
+      "text": "सोमाय स्वाहेति मध्याद्‌घृतमादाय सत्तम ।\nअग्नीषोमाभ्यां स्वाहेति मध्यनेत्रे हुनेत्ततः ॥ १०९ ॥",
+      "transliteration": "somāya svāheti madhyād‌ghṛtamādāya sattama / agnīṣomābhyāṃ svāheti madhyanetre hunettataḥ / / 109 / /"
+    },
+    {
+      "verse": "110",
+      "text": "पुनर्दक्षिणभागात्तु घृतमादाय वै मुखे ।\nअग्नये स्विष्टकृत्स्वाहेत्यनेनैव हुनेत्ततः ॥ ११० ॥",
+      "transliteration": "punardakṣiṇabhāgāttu ghṛtamādāya vai mukhe / agnaye sviṣṭakṛtsvāhetyanenaiva hunettataḥ / / 110 / /"
+    },
+    {
+      "verse": "111",
+      "text": "सताराभिर्व्याहृतिभिर्जुहुयादथ साधकः ।\nजुहुयादग्निमन्त्रेण त्रिवारं तु ततः परम् ॥ १११ ॥",
+      "transliteration": "satārābhirvyāhṛtibhirjuhuyādatha sādhakaḥ / juhuyādagnimantreṇa trivāraṃ tu tataḥ param / / 111 / /"
+    },
+    {
+      "verse": "112",
+      "text": "ततस्तु प्रणवेनैवाप्यष्टावष्टौ घृताहुतीः ।\nगर्भाधानादिसंस्कारकृते तु जुहुयान्मुने ॥ ११२ ॥",
+      "transliteration": "tatastu praṇavenaivāpyaṣṭāvaṣṭau ghṛtāhutīḥ / garbhādhānādisaṃskārakṛte tu juhuyānmune / / 112 / /"
+    },
+    {
+      "verse": "113",
+      "text": "गर्भाधानं पुंसवनं सीमन्तोन्नयनं ततः ।\nजातकर्म नामकर्माप्युपनिष्क्रमणं तथा ॥ ११३ ॥",
+      "transliteration": "garbhādhānaṃ puṃsavanaṃ sīmantonnayanaṃ tataḥ / jātakarma nāmakarmāpyupaniṣkramaṇaṃ tathā / / 113 / /"
+    },
+    {
+      "verse": "114",
+      "text": "अन्नाशनं तथा चूडा व्रतबन्धस्तथैव च ।\nमहानाम्न्यं व्रतं पश्चात्तथौपनिषदं व्रतम् ॥ ११४ ॥",
+      "transliteration": "annāśanaṃ tathā cūḍā vratabandhastathaiva ca / mahānāmnyaṃ vrataṃ paścāttathaupaniṣadaṃ vratam / / 114 / /"
+    },
+    {
+      "verse": "115",
+      "text": "गोदानोद्वाहकौ प्रोक्ताः संस्काराः श्रुतिचोदिताः ।\nततः शिवं पार्वतीं च पूजयित्वा विसर्जयेत् ॥ ११५ ॥",
+      "transliteration": "godānodvāhakau proktāḥ saṃskārāḥ śruticoditāḥ / tataḥ śivaṃ pārvatīṃ ca pūjayitvā visarjayet / / 115 / /"
+    },
+    {
+      "verse": "116",
+      "text": "जुहुयात्पञ्च समिधो वह्निमुद्दिश्य साधकः ।\nपश्चादावरणानां चाप्येकैकामाहुतिं हुनेत् ॥ ११६ ॥",
+      "transliteration": "juhuyātpañca samidho vahnimuddiśya sādhakaḥ / paścādāvaraṇānāṃ cāpyekaikāmāhutiṃ hunet / / 116 / /"
+    },
+    {
+      "verse": "117",
+      "text": "घृतं स्रुचि समादाय चतुर्वारं स्रुवेण च ।\nपिधाय तां तु तेनैव मुने तिष्ठन्निजासने ॥ ११७ ॥",
+      "transliteration": "ghṛtaṃ sruci samādāya caturvāraṃ sruveṇa ca / pidhāya tāṃ tu tenaiva mune tiṣṭhannijāsane / / 117 / /"
+    },
+    {
+      "verse": "118",
+      "text": "वौषडन्तेन मनुना वह्नेस्तु जुहुयात्ततः ।\nमहागणेशमन्त्रेण जुहुयादाहुतीर्दश ॥ ११८ ॥",
+      "transliteration": "vauṣaḍantena manunā vahnestu juhuyāttataḥ / mahāgaṇeśamantreṇa juhuyādāhutīrdaśa / / 118 / /"
+    },
+    {
+      "verse": "119",
+      "text": "वह्नौ पीठं समभ्यर्च्य देयमन्त्रस्य देवताम् ।\nवह्नौ ध्यात्वा तु तद्वक्त्रे पञ्चविंशतिसङ्ख्यया ॥ ११९ ॥",
+      "transliteration": "vahnau pīṭhaṃ samabhyarcya deyamantrasya devatām / vahnau dhyātvā tu tadvaktre pañcaviṃśatisaṅkhyayā / / 119 / /"
+    },
+    {
+      "verse": "120",
+      "text": "मूलमन्त्रेण जुहुयाद्वक्त्रैकीकरणाय च ।\nवह्निदेवतयोरैक्यं भावयन्नात्मना सह ॥ १२० ॥",
+      "transliteration": "mūlamantreṇa juhuyādvaktraikīkaraṇāya ca / vahnidevatayoraikyaṃ bhāvayannātmanā saha / / 120 / /"
+    },
+    {
+      "verse": "121",
+      "text": "एकीभूतं भावयेत्तु ततस्तु साधकोत्तमः ।\nषडङ्‌गं देवतानां च जुहुयादाहुतीः पृथक् ॥ १२१ ॥",
+      "transliteration": "ekībhūtaṃ bhāvayettu tatastu sādhakottamaḥ / ṣaḍaṅ‌gaṃ devatānāṃ ca juhuyādāhutīḥ pṛthak / / 121 / /"
+    },
+    {
+      "verse": "122",
+      "text": "एकादशैव जुहुयादाहुतीर्मुनिसत्तम ।\nएतेन नाडीसन्धानं वह्निदेवतयोर्मुने ॥ १२२ ॥",
+      "transliteration": "ekādaśaiva juhuyādāhutīrmunisattama / etena nāḍīsandhānaṃ vahnidevatayormune / / 122 / /"
+    },
+    {
+      "verse": "123",
+      "text": "एकैकक्रमयोगेनाप्यावृत्तीनां तथैव च ।\nएकैकक्रमयोगेन घृतेन जुहुयान्मुने ॥ १२३ ॥",
+      "transliteration": "ekaikakramayogenāpyāvṛttīnāṃ tathaiva ca / ekaikakramayogena ghṛtena juhuyānmune / / 123 / /"
+    },
+    {
+      "verse": "124",
+      "text": "ततः कल्पोक्तद्रव्यैस्तु जुहुयादथवा तिलैः ।\nदेवतामूलमन्त्रेण गजान्तकसहस्रकम् ॥ १२४ ॥",
+      "transliteration": "tataḥ kalpoktadravyaistu juhuyādathavā tilaiḥ / devatāmūlamantreṇa gajāntakasahasrakam / / 124 / /"
+    },
+    {
+      "verse": "125",
+      "text": "एवं हुत्वा ततो देवीं सन्तुष्टां भावयेन्मुने ।\nतथैवावृतिदेवीश्च वह्न्याद्या देवता अपि ॥ १२५ ॥",
+      "transliteration": "evaṃ hutvā tato devīṃ santuṣṭāṃ bhāvayenmune / tathaivāvṛtidevīśca vahnyādyā devatā api / / 125 / /"
+    },
+    {
+      "verse": "126",
+      "text": "ततः शिष्यं च सुस्नातं कृतसम्यादिकक्रियम् ।\nवस्त्रद्वययुतं स्वर्णाभरणेन समन्वितम् ॥ १२६ ॥",
+      "transliteration": "tataḥ śiṣyaṃ ca susnātaṃ kṛtasamyādikakriyam / vastradvayayutaṃ svarṇābharaṇena samanvitam / / 126 / /"
+    },
+    {
+      "verse": "127",
+      "text": "कमण्डलुकरं शुद्धं कुण्डस्यान्तिकमानयेत् ।\nनमस्कृत्य ततः शिष्यो गुरूनथ सभासदः ॥ १२७ ॥",
+      "transliteration": "kamaṇḍalukaraṃ śuddhaṃ kuṇḍasyāntikamānayet / namaskṛtya tataḥ śiṣyo gurūnatha sabhāsadaḥ / / 127 / /"
+    },
+    {
+      "verse": "128",
+      "text": "कुलदेवं नमस्कृत्य विशेत्तत्राथ विष्टरे ।\nगुरुस्ततस्तु तं शिष्यं कृपादृष्ट्या विलोकयेत् ॥ १२८ ॥",
+      "transliteration": "kuladevaṃ namaskṛtya viśettatrātha viṣṭare / gurustatastu taṃ śiṣyaṃ kṛpādṛṣṭyā vilokayet / / 128 / /"
+    },
+    {
+      "verse": "129",
+      "text": "तच्चैतन्यं निजे देहे भावयेत्सङ्‌गतं त्विति ।\nततः शिष्यतनुस्थानामध्वनां परिशोधनम् ॥ १२९ ॥",
+      "transliteration": "taccaitanyaṃ nije dehe bhāvayetsaṅ‌gataṃ tviti / tataḥ śiṣyatanusthānāmadhvanāṃ pariśodhanam / / 129 / /"
+    },
+    {
+      "verse": "130",
+      "text": "कुर्यात्तु होमतो विद्वान्दिव्यदृष्ट्यवलोकनात् ।\nयेन जायेत शुद्धात्मा योग्यो देवाद्यनुग्रहे ॥ १३० ॥",
+      "transliteration": "kuryāttu homato vidvāndivyadṛṣṭyavalokanāt / yena jāyeta śuddhātmā yogyo devādyanugrahe / / 130 / /"
+    },
+    {
+      "verse": "131",
+      "text": "श्रीनारायण उवाच\nतनौ ध्यायेत्तु शिष्यस्य षडध्वनः कमेण तु ।\nपादयोस्तु कलाध्वानमन्धौ तत्त्वाध्वकं पुनः ॥ १३१ ॥",
+      "transliteration": "śrīnārāyaṇa uvāca\ntanau dhyāyettu śiṣyasya ṣaḍadhvanaḥ kameṇa tu / pādayostu kalādhvānamandhau tattvādhvakaṃ punaḥ / / 131 / /"
+    },
+    {
+      "verse": "132",
+      "text": "नाभौ तु भुवनाध्वानं वर्णाध्वानं तथा हृदि ।\nपदाध्वानं तथा भाले मन्त्राध्वानं तु मूर्धनि ॥ १३२ ॥",
+      "transliteration": "nābhau tu bhuvanādhvānaṃ varṇādhvānaṃ tathā hṛdi / padādhvānaṃ tathā bhāle mantrādhvānaṃ tu mūrdhani / / 132 / /"
+    },
+    {
+      "verse": "133",
+      "text": "शिष्यं स्पृशंस्तु कूर्चेन तिलैराज्यपरिप्लुतैः ।\nशोधयाम्यमुमध्वानं स्वाहेति मनुमुच्चरन् ॥ १३३ ॥",
+      "transliteration": "śiṣyaṃ spṛśaṃstu kūrcena tilairājyapariplutaiḥ / śodhayāmyamumadhvānaṃ svāheti manumuccaran / / 133 / /"
+    },
+    {
+      "verse": "134",
+      "text": "ताराढ्यं जुहुयादष्टवारं प्रत्यध्वमेव हि ।\nषडध्वनस्ततस्तांस्तु लीनान् ब्रह्मणि भावयेत् ॥ १३४ ॥",
+      "transliteration": "tārāḍhyaṃ juhuyādaṣṭavāraṃ pratyadhvameva hi / ṣaḍadhvanastatastāṃstu līnān brahmaṇi bhāvayet / / 134 / /"
+    },
+    {
+      "verse": "135",
+      "text": "पुनरुत्पादयेत्तस्मात्सृष्टिमार्गेण वै गुरुः ।\nआत्मस्थितं तच्चैतन्यं पुनः शिष्ये तु योजयेत् ॥ १३५ ॥",
+      "transliteration": "punarutpādayettasmātsṛṣṭimārgeṇa vai guruḥ / ātmasthitaṃ taccaitanyaṃ punaḥ śiṣye tu yojayet / / 135 / /"
+    },
+    {
+      "verse": "136",
+      "text": "पूर्णाहुतिं ततो हुत्वा देवतां कलशे नयेत् ।\nपुनर्व्याहृतिभिर्हुत्वा वह्नेरङ्‌गाहुतीस्तथा ॥ १३६ ॥",
+      "transliteration": "pūrṇāhutiṃ tato hutvā devatāṃ kalaśe nayet / punarvyāhṛtibhirhutvā vahneraṅ‌gāhutīstathā / / 136 / /"
+    },
+    {
+      "verse": "137",
+      "text": "एकैकशो गुरुर्दत्त्वा विसृजेद्वह्निमात्मनि ।\nततः शिष्यस्य नेत्रे तु बध्नीयाद्वाससा गुरुः ॥ १३७ ॥",
+      "transliteration": "ekaikaśo gururdattvā visṛjedvahnimātmani / tataḥ śiṣyasya netre tu badhnīyādvāsasā guruḥ / / 137 / /"
+    },
+    {
+      "verse": "138",
+      "text": "नेत्रमन्त्रेण तं शिष्यं कुण्डतो मण्डलं नयेत् ।\nपुष्पाञ्जलिं मुख्यदेव्यां कारयेच्छिष्यहस्ततः ॥ १३८ ॥",
+      "transliteration": "netramantreṇa taṃ śiṣyaṃ kuṇḍato maṇḍalaṃ nayet / puṣpāñjaliṃ mukhyadevyāṃ kārayecchiṣyahastataḥ / / 138 / /"
+    },
+    {
+      "verse": "139",
+      "text": "नेत्रबन्धं निराकृत्य वेशयेत्कुशविष्टरे ।\nभूतशुद्धिं शिष्यदेहे कुर्यात्प्रोक्तेन वर्त्मना ॥ १३९ ॥",
+      "transliteration": "netrabandhaṃ nirākṛtya veśayetkuśaviṣṭare / bhūtaśuddhiṃ śiṣyadehe kuryātproktena vartmanā / / 139 / /"
+    },
+    {
+      "verse": "140",
+      "text": "मन्त्रोदितांस्तथा न्यासान्कृत्वा शिष्यतनौ ततः ।\nमण्डले वेशयेच्छिष्यमन्यस्मिन्कुम्भसंस्थितान् ॥ १४० ॥",
+      "transliteration": "mantroditāṃstathā nyāsānkṛtvā śiṣyatanau tataḥ / maṇḍale veśayecchiṣyamanyasminkumbhasaṃsthitān / / 140 / /"
+    },
+    {
+      "verse": "141",
+      "text": "पल्लवाञ्छिष्यशिरसि विन्यसेन्मातृकां जपेत् ।\nकलशस्थजलैः शिष्यं स्नापयेद्देवतात्मकैः ॥ १४१ ॥",
+      "transliteration": "pallavāñchiṣyaśirasi vinyasenmātṛkāṃ japet / kalaśasthajalaiḥ śiṣyaṃ snāpayeddevatātmakaiḥ / / 141 / /"
+    },
+    {
+      "verse": "142",
+      "text": "वर्धनीजलसेकं च कुर्याद्‌रक्षार्थमञ्जसा ।\nततः शिष्यः समुत्थाय वाससी परिधाय च ॥ १४२ ॥",
+      "transliteration": "vardhanījalasekaṃ ca kuryād‌rakṣārthamañjasā / tataḥ śiṣyaḥ samutthāya vāsasī paridhāya ca / / 142 / /"
+    },
+    {
+      "verse": "143",
+      "text": "कृतभस्मावलेपश्च संविशेद्‌गुरुसन्निधौ ।\nततो गुरुः स्वकीयात्तु हृदयान्निर्गतां शिवाम् ॥ १४३ ॥",
+      "transliteration": "kṛtabhasmāvalepaśca saṃviśed‌gurusannidhau / tato guruḥ svakīyāttu hṛdayānnirgatāṃ śivām / / 143 / /"
+    },
+    {
+      "verse": "144",
+      "text": "प्रविष्टां शिष्यहृदये भावयेत्करुणानिधिः ।\nपूजयेद्‌गन्धपुष्पाद्यैरैक्यं वै भावयंस्तयोः ॥ १४४ ॥",
+      "transliteration": "praviṣṭāṃ śiṣyahṛdaye bhāvayetkaruṇānidhiḥ / pūjayed‌gandhapuṣpādyairaikyaṃ vai bhāvayaṃstayoḥ / / 144 / /"
+    },
+    {
+      "verse": "145",
+      "text": "ततस्त्रिंशो दक्षकर्णे शिष्यस्योपदिशेद्‌गुरुः ।\nमहामन्त्रं महादेव्याः स्वहस्तं शिरसि न्यसन् ॥ १४५ ॥",
+      "transliteration": "tatastriṃśo dakṣakarṇe śiṣyasyopadiśed‌guruḥ / mahāmantraṃ mahādevyāḥ svahastaṃ śirasi nyasan / / 145 / /"
+    },
+    {
+      "verse": "146",
+      "text": "अष्टोत्तरशतं मन्त्रं शिष्योऽपि प्रजपेन्मुने ।\nदण्डवत्प्रणमेद्‌भूमौ तं गुरुं देवतात्मकम् ॥ १४६ ॥",
+      "transliteration": "aṣṭottaraśataṃ mantraṃ śiṣyo 'pi prajapenmune / daṇḍavatpraṇamed‌bhūmau taṃ guruṃ devatātmakam / / 146 / /"
+    },
+    {
+      "verse": "147",
+      "text": "सर्वस्वमर्पयेत्तस्मै यावज्जीवमनन्यधीः ।\nऋत्विग्भ्यो दक्षिणां दत्त्वा ब्राह्मणांश्चापि भोजयेत् ॥ १४७ ॥",
+      "transliteration": "sarvasvamarpayettasmai yāvajjīvamananyadhīḥ / ṛtvigbhyo dakṣiṇāṃ dattvā brāhmaṇāṃścāpi bhojayet / / 147 / /"
+    },
+    {
+      "verse": "148",
+      "text": "सुवासिनीः कुमारीश्च बटुकांश्चैव सर्वशः ।\nदीनानाथान्दरिद्रांश्च वित्तशाठ्यविवर्जितः ॥ १४८ ॥",
+      "transliteration": "suvāsinīḥ kumārīśca baṭukāṃścaiva sarvaśaḥ / dīnānāthāndaridrāṃśca vittaśāṭhyavivarjitaḥ / / 148 / /"
+    },
+    {
+      "verse": "149",
+      "text": "कृतार्थतां स्वस्य बुद्ध्वा नित्यमाराधयेन्मनुम् ।\nइति ते कथितः सम्यग्दीक्षाविधिरनुत्तमः ॥ १४९ ॥",
+      "transliteration": "kṛtārthatāṃ svasya buddhvā nityamārādhayenmanum / iti te kathitaḥ samyagdīkṣāvidhiranuttamaḥ / / 149 / /"
+    },
+    {
+      "verse": "150",
+      "text": "विमृश्यैतदशेषेण भज देवीपदाम्बुजम् ।\nनान्यस्तु परमो धर्मो ब्राह्मणस्यात्र विद्यते ॥ १५० ॥",
+      "transliteration": "vimṛśyaitadaśeṣeṇa bhaja devīpadāmbujam / nānyastu paramo dharmo brāhmaṇasyātra vidyate / / 150 / /"
+    },
+    {
+      "verse": "151",
+      "text": "वैदिकः स्वस्वगृह्योक्तक्रमेणोपदिशेन्मनुम् ।\nतान्त्रिकस्तन्त्ररीत्या तु स्थितिरेषा सनातनी ॥ १५१ ॥",
+      "transliteration": "vaidikaḥ svasvagṛhyoktakrameṇopadiśenmanum / tāntrikastantrarītyā tu sthitireṣā sanātanī / / 151 / /"
+    },
+    {
+      "verse": "152",
+      "text": "तत्तदुक्तप्रयोगांस्ते ते ते कुर्युर्न चान्यथा ।\nश्रीनारायण उवाच\nइति सर्वं मयाख्यातं यत्पृष्टं नारद त्वया ॥ १५२ ॥",
+      "transliteration": "tattaduktaprayogāṃste te te kuryurna cānyathā / śrīnārāyaṇa uvāca\niti sarvaṃ mayākhyātaṃ yatpṛṣṭaṃ nārada tvayā / / 152 / /"
+    },
+    {
+      "verse": "153",
+      "text": "अतः परं पराम्बाया भज नित्यं पदाम्बुजम् ।\nनित्यमाराध्य तच्चाहं निर्वृतिं परमां गतः ॥ १५३ ॥",
+      "transliteration": "ataḥ paraṃ parāmbāyā bhaja nityaṃ padāmbujam / nityamārādhya taccāhaṃ nirvṛtiṃ paramāṃ gataḥ / / 153 / /"
+    },
+    {
+      "verse": "154",
+      "text": "व्यास उवाच\nइति राजन्नारदाय प्रोक्त्वा सर्वमनुत्तमम् ।\nसमाधिमीलिताक्षस्तु दध्यौ देवीपदाम्बुजम् ॥ १५४ ॥",
+      "transliteration": "vyāsa uvāca\niti rājannāradāya proktvā sarvamanuttamam / samādhimīlitākṣastu dadhyau devīpadāmbujam / / 154 / /"
+    },
+    {
+      "verse": "155",
+      "text": "नारायणस्तु भगवान् मुनिवर्यशिखामणिः ।\nनारदोऽपि ततो नत्वा गुरुं नारायणं परम् ।\nजगाम सद्यस्तपसे देवीदर्शनलालसः ॥ १५५ ॥",
+      "transliteration": "nārāyaṇastu bhagavān munivaryaśikhāmaṇiḥ / nārado 'pi tato natvā guruṃ nārāyaṇaṃ param / jagāma sadyastapase devīdarśanalālasaḥ / / 155 / /"
+    }
+  ],
+  "colophon": ""
+}
