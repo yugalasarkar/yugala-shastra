@@ -3,7 +3,7 @@
   "adhyaya": 50,
   "title": "अध्यायः ५०",
   "titleIast": "Adhyāyaḥ 50",
-  "totalVerses": 44,
+  "totalVerses": 45,
   "totalSyllables": 1533,
   "traditionalGranthaCount": 47.9,
   "verses": [
@@ -14,7 +14,7 @@
     },
     {
       "verse": "2",
-      "text": "तयोश्शिरोऽभिषेकश्च बभूवादरतस्ततः॥\nध्रुवस्यदर्शनं विप्राः कारयामासुरादरात॥ २ ॥",
+      "text": "तयोश्शिरोऽभिषेकश्च बभूवादरतस्ततः॥\nध्रुवस्यदर्शनं विप्राः कारयामासुरादरात ॥ २ ॥",
       "transliteration": "tayośśiro 'bhiṣekaśca babhūvādaratastataḥ / / dhruvasyadarśanaṃ viprāḥ kārayāmāsurādarāta / / 2 / /"
     },
     {
@@ -49,7 +49,7 @@
     },
     {
       "verse": "9",
-      "text": "ततश्शतसुवर्णं च विप्रेभ्यस्स ददौ पृथक्॥\nबहुभ्यो रत्नकोटीश्च नानाद्रव्याण्यनेकशः॥ ९ ॥",
+      "text": "ततश्शतसुवर्णं च विप्रेभ्यस्स ददौ पृथक्॥\nबहुभ्यो रत्नकोटीश्च नानाद्रव्याण्यनेकशः ॥ ९ ॥",
       "transliteration": "tataśśatasuvarṇaṃ ca viprebhyassa dadau pṛthak / / bahubhyo ratnakoṭīśca nānādravyāṇyanekaśaḥ / / 9 / /"
     },
     {
@@ -179,7 +179,7 @@
     },
     {
       "verse": "35",
-      "text": "अहल्योवाच ॥\nवृद्धावस्थाम्परित्यज्य ह्यतीव तरुणो भव॥\nयेन मेनानुमन्येत त्वां सुतार्पितमानसा॥ ३५ ॥",
+      "text": "अहल्योवाच ॥\nवृद्धावस्थाम्परित्यज्य ह्यतीव तरुणो भव॥\nयेन मेनानुमन्येत त्वां सुतार्पितमानसा ॥ ३५ ॥",
       "transliteration": "ahalyovāca / / vṛddhāvasthāmparityajya hyatīva taruṇo bhava / / yena menānumanyeta tvāṃ sutārpitamānasā / / 35 / /"
     },
     {
@@ -199,31 +199,36 @@
     },
     {
       "verse": "39",
-      "text": "वसुन्धरोवाच ॥\nजानासि भावं भावज्ञ कामार्तानां च योषिताम्॥\nन च स्वं स्वामिनं शम्भो ईश्वरं पाति सन्ततम्।३९\nशतरूपोवाच ॥\nभोगं दिव्यं विना भुक्त्वा न हि तुष्येत्क्षुधातुरः ॥\nयेन तुष्टिर्भवेच्छंभो तत्कर्तुमुचितं स्त्रियाः ॥ ४० ॥",
-      "transliteration": "vasundharovāca / / jānāsi bhāvaṃ bhāvajña kāmārtānāṃ ca yoṣitām / / na ca svaṃ svāminaṃ śambho īśvaraṃ pāti santatam / 39\nśatarūpovāca / / bhogaṃ divyaṃ vinā bhuktvā na hi tuṣyetkṣudhāturaḥ / / yena tuṣṭirbhavecchaṃbho tatkartumucitaṃ striyāḥ / / 40 / /"
+      "text": "वसुन्धरोवाच ॥\nजानासि भावं भावज्ञ कामार्तानां च योषिताम्॥\nन च स्वं स्वामिनं शम्भो ईश्वरं पाति सन्ततम् ॥ ३९ ॥",
+      "transliteration": "vasundharovāca / / jānāsi bhāvaṃ bhāvajña kāmārtānāṃ ca yoṣitām / / na ca svaṃ svāminaṃ śambho īśvaraṃ pāti santatam / / 39 / /"
     },
     {
       "verse": "40",
+      "text": "शतरूपोवाच ॥\nभोगं दिव्यं विना भुक्त्वा न हि तुष्येत्क्षुधातुरः ॥\nयेन तुष्टिर्भवेच्छंभो तत्कर्तुमुचितं स्त्रियाः ॥ ४० ॥",
+      "transliteration": "śatarūpovāca / / bhogaṃ divyaṃ vinā bhuktvā na hi tuṣyetkṣudhāturaḥ / / yena tuṣṭirbhavecchaṃbho tatkartumucitaṃ striyāḥ / / 40 / /"
+    },
+    {
+      "verse": "41",
       "text": "संज्ञोवाच ॥\nतूर्णं प्रस्थापय प्रीत्या पार्वत्या सह शङ्करम् ॥\nरत्नप्रदीपन्ताम्बूलं तल्पं निर्माय निर्जने ॥ ४१ ॥",
       "transliteration": "saṃjñovāca / / tūrṇaṃ prasthāpaya prītyā pārvatyā saha śaṅkaram / / ratnapradīpantāmbūlaṃ talpaṃ nirmāya nirjane / / 41 / /"
     },
     {
-      "verse": "41",
+      "verse": "42",
       "text": "ब्रह्मोवाच ॥\nस्त्रीणान्तद्वचनं श्रुत्वा ता उवाच शिवः स्वयम् ॥\nनिर्विकारश्च भगवान्योगीन्द्राणां गुरोर्गुरुः ॥ ४२ ॥",
       "transliteration": "brahmovāca / / strīṇāntadvacanaṃ śrutvā tā uvāca śivaḥ svayam / / nirvikāraśca bhagavānyogīndrāṇāṃ gurorguruḥ / / 42 / /"
     },
     {
-      "verse": "42",
+      "verse": "43",
       "text": "शंकर उवाच ॥\nदेव्यो न ब्रूत वचनमेवंभूतं ममान्तिकम् ॥\nजगतां मातरः साध्व्यः पुत्रे चपलता कथम् ॥ ४३ ॥",
       "transliteration": "śaṃkara uvāca / / devyo na brūta vacanamevaṃbhūtaṃ mamāntikam / / jagatāṃ mātaraḥ sādhvyaḥ putre capalatā katham / / 43 / /"
     },
     {
-      "verse": "43",
+      "verse": "44",
       "text": "ब्रह्मोवाच ॥\nशङ्करस्य वचः श्रुत्वा लज्जितास्सुरयोषितः ॥\nबभूवुः सम्भ्रमात्तूष्णीं चित्रपुत्तलिका यथा ॥ ४४ ॥",
       "transliteration": "brahmovāca / / śaṅkarasya vacaḥ śrutvā lajjitāssurayoṣitaḥ / / babhūvuḥ sambhramāttūṣṇīṃ citraputtalikā yathā / / 44 / /"
     },
     {
-      "verse": "44",
+      "verse": "45",
       "text": "भुक्त्वा मिष्टान्नमाचम्य महेशो हृष्टमानसः ॥\nसकर्पूरं च तांबूलं बुभुजे भार्य या सह ॥ ४५ ॥",
       "transliteration": "bhuktvā miṣṭānnamācamya maheśo hṛṣṭamānasaḥ / / sakarpūraṃ ca tāṃbūlaṃ bubhuje bhārya yā saha / / 45 / /"
     }

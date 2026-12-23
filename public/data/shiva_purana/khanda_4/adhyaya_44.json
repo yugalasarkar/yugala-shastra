@@ -3,7 +3,7 @@
   "adhyaya": 44,
   "title": "तृतीये पार्वती खण्डे मेनाप्रबोधवर्णनो",
   "titleIast": "tṛtīye pārvatī khaṇḍe menāprabodhavarṇano",
-  "totalVerses": 99,
+  "totalVerses": 102,
   "totalSyllables": 3405,
   "traditionalGranthaCount": 106.4,
   "verses": [
@@ -119,7 +119,7 @@
     },
     {
       "verse": "23",
-      "text": "ब्रह्मोवाच॥\nइत्युक्त्वा पतिता सा च मेना भूमौ विमूर्छिता ॥\nव्याकुला शोकरोषाद्यैर्न गता भर्तृसन्निधौ॥ २३ ॥",
+      "text": "ब्रह्मोवाच॥\nइत्युक्त्वा पतिता सा च मेना भूमौ विमूर्छिता ॥\nव्याकुला शोकरोषाद्यैर्न गता भर्तृसन्निधौ ॥ २३ ॥",
       "transliteration": "brahmovāca / / ityuktvā patitā sā ca menā bhūmau vimūrchitā / / vyākulā śokaroṣādyairna gatā bhartṛsannidhau / / 23 / /"
     },
     {
@@ -134,371 +134,386 @@
     },
     {
       "verse": "26",
-      "text": "नारद उवाच ॥\nयथार्थं सुंदरं रूपं ना ज्ञातं ते शिवस्य वै ॥\nलीलयेदं धृतं रूपं न यथार्थं शिवेन च ॥।२६॥\nतस्मात्क्रोधं परित्यज्य स्वस्था भव पतिव्रते ॥\nकार्य्यं कुरु हठं त्यक्त्वा शिवां देहि शिवाय च ॥ २७ ॥",
-      "transliteration": "nārada uvāca / / yathārthaṃ suṃdaraṃ rūpaṃ nā jñātaṃ te śivasya vai / / līlayedaṃ dhṛtaṃ rūpaṃ na yathārthaṃ śivena ca / / / 26 / / tasmātkrodhaṃ parityajya svasthā bhava pativrate / / kāryyaṃ kuru haṭhaṃ tyaktvā śivāṃ dehi śivāya ca / / 27 / /"
+      "text": "नारद उवाच ॥\nयथार्थं सुंदरं रूपं ना ज्ञातं ते शिवस्य वै ॥\nलीलयेदं धृतं रूपं न यथार्थं शिवेन च ॥ २६ ॥",
+      "transliteration": "nārada uvāca / / yathārthaṃ suṃdaraṃ rūpaṃ nā jñātaṃ te śivasya vai / / līlayedaṃ dhṛtaṃ rūpaṃ na yathārthaṃ śivena ca / / 26 / /"
     },
     {
       "verse": "27",
-      "text": "ब्रह्मोवाच ॥\nतदाकर्ण्य वचस्ते सा मेना त्वां वाक्यमब्रवीत्॥\nउत्तिष्ठेतो गच्छ दूरं दुष्टाधमवरो भवान्॥ २८ ॥",
-      "transliteration": "brahmovāca / / tadākarṇya vacaste sā menā tvāṃ vākyamabravīt / / uttiṣṭheto gaccha dūraṃ duṣṭādhamavaro bhavān / / 28 / /"
+      "text": "तस्मात्क्रोधं परित्यज्य स्वस्था भव पतिव्रते ॥\nकार्य्यं कुरु हठं त्यक्त्वा शिवां देहि शिवाय च ॥ २७ ॥",
+      "transliteration": "tasmātkrodhaṃ parityajya svasthā bhava pativrate / / kāryyaṃ kuru haṭhaṃ tyaktvā śivāṃ dehi śivāya ca / / 27 / /"
     },
     {
       "verse": "28",
+      "text": "ब्रह्मोवाच ॥\nतदाकर्ण्य वचस्ते सा मेना त्वां वाक्यमब्रवीत्॥\nउत्तिष्ठेतो गच्छ दूरं दुष्टाधमवरो भवान् ॥ २८ ॥",
+      "transliteration": "brahmovāca / / tadākarṇya vacaste sā menā tvāṃ vākyamabravīt / / uttiṣṭheto gaccha dūraṃ duṣṭādhamavaro bhavān / / 28 / /"
+    },
+    {
+      "verse": "29",
       "text": "इत्युक्ते तु तया देव इन्द्राद्याः सकलाः क्रमात् ॥\nसमागत्य च दिक्पाला वचनं चेदमब्रुवन् ॥ २९ ॥",
       "transliteration": "ityukte tu tayā deva indrādyāḥ sakalāḥ kramāt / / samāgatya ca dikpālā vacanaṃ cedamabruvan / / 29 / /"
     },
     {
-      "verse": "29",
+      "verse": "30",
       "text": "देवा ऊचुः॥\nहे मेने पितृकन्ये हि शृण्वस्मद्वचनम्मुदा ॥\nअयं वै परमः साक्षाच्छिवः परसुखावहः ॥ ३० ॥",
       "transliteration": "devā ūcuḥ / / he mene pitṛkanye hi śṛṇvasmadvacanammudā / / ayaṃ vai paramaḥ sākṣācchivaḥ parasukhāvahaḥ / / 30 / /"
     },
     {
-      "verse": "30",
+      "verse": "31",
       "text": "कृपया च भवत्पुत्र्यास्तपो दृष्ट्वातिदुस्सहम् ॥\nदर्शनं दत्तवाञ्छम्भुर्वरं सद्भक्तवत्सलः ॥ ३१ ॥",
       "transliteration": "kṛpayā ca bhavatputryāstapo dṛṣṭvātidussaham / / darśanaṃ dattavāñchambhurvaraṃ sadbhaktavatsalaḥ / / 31 / /"
     },
     {
-      "verse": "31",
+      "verse": "32",
       "text": "ब्रह्मोवाच ॥\nअथोवाच सुरान्मेना विलप्याति मुहुर्मुहुः ॥\nन देया तु मया कन्या गिरिशायोग्ररूपिणे ॥ ३२ ॥",
       "transliteration": "brahmovāca / / athovāca surānmenā vilapyāti muhurmuhuḥ / / na deyā tu mayā kanyā giriśāyograrūpiṇe / / 32 / /"
     },
     {
-      "verse": "32",
+      "verse": "33",
       "text": "किमर्थन्तु भवन्तश्च सर्वे देवाः प्रपञ्चिताः ॥\nरूपमस्याः परन्नाम व्यर्थीकर्तुं समुद्यतः ॥ ३३ ॥",
       "transliteration": "kimarthantu bhavantaśca sarve devāḥ prapañcitāḥ / / rūpamasyāḥ parannāma vyarthīkartuṃ samudyataḥ / / 33 / /"
     },
     {
-      "verse": "33",
+      "verse": "34",
       "text": "इत्युक्ते च तया तत्र ऋषयस्सप्त एव हि ॥\nऊचुस्ते वच आगत्य वसिष्ठाद्या मुनीश्वर ॥ ३४ ॥",
       "transliteration": "ityukte ca tayā tatra ṛṣayassapta eva hi / / ūcuste vaca āgatya vasiṣṭhādyā munīśvara / / 34 / /"
     },
     {
-      "verse": "34",
+      "verse": "35",
       "text": "सप्तर्षयः ऊचुः ॥\nकार्य्यं साधयितुम्प्राप्ताः पितृकन्ये गिरिप्रिये ॥\nविरुद्धं चात्र उक्तार्थे कथम्मन्यामहे वयम् ॥ ३५ ॥",
       "transliteration": "saptarṣayaḥ ūcuḥ / / kāryyaṃ sādhayitumprāptāḥ pitṛkanye giripriye / / viruddhaṃ cātra uktārthe kathammanyāmahe vayam / / 35 / /"
     },
     {
-      "verse": "35",
-      "text": "ब्रह्मोवाच ॥\nअयं वै परमो लाभो दर्शनं शंकरस्य यत् ॥\nदानपात्रं स ते भूत्वागतस्तव च मंदिरम् ॥। ३६ ॥ ब्रह्मोवाच ॥\nइत्युक्त्वा तैस्ततो मेना मुनिवाक्यं मृषाकरोत् ॥\nप्रत्युवाच च रुष्टा सा तानृषीञ्ज्ञानदुर्बला ॥ ३७ ॥",
-      "transliteration": "brahmovāca / / ayaṃ vai paramo lābho darśanaṃ śaṃkarasya yat / / dānapātraṃ sa te bhūtvāgatastava ca maṃdiram / / / 36 / / brahmovāca / / ityuktvā taistato menā munivākyaṃ mṛṣākarot / / pratyuvāca ca ruṣṭā sā tānṛṣīñjñānadurbalā / / 37 / /"
+      "verse": "36",
+      "text": "ब्रह्मोवाच ॥\nअयं वै परमो लाभो दर्शनं शंकरस्य यत् ॥\nदानपात्रं स ते भूत्वागतस्तव च मंदिरम् ॥ ३६ ॥",
+      "transliteration": "brahmovāca / / ayaṃ vai paramo lābho darśanaṃ śaṃkarasya yat / / dānapātraṃ sa te bhūtvāgatastava ca maṃdiram / / 36 / /"
     },
     {
-      "verse": "36",
+      "verse": "37",
+      "text": "ब्रह्मोवाच ॥\nइत्युक्त्वा तैस्ततो मेना मुनिवाक्यं मृषाकरोत् ॥\nप्रत्युवाच च रुष्टा सा तानृषीञ्ज्ञानदुर्बला ॥ ३७ ॥",
+      "transliteration": "brahmovāca / / ityuktvā taistato menā munivākyaṃ mṛṣākarot / / pratyuvāca ca ruṣṭā sā tānṛṣīñjñānadurbalā / / 37 / /"
+    },
+    {
+      "verse": "38",
       "text": "मेनोवाच ॥\nशस्त्राद्यैर्घातयिष्येहं न हास्ये शंकरायताम् ॥\nदूरं गच्छत सर्वे हि नागन्तव्यं मदन्तिके ॥ ३८ ॥",
       "transliteration": "menovāca / / śastrādyairghātayiṣyehaṃ na hāsye śaṃkarāyatām / / dūraṃ gacchata sarve hi nāgantavyaṃ madantike / / 38 / /"
     },
     {
-      "verse": "37",
+      "verse": "39",
       "text": "ब्रह्मोवाच ॥\nइत्युक्त्वा विररामाशु सा विलप्यातिविह्वला ॥\nहाहाकारो महानासीत्तत्र तद्वृत्ततो मुने ॥ ३९ ॥",
       "transliteration": "brahmovāca / / ityuktvā virarāmāśu sā vilapyātivihvalā / / hāhākāro mahānāsīttatra tadvṛttato mune / / 39 / /"
     },
     {
-      "verse": "38",
+      "verse": "40",
       "text": "ततो हिमालयस्तत्राजगामातिसमाकुलः ॥\nताञ्च बोधयितुं प्रीत्या प्राह तत्त्वञ्च दर्शयन् ॥ ४० ॥",
       "transliteration": "tato himālayastatrājagāmātisamākulaḥ / / tāñca bodhayituṃ prītyā prāha tattvañca darśayan / / 40 / /"
     },
     {
-      "verse": "39",
+      "verse": "41",
       "text": "हिमालय उवाच ॥\nशृणु मेने वचो मेऽद्य विकलाऽसि कथम्प्रिये ॥\nके के समागता गेहं कथं चैतान्विनिन्दसि ॥ ४१ ॥",
       "transliteration": "himālaya uvāca / / śṛṇu mene vaco me 'dya vikalā 'si kathampriye / / ke ke samāgatā gehaṃ kathaṃ caitānvinindasi / / 41 / /"
     },
     {
-      "verse": "40",
+      "verse": "42",
       "text": "शंकरं त्वं च जानासि रूपं दृष्ट्वासि विह्वला ॥\nविकटं तस्य शंभोस्तु नानारूपाभिधस्य हि ॥ ४२ ॥",
       "transliteration": "śaṃkaraṃ tvaṃ ca jānāsi rūpaṃ dṛṣṭvāsi vihvalā / / vikaṭaṃ tasya śaṃbhostu nānārūpābhidhasya hi / / 42 / /"
     },
     {
-      "verse": "41",
+      "verse": "43",
       "text": "स शंकरो मया ज्ञातस्सर्वेषां प्रतिपालकः ॥\nपूज्यानां पूज्य एवासौ कर्तानुग्रहनिग्रहान् ॥ ४३ ॥",
       "transliteration": "sa śaṃkaro mayā jñātassarveṣāṃ pratipālakaḥ / / pūjyānāṃ pūjya evāsau kartānugrahanigrahān / / 43 / /"
     },
     {
-      "verse": "42",
+      "verse": "44",
       "text": "हठं न कुरु मुञ्च त्वं दुःखं प्राणप्रियेऽनघे ॥\nउत्तिष्ठारं तथा कार्यं कर्तुमर्हसि सुव्रते ॥ ४४ ॥",
       "transliteration": "haṭhaṃ na kuru muñca tvaṃ duḥkhaṃ prāṇapriye 'naghe / / uttiṣṭhāraṃ tathā kāryaṃ kartumarhasi suvrate / / 44 / /"
     },
     {
-      "verse": "43",
+      "verse": "45",
       "text": "यद्वै द्वारगतश्शंभुः पुरा विकटरूपधृक् ॥\nनानालीलाञ्च कृतवाञ्चेतयामि च तामिमाम् ॥ ४५ ॥",
       "transliteration": "yadvai dvāragataśśaṃbhuḥ purā vikaṭarūpadhṛk / / nānālīlāñca kṛtavāñcetayāmi ca tāmimām / / 45 / /"
     },
     {
-      "verse": "44",
-      "text": "तन्माहात्म्यं परं दृष्ट्वा कन्यां दातुं त्वया मया ॥\nअंगीकृतं तदा देवि तत्प्रमाणं कुरु प्रिये॥ ४६ ॥",
+      "verse": "46",
+      "text": "तन्माहात्म्यं परं दृष्ट्वा कन्यां दातुं त्वया मया ॥\nअंगीकृतं तदा देवि तत्प्रमाणं कुरु प्रिये ॥ ४६ ॥",
       "transliteration": "tanmāhātmyaṃ paraṃ dṛṣṭvā kanyāṃ dātuṃ tvayā mayā / / aṃgīkṛtaṃ tadā devi tatpramāṇaṃ kuru priye / / 46 / /"
     },
     {
-      "verse": "45",
+      "verse": "47",
       "text": "ब्रह्मोवाच॥\nइत्युक्त्वा सोऽद्रिनाथो हि विरराम ततो मुने ॥\nतदाकर्ण्य शिवामाता मेनोवाच हिमालयम् ॥ ४७ ॥",
       "transliteration": "brahmovāca / / ityuktvā so 'drinātho hi virarāma tato mune / / tadākarṇya śivāmātā menovāca himālayam / / 47 / /"
     },
     {
-      "verse": "46",
+      "verse": "48",
       "text": "मेनोवाच ॥\nमद्वचः श्रूयतां नाथ तथा कर्तुं त्वमर्हसि ॥\nगृहीत्वा तनुजां चैनां बद्ध्वा कण्ठे तु पार्वतीम् ॥ ४८ ॥",
       "transliteration": "menovāca / / madvacaḥ śrūyatāṃ nātha tathā kartuṃ tvamarhasi / / gṛhītvā tanujāṃ caināṃ baddhvā kaṇṭhe tu pārvatīm / / 48 / /"
     },
     {
-      "verse": "47",
+      "verse": "49",
       "text": "अधः पातय निःशंकं दास्ये तां न हराय हि ॥\nतथैनामथवा नाथ गत्वा वै सागरे सुताम् ॥ ४९ ॥",
       "transliteration": "adhaḥ pātaya niḥśaṃkaṃ dāsye tāṃ na harāya hi / / tathaināmathavā nātha gatvā vai sāgare sutām / / 49 / /"
     },
     {
-      "verse": "48",
+      "verse": "50",
       "text": "निमज्जय दयां त्यक्त्वा ततोऽद्रीश सुखी भव ॥\nयदि दास्यसि पुत्री त्वं रुद्राय विकटात्मने ॥\nतर्हि त्यक्ष्याम्यहं स्वामिन्निश्चयेन कलेवरम् ॥ ५० ॥",
       "transliteration": "nimajjaya dayāṃ tyaktvā tato 'drīśa sukhī bhava / / yadi dāsyasi putrī tvaṃ rudrāya vikaṭātmane / / tarhi tyakṣyāmyahaṃ svāminniścayena kalevaram / / 50 / /"
     },
     {
-      "verse": "49",
+      "verse": "51",
       "text": "ब्रह्मोवाच ॥\nइत्युक्ते च तदा तत्र वचने मेनया हठान् ॥\nउवाच वचनं रम्यं पार्वती स्वयमागता ॥ ५१ ॥",
       "transliteration": "brahmovāca / / ityukte ca tadā tatra vacane menayā haṭhān / / uvāca vacanaṃ ramyaṃ pārvatī svayamāgatā / / 51 / /"
     },
     {
-      "verse": "50",
-      "text": "पार्वत्युवाच ॥\nमातस्ते विपरीता हि बुद्धिर्जाताऽशुभावहा ॥\nधर्मावलम्बनात्त्वं हि कथन्धर्मं जहासि वै॥ ५२ ॥",
+      "verse": "52",
+      "text": "पार्वत्युवाच ॥\nमातस्ते विपरीता हि बुद्धिर्जाताऽशुभावहा ॥\nधर्मावलम्बनात्त्वं हि कथन्धर्मं जहासि वै ॥ ५२ ॥",
       "transliteration": "pārvatyuvāca / / mātaste viparītā hi buddhirjātā 'śubhāvahā / / dharmāvalambanāttvaṃ hi kathandharmaṃ jahāsi vai / / 52 / /"
     },
     {
-      "verse": "51",
+      "verse": "53",
       "text": "अयं रुद्रोऽपरस्साक्षात्सर्वप्रभव ईश्वरः ।\nशम्भुस्सुरूपस्सुखदस्सर्वश्रुतिषु वर्णितः ॥ ५३ ॥",
       "transliteration": "ayaṃ rudro 'parassākṣātsarvaprabhava īśvaraḥ / śambhussurūpassukhadassarvaśrutiṣu varṇitaḥ / / 53 / /"
     },
     {
-      "verse": "52",
+      "verse": "54",
       "text": "महेशश्शंकरश्चायं सर्वदेवप्रभुस्स्वराट् ॥\nनानारूपाभिधो मातर्हरिब्रह्मादिसेवितः ॥ ५४ ॥",
       "transliteration": "maheśaśśaṃkaraścāyaṃ sarvadevaprabhussvarāṭ / / nānārūpābhidho mātarharibrahmādisevitaḥ / / 54 / /"
     },
     {
-      "verse": "53",
+      "verse": "55",
       "text": "अधिष्ठानं च सर्वेषां कर्ता हर्ता च स प्रभुः ॥\nनिर्विकारी त्रिदेवेशो ह्यविनाशी सनातनः ॥ ५५ ॥",
       "transliteration": "adhiṣṭhānaṃ ca sarveṣāṃ kartā hartā ca sa prabhuḥ / / nirvikārī trideveśo hyavināśī sanātanaḥ / / 55 / /"
     },
     {
-      "verse": "54",
+      "verse": "56",
       "text": "यदर्थे देवतास्सर्वा आयाता किंकरीकृताः ॥\nद्वारि ते सोत्सवाश्चाद्य किमतोऽन्यत्परं सुखम् ॥ ५६ ॥",
       "transliteration": "yadarthe devatāssarvā āyātā kiṃkarīkṛtāḥ / / dvāri te sotsavāścādya kimato 'nyatparaṃ sukham / / 56 / /"
     },
     {
-      "verse": "55",
+      "verse": "57",
       "text": "उत्तिष्ठातः प्रयत्नेन जीवितं सफलं कुरु ।\nदेहि मां त्वं शिवायास्मै स्वाश्रमं कुरु सार्थकम् ॥ ५७ ॥",
       "transliteration": "uttiṣṭhātaḥ prayatnena jīvitaṃ saphalaṃ kuru / dehi māṃ tvaṃ śivāyāsmai svāśramaṃ kuru sārthakam / / 57 / /"
     },
     {
-      "verse": "56",
+      "verse": "58",
       "text": "देहि मां परमेशाय शंकराय जनन्यहो ॥\nस्वीकुरु त्वमिमं मातर्विनयम्मे ब्रवीमि ते ॥ ५८ ॥",
       "transliteration": "dehi māṃ parameśāya śaṃkarāya jananyaho / / svīkuru tvamimaṃ mātarvinayamme bravīmi te / / 58 / /"
     },
     {
-      "verse": "57",
+      "verse": "59",
       "text": "चेन्न दास्यसि तस्मै मां न वृणेऽन्यमहं वरम् ॥\nभागं लभेत्कथं सैंहं शृगालः परवंचकः ॥ ५९ ॥",
       "transliteration": "cenna dāsyasi tasmai māṃ na vṛṇe 'nyamahaṃ varam / / bhāgaṃ labhetkathaṃ saiṃhaṃ śṛgālaḥ paravaṃcakaḥ / / 59 / /"
     },
     {
-      "verse": "58",
+      "verse": "60",
       "text": "मनसा वचसा मातः कर्मणा च हरस्त्वयम् ॥\nमया वृतो वृतश्चैव यदिच्छसि तथा कुरु ॥ ६० ॥",
       "transliteration": "manasā vacasā mātaḥ karmaṇā ca harastvayam / / mayā vṛto vṛtaścaiva yadicchasi tathā kuru / / 60 / /"
     },
     {
-      "verse": "59",
+      "verse": "61",
       "text": "ब्रह्मोवाच ॥\nइत्याकर्ण्य शिवावाक्यं मेना शैलेश्वरप्रिया ॥\nसुविलप्य महाक्रुद्धा गृहीत्वा तत्कलेवरम् ॥ ६१ ॥",
       "transliteration": "brahmovāca / / ityākarṇya śivāvākyaṃ menā śaileśvarapriyā / / suvilapya mahākruddhā gṛhītvā tatkalevaram / / 61 / /"
     },
     {
-      "verse": "60",
+      "verse": "62",
       "text": "मुष्टिभिः कूर्परैश्चैव दन्तान्धर्षयती च सा ॥\nताडयामास तां पुत्रीं विह्वलातिरुषान्विता ॥ ६२ ॥",
       "transliteration": "muṣṭibhiḥ kūrparaiścaiva dantāndharṣayatī ca sā / / tāḍayāmāsa tāṃ putrīṃ vihvalātiruṣānvitā / / 62 / /"
     },
     {
-      "verse": "61",
+      "verse": "63",
       "text": "ये तत्र ऋषयस्तात त्वदाद्याश्चापरे मुने ॥\nतद्धस्तात्ताम्परिच्छिद्य नित्युर्दूरतरं ततः ॥ ६३ ॥",
       "transliteration": "ye tatra ṛṣayastāta tvadādyāścāpare mune / / taddhastāttāmparicchidya nityurdūrataraṃ tataḥ / / 63 / /"
     },
     {
-      "verse": "62",
-      "text": "तान्वै तथा विधान्दृष्ट्वा भर्त्सयित्वा पुनः पुनः ॥\nउवाच श्रावयन्ती सा दुर्वचो निखिलान्पुनः॥ ६४ ॥",
+      "verse": "64",
+      "text": "तान्वै तथा विधान्दृष्ट्वा भर्त्सयित्वा पुनः पुनः ॥\nउवाच श्रावयन्ती सा दुर्वचो निखिलान्पुनः ॥ ६४ ॥",
       "transliteration": "tānvai tathā vidhāndṛṣṭvā bhartsayitvā punaḥ punaḥ / / uvāca śrāvayantī sā durvaco nikhilānpunaḥ / / 64 / /"
     },
     {
-      "verse": "63",
+      "verse": "65",
       "text": "मेनोवाच ॥\nकिं मेना हि करिष्येऽहं दुष्टां ग्रहवतीं शिवाम् ॥\nदास्याम्यस्यै गरन्तीव्रं कूपे क्षेप्स्यामि वा ध्रुवम् ॥ ६५ ॥",
       "transliteration": "menovāca / / kiṃ menā hi kariṣye 'haṃ duṣṭāṃ grahavatīṃ śivām / / dāsyāmyasyai garantīvraṃ kūpe kṣepsyāmi vā dhruvam / / 65 / /"
     },
     {
-      "verse": "64",
+      "verse": "66",
       "text": "छेत्स्यामि कालीमथवा शस्त्रास्त्रैर्भूरिखण्डशः ॥\nनिमज्जयिष्ये वा सिन्धौ स्वसुताम्पार्वतीं खलु ॥ ६६ ॥",
       "transliteration": "chetsyāmi kālīmathavā śastrāstrairbhūrikhaṇḍaśaḥ / / nimajjayiṣye vā sindhau svasutāmpārvatīṃ khalu / / 66 / /"
     },
     {
-      "verse": "65",
+      "verse": "67",
       "text": "अथवा स्वशरीरं हि त्यक्ष्याम्याश्वन्यथा ध्रुवम् ॥\nन दास्ये शम्भवे कन्यां दुर्गां विकटरूपिणे ॥ ६७ ॥",
       "transliteration": "athavā svaśarīraṃ hi tyakṣyāmyāśvanyathā dhruvam / / na dāsye śambhave kanyāṃ durgāṃ vikaṭarūpiṇe / / 67 / /"
     },
     {
-      "verse": "66",
+      "verse": "68",
       "text": "वरोऽयं कीदृशो भीमोऽनया लब्धश्च दुष्टया ॥\nकारितश्चोपहासो मे गिरेश्चापि कुलस्य हि ॥ ६८ ॥",
       "transliteration": "varo 'yaṃ kīdṛśo bhīmo 'nayā labdhaśca duṣṭayā / / kāritaścopahāso me gireścāpi kulasya hi / / 68 / /"
     },
     {
-      "verse": "67",
+      "verse": "69",
       "text": "न माता न पिता भ्राता न बन्धुर्गोत्रजोऽपि हि ॥\nनो सुरूपं न चातुर्य्यं न गुहं वास्य किंचन ॥ ६९ ॥",
       "transliteration": "na mātā na pitā bhrātā na bandhurgotrajo 'pi hi / / no surūpaṃ na cāturyyaṃ na guhaṃ vāsya kiṃcana / / 69 / /"
     },
     {
-      "verse": "68",
+      "verse": "70",
       "text": "न वस्त्रं नाप्यलङ्कारास्सहायाः केऽपि तस्य न ॥\nवाहनं न शुभं ह्यस्य न वयो न धनन्तथा ॥ ७० ॥",
       "transliteration": "na vastraṃ nāpyalaṅkārāssahāyāḥ ke 'pi tasya na / / vāhanaṃ na śubhaṃ hyasya na vayo na dhanantathā / / 70 / /"
     },
     {
-      "verse": "69",
+      "verse": "71",
       "text": "न पावित्र्यं न विद्या च कीदृशः काय आर्तिदः ॥\nकिं विलोक्य मया पुत्री देयास्मै स्यात्सुमंगला ॥ ७१ ॥",
       "transliteration": "na pāvitryaṃ na vidyā ca kīdṛśaḥ kāya ārtidaḥ / / kiṃ vilokya mayā putrī deyāsmai syātsumaṃgalā / / 71 / /"
     },
     {
-      "verse": "70",
+      "verse": "72",
       "text": "ब्रह्मोवाच ॥\nइत्यादि सुविलप्याथ बहुशो मेनका तदा ॥\nरुरोदोच्चैर्मुने सा हि दुःखशोकपरिप्लुता ॥ ७२ ॥",
       "transliteration": "brahmovāca / / ityādi suvilapyātha bahuśo menakā tadā / / rurodoccairmune sā hi duḥkhaśokapariplutā / / 72 / /"
     },
     {
-      "verse": "71",
+      "verse": "73",
       "text": "अथाहन्द्रुतमागत्याकथयम्मेनकां च ताम्॥\nशिवतत्त्वं च परमं कुज्ञानहरमुत्तमम् ॥ ७३ ॥",
       "transliteration": "athāhandrutamāgatyākathayammenakāṃ ca tām / / śivatattvaṃ ca paramaṃ kujñānaharamuttamam / / 73 / /"
     },
     {
-      "verse": "72",
+      "verse": "74",
       "text": "ब्रह्मोवाच ॥\nश्रोतव्यम्प्रीतितो मेने मदीयं वचनं शुभम् ॥\nयस्य श्रवणतः प्रीत्या कुबुद्धिस्ते विनश्यति ॥ ७४ ॥",
       "transliteration": "brahmovāca / / śrotavyamprītito mene madīyaṃ vacanaṃ śubham / / yasya śravaṇataḥ prītyā kubuddhiste vinaśyati / / 74 / /"
     },
     {
-      "verse": "73",
+      "verse": "75",
       "text": "शङ्करो जगतः कर्ता भर्ता हर्ता तथैव च ॥\nन त्वं जानासि तद्रूपं कथन्दुःखं समीहसे ॥ ७५ ॥",
       "transliteration": "śaṅkaro jagataḥ kartā bhartā hartā tathaiva ca / / na tvaṃ jānāsi tadrūpaṃ kathanduḥkhaṃ samīhase / / 75 / /"
     },
     {
-      "verse": "74",
+      "verse": "76",
       "text": "अनेकरूपनामा च नाना लीलाकरः प्रभुः ॥\nसर्वस्वामी स्वतन्त्रश्च मायाधीशोऽविकल्पकः ॥ ७६ ॥",
       "transliteration": "anekarūpanāmā ca nānā līlākaraḥ prabhuḥ / / sarvasvāmī svatantraśca māyādhīśo 'vikalpakaḥ / / 76 / /"
     },
     {
-      "verse": "75",
+      "verse": "77",
       "text": "इति विज्ञाय मेने त्वं शिवान्देहि शिवाय वै ॥\nकुहठन्त्यज कुज्ञानं सर्वकार्यविनाशनम् ॥ ७७ ॥",
       "transliteration": "iti vijñāya mene tvaṃ śivāndehi śivāya vai / / kuhaṭhantyaja kujñānaṃ sarvakāryavināśanam / / 77 / /"
     },
     {
-      "verse": "76",
+      "verse": "78",
       "text": "ब्रह्मोवाच ॥\nइत्युक्ता सा मया मेना विलपन्ती मुहुर्मुहुः ॥\nलज्जां किंचिच्छनैस्त्यक्त्वा मुने मां वाक्यमब्रवीत् ॥ ७८ ॥",
       "transliteration": "brahmovāca / / ityuktā sā mayā menā vilapantī muhurmuhuḥ / / lajjāṃ kiṃcicchanaistyaktvā mune māṃ vākyamabravīt / / 78 / /"
     },
     {
-      "verse": "77",
+      "verse": "79",
       "text": "मेनोवाच ॥\nकिमर्थन्तु भवान्ब्रह्मन्रूपमस्य महावरम् ॥\nव्यर्थीकरोति किमियं हन्यतां न स्वयं शिवा ॥ ७९ ॥",
       "transliteration": "menovāca / / kimarthantu bhavānbrahmanrūpamasya mahāvaram / / vyarthīkaroti kimiyaṃ hanyatāṃ na svayaṃ śivā / / 79 / /"
     },
     {
-      "verse": "78",
+      "verse": "80",
       "text": "न वक्तव्यं च भवता शिवाय प्रतिदीयताम् ॥\nन दास्येऽहं शिवायैनां स्वसुताम्प्राणवल्लभाम् ॥ ८० ॥",
       "transliteration": "na vaktavyaṃ ca bhavatā śivāya pratidīyatām / / na dāsye 'haṃ śivāyaināṃ svasutāmprāṇavallabhām / / 80 / /"
     },
     {
-      "verse": "79",
+      "verse": "81",
       "text": "ब्रह्मोवाच ॥\nइत्युक्ते तु तदा सिद्धाः सनकाद्या महामुने ॥\nसमागत्य महाप्रीत्या वचनं हीदमब्रुवन् ॥ ८१ ॥",
       "transliteration": "brahmovāca / / ityukte tu tadā siddhāḥ sanakādyā mahāmune / / samāgatya mahāprītyā vacanaṃ hīdamabruvan / / 81 / /"
     },
     {
-      "verse": "80",
+      "verse": "82",
       "text": "सिद्धा ऊचुः ॥\nअयम्वै परमस्साक्षाच्छिवः परसुखावहः ॥\nकृपया च भवत्पुत्र्यै दर्शनन्दत्तवान्प्रभुः ॥ ८२ ॥",
       "transliteration": "siddhā ūcuḥ / / ayamvai paramassākṣācchivaḥ parasukhāvahaḥ / / kṛpayā ca bhavatputryai darśanandattavānprabhuḥ / / 82 / /"
     },
     {
-      "verse": "81",
+      "verse": "83",
       "text": "ब्रह्मोवाच ॥\nअथोवाच तु तान्मेना विलप्य च मुहुर्मुहुः ॥\nन देया तु मया सम्यग्गिरिशायोग्ररूपिणे ॥ ८३ ॥",
       "transliteration": "brahmovāca / / athovāca tu tānmenā vilapya ca muhurmuhuḥ / / na deyā tu mayā samyaggiriśāyograrūpiṇe / / 83 / /"
     },
     {
-      "verse": "82",
+      "verse": "84",
       "text": "किमर्थन्तु भवन्तश्च सर्वे सिद्धाः प्रपञ्चिनः ॥\nरूपमस्याः परं नाम व्यर्थीकर्त्तुं समुद्यताः ॥ ८४ ॥",
       "transliteration": "kimarthantu bhavantaśca sarve siddhāḥ prapañcinaḥ / / rūpamasyāḥ paraṃ nāma vyarthīkarttuṃ samudyatāḥ / / 84 / /"
     },
     {
-      "verse": "83",
-      "text": "इत्युक्ते च तया तत्र मुनेऽहं चकितोऽभवम् ॥\nसर्वे विस्मयमापन्ना देवसिद्धर्षिमानवाः॥ ८५ ॥",
+      "verse": "85",
+      "text": "इत्युक्ते च तया तत्र मुनेऽहं चकितोऽभवम् ॥\nसर्वे विस्मयमापन्ना देवसिद्धर्षिमानवाः ॥ ८५ ॥",
       "transliteration": "ityukte ca tayā tatra mune 'haṃ cakito 'bhavam / / sarve vismayamāpannā devasiddharṣimānavāḥ / / 85 / /"
     },
     {
-      "verse": "84",
-      "text": "एतस्मिन्समये तस्या हठं श्रुत्वा दृढं महत्॥\nद्रुतं शिवप्रियो विष्णुस्समागत्याऽब्रवीदिदम्॥ ८६ ॥",
+      "verse": "86",
+      "text": "एतस्मिन्समये तस्या हठं श्रुत्वा दृढं महत्॥\nद्रुतं शिवप्रियो विष्णुस्समागत्याऽब्रवीदिदम् ॥ ८६ ॥",
       "transliteration": "etasminsamaye tasyā haṭhaṃ śrutvā dṛḍhaṃ mahat / / drutaṃ śivapriyo viṣṇussamāgatyā 'bravīdidam / / 86 / /"
     },
     {
-      "verse": "85",
+      "verse": "87",
       "text": "विष्णुरुवाच॥\nपितॄणां च प्रिया पुत्री मानसी गुणसंयुता॥\nपत्नी हिमवतस्साक्षाद्ब्रह्मणः कुलमुत्तमम् ॥ ८७ ॥",
       "transliteration": "viṣṇuruvāca / / pitṝṇāṃ ca priyā putrī mānasī guṇasaṃyutā / / patnī himavatassākṣādbrahmaṇaḥ kulamuttamam / / 87 / /"
     },
     {
-      "verse": "86",
+      "verse": "88",
       "text": "सहायास्तादृशा लोके धन्या ह्यसि वदामि किम् ॥\nधर्मस्याधारभूतासि कथं धर्मं जहासि हि ॥ ८८ ॥",
       "transliteration": "sahāyāstādṛśā loke dhanyā hyasi vadāmi kim / / dharmasyādhārabhūtāsi kathaṃ dharmaṃ jahāsi hi / / 88 / /"
     },
     {
-      "verse": "87",
-      "text": "देवैश्च ऋषिभिश्चैव ब्रह्मणा वा मया तथा ॥\nविरुद्धं कथ्यते किं नु त्वयैव सुविचार्यताम् ॥।८९॥।\nशिवत्वं न च जानासि निर्गुणस्य गुणस्स हि॥\nविरूपस्स सुरूपो हि सर्वसेव्यस्सतां गतिः ॥ ९० ॥",
-      "transliteration": "devaiśca ṛṣibhiścaiva brahmaṇā vā mayā tathā / / viruddhaṃ kathyate kiṃ nu tvayaiva suvicāryatām / / / 89 / / / śivatvaṃ na ca jānāsi nirguṇasya guṇassa hi / / virūpassa surūpo hi sarvasevyassatāṃ gatiḥ / / 90 / /"
+      "verse": "89",
+      "text": "देवैश्च ऋषिभिश्चैव ब्रह्मणा वा मया तथा ॥\nविरुद्धं कथ्यते किं नु त्वयैव सुविचार्यताम् ॥ ८९ ॥",
+      "transliteration": "devaiśca ṛṣibhiścaiva brahmaṇā vā mayā tathā / / viruddhaṃ kathyate kiṃ nu tvayaiva suvicāryatām / / 89 / /"
     },
     {
-      "verse": "88",
+      "verse": "90",
+      "text": "शिवत्वं न च जानासि निर्गुणस्य गुणस्स हि॥\nविरूपस्स सुरूपो हि सर्वसेव्यस्सतां गतिः ॥ ९० ॥",
+      "transliteration": "śivatvaṃ na ca jānāsi nirguṇasya guṇassa hi / / virūpassa surūpo hi sarvasevyassatāṃ gatiḥ / / 90 / /"
+    },
+    {
+      "verse": "91",
       "text": "तेनैव निर्मिता देवी मूलप्रकृतिरीश्वरी ॥\nतत्पार्श्वे च तदा तेन निर्मितः पुरुषोत्तमः ॥ ९१ ॥",
       "transliteration": "tenaiva nirmitā devī mūlaprakṛtirīśvarī / / tatpārśve ca tadā tena nirmitaḥ puruṣottamaḥ / / 91 / /"
     },
     {
-      "verse": "89",
+      "verse": "92",
       "text": "ताभ्यां चाहं तथा ब्रह्मा ततश्च गुणरूपतः ॥\nअवतीर्य स्वयं रुद्रो लोकानां हितकारकः ॥ ९२ ॥",
       "transliteration": "tābhyāṃ cāhaṃ tathā brahmā tataśca guṇarūpataḥ / / avatīrya svayaṃ rudro lokānāṃ hitakārakaḥ / / 92 / /"
     },
     {
-      "verse": "90",
+      "verse": "93",
       "text": "ततो वेदास्तथा देवा यत्किंचिद्दृश्यते जगत् ॥\nस्थावरं जंगमं चैव तत्सर्वं शकरादभूत् ॥ ९३ ॥",
       "transliteration": "tato vedāstathā devā yatkiṃciddṛśyate jagat / / sthāvaraṃ jaṃgamaṃ caiva tatsarvaṃ śakarādabhūt / / 93 / /"
     },
     {
-      "verse": "91",
+      "verse": "94",
       "text": "तद्रूपम्वर्णितं केन ज्ञायते केन वा पुनः ॥\nमया च ब्रह्मणा यस्य ह्यतो लब्धश्च नैव हि ॥ ९४ ॥",
       "transliteration": "tadrūpamvarṇitaṃ kena jñāyate kena vā punaḥ / / mayā ca brahmaṇā yasya hyato labdhaśca naiva hi / / 94 / /"
     },
     {
-      "verse": "92",
+      "verse": "95",
       "text": "आब्रह्मस्तम्बपर्यंतं यत्किञ्चिद्दृश्यते जगत् ॥\nतत्सर्वं च शिवं विद्धि नात्र कार्या विचारणा ॥ ९५ ॥",
       "transliteration": "ābrahmastambaparyaṃtaṃ yatkiñciddṛśyate jagat / / tatsarvaṃ ca śivaṃ viddhi nātra kāryā vicāraṇā / / 95 / /"
     },
     {
-      "verse": "93",
+      "verse": "96",
       "text": "स एवेदृक्सुरूपेणावतीर्णो निजलीलया ॥\nशिवातपः प्रभावाद्धि तव द्वारि समागतः ॥ ९६ ॥",
       "transliteration": "sa evedṛksurūpeṇāvatīrṇo nijalīlayā / / śivātapaḥ prabhāvāddhi tava dvāri samāgataḥ / / 96 / /"
     },
     {
-      "verse": "94",
+      "verse": "97",
       "text": "तस्मात्त्वं हिमवत्पत्नि दुःखं मुञ्च शिवम्भज ॥\nभविष्यति महानन्दः क्लेशो यास्यति संक्षयम् ॥ ९७ ॥",
       "transliteration": "tasmāttvaṃ himavatpatni duḥkhaṃ muñca śivambhaja / / bhaviṣyati mahānandaḥ kleśo yāsyati saṃkṣayam / / 97 / /"
     },
     {
-      "verse": "95",
+      "verse": "98",
       "text": "ब्रह्मोवाच ॥ एवम्प्रबोधितायास्तु मेनकाया अभून्मुने ॥\nतस्यास्तु कोमलं किंचिन्मनो विष्णुप्रबोधितम् ॥ ९८ ॥",
       "transliteration": "brahmovāca / / evamprabodhitāyāstu menakāyā abhūnmune / / tasyāstu komalaṃ kiṃcinmano viṣṇuprabodhitam / / 98 / /"
     },
     {
-      "verse": "96",
+      "verse": "99",
       "text": "परं हठं न तत्याज कन्यान्दातुं हराय न ॥\nस्वीचकार तदा मेना शिवमायाविमोहि ता ॥ ९९ ॥",
       "transliteration": "paraṃ haṭhaṃ na tatyāja kanyāndātuṃ harāya na / / svīcakāra tadā menā śivamāyāvimohi tā / / 99 / /"
     },
     {
-      "verse": "97",
+      "verse": "100",
       "text": "उवाच च हरिं मेना किञ्चिद्बुद्ध्वा गिरिप्रिया ॥\nश्रुत्वा विष्णुवचो रम्यं गिरिजाजननी हि सा ॥ १०० ॥",
       "transliteration": "uvāca ca hariṃ menā kiñcidbuddhvā giripriyā / / śrutvā viṣṇuvaco ramyaṃ girijājananī hi sā / / 100 / /"
     },
     {
-      "verse": "98",
+      "verse": "101",
       "text": "यदि रम्यतनुस्स स्यात्तदा देया मया सुता ॥\nनान्यथा कोटिशो यत्नैर्वच्मि सत्यन्दृढं वचः ॥ १०१ ॥",
       "transliteration": "yadi ramyatanussa syāttadā deyā mayā sutā / / nānyathā koṭiśo yatnairvacmi satyandṛḍhaṃ vacaḥ / / 101 / /"
     },
     {
-      "verse": "99",
+      "verse": "102",
       "text": "ब्रह्मोवाच ॥\nइत्युक्त्वा वचनं मेना तूष्णीमास दृढव्रता ॥\nशिवेच्छाप्रेरिता धन्या तथा याखिलमोहिनी ॥ १०२ ॥",
       "transliteration": "brahmovāca / / ityuktvā vacanaṃ menā tūṣṇīmāsa dṛḍhavratā / / śivecchāpreritā dhanyā tathā yākhilamohinī / / 102 / /"
     }

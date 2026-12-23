@@ -3,7 +3,7 @@
   "adhyaya": 1,
   "title": "कुमारखण्डे शिवविहारवर्णनं",
   "titleIast": "kumārakhaṇḍe śivavihāravarṇanaṃ",
-  "totalVerses": 62,
+  "totalVerses": 63,
   "totalSyllables": 2175,
   "traditionalGranthaCount": 68.0,
   "verses": [
@@ -64,7 +64,7 @@
     },
     {
       "verse": "12",
-      "text": "महोत्सवो महानासीच्छिवे कैलासमागते ॥\nदेवास्स्वविषयं प्राप्ता हर्षनिर्भरमानसाः॥ १२ ॥",
+      "text": "महोत्सवो महानासीच्छिवे कैलासमागते ॥\nदेवास्स्वविषयं प्राप्ता हर्षनिर्भरमानसाः ॥ १२ ॥",
       "transliteration": "mahotsavo mahānāsīcchive kailāsamāgate / / devāssvaviṣayaṃ prāptā harṣanirbharamānasāḥ / / 12 / /"
     },
     {
@@ -89,7 +89,7 @@
     },
     {
       "verse": "17",
-      "text": "हरे भोगप्रवृत्ते तु लोकधर्म प्रवर्तिनि ॥\nमहान् कालो व्यतीयाय तयोः क्षण इवानघ॥ १७ ॥",
+      "text": "हरे भोगप्रवृत्ते तु लोकधर्म प्रवर्तिनि ॥\nमहान् कालो व्यतीयाय तयोः क्षण इवानघ ॥ १७ ॥",
       "transliteration": "hare bhogapravṛtte tu lokadharma pravartini / / mahān kālo vyatīyāya tayoḥ kṣaṇa ivānagha / / 17 / /"
     },
     {
@@ -99,7 +99,7 @@
     },
     {
       "verse": "19",
-      "text": "सुरा ऊचुः ॥\nविवाहं कृतवाञ्छंभुरस्मत्कार्यार्थमीश्वरः॥\nयोगीश्वरो निर्विकारो स्वात्मारामो निरंजनः॥ १९ ॥",
+      "text": "सुरा ऊचुः ॥\nविवाहं कृतवाञ्छंभुरस्मत्कार्यार्थमीश्वरः॥\nयोगीश्वरो निर्विकारो स्वात्मारामो निरंजनः ॥ १९ ॥",
       "transliteration": "surā ūcuḥ / / vivāhaṃ kṛtavāñchaṃbhurasmatkāryārthamīśvaraḥ / / yogīśvaro nirvikāro svātmārāmo niraṃjanaḥ / / 19 / /"
     },
     {
@@ -114,7 +114,7 @@
     },
     {
       "verse": "22",
-      "text": "चिरं ज्ञात्वा तयोर्भोगं चिंतामापुस्सुराश्च ते॥\nब्रह्माणं मां पुरस्कृत्य ययुर्नारायणांतिकम्॥ २२ ॥",
+      "text": "चिरं ज्ञात्वा तयोर्भोगं चिंतामापुस्सुराश्च ते॥\nब्रह्माणं मां पुरस्कृत्य ययुर्नारायणांतिकम् ॥ २२ ॥",
       "transliteration": "ciraṃ jñātvā tayorbhogaṃ ciṃtāmāpussurāśca te / / brahmāṇaṃ māṃ puraskṛtya yayurnārāyaṇāṃtikam / / 22 / /"
     },
     {
@@ -174,146 +174,151 @@
     },
     {
       "verse": "34",
-      "text": "पुनश्शिवं समाराध्य कृत्वा तारामयं रणम् ॥\nतारां सगर्भां संप्राप्य विजहौ विरहज्वरम् ॥३४\nमोहिनीसहितं चन्द्रं चकार विरतं रतौ ॥\nमहर्षिर्गौतमस्तस्य स्त्रीविच्छेदो बभूव ह ॥ ३५ ॥",
-      "transliteration": "punaśśivaṃ samārādhya kṛtvā tārāmayaṃ raṇam / / tārāṃ sagarbhāṃ saṃprāpya vijahau virahajvaram / / 34\nmohinīsahitaṃ candraṃ cakāra virataṃ ratau / / maharṣirgautamastasya strīvicchedo babhūva ha / / 35 / /"
+      "text": "पुनश्शिवं समाराध्य कृत्वा तारामयं रणम् ॥\nतारां सगर्भां संप्राप्य विजहौ विरहज्वरम् ॥ ३४ ॥",
+      "transliteration": "punaśśivaṃ samārādhya kṛtvā tārāmayaṃ raṇam / / tārāṃ sagarbhāṃ saṃprāpya vijahau virahajvaram / / 34 / /"
     },
     {
       "verse": "35",
+      "text": "मोहिनीसहितं चन्द्रं चकार विरतं रतौ ॥\nमहर्षिर्गौतमस्तस्य स्त्रीविच्छेदो बभूव ह ॥ ३५ ॥",
+      "transliteration": "mohinīsahitaṃ candraṃ cakāra virataṃ ratau / / maharṣirgautamastasya strīvicchedo babhūva ha / / 35 / /"
+    },
+    {
+      "verse": "36",
       "text": "हरिश्चन्द्रो हालिकं च वृषल्यासह संयुतम् ॥\nचारयामास निश्चेष्टं निर्जनं तत्फलं शृणु ॥ ३६ ॥",
       "transliteration": "hariścandro hālikaṃ ca vṛṣalyāsaha saṃyutam / / cārayāmāsa niśceṣṭaṃ nirjanaṃ tatphalaṃ śṛṇu / / 36 / /"
     },
     {
-      "verse": "36",
+      "verse": "37",
       "text": "भ्रष्टः स्त्रीपुत्रराज्येभ्यो विश्वामित्रेण ताडितः ॥\nततश्शिवं समाराध्य मुक्तो भूतो हि कश्मलात् ॥ ३७ ॥",
       "transliteration": "bhraṣṭaḥ strīputrarājyebhyo viśvāmitreṇa tāḍitaḥ / / tataśśivaṃ samārādhya mukto bhūto hi kaśmalāt / / 37 / /"
     },
     {
-      "verse": "37",
+      "verse": "38",
       "text": "अजामिलं द्विजश्रेष्ठं वृषल्या सह संयुतम् ॥\nन भिया वारयामासुस्सुरास्तां चापि केचन ॥ ३८ ॥",
       "transliteration": "ajāmilaṃ dvijaśreṣṭhaṃ vṛṣalyā saha saṃyutam / / na bhiyā vārayāmāsussurāstāṃ cāpi kecana / / 38 / /"
     },
     {
-      "verse": "38",
+      "verse": "39",
       "text": "सर्वं निषेकसाध्यं च निषेको बलवान् विधे ॥\nनिषेकफलदो वै स निषेकः केन वार्य्यते ॥ ३९ ॥",
       "transliteration": "sarvaṃ niṣekasādhyaṃ ca niṣeko balavān vidhe / / niṣekaphalado vai sa niṣekaḥ kena vāryyate / / 39 / /"
     },
     {
-      "verse": "39",
+      "verse": "40",
       "text": "दिव्यं वर्षसहस्रं च शंभोः संभोगकर्म तत् ॥\nपूर्णे वर्षसहस्रे च गत्वा तत्र सुरेश्वराः ॥ ४० ॥",
       "transliteration": "divyaṃ varṣasahasraṃ ca śaṃbhoḥ saṃbhogakarma tat / / pūrṇe varṣasahasre ca gatvā tatra sureśvarāḥ / / 40 / /"
     },
     {
-      "verse": "40",
+      "verse": "41",
       "text": "येन वीर्यं पतेद्भूमौ तत् करिष्यथ निश्चितम् ॥\nतत्र वीर्य्ये च भविता स्कन्दनामा प्रभोस्सुतः ॥ ४१ ॥",
       "transliteration": "yena vīryaṃ patedbhūmau tat kariṣyatha niścitam / / tatra vīryye ca bhavitā skandanāmā prabhossutaḥ / / 41 / /"
     },
     {
-      "verse": "41",
+      "verse": "42",
       "text": "अधुना स्वगृहं गच्छ विधे सुरगणैस्सह ॥\nकरोतु शंभुस्संभोगं पार्वत्या सह निर्जने ॥ ४२ ॥",
       "transliteration": "adhunā svagṛhaṃ gaccha vidhe suragaṇaissaha / / karotu śaṃbhussaṃbhogaṃ pārvatyā saha nirjane / / 42 / /"
     },
     {
-      "verse": "42",
+      "verse": "43",
       "text": "ब्रह्मोवाच ॥\nइत्युक्त्वा कमलाकान्तः शीघ्रं स्वन्तः पुरं ययौ ॥\nस्वालयं प्रययुर्देवा मया सह मुनीश्वर ॥ ४३ ॥",
       "transliteration": "brahmovāca / / ityuktvā kamalākāntaḥ śīghraṃ svantaḥ puraṃ yayau / / svālayaṃ prayayurdevā mayā saha munīśvara / / 43 / /"
     },
     {
-      "verse": "43",
+      "verse": "44",
       "text": "शक्तिशक्तिमतोश्चाऽथ विहारेणाऽति च क्षितिः ॥\nभाराक्रांता चकंपे सा सशेषाऽपि सकच्छपा ॥ ४४ ॥",
       "transliteration": "śaktiśaktimatoścā 'tha vihāreṇā 'ti ca kṣitiḥ / / bhārākrāṃtā cakaṃpe sā saśeṣā 'pi sakacchapā / / 44 / /"
     },
     {
-      "verse": "44",
+      "verse": "45",
       "text": "कच्छपस्य हि भारेण सर्वाधारस्समीरणः ॥\nस्तंभितोऽथ त्रिलोकाश्च बभूवुर्भयविह्वलाः ॥ ४५ ॥",
       "transliteration": "kacchapasya hi bhāreṇa sarvādhārassamīraṇaḥ / / staṃbhito 'tha trilokāśca babhūvurbhayavihvalāḥ / / 45 / /"
     },
     {
-      "verse": "45",
+      "verse": "46",
       "text": "अथ सर्वे मया देवा हरेश्च शरणं ययुः ॥\nसर्वं निवेदयांचक्रुस्तद्वृत्तं दीनमानसाः ॥ ४६ ॥",
       "transliteration": "atha sarve mayā devā hareśca śaraṇaṃ yayuḥ / / sarvaṃ nivedayāṃcakrustadvṛttaṃ dīnamānasāḥ / / 46 / /"
     },
     {
-      "verse": "46",
+      "verse": "47",
       "text": "देवा ऊचुः ॥\nदेवदेव रमानाथ सर्वाऽवनकर प्रभोः ॥\nरक्ष नः शरणापन्नान् भयव्याकुलमानसान् ॥ ४७ ॥",
       "transliteration": "devā ūcuḥ / / devadeva ramānātha sarvā 'vanakara prabhoḥ / / rakṣa naḥ śaraṇāpannān bhayavyākulamānasān / / 47 / /"
     },
     {
-      "verse": "47",
+      "verse": "48",
       "text": "स्तंभितस्त्रिजगत्प्राणो न जाने केन हेतुना ॥\nव्याकुलं मुनिभिर्लेखैस्त्रैलोक्यं सचराचरम् ॥ ४८ ॥",
       "transliteration": "staṃbhitastrijagatprāṇo na jāne kena hetunā / / vyākulaṃ munibhirlekhaistrailokyaṃ sacarācaram / / 48 / /"
     },
     {
-      "verse": "48",
+      "verse": "49",
       "text": "ब्रह्मोवाच ॥\nइत्युक्त्वा सकला देवा मया सह मुनीश्वर ॥\nदीनास्तस्थुः पुरो विष्णोर्मौनीभूतास्सु दुःखिताः ॥ ४९ ॥",
       "transliteration": "brahmovāca / / ityuktvā sakalā devā mayā saha munīśvara / / dīnāstasthuḥ puro viṣṇormaunībhūtāssu duḥkhitāḥ / / 49 / /"
     },
     {
-      "verse": "49",
+      "verse": "50",
       "text": "तदाकर्ण्य समादाय सुरान्नः सकलान् हरिः ॥\nजगाम पर्वतं शीघ्रं कैलासं शिववल्लभम् ॥ ५० ॥",
       "transliteration": "tadākarṇya samādāya surānnaḥ sakalān hariḥ / / jagāma parvataṃ śīghraṃ kailāsaṃ śivavallabham / / 50 / /"
     },
     {
-      "verse": "50",
+      "verse": "51",
       "text": "तत्र गत्वा हरिर्देवैर्मया च सुरवल्लभः ॥\nययौ शिववरस्थानं शंकरं द्रष्टुकाम्यया ॥ ५१ ॥",
       "transliteration": "tatra gatvā harirdevairmayā ca suravallabhaḥ / / yayau śivavarasthānaṃ śaṃkaraṃ draṣṭukāmyayā / / 51 / /"
     },
     {
-      "verse": "51",
+      "verse": "52",
       "text": "तत्र दृष्ट्वा शिवं विष्णुर्नसुरैर्विस्मितोऽभवत् ॥\nतत्र स्थिताञ् शिवगणान् पप्रच्छ विनयान्वितः ॥ ५२ ॥",
       "transliteration": "tatra dṛṣṭvā śivaṃ viṣṇurnasurairvismito 'bhavat / / tatra sthitāñ śivagaṇān papraccha vinayānvitaḥ / / 52 / /"
     },
     {
-      "verse": "52",
+      "verse": "53",
       "text": "विष्णुरुवाच ॥\nहे शंकराः शिवः कुत्र गतस्सर्वप्रभुर्गणाः ॥\nनिवेदयत नः प्रीत्या दुःखितान्वै कृपालवः ॥ ५३ ॥",
       "transliteration": "viṣṇuruvāca / / he śaṃkarāḥ śivaḥ kutra gatassarvaprabhurgaṇāḥ / / nivedayata naḥ prītyā duḥkhitānvai kṛpālavaḥ / / 53 / /"
     },
     {
-      "verse": "53",
+      "verse": "54",
       "text": "ब्रह्मोवाच ॥\nइत्याकर्ण्य वचस्तस्य सामरस्य हरेर्गुणाः ॥\nप्रोचुः प्रीत्या गणास्ते हि शंकरस्य रमापतिम् ॥ ५४ ॥",
       "transliteration": "brahmovāca / / ityākarṇya vacastasya sāmarasya harerguṇāḥ / / procuḥ prītyā gaṇāste hi śaṃkarasya ramāpatim / / 54 / /"
     },
     {
-      "verse": "54",
+      "verse": "55",
       "text": "शिवगणा ऊचुः ॥\nहरे शृणु शिवप्रीत्या यथार्थं ब्रूमहे वयम् ॥\nब्रह्मणा निर्जरैस्सार्द्धं वृत्तान्तमखिलं च यत् ॥ ५५ ॥",
       "transliteration": "śivagaṇā ūcuḥ / / hare śṛṇu śivaprītyā yathārthaṃ brūmahe vayam / / brahmaṇā nirjaraissārddhaṃ vṛttāntamakhilaṃ ca yat / / 55 / /"
     },
     {
-      "verse": "55",
+      "verse": "56",
       "text": "सर्वेश्वरो महादेवो जगाम गिरिजालयम् ॥\nसंस्थाप्य नोऽत्र सुप्रीत्या रानालीलाविशारदः ॥ ५६ ॥",
       "transliteration": "sarveśvaro mahādevo jagāma girijālayam / / saṃsthāpya no 'tra suprītyā rānālīlāviśāradaḥ / / 56 / /"
     },
     {
-      "verse": "56",
+      "verse": "57",
       "text": "तद्गुहाभ्यन्तरे शंभुः किं करोति महेश्वरः ॥\nन जानीमो रमानाथ व्यतीयुर्बहवस्समाः ॥ ५७ ॥",
       "transliteration": "tadguhābhyantare śaṃbhuḥ kiṃ karoti maheśvaraḥ / / na jānīmo ramānātha vyatīyurbahavassamāḥ / / 57 / /"
     },
     {
-      "verse": "57",
+      "verse": "58",
       "text": "ब्रह्मोवाच॥\nश्रुत्वेति वचनं तेषां स विष्णुस्सामरो मया ॥\nविस्मितोऽति मुनिश्रेष्ठ शिवद्वारं जगाम ह ॥ ५८ ॥",
       "transliteration": "brahmovāca / / śrutveti vacanaṃ teṣāṃ sa viṣṇussāmaro mayā / / vismito 'ti muniśreṣṭha śivadvāraṃ jagāma ha / / 58 / /"
     },
     {
-      "verse": "58",
+      "verse": "59",
       "text": "तत्र गत्वा मया देवैस्स हरिर्देववल्लभः॥\nआर्तवाण्या मुने प्रोचे तारस्वरतया तदा ॥ ५९ ॥",
       "transliteration": "tatra gatvā mayā devaissa harirdevavallabhaḥ / / ārtavāṇyā mune proce tārasvaratayā tadā / / 59 / /"
     },
     {
-      "verse": "59",
+      "verse": "60",
       "text": "शंभुमस्तौन्महाप्रीत्या सामरो हि मया हरिः ॥\nतत्र स्थितो मुनिश्रेष्ठ सर्वलोकप्रभुं हरम् ॥ ६० ॥",
       "transliteration": "śaṃbhumastaunmahāprītyā sāmaro hi mayā hariḥ / / tatra sthito muniśreṣṭha sarvalokaprabhuṃ haram / / 60 / /"
     },
     {
-      "verse": "60",
-      "text": "विष्णुरुवाच ॥\nकिं करोषि महादेवाऽभ्यन्तरे परमेश्वर ॥\nतारकार्तान्सुरान्सर्वान्पाहि नः शरणागतान्॥ ६१ ॥",
+      "verse": "61",
+      "text": "विष्णुरुवाच ॥\nकिं करोषि महादेवाऽभ्यन्तरे परमेश्वर ॥\nतारकार्तान्सुरान्सर्वान्पाहि नः शरणागतान् ॥ ६१ ॥",
       "transliteration": "viṣṇuruvāca / / kiṃ karoṣi mahādevā 'bhyantare parameśvara / / tārakārtānsurānsarvānpāhi naḥ śaraṇāgatān / / 61 / /"
     },
     {
-      "verse": "61",
+      "verse": "62",
       "text": "इत्यादि संस्तुवञ् शंभुं बहुधा सोमरैर्मया ॥\nरुरोदाति हरिस्तत्र तारकार्तैर्मुनीश्वर ॥ ६२ ॥",
       "transliteration": "ityādi saṃstuvañ śaṃbhuṃ bahudhā somarairmayā / / rurodāti haristatra tārakārtairmunīśvara / / 62 / /"
     },
     {
-      "verse": "62",
+      "verse": "63",
       "text": "दुःखकोलाहलस्तत्र बभूव त्रिदिवौकसाम् ॥\nमिश्रितश्शिव संस्तुत्याऽसुरार्त्तानां मुनीश्वर ॥ ६३ ॥",
       "transliteration": "duḥkhakolāhalastatra babhūva tridivaukasām / / miśritaśśiva saṃstutyā 'surārttānāṃ munīśvara / / 63 / /"
     }

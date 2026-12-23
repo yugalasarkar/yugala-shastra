@@ -3,172 +3,202 @@
   "adhyaya": 34,
   "title": "अध्यायः ३४",
   "titleIast": "Adhyāyaḥ 34",
-  "totalVerses": 33,
+  "totalVerses": 39,
   "totalSyllables": 1268,
   "traditionalGranthaCount": 39.6,
   "verses": [
     {
       "verse": "1",
-      "text": "नन्दीश्वर उवाच ॥\nसनत्कुमार सर्वज्ञ शिवस्य परमात्मनः ।\nअवतारं शृणु विभोस्सुनर्तकनटाह्वयम्। १ ।\nयदा हि कालिका देवी पार्वती हिमवत्सुता ॥\nतेपे तपस्तुविमलं वनं गत्वा शिवाप्तये । २ ।\nतदा शिवः प्रसन्नो भूत्तस्यास्सुतपसो मुने ।\nतद्वृत्तसुपरीक्षार्थं वरं दातुम्मुदा ययौ ॥ ३ ॥",
-      "transliteration": "nandīśvara uvāca / / sanatkumāra sarvajña śivasya paramātmanaḥ / avatāraṃ śṛṇu vibhossunartakanaṭāhvayam / 1 / yadā hi kālikā devī pārvatī himavatsutā / / tepe tapastuvimalaṃ vanaṃ gatvā śivāptaye / 2 / tadā śivaḥ prasanno bhūttasyāssutapaso mune / tadvṛttasuparīkṣārthaṃ varaṃ dātummudā yayau / / 3 / /"
+      "text": "नन्दीश्वर उवाच ॥\nसनत्कुमार सर्वज्ञ शिवस्य परमात्मनः ।\nअवतारं शृणु विभोस्सुनर्तकनटाह्वयम्॥ १ ॥",
+      "transliteration": "nandīśvara uvāca / / sanatkumāra sarvajña śivasya paramātmanaḥ / avatāraṃ śṛṇu vibhossunartakanaṭāhvayam / / 1 / /"
     },
     {
       "verse": "2",
-      "text": "स्वरूपन्दर्शयामास तस्यै सुप्रीतमानसः ॥\nवरम्ब्रूहीति चोवाच तां शिवां शंकरो मुने ।४।\nतच्छ्रुत्वा शम्भुवचनं दृष्ट्वा तद्रूपमुत्तमम् ।\nसुजहर्ष शिवातीव प्राह तं सुप्रणम्य सा ।५।\nपार्वत्युवाच ॥\nयदि प्रसन्नो देवेश मह्यं देयो वरो यदि ।\nपतिर्भव ममेशान कृपां कुरु ममोपरि ॥६।\nपितुर्गृहे मया सम्यग्गम्यते त्वदनुज्ञया ॥\nगन्तव्यम्भवता नाथ मत्पितुः पार्श्वतः प्रभो ।७॥\nयाचस्व मान्ततो भिक्षुः ख्यापयंश्च यशः शुभम् ॥\nपितुर्मे सफलं सर्वं कुरु प्रीत्या गृहा श्रमम्॥ ८ ॥",
-      "transliteration": "svarūpandarśayāmāsa tasyai suprītamānasaḥ / / varambrūhīti covāca tāṃ śivāṃ śaṃkaro mune / 4 / tacchrutvā śambhuvacanaṃ dṛṣṭvā tadrūpamuttamam / sujaharṣa śivātīva prāha taṃ supraṇamya sā / 5 / pārvatyuvāca / / yadi prasanno deveśa mahyaṃ deyo varo yadi / patirbhava mameśāna kṛpāṃ kuru mamopari / / 6 / piturgṛhe mayā samyaggamyate tvadanujñayā / / gantavyambhavatā nātha matpituḥ pārśvataḥ prabho / 7 / / yācasva māntato bhikṣuḥ khyāpayaṃśca yaśaḥ śubham / / piturme saphalaṃ sarvaṃ kuru prītyā gṛhā śramam / / 8 / /"
+      "text": "यदा हि कालिका देवी पार्वती हिमवत्सुता ॥\nतेपे तपस्तुविमलं वनं गत्वा शिवाप्तये ॥ २ ॥",
+      "transliteration": "yadā hi kālikā devī pārvatī himavatsutā / / tepe tapastuvimalaṃ vanaṃ gatvā śivāptaye / / 2 / /"
     },
     {
       "verse": "3",
+      "text": "तदा शिवः प्रसन्नो भूत्तस्यास्सुतपसो मुने ।\nतद्वृत्तसुपरीक्षार्थं वरं दातुम्मुदा ययौ ॥ ३ ॥",
+      "transliteration": "tadā śivaḥ prasanno bhūttasyāssutapaso mune / tadvṛttasuparīkṣārthaṃ varaṃ dātummudā yayau / / 3 / /"
+    },
+    {
+      "verse": "4",
+      "text": "स्वरूपन्दर्शयामास तस्यै सुप्रीतमानसः ॥\nवरम्ब्रूहीति चोवाच तां शिवां शंकरो मुने ॥ ४ ॥",
+      "transliteration": "svarūpandarśayāmāsa tasyai suprītamānasaḥ / / varambrūhīti covāca tāṃ śivāṃ śaṃkaro mune / / 4 / /"
+    },
+    {
+      "verse": "5",
+      "text": "तच्छ्रुत्वा शम्भुवचनं दृष्ट्वा तद्रूपमुत्तमम् ।\nसुजहर्ष शिवातीव प्राह तं सुप्रणम्य सा ॥ ५ ॥",
+      "transliteration": "tacchrutvā śambhuvacanaṃ dṛṣṭvā tadrūpamuttamam / sujaharṣa śivātīva prāha taṃ supraṇamya sā / / 5 / /"
+    },
+    {
+      "verse": "6",
+      "text": "पार्वत्युवाच ॥\nयदि प्रसन्नो देवेश मह्यं देयो वरो यदि ।\nपतिर्भव ममेशान कृपां कुरु ममोपरि ॥ ६ ॥",
+      "transliteration": "pārvatyuvāca / / yadi prasanno deveśa mahyaṃ deyo varo yadi / patirbhava mameśāna kṛpāṃ kuru mamopari / / 6 / /"
+    },
+    {
+      "verse": "7",
+      "text": "पितुर्गृहे मया सम्यग्गम्यते त्वदनुज्ञया ॥\nगन्तव्यम्भवता नाथ मत्पितुः पार्श्वतः प्रभो ॥ ७ ॥",
+      "transliteration": "piturgṛhe mayā samyaggamyate tvadanujñayā / / gantavyambhavatā nātha matpituḥ pārśvataḥ prabho / / 7 / /"
+    },
+    {
+      "verse": "8",
+      "text": "याचस्व मान्ततो भिक्षुः ख्यापयंश्च यशः शुभम् ॥\nपितुर्मे सफलं सर्वं कुरु प्रीत्या गृहा श्रमम् ॥ ८ ॥",
+      "transliteration": "yācasva māntato bhikṣuḥ khyāpayaṃśca yaśaḥ śubham / / piturme saphalaṃ sarvaṃ kuru prītyā gṛhā śramam / / 8 / /"
+    },
+    {
+      "verse": "9",
       "text": "ततो यथोक्तविधिना कर्तुमर्हसि भो प्रभो ॥\nविवाहं त्वं महेशान देवानां कार्य्यसिद्धये ॥ ९ ॥",
       "transliteration": "tato yathoktavidhinā kartumarhasi bho prabho / / vivāhaṃ tvaṃ maheśāna devānāṃ kāryyasiddhaye / / 9 / /"
     },
     {
-      "verse": "4",
+      "verse": "10",
       "text": "कामं मे पूरय विभो निर्विकारो भवान्सदा ।\nभक्तवत्सलनामा हि तव भक्तास्म्यमहं सदा ॥ १० ॥",
       "transliteration": "kāmaṃ me pūraya vibho nirvikāro bhavānsadā / bhaktavatsalanāmā hi tava bhaktāsmyamahaṃ sadā / / 10 / /"
     },
     {
-      "verse": "5",
-      "text": "नन्दीश्वर उवाच ॥\nइत्युक्तस्स तया शंभुर्महेशो भक्तवत्सलः ॥\nतथास्त्विति वचः प्रोच्यान्तर्हितस्स्वगिरिं ययौ॥ ११ ॥",
+      "verse": "11",
+      "text": "नन्दीश्वर उवाच ॥\nइत्युक्तस्स तया शंभुर्महेशो भक्तवत्सलः ॥\nतथास्त्विति वचः प्रोच्यान्तर्हितस्स्वगिरिं ययौ ॥ ११ ॥",
       "transliteration": "nandīśvara uvāca / / ityuktassa tayā śaṃbhurmaheśo bhaktavatsalaḥ / / tathāstviti vacaḥ procyāntarhitassvagiriṃ yayau / / 11 / /"
     },
     {
-      "verse": "6",
+      "verse": "12",
       "text": "पार्वत्यपि ततः प्रीत्या स्वसखीभ्यां वयोन्विता ॥\nजगाम स्वपितुर्गेहं रूपं कृत्वा तु सार्थकम्। १ ॥ २ ॥",
       "transliteration": "pārvatyapi tataḥ prītyā svasakhībhyāṃ vayonvitā / / jagāma svapiturgehaṃ rūpaṃ kṛtvā tu sārthakam / 1 / / 2 / /"
     },
     {
-      "verse": "7",
+      "verse": "13",
       "text": "पार्वत्यागमनं श्रुत्वा मेनया स हिमाचलः ॥\nपरिवारयुतो द्रष्टुं स्वसुतां तां ययौ मुदा॥ १ ॥",
       "transliteration": "pārvatyāgamanaṃ śrutvā menayā sa himācalaḥ / / parivārayuto draṣṭuṃ svasutāṃ tāṃ yayau mudā / / 1 / /"
     },
     {
-      "verse": "8",
+      "verse": "14",
       "text": "३ ॥ दृष्ट्वा तां सुप्रसन्नास्यामानयामासतुर्गृहम् ॥\nकारयामासतुः प्रीत्या महानन्दी महोत्सवम्॥ १४ ॥",
       "transliteration": "3 / / dṛṣṭvā tāṃ suprasannāsyāmānayāmāsaturgṛham / / kārayāmāsatuḥ prītyā mahānandī mahotsavam / / 14 / /"
     },
     {
-      "verse": "9",
+      "verse": "15",
       "text": ".\nधनन्ददौ द्विजादिभ्यो मेनागिरिवरस्तथा ॥\nमंगलं कारयामास सवेदध्वनिमादरात् ॥ १५ ॥",
       "transliteration": ".\ndhanandadau dvijādibhyo menāgirivarastathā / / maṃgalaṃ kārayāmāsa savedadhvanimādarāt / / 15 / /"
     },
     {
-      "verse": "10",
+      "verse": "16",
       "text": "ततः स्वकन्यया सार्द्धमुवास प्रांगणे मुदा ॥\nमेना च हिमवाञ्छैलः स्नातुं गंगां जगाम सः ॥ १६ ॥",
       "transliteration": "tataḥ svakanyayā sārddhamuvāsa prāṃgaṇe mudā / / menā ca himavāñchailaḥ snātuṃ gaṃgāṃ jagāma saḥ / / 16 / /"
     },
     {
-      "verse": "11",
-      "text": "एतस्मिन्नन्तरे शम्भुः सुलीलो भक्तवत्सलः॥\nसुनर्तकनटो भूत्वा मेनकासन्निधिं ययौ॥ १७ ॥",
+      "verse": "17",
+      "text": "एतस्मिन्नन्तरे शम्भुः सुलीलो भक्तवत्सलः॥\nसुनर्तकनटो भूत्वा मेनकासन्निधिं ययौ ॥ १७ ॥",
       "transliteration": "etasminnantare śambhuḥ sulīlo bhaktavatsalaḥ / / sunartakanaṭo bhūtvā menakāsannidhiṃ yayau / / 17 / /"
     },
     {
-      "verse": "12",
+      "verse": "18",
       "text": "शृंगं वामे करे धृत्वा दक्षिणे डमरुन्तथा॥\nपृष्ठे कन्थां रक्तवासा नृत्यगानविशारदः ॥ १८ ॥",
       "transliteration": "śṛṃgaṃ vāme kare dhṛtvā dakṣiṇe ḍamaruntathā / / pṛṣṭhe kanthāṃ raktavāsā nṛtyagānaviśāradaḥ / / 18 / /"
     },
     {
-      "verse": "13",
+      "verse": "19",
       "text": "ततस्तु नटरूपोऽसौ मेनकाप्रांगणे मुदा ॥\nचक्रे स नृत्यं विविधं गानञ्चाति। मनोहरम् ॥ १९ ॥",
       "transliteration": "tatastu naṭarūpo 'sau menakāprāṃgaṇe mudā / / cakre sa nṛtyaṃ vividhaṃ gānañcāti / manoharam / / 19 / /"
     },
     {
-      "verse": "14",
+      "verse": "20",
       "text": "शृंगञ्च डमरुन्तत्र वादयामास सुध्वनिम् ॥\nमहोतिं विविधाम्प्रीत्या स चकार मनोहराम् ॥ २० ॥",
       "transliteration": "śṛṃgañca ḍamaruntatra vādayāmāsa sudhvanim / / mahotiṃ vividhāmprītyā sa cakāra manoharām / / 20 / /"
     },
     {
-      "verse": "15",
-      "text": "तन्द्रष्टुं नागरास्सर्वे पुरुषाश्च स्त्रियस्तथा ॥\nआजग्मुस्सहसा तत्र बाला वृद्धा अपि ध्रुवम्॥ २१ ॥",
+      "verse": "21",
+      "text": "तन्द्रष्टुं नागरास्सर्वे पुरुषाश्च स्त्रियस्तथा ॥\nआजग्मुस्सहसा तत्र बाला वृद्धा अपि ध्रुवम् ॥ २१ ॥",
       "transliteration": "tandraṣṭuṃ nāgarāssarve puruṣāśca striyastathā / / ājagmussahasā tatra bālā vṛddhā api dhruvam / / 21 / /"
     },
     {
-      "verse": "16",
+      "verse": "22",
       "text": "श्रुत्वा संगीतं तन्दृष्ट्वा सुनृत्यं च मनोहरम्॥\nसहसा मुर्मुहुः सर्वे मेनापि च तदा मुने ॥ २२ ॥",
       "transliteration": "śrutvā saṃgītaṃ tandṛṣṭvā sunṛtyaṃ ca manoharam / / sahasā murmuhuḥ sarve menāpi ca tadā mune / / 22 / /"
     },
     {
-      "verse": "17",
+      "verse": "23",
       "text": "ततो मेनाशु रत्नानि स्वर्णपात्रस्थितानि च ॥\nतस्मै दातुं ययौ प्रीत्या तदूतिप्री तमानसा ॥ २३ ॥",
       "transliteration": "tato menāśu ratnāni svarṇapātrasthitāni ca / / tasmai dātuṃ yayau prītyā tadūtiprī tamānasā / / 23 / /"
     },
     {
-      "verse": "18",
+      "verse": "24",
       "text": "तानि न स्वीचकारासौ भिक्षां चेते शिवां च ताम् ॥\nपुनस्तु नृत्यं गानं च कौतुकात्कर्तुमुद्यतः ॥ २४ ॥",
       "transliteration": "tāni na svīcakārāsau bhikṣāṃ cete śivāṃ ca tām / / punastu nṛtyaṃ gānaṃ ca kautukātkartumudyataḥ / / 24 / /"
     },
     {
-      "verse": "19",
+      "verse": "25",
       "text": "मेना तद्वचनं श्रुत्वा चुकोपाति सुविस्मिता ॥\nभिक्षुकम्भर्त्सयामास बहिष्कर्तुमियेष सा ॥ २५ ॥",
       "transliteration": "menā tadvacanaṃ śrutvā cukopāti suvismitā / / bhikṣukambhartsayāmāsa bahiṣkartumiyeṣa sā / / 25 / /"
     },
     {
-      "verse": "20",
+      "verse": "26",
       "text": "एतस्मिन्नन्तरे तत्र गंगातो गिरिराड्ययौ ॥\nददर्श पुरतो भिक्षुं प्रांगणस्थं नराकृतिम् ॥ २६ ॥",
       "transliteration": "etasminnantare tatra gaṃgāto girirāḍyayau / / dadarśa purato bhikṣuṃ prāṃgaṇasthaṃ narākṛtim / / 26 / /"
     },
     {
-      "verse": "21",
+      "verse": "27",
       "text": "श्रुत्वा मेनामुखाद्वृत्तन्तत्सर्वं सुचुकोप सः ॥\nआज्ञां चकारानुचरान्बहिः कर्तुं च भिक्षुकम् ॥ २७ ॥",
       "transliteration": "śrutvā menāmukhādvṛttantatsarvaṃ sucukopa saḥ / / ājñāṃ cakārānucarānbahiḥ kartuṃ ca bhikṣukam / / 27 / /"
     },
     {
-      "verse": "22",
+      "verse": "28",
       "text": "महाग्निमिव दुःस्पर्शं प्रज्वलन्तं सुतेजसम् ॥\nन शशाक बहिः कर्तुं कोऽपि तं मुनिसत्तम ॥ २८ ॥",
       "transliteration": "mahāgnimiva duḥsparśaṃ prajvalantaṃ sutejasam / / na śaśāka bahiḥ kartuṃ ko 'pi taṃ munisattama / / 28 / /"
     },
     {
-      "verse": "23",
+      "verse": "29",
       "text": "ततः स भिक्षुकस्तात नानालीलाविशारदः ॥\nदर्शयामास शैलाय स्वप्रभावमनन्तकम् ॥ २९ ॥",
       "transliteration": "tataḥ sa bhikṣukastāta nānālīlāviśāradaḥ / / darśayāmāsa śailāya svaprabhāvamanantakam / / 29 / /"
     },
     {
-      "verse": "24",
+      "verse": "30",
       "text": "शैलो ददर्श तन्तत्र विष्णुरूपधरन्द्रुतम् ॥\nततो ब्रह्मस्वरूपं च सूर्य्यरूपं ततः क्षणात् ॥ ३० ॥",
       "transliteration": "śailo dadarśa tantatra viṣṇurūpadharandrutam / / tato brahmasvarūpaṃ ca sūryyarūpaṃ tataḥ kṣaṇāt / / 30 / /"
     },
     {
-      "verse": "25",
+      "verse": "31",
       "text": "ततो ददर्श तं तात रुद्ररूपं महाद्भुतम् ॥\nपार्वती सहितं रम्यं विहसन्तं सुतेजसम् ॥ ३१ ॥",
       "transliteration": "tato dadarśa taṃ tāta rudrarūpaṃ mahādbhutam / / pārvatī sahitaṃ ramyaṃ vihasantaṃ sutejasam / / 31 / /"
     },
     {
-      "verse": "26",
+      "verse": "32",
       "text": "एवं सुबहुरूपाणि तस्य तत्र ददर्श सः ॥\nसुविस्मितो बभूवाशु परमानन्दसंप्लुतः ॥ ३२ ॥",
       "transliteration": "evaṃ subahurūpāṇi tasya tatra dadarśa saḥ / / suvismito babhūvāśu paramānandasaṃplutaḥ / / 32 / /"
     },
     {
-      "verse": "27",
+      "verse": "33",
       "text": "अथासौ भिक्षुवर्यो हि तस्मात्तस्याश्च सूतिकृत् ॥\nभिक्षां ययाचे दुर्गान्तान्नान्यज्जग्राह किञ्चन ॥ ३३ ॥",
       "transliteration": "athāsau bhikṣuvaryo hi tasmāttasyāśca sūtikṛt / / bhikṣāṃ yayāce durgāntānnānyajjagrāha kiñcana / / 33 / /"
     },
     {
-      "verse": "28",
+      "verse": "34",
       "text": "ततश्चान्तर्दधे भिक्षुस्वरूपः परमेश्वरः ॥\nस्वालयं स जगामाशु दुर्गावाक्यप्रणोदितः ॥ ३४ ॥",
       "transliteration": "tataścāntardadhe bhikṣusvarūpaḥ parameśvaraḥ / / svālayaṃ sa jagāmāśu durgāvākyapraṇoditaḥ / / 34 / /"
     },
     {
-      "verse": "29",
+      "verse": "35",
       "text": "तदा बभूव सुज्ञानं मेनाशैलेशयोरपि ॥\nआवां शिवो वञ्चयित्वा गतवान्स्वालयं विभुः ॥ ३५ ॥",
       "transliteration": "tadā babhūva sujñānaṃ menāśaileśayorapi / / āvāṃ śivo vañcayitvā gatavānsvālayaṃ vibhuḥ / / 35 / /"
     },
     {
-      "verse": "30",
+      "verse": "36",
       "text": "अस्मै देया स्वकन्येयं पार्वती सुतप स्विनी ॥\nएवं विचार्य च तयोः शिवेभक्तिरभूत्परा ॥ ३६ ॥",
       "transliteration": "asmai deyā svakanyeyaṃ pārvatī sutapa svinī / / evaṃ vicārya ca tayoḥ śivebhaktirabhūtparā / / 36 / /"
     },
     {
-      "verse": "31",
+      "verse": "37",
       "text": "अतो रुद्रो महोतीश्च कृत्वा भक्तमुदावहम् ॥\nविवाहं कृतवान्प्रीत्या पार्वत्या स विधानतः ॥ ३७ ॥",
       "transliteration": "ato rudro mahotīśca kṛtvā bhaktamudāvaham / / vivāhaṃ kṛtavānprītyā pārvatyā sa vidhānataḥ / / 37 / /"
     },
     {
-      "verse": "32",
+      "verse": "38",
       "text": "इति प्रोक्तस्तु ते तात सुनर्तकनटाह्वयः ॥\nशिवावतारो हि मया शिवावाक्यप्रपूरकः ॥ ३८ ॥",
       "transliteration": "iti proktastu te tāta sunartakanaṭāhvayaḥ / / śivāvatāro hi mayā śivāvākyaprapūrakaḥ / / 38 / /"
     },
     {
-      "verse": "33",
+      "verse": "39",
       "text": "इदमाख्यानमनघं परमं व्याहृतम्मया॥\nय एतच्छृणुयात्प्रीत्या स सुखी गतिमाप्नुयात् ॥ ३९ ॥",
       "transliteration": "idamākhyānamanaghaṃ paramaṃ vyāhṛtammayā / / ya etacchṛṇuyātprītyā sa sukhī gatimāpnuyāt / / 39 / /"
     }

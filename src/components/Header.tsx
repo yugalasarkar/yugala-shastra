@@ -213,7 +213,7 @@ export function Header({
                 titleSa: 'शिवमहापुराणम्',
                 titleEn: 'Śrī Śiva Mahāpurāṇam',
                 path: '/shiva-purana',
-                badge: '२४,७२१ श्लोकाः',
+                badge: '२४,८६६ श्लोकाः',
                 isAttested: false,
                 grantha: shivaPurana,
                 isActive: selectedGranthaId === 'shiva-purana',

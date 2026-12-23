@@ -3,7 +3,7 @@
   "adhyaya": 49,
   "title": "तृतीये पार्वतीखण्डे विधिमोहवर्णनं",
   "titleIast": "tṛtīye pārvatīkhaṇḍe vidhimohavarṇanaṃ",
-  "totalVerses": 46,
+  "totalVerses": 47,
   "totalSyllables": 1526,
   "traditionalGranthaCount": 47.7,
   "verses": [
@@ -19,7 +19,7 @@
     },
     {
       "verse": "3",
-      "text": "अथ काली शिवश्चोभौ चक्रतुर्विधिवन्मुदा॥\nवह्निप्रदक्षिणां तात लोकाचारं विधाय च॥ ३ ॥",
+      "text": "अथ काली शिवश्चोभौ चक्रतुर्विधिवन्मुदा॥\nवह्निप्रदक्षिणां तात लोकाचारं विधाय च ॥ ३ ॥",
       "transliteration": "atha kālī śivaścobhau cakraturvidhivanmudā / / vahnipradakṣiṇāṃ tāta lokācāraṃ vidhāya ca / / 3 / /"
     },
     {
@@ -119,7 +119,7 @@
     },
     {
       "verse": "23",
-      "text": "कालाग्निरुद्रस्तमसा परमात्मा गुणः परः ॥\nसदा शिवो महेशानस्सर्वव्यापी महेश्वरः॥ २३ ॥",
+      "text": "कालाग्निरुद्रस्तमसा परमात्मा गुणः परः ॥\nसदा शिवो महेशानस्सर्वव्यापी महेश्वरः ॥ २३ ॥",
       "transliteration": "kālāgnirudrastamasā paramātmā guṇaḥ paraḥ / / sadā śivo maheśānassarvavyāpī maheśvaraḥ / / 23 / /"
     },
     {
@@ -159,7 +159,7 @@
     },
     {
       "verse": "31",
-      "text": "विद्युत्कोटिप्रतीकाशमष्टकोणं सुशोभनम् ॥\nरूपमास्थाय लोकेऽस्मिन्संस्थिताय नमो नमः॥ ३१ ॥",
+      "text": "विद्युत्कोटिप्रतीकाशमष्टकोणं सुशोभनम् ॥\nरूपमास्थाय लोकेऽस्मिन्संस्थिताय नमो नमः ॥ ३१ ॥",
       "transliteration": "vidyutkoṭipratīkāśamaṣṭakoṇaṃ suśobhanam / / rūpamāsthāya loke 'sminsaṃsthitāya namo namaḥ / / 31 / /"
     },
     {
@@ -214,26 +214,31 @@
     },
     {
       "verse": "42",
-      "text": "अस्तवञ्चापि सर्वेशं शंकरम्भक्तवत्सलम् ॥\nसर्वकार्यकरं ज्ञात्वा दुष्टगर्वापहारकम्॥ ४२ ॥",
+      "text": "अस्तवञ्चापि सर्वेशं शंकरम्भक्तवत्सलम् ॥\nसर्वकार्यकरं ज्ञात्वा दुष्टगर्वापहारकम् ॥ ४२ ॥",
       "transliteration": "astavañcāpi sarveśaṃ śaṃkarambhaktavatsalam / / sarvakāryakaraṃ jñātvā duṣṭagarvāpahārakam / / 42 / /"
     },
     {
       "verse": "43",
-      "text": "देवदेव महादेव करुणासागर प्रभो ॥\nत्वमेव कर्ता सर्वस्य भर्ता हर्त्ता च सर्वथा ॥४३।\nत्वदिच्छया हि सकलं स्थितं हि सचराचरम्॥\nतन्त्यां यथा बलीवर्दा मया ज्ञातं विशेषतः ॥ ४४ ॥",
-      "transliteration": "devadeva mahādeva karuṇāsāgara prabho / / tvameva kartā sarvasya bhartā harttā ca sarvathā / / 43 / tvadicchayā hi sakalaṃ sthitaṃ hi sacarācaram / / tantyāṃ yathā balīvardā mayā jñātaṃ viśeṣataḥ / / 44 / /"
+      "text": "देवदेव महादेव करुणासागर प्रभो ॥\nत्वमेव कर्ता सर्वस्य भर्ता हर्त्ता च सर्वथा ॥ ४३ ॥",
+      "transliteration": "devadeva mahādeva karuṇāsāgara prabho / / tvameva kartā sarvasya bhartā harttā ca sarvathā / / 43 / /"
     },
     {
       "verse": "44",
+      "text": "त्वदिच्छया हि सकलं स्थितं हि सचराचरम्॥\nतन्त्यां यथा बलीवर्दा मया ज्ञातं विशेषतः ॥ ४४ ॥",
+      "transliteration": "tvadicchayā hi sakalaṃ sthitaṃ hi sacarācaram / / tantyāṃ yathā balīvardā mayā jñātaṃ viśeṣataḥ / / 44 / /"
+    },
+    {
+      "verse": "45",
       "text": "इत्येवमुक्त्वा सोहं वै प्रणामं च कृताञ्जलिः ॥\nअन्येऽपि तुष्टुवुस्सर्वे विष्ण्वाद्यास्तं महेश्वरम् ॥ ४५ ॥",
       "transliteration": "ityevamuktvā sohaṃ vai praṇāmaṃ ca kṛtāñjaliḥ / / anye 'pi tuṣṭuvussarve viṣṇvādyāstaṃ maheśvaram / / 45 / /"
     },
     {
-      "verse": "45",
+      "verse": "46",
       "text": "अथाकर्ण्य नुतिं शुद्धां मम दीनतया तदा ॥\nविष्ण्वादीनाञ्च सर्वेषां प्रसन्नोऽभून्महेश्वरः ॥ ४६ ॥",
       "transliteration": "athākarṇya nutiṃ śuddhāṃ mama dīnatayā tadā / / viṣṇvādīnāñca sarveṣāṃ prasanno 'bhūnmaheśvaraḥ / / 46 / /"
     },
     {
-      "verse": "46",
+      "verse": "47",
       "text": "ददौ सोतिवरं मह्यमभयं प्रीतमानसः ॥\nसर्वे सुखमतीवापुरत्यमोदमहं मुने ॥ ४७ ॥",
       "transliteration": "dadau sotivaraṃ mahyamabhayaṃ prītamānasaḥ / / sarve sukhamatīvāpuratyamodamahaṃ mune / / 47 / /"
     }
