@@ -48,6 +48,8 @@ export interface StotramVerse {
 }
 
 interface StotramDetail extends StotramMeta {
+  youtubeId?: string;
+  youtubeUrl?: string;
   verses: StotramVerse[];
 }
 
@@ -410,6 +412,32 @@ export function StotramView({
             </p>
           )}
         </header>
+
+        {detail.youtubeId && (
+          <section className="stotram-audio-card" aria-label="Listen while reading">
+            <div className="stotram-audio-head">
+              <span>
+                <span lang="sa">श्रवणम्</span> · Listen along
+              </span>
+              <a
+                href={detail.youtubeUrl || `https://www.youtube.com/watch?v=${detail.youtubeId}`}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Open on YouTube ↗
+              </a>
+            </div>
+            <div className="stotram-audio-frame">
+              <iframe
+                src={`https://www.youtube-nocookie.com/embed/${encodeURIComponent(detail.youtubeId)}?rel=0`}
+                title={`${detail.titleTranslit} — recitation`}
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowFullScreen
+              />
+            </div>
+          </section>
+        )}
 
         <div className="stotram-verses" style={{ '--stotram-scale': fontScale } as React.CSSProperties}>
           {verses.map((verse, i) => {

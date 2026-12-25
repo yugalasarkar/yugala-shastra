@@ -1915,7 +1915,9 @@ for (const meta of stotramCatalog.prayers) {
     `/stotram/${detail.id}`,
     `${detail.titleTranslit} (${detail.titleSanskrit})`,
     desc,
-    `<p>${g ? escape(`${g.sanskrit} · ${g.title}`) + ' · ' : ''}${detail.verseCount} verses${detail.author ? ' · ' + escape(detail.author) : ''}</p>` + versesHtml,
+    `<p>${g ? escape(`${g.sanskrit} · ${g.title}`) + ' · ' : ''}${detail.verseCount} verses${detail.author ? ' · ' + escape(detail.author) : ''}</p>` +
+      (detail.youtubeUrl ? `<p><a href="${escape(detail.youtubeUrl)}" rel="noopener noreferrer">Listen to recitation on YouTube ↗</a></p>` : '') +
+      versesHtml,
     {
       sanskritTitle: detail.titleSanskrit,
       textPage: true,
@@ -1941,6 +1943,14 @@ for (const meta of stotramCatalog.prayers) {
           inLanguage: detail.hasTranslation ? ['sa', 'en'] : ['sa'],
           genre: 'Sanskrit Stotram',
           ...(detail.author ? { author: { '@type': 'Person', name: detail.author } } : {}),
+          ...(detail.youtubeUrl ? {
+            associatedMedia: {
+              '@type': 'VideoObject',
+              name: `${detail.titleTranslit} — Recitation`,
+              contentUrl: detail.youtubeUrl,
+              embedUrl: detail.youtubeId ? `https://www.youtube-nocookie.com/embed/${detail.youtubeId}` : undefined,
+            },
+          } : {}),
           isPartOf: {
             '@type': 'CollectionPage',
             name: 'Stotram Library (स्तोत्रसङ्ग्रहः)',
