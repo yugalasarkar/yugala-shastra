@@ -46,6 +46,7 @@ const bookNames: Record<string, string> = {
   'srimad-bhagavatam': 'Śrīmad Bhāgavatam',
   'devi-bhagavatam': 'Śrīmad Devī Bhāgavatam Mahāpurāṇam',
   'shiva-purana': 'Śrī Śiva Mahāpurāṇam',
+  'linga-purana': 'Śrī Liṅga Mahāpurāṇam',
   'brahmavaivarta-purana': 'Brahma-vaivarta Purāṇa',
   'narada-purana': 'Śrī Nāradīya Mahāpurāṇa',
   'garga-samhita': 'Śrī Garga Saṃhitā',
@@ -285,6 +286,7 @@ export function GranthaView({
               : grantha.id === 'brahmanda-purana' ? 'Read the complete Śrī Brahmāṇḍa Mahāpurāṇam (Yugala Edition · 162 Adhyāyas across Pūrva, Madhya & Uttara Bhāgas, 14,240 ślokas / 14,733.6 granthas, opening with दासीभूमिका in Braj Bhāṣā Dohā by Rādhiyāmālatī, incl. restored 2.70.3–49, full Lalitopākhyāna, Śrī Lalitā Sahasranāma & Śrī Lalitā Triśatī) in pure Devanāgarī & IAST.'
               : grantha.id === 'devi-bhagavatam' ? 'Read the complete Śrīmad Devī Bhāgavatam Mahāpurāṇam (Yugala Edition · 12 Skandhas + Māhātmyam · 323 Adhyāyas · 18,992 ślokas / 19,568.5 granthas, incl. full Śrī Devī Gītā 7.31–40 & Prakṛtikhaṇḍa Skandha 9) in pure Devanāgarī Sanskrit & IAST.'
               : grantha.id === 'shiva-purana' ? 'Read the complete Śrī Śiva Mahāpurāṇam (Yugala Edition · all 7 canonical Saṃhitās + Māhātmyam · 464 Adhyāyas · 24,866 ślokas / 25,540.3 granthas, incl. Śatarudra, Koṭirudra, Umā, Kailāsa & Vāyavīya Saṃhitās) in pure Devanāgarī Sanskrit & IAST.'
+              : grantha.id === 'linga-purana' ? 'Read the complete Śrī Liṅga Mahāpurāṇam (Yugala Edition · Pūrvabhāga 108 + Uttarabhāga 55 · 163 Adhyāyas · 9,278 ślokas / 9,321.7 granthas) in pure Devanāgarī Sanskrit & IAST.'
               : 'Explore the Sanskrit text and its IAST transliteration.'}
           </p>
           <div className="cover-actions">

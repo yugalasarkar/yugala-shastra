@@ -53,6 +53,15 @@ const ALL_EDITIONS: ShelfEdition[] = [
     isAttested: false,
   },
   {
+    id: 'linga-purana',
+    category: 'purana',
+    categoryLabel: 'पुराणानि',
+    nameSa: 'श्रीलिङ्गमहापुराणम्',
+    nameEn: 'Śrī Liṅga Mahāpurāṇam',
+    verses: '९,२७८ श्लोकाः · १६३ अध्यायाः (पूर्व + उत्तरभागः)',
+    isAttested: false,
+  },
+  {
     id: 'brahmavaivarta-purana',
     category: 'purana',
     categoryLabel: 'पुराणानि',

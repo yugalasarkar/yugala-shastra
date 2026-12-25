@@ -94,6 +94,7 @@ export function Header({
   const ramayana = CANON_GRANTHAS.itihasa?.find((b) => b.id === 'ramayana');
   const deviBhagavatam = CANON_GRANTHAS.purana?.find((b) => b.id === 'devi-bhagavatam');
   const shivaPurana = CANON_GRANTHAS.purana?.find((b) => b.id === 'shiva-purana');
+  const lingaPurana = CANON_GRANTHAS.purana?.find((b) => b.id === 'linga-purana');
   const brahmavaivarta = CANON_GRANTHAS.purana?.find((b) => b.id === 'brahmavaivarta-purana');
   const naradaPurana = CANON_GRANTHAS.purana?.find((b) => b.id === 'narada-purana');
   const padma = CANON_GRANTHAS.purana?.find((b) => b.id === 'padma-purana');
@@ -217,6 +218,20 @@ export function Header({
                 isAttested: false,
                 grantha: shivaPurana,
                 isActive: selectedGranthaId === 'shiva-purana',
+              },
+            ]
+          : []),
+        ...(lingaPurana
+          ? [
+              {
+                id: 'linga-purana',
+                titleSa: 'श्रीलिङ्गमहापुराणम्',
+                titleEn: 'Śrī Liṅga Mahāpurāṇam',
+                path: '/linga-purana',
+                badge: '९,२७८ श्लोकाः',
+                isAttested: false,
+                grantha: lingaPurana,
+                isActive: selectedGranthaId === 'linga-purana',
               },
             ]
           : []),

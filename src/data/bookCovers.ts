@@ -36,6 +36,12 @@ export const bookCovers: Record<string, { src: string; alt: string; width?: numb
     width: 864,
     height: 1152,
   },
+  'linga-purana': {
+    src: '/book-art/linga-purana-cover.webp',
+    alt: 'Śrī Liṅga Mahāpurāṇam (श्रीलिङ्गमहापुराणम्) — Yugala Edition golden temple cover depicting the garlanded Śivaliṅga with hanging oil lamps and pink lotuses',
+    width: 864,
+    height: 1152,
+  },
   'brahmavaivarta-purana': { src: '/book-art/brahmavaivarta-purana-cover.webp', alt: 'Śrī Brahma-vaivarta Mahāpurāṇa — devotional cover with Śrī Rādhā and Śrī Kṛṣṇa in the lotus lake' },
   'narada-purana': {
     src: '/book-art/narada-purana-cover.webp',
