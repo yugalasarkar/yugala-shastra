@@ -1911,12 +1911,29 @@ for (const meta of stotramCatalog.prayers) {
   }).join('\n');
   const desc = detail.metadataEnglish ||
     `Read ${detail.titleTranslit} (${detail.titleSanskrit}) — ${detail.verseCount} verses in Devanāgarī Sanskrit and IAST transliteration${detail.author ? ', ' + detail.author : ''}.`;
+  const creditsHtml = detail.audioCredits
+    ? `<section><h2>Official Recitation Credits · ${escape(detail.audioCredits.song)}</h2><p>` +
+      [
+        detail.audioCredits.singer ? `Singer: ${escape(detail.audioCredits.singer)}` : '',
+        detail.audioCredits.lyrics ? `Lyrics: ${escape(detail.audioCredits.lyrics)}` : '',
+        detail.audioCredits.music ? `Music: ${escape(detail.audioCredits.music)}` : '',
+        detail.audioCredits.recordingAndMixing ? `Recording &amp; Mixing: ${escape(detail.audioCredits.recordingAndMixing)}` : '',
+        detail.audioCredits.label ? `Music Label: ${escape(detail.audioCredits.label)}` : '',
+        detail.audioCredits.presentedBy ? `Presented by: ${escape(detail.audioCredits.presentedBy)}` : '',
+      ].filter(Boolean).join(' · ') +
+      '</p>' +
+      (detail.audioCredits.links?.length
+        ? '<p>Stream on: ' + detail.audioCredits.links.map(l => `<a href="${escape(l.url)}" rel="noopener noreferrer">${escape(l.label)}</a>`).join(' · ') + '</p>'
+        : '') +
+      '</section>'
+    : '';
   page(
     `/stotram/${detail.id}`,
     `${detail.titleTranslit} (${detail.titleSanskrit})`,
     desc,
     `<p>${g ? escape(`${g.sanskrit} · ${g.title}`) + ' · ' : ''}${detail.verseCount} verses${detail.author ? ' · ' + escape(detail.author) : ''}</p>` +
       (detail.youtubeUrl ? `<p><a href="${escape(detail.youtubeUrl)}" rel="noopener noreferrer">Listen to recitation on YouTube ↗</a></p>` : '') +
+      creditsHtml +
       versesHtml,
     {
       sanskritTitle: detail.titleSanskrit,

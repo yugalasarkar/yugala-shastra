@@ -427,6 +427,74 @@
   border: 0;
 }
 
+.stotram-credits {
+  margin-bottom: 0.9rem;
+  padding: 0.85rem 1rem;
+  border-radius: 0.75rem;
+  border: 1px solid color-mix(in srgb, var(--rule, #9a7b5a) 70%, transparent);
+  background: color-mix(in srgb, var(--paper, #f7efe2) 55%, transparent);
+}
+
+.stotram-credits-title {
+  margin: 0 0 0.55rem;
+  font-size: 0.88rem;
+  color: var(--ink, #2a1d14);
+}
+
+.stotram-credits-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr));
+  gap: 0.45rem 0.9rem;
+  margin: 0;
+  font-size: 0.82rem;
+}
+
+.stotram-credits-grid dt {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--muted, #6f5b4a);
+}
+
+.stotram-credits-grid dd {
+  margin: 0.08rem 0 0;
+  color: var(--ink, #2a1d14);
+  font-weight: 500;
+}
+
+.stotram-streaming-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+  margin-top: 0.75rem;
+  padding-top: 0.65rem;
+  border-top: 1px dashed color-mix(in srgb, var(--rule, #9a7b5a) 60%, transparent);
+}
+
+.stotram-streaming-label {
+  font-size: 0.78rem;
+  color: var(--muted, #6f5b4a);
+  margin-right: 0.2rem;
+}
+
+.stotram-stream-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.24rem 0.65rem;
+  border-radius: 999px;
+  border: 1px solid var(--rule, rgba(120, 74, 34, 0.26));
+  background: var(--paper-bright, #fffdf8);
+  color: var(--stotram-accent, var(--orange-ink));
+  font-size: 0.78rem;
+  text-decoration: none;
+}
+
+.stotram-stream-pill:hover {
+  border-color: var(--stotram-accent, var(--orange-ink));
+  background: color-mix(in srgb, var(--stotram-accent, #9a3412) 8%, transparent);
+}
+
 .stotram-verses {
   display: grid;
   gap: 1.05rem;

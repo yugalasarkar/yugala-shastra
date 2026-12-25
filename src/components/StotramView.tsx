@@ -47,9 +47,21 @@ export interface StotramVerse {
   translation?: string;
 }
 
+interface StotramAudioCredits {
+  song: string;
+  singer?: string;
+  lyrics?: string;
+  music?: string;
+  recordingAndMixing?: string;
+  label?: string;
+  presentedBy?: string;
+  links?: { label: string; url: string }[];
+}
+
 interface StotramDetail extends StotramMeta {
   youtubeId?: string;
   youtubeUrl?: string;
+  audioCredits?: StotramAudioCredits;
   verses: StotramVerse[];
 }
 
@@ -414,7 +426,7 @@ export function StotramView({
         </header>
 
         {detail.youtubeId && (
-          <section className="stotram-audio-card" aria-label="Listen while reading">
+          <section className="stotram-audio-card" aria-label="Listen while reading and official credits">
             <div className="stotram-audio-head">
               <span>
                 <span lang="sa">श्रवणम्</span> · Listen along
@@ -427,6 +439,49 @@ export function StotramView({
                 Open on YouTube ↗
               </a>
             </div>
+            {detail.audioCredits && (
+              <div className="stotram-credits">
+                <p className="stotram-credits-title">
+                  Official Recitation Credits · <strong>{detail.audioCredits.song}</strong>
+                </p>
+                <dl className="stotram-credits-grid">
+                  {detail.audioCredits.singer && (
+                    <div><dt>Singer</dt><dd>{detail.audioCredits.singer}</dd></div>
+                  )}
+                  {detail.audioCredits.lyrics && (
+                    <div><dt>Lyrics</dt><dd>{detail.audioCredits.lyrics}</dd></div>
+                  )}
+                  {detail.audioCredits.music && (
+                    <div><dt>Music</dt><dd>{detail.audioCredits.music}</dd></div>
+                  )}
+                  {detail.audioCredits.recordingAndMixing && (
+                    <div><dt>Recording &amp; Mixing</dt><dd>{detail.audioCredits.recordingAndMixing}</dd></div>
+                  )}
+                  {detail.audioCredits.label && (
+                    <div><dt>Music Label</dt><dd>{detail.audioCredits.label}</dd></div>
+                  )}
+                  {detail.audioCredits.presentedBy && (
+                    <div><dt>Presented by</dt><dd>{detail.audioCredits.presentedBy}</dd></div>
+                  )}
+                </dl>
+                {detail.audioCredits.links && detail.audioCredits.links.length > 0 && (
+                  <div className="stotram-streaming-links" aria-label="Streaming platforms">
+                    <span className="stotram-streaming-label">Stream on:</span>
+                    {detail.audioCredits.links.map((item) => (
+                      <a
+                        key={item.label}
+                        href={item.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="stotram-stream-pill"
+                      >
+                        {item.label} ↗
+                      </a>
+                    ))}
+                  </div>
+                )}
+              </div>
+            )}
             <div className="stotram-audio-frame">
               <iframe
                 src={`https://www.youtube-nocookie.com/embed/${encodeURIComponent(detail.youtubeId)}?rel=0`}
