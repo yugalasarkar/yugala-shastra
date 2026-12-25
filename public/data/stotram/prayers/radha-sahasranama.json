@@ -1,0 +1,942 @@
+{
+  "id": "radha-sahasranama",
+  "group": "radha",
+  "order": 7,
+  "titleSanskrit": "श्रीराधासहस्रनामस्तोत्रम्",
+  "titleTranslit": "Śrī Rādhā Sahasranāma Stotram",
+  "subtitle": "",
+  "author": "Composed by Lord Śiva (Recorded by Śrī Nārada Muni)",
+  "metadata": "",
+  "metadataEnglish": "",
+  "frequency": 528,
+  "excerpt": false,
+  "verseCount": 184,
+  "hasTranslation": false,
+  "verses": [
+    {
+      "sanskrit": "",
+      "transliteration": "",
+      "heading": "Introductory Prayers"
+    },
+    {
+      "sanskrit": "श्री-पार्वत्य् उवाच\nदेव-देव जगन्नाथ भक्तानुग्रह-कारक",
+      "transliteration": "śrī-pārvaty uvāca\ndeva-deva jagannātha bhaktānugraha-kāraka",
+      "num": "Śloka 1"
+    },
+    {
+      "sanskrit": "यद्य् अस्ति मयि कारुण्यं मयि यद्य् अस्ति ते दया\nयद् यत् त्वया प्रगदितं तत् सर्वं मे श्रुतं प्रभो",
+      "transliteration": "yady asti mayi kāruṇyaṁ mayi yady asti te dayā\nyad yat tvayā pragaditaṁ tat sarvaṁ me śrutaṁ prabho",
+      "num": "Śloka 2"
+    },
+    {
+      "sanskrit": "गुह्याद् गुह्यतरं यत् तु यत् ते मनसि काशिते\nत्वया न गदितं यत् तु यस्मै कस्मै कदाचन",
+      "transliteration": "guhyād guhyataraṁ yat tu yat te manasi kāśite\ntvayā na gaditaṁ yat tu yasmai kasmai kadācana",
+      "num": "Śloka 3"
+    },
+    {
+      "sanskrit": "तन् मां कथय देवेश सहस्रं नाम चोत्तमम्\nश्री-राधाया मह-देव्या गोप्या भक्ति-प्रसाधनम्",
+      "transliteration": "tan māṁ kathaya deveśa sahasraṁ nāma cottamam\nśrī-rādhāyā mahā-devyā gopyā bhakti-prasādhanam",
+      "num": "Śloka 4"
+    },
+    {
+      "sanskrit": "ब्रह्माण्ड-कर्त्री हर्त्री सा कथं गोपीत्वम् आगता\nश्री-महादेव उवाच\nशृणु देवि विचित्रार्थां कथां पाप-हरां शुभाम्",
+      "transliteration": "brahmāṇḍa-kartrī hartrī sā kathaṁ gopītvam āgatā\nśrī-mahādeva uvāca\nśṛṇu devi vicitrārthāṁ kathāṁ pāpa-harāṁ śubhām",
+      "num": "Śloka 5"
+    },
+    {
+      "sanskrit": "नास्ति जन्माणि कर्माणि तस्या नूनं महेश्वरि\nयदा हरिश् चरित्राणि कुरुते कार्य-गोचरात्",
+      "transliteration": "nāsti janmāṇi karmāṇi tasyā nūnaṁ maheśvari\nyadā hariś caritrāṇi kurute kārya-gocarāt",
+      "num": "Śloka 6"
+    },
+    {
+      "sanskrit": "तदा विधातृ-रूपाणि हरि-सान्निध्य-साधिनी\nतत्-कारणाद् गोपिका सा धीर-वक्त्र-विनिर्गता",
+      "transliteration": "tadā vidhātṛ-rūpāṇi hari-sānnidhya-sādhinī\ntat-kāraṇād gopikā sā dhīra-vaktra-vinirgatā",
+      "num": "Śloka 7"
+    },
+    {
+      "sanskrit": "शृणु नाम-सहस्रं च श्री-राधायाः सुरेश्वरि\nयन् मया कथितं नैव तन्त्रेषु च कदाचन",
+      "transliteration": "śṛṇu nāma-sahasraṁ ca śrī-rādhāyāḥ sureśvari\nyan mayā kathitaṁ naiva tantreṣu ca kadācana",
+      "num": "Śloka 8"
+    },
+    {
+      "sanskrit": "तवाग्रे कथितं भद्रे तव भक्त्या सुदुर्लभम्\nप्राणाद् अपि प्रियतरं शृणु पर्वतानन्दिनि",
+      "transliteration": "tavāgre kathitaṁ bhadre tava bhaktyā sudurlabham\nprāṇād api priyataraṁ śṛṇu parvatānandini",
+      "num": "Śloka 9"
+    },
+    {
+      "sanskrit": "पहनीयं रहस्यं च सामर्थ्याद् अपि वाञ्चितम्\nअस्य श्री-राधा-सहस्र-नाम-स्तोत्र-महा-मन्त्रस्य",
+      "transliteration": "pahanīyaṁ rahasyaṁ ca sāmarthyād api vāñcitam\nasya śrī-rādhā-sahasra-nāma-stotra-mahā-mantrasya",
+      "num": "Śloka 10"
+    },
+    {
+      "sanskrit": "श्री-नारद ऋषिर अनुष्टुप्-छन्दः श्री-राधिका देवता\nश्री-राधा-कृष्ण-प्रीत्य्-अर्थे जपे विनियोगः",
+      "transliteration": "śrī-nārada ṛṣir anuṣṭup-chandaḥ śrī-rādhikā devatā\nśrī-rādhā-kṛṣṇa-prīty-arthe jape viniyogaḥ",
+      "num": "Śloka 11"
+    },
+    {
+      "sanskrit": "ॐ श्री-राधा राधिका कृष्ण-वल्लभा कृष्ण-संयुता\nवृन्दावनेश्वरी कृष्ण-प्रिया मदन-मोहिनी",
+      "transliteration": "oṁ śrī-rādhā rādhikā kṛṣṇa-vallabhā kṛṣṇa-saṁyutā\nvṛndāvaneśvarī kṛṣṇa-priyā madana-mohinī",
+      "num": "Śloka 12"
+    },
+    {
+      "sanskrit": "श्रीमती कृष्ण-कान्ता च कृष्णानन्द-प्रदायिनी\nयशस्विनी यशोगम्या यशोदा-नन्दन-वल्लभा",
+      "transliteration": "śrīmatī kṛṣṇa-kāntā ca kṛṣṇānanda-pradāyinī\nyaśasvinī yaśogamyā yaśodā-nandana-vallabhā",
+      "num": "Śloka 13"
+    },
+    {
+      "sanskrit": "दामोदर-प्रिया गोपी गोपानन्द-करी तथा\nकृष्णाङ्ग-वासिनी हृद्या हरि-कान्ता हरि-प्रिया",
+      "transliteration": "dāmodara-priyā gopī gopānanda-karī tathā\nkṛṣṇāṅga-vāsinī hṛdyā hari-kāntā hari-priyā",
+      "num": "Śloka 14"
+    },
+    {
+      "sanskrit": "वृन्दावन-विहारी विकशित-मुखाम्बुजा",
+      "transliteration": "vṛndāvana-vihārī vikaśita-mukhāmbujā",
+      "num": "Śloka 15"
+    },
+    {
+      "sanskrit": "गति-प्रदा गीत- गम्या गमनागमन-प्रिया विष्णोर् अङ्ग-निवासिनी",
+      "transliteration": "gati-pradā gīta- gamyā gamanāgamana-priyā viṣṇor aṅga-nivāsinī",
+      "num": "Śloka 16"
+    },
+    {
+      "sanskrit": "कामारि-कान्ता कामेशी काम-लालस-विग्रहा",
+      "transliteration": "kāmāri-kāntā kāmeśī kāma-lālasa-vigrahā",
+      "num": "Śloka 17"
+    },
+    {
+      "sanskrit": "जय-प्रदा जया जीवा जीवानन्द-प्रदायिनी नन्दनन्दन-पत्नी वृषभानु-सुता शिवा",
+      "transliteration": "jaya-pradā jayā jīvā jīvānanda-pradāyinī nandanandana-patnī vṛṣabhānu-sutā śivā",
+      "num": "Śloka 18"
+    },
+    {
+      "sanskrit": "गणाध्यक्षा अनुत्तमा काञ्चनाभा हेम-गात्री काञ्चनाङ्गद-धारिणी",
+      "transliteration": "gaṇādhyakṣā anuttamā kāñcanābhā hema-gātrī kāñcanāṅgada-dhāriṇī",
+      "num": "Śloka 19"
+    },
+    {
+      "sanskrit": "शोक-नाशिनी गायत्री वेद-माता वेदातीत विद्-उत्तमा",
+      "transliteration": "śoka-nāśinī gāyatrī veda-mātā vedātīta vid-uttamā",
+      "num": "Śloka 20"
+    },
+    {
+      "sanskrit": "नीति-शास्त्र-प्रिया नीति-गति मति अभीष्टदा वेद-प्रिया वेद-गर्भा वेद-मार्ग-प्रवर्धिनी",
+      "transliteration": "nīti-śāstra-priyā nīti-gati mati abhīṣṭadā veda-priyā veda-garbhā veda-mārga-pravardhinī",
+      "num": "Śloka 21"
+    },
+    {
+      "sanskrit": "वेद-गम्या वेद-परा विचित्र- कनकोज्ज्वला उज्ज्वल-प्रदा नित्या उज्ज्वल-गात्रिका",
+      "transliteration": "veda-gamyā veda-parā vicitra- kanakojjvalā ujjvala-pradā nityā ujjvala-gātrikā",
+      "num": "Śloka 22"
+    },
+    {
+      "sanskrit": "नन्द-प्रिया नन्द- सुताराध्या आनन्द-प्रदा शुभा शुभाङ्गी विमलाङ्गी विलसिनी अपराजिता",
+      "transliteration": "nanda-priyā nanda- sutārādhyā ānanda-pradā śubhā śubhāṅgī vimalāṅgī vilasinī aparājitā",
+      "num": "Śloka 23"
+    },
+    {
+      "sanskrit": "जननी जन्म-शून्या जन्म-मृत्यु-जरापहा गतिर् गतिमताम् धात्री धात्रानन्द-प्रदायिनी",
+      "transliteration": "jananī janma-śūnyā janma-mṛtyu-jarāpahā gatir gatimatām dhātrī dhātrānanda-pradāyinī",
+      "num": "Śloka 24"
+    },
+    {
+      "sanskrit": "जगन्नाथ-प्रिया शैल- वासिनी हेम-सुन्दरी किशोरी पद्म-हस्ता पयोद- दा",
+      "transliteration": "jagannātha-priyā śaila- vāsinī hema-sundarī kiśorī padma-hastā payoda- dā",
+      "num": "Śloka 25"
+    },
+    {
+      "sanskrit": "पवित्रा सर्व- मङ्गला महा-जीव-प्रदा कृष्ण- कान्ता कमल-सुन्दरी",
+      "transliteration": "pavitrā sarva- maṅgalā mahā-jīva-pradā kṛṣṇa- kāntā kamala-sundarī",
+      "num": "Śloka 26"
+    },
+    {
+      "sanskrit": "चित्र-रूपिणी निर्गुणा सु-कुलीना निष्कुलीना निराकुला",
+      "transliteration": "citra-rūpiṇī nirguṇā su-kulīnā niṣkulīnā nirākulā",
+      "num": "Śloka 27"
+    },
+    {
+      "sanskrit": "गोकुलान्तर-गेहा योगानन्द-करी वेणु-वाद्या वेणु-रति वेणु-वाद्य-परायणा",
+      "transliteration": "gokulāntara-gehā yogānanda-karī veṇu-vādyā veṇu-rati veṇu-vādya-parāyaṇā",
+      "num": "Śloka 28"
+    },
+    {
+      "sanskrit": "गोपालस्य प्रिया सौम्य- रूपा सौम्य-कुलोद्वहा अमोहा",
+      "transliteration": "gopālasya priyā saumya- rūpā saumya-kulodvahā amohā",
+      "num": "Śloka 29"
+    },
+    {
+      "sanskrit": "गीर्बाण-वन्द्या गिर्बाणा गिर्बाण-गण-सेविता ललिता विशोका विशाखा चित्र-मालिनी",
+      "transliteration": "gīrbāṇa-vandyā girbāṇā girbāṇa-gaṇa-sevitā lalitā viśokā viśākhā citra-mālinī",
+      "num": "Śloka 30"
+    },
+    {
+      "sanskrit": "जितेन्द्रिया शुद्ध- सत्त्वा कुलीना कुल- दीपिका दीप-प्रिया दीप-दात्री विमला विमलोदका",
+      "transliteration": "jitendriyā śuddha- sattvā kulīnā kula- dīpikā dīpa-priyā dīpa-dātrī vimalā vimalodakā",
+      "num": "Śloka 31"
+    },
+    {
+      "sanskrit": "कान्तार-वासिनी मति अनुत्तरा दुःख-हन्त्री दुःख-कर्त्री कुलोद्वहा",
+      "transliteration": "kāntāra-vāsinī mati anuttarā duḥkha-hantrī duḥkha-kartrī kulodvahā",
+      "num": "Śloka 32"
+    },
+    {
+      "sanskrit": "मति लक्ष्मी धृति लज्जा कान्ति पुष्टि स्मृति क्षमा क्षीरोदशायिनी देवी देवारि-कुल-मर्दिनी",
+      "transliteration": "mati lakṣmī dhṛti lajjā kānti puṣṭi smṛti kṣamā kṣīrodaśāyinī devī devāri-kula-mardinī",
+      "num": "Śloka 33"
+    },
+    {
+      "sanskrit": "वैष्णवी महा-लक्ष्मी कुल-पूज्या कुल-प्रिया सम्हर्त्री सर्व-दैत्यानां सावित्री वेद-गामिनी",
+      "transliteration": "vaiṣṇavī mahā-lakṣmī kula-pūjyā kula-priyā samhartrī sarva-daityānāṁ sāvitrī veda-gāminī",
+      "num": "Śloka 34"
+    },
+    {
+      "sanskrit": "वेदातीता निरालम्बा निरालम्ब-गण-प्रिया निरालम्ब-जनैः पूज्या निरालोका निराश्रया",
+      "transliteration": "vedātītā nirālambā nirālamba-gaṇa-priyā nirālamba-janaiḥ pūjyā nirālokā nirāśrayā",
+      "num": "Śloka 35"
+    },
+    {
+      "sanskrit": "एकाङ्गा सर्वगा सेव्या ब्रह्म-पत्नी सरस्वती रास-प्रिया रास- गम्या रासाधिष्ठातृ-देवता",
+      "transliteration": "ekāṅgā sarvagā sevyā brahma-patnī sarasvatī rāsa-priyā rāsa- gamyā rāsādhiṣṭhātṛ-devatā",
+      "num": "Śloka 36"
+    },
+    {
+      "sanskrit": "रसिका रसिकानन्दा स्वयम् रासेश्वरी परा रास-मण्डल-मध्यस्था रास-मण्डल-शोभिता",
+      "transliteration": "rasikā rasikānandā svayam rāseśvarī parā rāsa-maṇḍala-madhyasthā rāsa-maṇḍala-śobhitā",
+      "num": "Śloka 37"
+    },
+    {
+      "sanskrit": "रास-मण्डल-सेव्या रास-क्रीडा मनोहरा पुण्डरीकाक्ष-निलया पुण्डरीकाक्ष-गेहिनी",
+      "transliteration": "rāsa-maṇḍala-sevyā rāsa-krīḍā manoharā puṇḍarīkākṣa-nilayā puṇḍarīkākṣa-gehinī",
+      "num": "Śloka 38"
+    },
+    {
+      "sanskrit": "पुण्डरीकाक्ष-सेव्या पुण्डरीकाक्ष-वल्लभा सर्व-जीवेश्वरी सर्व-जीव-वन्द्या परात् परा",
+      "transliteration": "puṇḍarīkākṣa-sevyā puṇḍarīkākṣa-vallabhā sarva-jīveśvarī sarva-jīva-vandyā parāt parā",
+      "num": "Śloka 39"
+    },
+    {
+      "sanskrit": "प्रकृति क्षुत् पिपासा दया निद्रा भ्रान्ति श्रान्ति क्षमाकुला\nमनोहरा शम्भु",
+      "transliteration": "prakṛti kṣut pipāsā dayā nidrā bhrānti śrānti kṣamākulā\nmanoharā śambhu",
+      "num": "Śloka 40"
+    },
+    {
+      "sanskrit": "वधू-रूपा गोप-पत्नी भारती सिद्ध-योगीनी नित्य-गेहिनी",
+      "transliteration": "vadhū-rūpā gopa-patnī bhāratī siddha-yogīnī nitya-gehinī",
+      "num": "Śloka 41"
+    },
+    {
+      "sanskrit": "स्थान-दात्री धात्री महा-लक्ष्मी स्वयम्-प्रभा सिन्धु-कन्या द्वारका-वासिनी",
+      "transliteration": "sthāna-dātrī dhātrī mahā-lakṣmī svayam-prabhā sindhu-kanyā dvārakā-vāsinī",
+      "num": "Śloka 42"
+    },
+    {
+      "sanskrit": "बुद्धि सर्व-कारण-कारणा भक्ति-प्रिया भक्ति-गम्या भक्तानन्द-प्रदायिनी",
+      "transliteration": "buddhi sarva-kāraṇa-kāraṇā bhakti-priyā bhakti-gamyā bhaktānanda-pradāyinī",
+      "num": "Śloka 43"
+    },
+    {
+      "sanskrit": "भक्त-कल्प-द्रुमातीता अतीत-गुणा मनो-ऽधिष्ठातृ-देवी कृष्ण-प्रेम-परायणा",
+      "transliteration": "bhakta-kalpa-drumātītā atīta-guṇā mano-'dhiṣṭhātṛ-devī kṛṣṇa-prema-parāyaṇā",
+      "num": "Śloka 44"
+    },
+    {
+      "sanskrit": "निरामया सौम्य- दात्री मदन-मोहिनी क्षेमा दुर्गति-नाशिनी",
+      "transliteration": "nirāmayā saumya- dātrī madana-mohinī kṣemā durgati-nāśinī",
+      "num": "Śloka 45"
+    },
+    {
+      "sanskrit": "ईश्वरी सर्व-वन्द्या गोपनीया शुभङ्करी पालिनी सर्व-भूतानाम् कामाङ्ग-हारिणी",
+      "transliteration": "īśvarī sarva-vandyā gopanīyā śubhaṅkarī pālinī sarva-bhūtānām kāmāṅga-hāriṇī",
+      "num": "Śloka 46"
+    },
+    {
+      "sanskrit": "सद्यो-मुक्ति-प्रदा देवी वेद-सारा परात् परा",
+      "transliteration": "sadyo-mukti-pradā devī veda-sārā parāt parā",
+      "num": "Śloka 47"
+    },
+    {
+      "sanskrit": "दक्ष-कन्या देव-माता मन्द-लज्जा हरेस् तनुः वृन्दारण्य-प्रिया वृन्दा वृन्दावन-विलासिनी",
+      "transliteration": "dakṣa-kanyā deva-mātā manda-lajjā hares tanuḥ vṛndāraṇya-priyā vṛndā vṛndāvana-vilāsinī",
+      "num": "Śloka 48"
+    },
+    {
+      "sanskrit": "विलासिनी वैष्णवी ब्रह्मलोक-प्रतिष्ठिता रुक्मिणी रेवती सत्यभामा जाम्बवती",
+      "transliteration": "vilāsinī vaiṣṇavī brahmaloka-pratiṣṭhitā rukmiṇī revatī satyabhāmā jāmbavatī",
+      "num": "Śloka 49"
+    },
+    {
+      "sanskrit": "सुलक्ष्मणा मित्रविन्दा कालिन्दी जह्नु-कन्य्का हैमवती गति",
+      "transliteration": "sulakṣmaṇā mitravindā kālindī jahnu-kanykā haimavatī gati",
+      "num": "Śloka 50"
+    },
+    {
+      "sanskrit": "अपूर्वा ब्रह्म-रूपा ब्रह्माण्ड-परिपालिनी ब्रह्माण्ड- भाण्ड-मद्ब्यस्था ब्रह्माण्ड- भाण्ड-रूपिणी",
+      "transliteration": "apūrvā brahma-rūpā brahmāṇḍa-paripālinī brahmāṇḍa- bhāṇḍa-madbyasthā brahmāṇḍa- bhāṇḍa-rūpiṇī",
+      "num": "Śloka 51"
+    },
+    {
+      "sanskrit": "अण्ड-रूपा अण्ड-मध्यस्था अण्ड-परिपालिनी अण्ड- बाह्या अण्ड-सम्हर्त्री शिव-ब्रह्म-हरि-प्रिया",
+      "transliteration": "aṇḍa-rūpā aṇḍa-madhyasthā aṇḍa-paripālinī aṇḍa- bāhyā aṇḍa-samhartrī śiva-brahma-hari-priyā",
+      "num": "Śloka 52"
+    },
+    {
+      "sanskrit": "महा-विष्णु-प्रिया कल्प- वृक्ष-रूपा सार-भूता शशि-शेखरा",
+      "transliteration": "mahā-viṣṇu-priyā kalpa- vṛkṣa-rūpā sāra-bhūtā śaśi-śekharā",
+      "num": "Śloka 53"
+    },
+    {
+      "sanskrit": "श्वेत-चम्पक-वर्णाभा शशि-कोटि-सम-प्रभा",
+      "transliteration": "śveta-campaka-varṇābhā śaśi-koṭi-sama-prabhā",
+      "num": "Śloka 54"
+    },
+    {
+      "sanskrit": "कृष्ण-स्तुता कृष्ण-कान्ता वृन्दावन-विलासिनी तुलस्य्-अधिष्ठातृ-देवी संसारार्णव-पार-दा",
+      "transliteration": "kṛṣṇa-stutā kṛṣṇa-kāntā vṛndāvana-vilāsinī tulasy-adhiṣṭhātṛ-devī saṁsārārṇava-pāra-dā",
+      "num": "Śloka 55"
+    },
+    {
+      "sanskrit": "सारदा आहारदा अम्भोदा यशोदा गोप-नन्दिनी अतीत-गमना गौरी परानुग्रह-कारिणी",
+      "transliteration": "sāradā āhāradā ambhodā yaśodā gopa-nandinī atīta-gamanā gaurī parānugraha-kāriṇī",
+      "num": "Śloka 56"
+    },
+    {
+      "sanskrit": "माधव-मनो-हारिणी",
+      "transliteration": "mādhava-mano-hāriṇī",
+      "num": "Śloka 57"
+    },
+    {
+      "sanskrit": "अन्धकार-भय-ध्वस्ता मङ्गल्या मङ्गल-प्रदा श्री- गर्भा श्री-प्रदा श्रीशा श्री-निवासा अच्युतप्रिया",
+      "transliteration": "andhakāra-bhaya-dhvastā maṅgalyā maṅgala-pradā śrī- garbhā śrī-pradā śrīśā śrī-nivāsā acyutapriyā",
+      "num": "Śloka 58"
+    },
+    {
+      "sanskrit": "श्री-हरा श्रीदा श्री-कामा श्रीदामानन्द-दात्री श्रीदामेश्वर-वल्लभा",
+      "transliteration": "śrī-harā śrīdā śrī-kāmā śrīdāmānanda-dātrī śrīdāmeśvara-vallabhā",
+      "num": "Śloka 59"
+    },
+    {
+      "sanskrit": "श्री-नितम्बा श्री- गणेशा श्रुति श्री-क्रिया-रूपिणी श्री-कृष्ण-भजनान्विता",
+      "transliteration": "śrī-nitambā śrī- gaṇeśā śruti śrī-kriyā-rūpiṇī śrī-kṛṣṇa-bhajanānvitā",
+      "num": "Śloka 60"
+    },
+    {
+      "sanskrit": "श्री-राधा श्रीमती श्रुति-प्रिया योगेशा योग-माता योगातिता युग-प्रिया",
+      "transliteration": "śrī-rādhā śrīmatī śruti-priyā yogeśā yoga-mātā yogātitā yuga-priyā",
+      "num": "Śloka 61"
+    },
+    {
+      "sanskrit": "योग-प्रिया योग-गम्या योगिनी-गण-वन्दिता जवा-कुसुम-सङ्कासा दाड्_इमी-कुसुमोपमा",
+      "transliteration": "yoga-priyā yoga-gamyā yoginī-gaṇa-vanditā javā-kusuma-saṅkāsā dāḍ_imī-kusumopamā",
+      "num": "Śloka 62"
+    },
+    {
+      "sanskrit": "नीलाम्बर-धरा धृइति रत्न- सिंहासन-स्था रत्न-कुण्डल-भूषिता",
+      "transliteration": "nīlāmbara-dharā dhṛiti ratna- siṁhāsana-sthā ratna-kuṇḍala-bhūṣitā",
+      "num": "Śloka 63"
+    },
+    {
+      "sanskrit": "रत्नालङ्कार-सम्युक्ता रत्नेन्द्र-सार-हाराढ्या परा",
+      "transliteration": "ratnālaṅkāra-samyuktā ratnendra-sāra-hārāḍhyā parā",
+      "num": "Śloka 64"
+    },
+    {
+      "sanskrit": "इन्द्रनील-मणि-न्यस्त-पाद- पद्म-शुभा शुचि कार्त्तिकी पौर्णमासी अमावस्या भयापहा",
+      "transliteration": "indranīla-maṇi-nyasta-pāda- padma-śubhā śuci kārttikī paurṇamāsī amāvasyā bhayāpahā",
+      "num": "Śloka 65"
+    },
+    {
+      "sanskrit": "गोविन्द-राज-गृहिनी गोविन्द-गण-पूजिता वैकुण्ठ-नाथ-गृहिणी वैकुण्ठ-परमालया",
+      "transliteration": "govinda-rāja-gṛhinī govinda-gaṇa-pūjitā vaikuṇṭha-nātha-gṛhiṇī vaikuṇṭha-paramālayā",
+      "num": "Śloka 66"
+    },
+    {
+      "sanskrit": "वैकुण्ठ-देव- देवाढ्या वैकुण्ठ-सुन्दरी महालसा वेदवती साध्वी पति- व्रता सीता",
+      "transliteration": "vaikuṇṭha-deva- devāḍhyā vaikuṇṭha-sundarī mahālasā vedavatī sādhvī pati- vratā sītā",
+      "num": "Śloka 67"
+    },
+    {
+      "sanskrit": "अन्न-पूर्णा सदानन्द-रूपा कैवल्य-सुन्दरी कैवल्य-दायिनी श्रेष्ठा गोपीनाथ- मनोहरा",
+      "transliteration": "anna-pūrṇā sadānanda-rūpā kaivalya-sundarī kaivalya-dāyinī śreṣṭhā gopīnātha- manoharā",
+      "num": "Śloka 68"
+    },
+    {
+      "sanskrit": "गोपीनाथेश्वरी चण्डी नायिका-नयनान्विता नायिका नायक-प्रीता नायकानन्द-रूपिणी",
+      "transliteration": "gopīnātheśvarī caṇḍī nāyikā-nayanānvitā nāyikā nāyaka-prītā nāyakānanda-rūpiṇī",
+      "num": "Śloka 69"
+    },
+    {
+      "sanskrit": "जगद्-अम्बिका गोपाल-पालिका माया जायानन्दप्रदा",
+      "transliteration": "jagad-ambikā gopāla-pālikā māyā jāyānandapradā",
+      "num": "Śloka 70"
+    },
+    {
+      "sanskrit": "यौवनानन्दा गोप-सुन्दरी गोप-माता जानकी जनकानन्द-कारिणी",
+      "transliteration": "yauvanānandā gopa-sundarī gopa-mātā jānakī janakānanda-kāriṇī",
+      "num": "Śloka 71"
+    },
+    {
+      "sanskrit": "कैलास-वासिनी रम्भा वैराग्याकुल-दीपिका कमला-कान्त-गृहिनी कमला कमलालया",
+      "transliteration": "kailāsa-vāsinī rambhā vairāgyākula-dīpikā kamalā-kānta-gṛhinī kamalā kamalālayā",
+      "num": "Śloka 72"
+    },
+    {
+      "sanskrit": "त्रैलोक्य-माता जगताम् अधिष्ठात्री प्रिया अम्बिका हरानन्द-प्रदायिनी",
+      "transliteration": "trailokya-mātā jagatām adhiṣṭhātrī priyā ambikā harānanda-pradāyinī",
+      "num": "Śloka 73"
+    },
+    {
+      "sanskrit": "हर-पत्नी हर-प्रीता हर-तोशण-तत्परा हरेश्वरी रामेश्वरी",
+      "transliteration": "hara-patnī hara-prītā hara-tośaṇa-tatparā hareśvarī rāmeśvarī",
+      "num": "Śloka 74"
+    },
+    {
+      "sanskrit": "श्यामला चित्र-लेखा भुवन-मोहिनी गोप-राज्य-प्रदा शुभा",
+      "transliteration": "śyāmalā citra-lekhā bhuvana-mohinī gopa-rājya-pradā śubhā",
+      "num": "Śloka 75"
+    },
+    {
+      "sanskrit": "अङ्गावपूर्णा माहेयी मत्स्य-राज-सुता सती कौमारी नारसिंही वाराही नव-दुर्गिका",
+      "transliteration": "aṅgāvapūrṇā māheyī matsya-rāja-sutā satī kaumārī nārasiṁhī vārāhī nava-durgikā",
+      "num": "Śloka 76"
+    },
+    {
+      "sanskrit": "नारी भुवन-सुन्दरी दक्ष-यज्ञ- हरा सु-लोचना",
+      "transliteration": "nārī bhuvana-sundarī dakṣa-yajña- harā su-locanā",
+      "num": "Śloka 77"
+    },
+    {
+      "sanskrit": "रति-रूपा रति-श्रेष्ठा रति लक्ष्मण- गेह-स्था विरजा भुवनेश्वरी",
+      "transliteration": "rati-rūpā rati-śreṣṭhā rati lakṣmaṇa- geha-sthā virajā bhuvaneśvarī",
+      "num": "Śloka 78"
+    },
+    {
+      "sanskrit": "शङ्खास्पदा हरेर् जाया जामातृ-कुल-वन्दिता बकुला बकुलामोद-धारिणी यमुना जया",
+      "transliteration": "śaṅkhāspadā harer jāyā jāmātṛ-kula-vanditā bakulā bakulāmoda-dhāriṇī yamunā jayā",
+      "num": "Śloka 79"
+    },
+    {
+      "sanskrit": "विजया जय-पत्नी यमलार्जुन-भञ्जिनी वक्रेश्वरी वक्र-रूपा वक्र-वीक्षण-वीक्षिता",
+      "transliteration": "vijayā jaya-patnī yamalārjuna-bhañjinī vakreśvarī vakra-rūpā vakra-vīkṣaṇa-vīkṣitā",
+      "num": "Śloka 80"
+    },
+    {
+      "sanskrit": "अपराजिता जगन्नाथा जगन्नाथेश्वरी यति खेचरी खेचर-सुता खेचरत्व-प्रदायिनी",
+      "transliteration": "aparājitā jagannāthā jagannātheśvarī yati khecarī khecara-sutā khecaratva-pradāyinī",
+      "num": "Śloka 81"
+    },
+    {
+      "sanskrit": "विष्णु-वक्षः-स्थल-स्था विष्णु-भावन-तत्परा चन्द्र- कोटि-सुगात्री चन्द्रानन-मनोहरी",
+      "transliteration": "viṣṇu-vakṣaḥ-sthala-sthā viṣṇu-bhāvana-tatparā candra- koṭi-sugātrī candrānana-manoharī",
+      "num": "Śloka 82"
+    },
+    {
+      "sanskrit": "सेवा-सेव्या शिवा क्षेमा क्षेम-कारी वधू यादवेन्द्र-वधू सेव्या शिव-भक्ता शिवान्विता",
+      "transliteration": "sevā-sevyā śivā kṣemā kṣema-kārī vadhū yādavendra-vadhū sevyā śiva-bhaktā śivānvitā",
+      "num": "Śloka 83"
+    },
+    {
+      "sanskrit": "केवला निष्फला सूक्ष्मा महा-भीमा अभयप्रदा जीमूत-रूपा जैमूती जितामित्र-प्रमोदिनी",
+      "transliteration": "kevalā niṣphalā sūkṣmā mahā-bhīmā abhayapradā jīmūta-rūpā jaimūtī jitāmitra-pramodinī",
+      "num": "Śloka 84"
+    },
+    {
+      "sanskrit": "गोपाल-वनिता नन्दा कुलजा इन्द्र-निवासिनी जयन्ती यमुनाङ्गी यमुना- तोष-कारिनी",
+      "transliteration": "gopāla-vanitā nandā kulajā indra-nivāsinī jayantī yamunāṅgī yamunā- toṣa-kārinī",
+      "num": "Śloka 85"
+    },
+    {
+      "sanskrit": "कलि- कल्मष-रूपा नित्यानन्द-करी कृपा",
+      "transliteration": "kali- kalmaṣa-rūpā nityānanda-karī kṛpā",
+      "num": "Śloka 86"
+    },
+    {
+      "sanskrit": "कृपावती कुलवती कैलासाचल-वासिनी गोविन्द-प्रिय-कारिणी",
+      "transliteration": "kṛpāvatī kulavatī kailāsācala-vāsinī govinda-priya-kāriṇī",
+      "num": "Śloka 87"
+    },
+    {
+      "sanskrit": "नगेन्द्र-कन्या योगेशी योगिनी योग-रूपिणी योग-सिद्धा सिद्ध-रूपा सिद्ध-क्षेत्र-निवासिनी",
+      "transliteration": "nagendra-kanyā yogeśī yoginī yoga-rūpiṇī yoga-siddhā siddha-rūpā siddha-kṣetra-nivāsinī",
+      "num": "Śloka 88"
+    },
+    {
+      "sanskrit": "क्षेत्राधिष्ठातृ-रूपा क्षेत्रातीता कुल-प्रदा",
+      "transliteration": "kṣetrādhiṣṭhātṛ-rūpā kṣetrātītā kula-pradā",
+      "num": "Śloka 89"
+    },
+    {
+      "sanskrit": "रास-क्रीडा-करी रास- वासिनी रास-सुन्दरी",
+      "transliteration": "rāsa-krīḍā-karī rāsa- vāsinī rāsa-sundarī",
+      "num": "Śloka 90"
+    },
+    {
+      "sanskrit": "गोकुलान्वित-देहा गोकुलत्व-प्रदायिनी लवङ्ग-नाम्नी नारङ्गी नारङ्ग- कुल-मण्डना",
+      "transliteration": "gokulānvita-dehā gokulatva-pradāyinī lavaṅga-nāmnī nāraṅgī nāraṅga- kula-maṇḍanā",
+      "num": "Śloka 91"
+    },
+    {
+      "sanskrit": "एला-लवङ्ग- कर्पूर-मुख-वास-मुखान्विता मुख्या मुख्य-प्रदा मुख्य-रूपा मुख्य-निवासिनी",
+      "transliteration": "elā-lavaṅga- karpūra-mukha-vāsa-mukhānvitā mukhyā mukhya-pradā mukhya-rūpā mukhya-nivāsinī",
+      "num": "Śloka 92"
+    },
+    {
+      "sanskrit": "नारायणी गोकर्णा कर्णा नाग-कर्णिका",
+      "transliteration": "nārāyaṇī gokarṇā karṇā nāga-karṇikā",
+      "num": "Śloka 93"
+    },
+    {
+      "sanskrit": "सर्पिणी कौलिनी क्षेत्र-वासिनी जगद्-अन्वया जटिला कुटिला नीलाम्बरधरा",
+      "transliteration": "sarpiṇī kaulinī kṣetra-vāsinī jagad-anvayā jaṭilā kuṭilā nīlāmbaradharā",
+      "num": "Śloka 94"
+    },
+    {
+      "sanskrit": "नीलाम्बर-विधात्री नीलकण्ठ-प्रिया कृष्ण-भोग्या भगेश्वरी",
+      "transliteration": "nīlāmbara-vidhātrī nīlakaṇṭha-priyā kṛṣṇa-bhogyā bhageśvarī",
+      "num": "Śloka 95"
+    },
+    {
+      "sanskrit": "बलेश्वरी बलाराध्या कान्त-नितम्बिनी नितम्बिनी युवती कृष्ण-पीवरी",
+      "transliteration": "baleśvarī balārādhyā kānta-nitambinī nitambinī yuvatī kṛṣṇa-pīvarī",
+      "num": "Śloka 96"
+    },
+    {
+      "sanskrit": "विभावरी वेत्रवती सङ्कटा कुटिलालका नारायण-प्रिया शलिला सृक्कणी-परिमोहिता",
+      "transliteration": "vibhāvarī vetravatī saṅkaṭā kuṭilālakā nārāyaṇa-priyā śalilā sṛkkaṇī-parimohitā",
+      "num": "Śloka 97"
+    },
+    {
+      "sanskrit": "दृक्-पात-मोहिता प्रातर्-आशिनी नवनीतिका नवीना नव-नारी च नारङ्ग-फल-शोभिता",
+      "transliteration": "dṛk-pāta-mohitā prātar-āśinī navanītikā navīnā nava-nārī ca nāraṅga-phala-śobhitā",
+      "num": "Śloka 98"
+    },
+    {
+      "sanskrit": "हैमी हेम-मुखी चन्द्र-मुखी शशि-सु-शोभना अर्ध-चन्द्र-धरा चन्द्र-वल्लभा रोहिणी तमि",
+      "transliteration": "haimī hema-mukhī candra-mukhī śaśi-su-śobhanā ardha-candra-dharā candra-vallabhā rohiṇī tami",
+      "num": "Śloka 99"
+    },
+    {
+      "sanskrit": "तिमिङ्ग्ल- कुलामोद-मत्स्य-रूपाङ्ग-हारिणी कारणी सर्व-भूतानां कार्यातीता किशोरिणी",
+      "transliteration": "timiṅgla- kulāmoda-matsya-rūpāṅga-hāriṇī kāraṇī sarva-bhūtānāṁ kāryātītā kiśoriṇī",
+      "num": "Śloka 100"
+    },
+    {
+      "sanskrit": "किशोर-वल्लभा केश- कारिका काम-कारिका कामेश्वरी काम-कला कालिन्दी-कूल-दीपिका",
+      "transliteration": "kiśora-vallabhā keśa- kārikā kāma-kārikā kāmeśvarī kāma-kalā kālindī-kūla-dīpikā",
+      "num": "Śloka 101"
+    },
+    {
+      "sanskrit": "कादम्बरी-पान-परा कुसुमामोद-धारिणी",
+      "transliteration": "kādambarī-pāna-parā kusumāmoda-dhāriṇī",
+      "num": "Śloka 102"
+    },
+    {
+      "sanskrit": "कुमुदा कुमुदानन्दा कृष्णेशी काम- वल्लभा तर्काली वैजयन्ती निम्ब-दाडिम-रूपिणी",
+      "transliteration": "kumudā kumudānandā kṛṣṇeśī kāma- vallabhā tarkālī vaijayantī nimba-dāḍima-rūpiṇī",
+      "num": "Śloka 103"
+    },
+    {
+      "sanskrit": "बिल्व-वृक्ष-प्रिया कृष्णाम्बरा बिल्वोपम-स्तनी बिल्व-वृक्ष- निवासिनी",
+      "transliteration": "bilva-vṛkṣa-priyā kṛṣṇāmbarā bilvopama-stanī bilva-vṛkṣa- nivāsinī",
+      "num": "Śloka 104"
+    },
+    {
+      "sanskrit": "तुलसी-तोषिका तैतिलानन्द-परितोषिका",
+      "transliteration": "tulasī-toṣikā taitilānanda-paritoṣikā",
+      "num": "Śloka 105"
+    },
+    {
+      "sanskrit": "अनङ्ग-मोहिनी पञ्च-शक्ति-स्वरूपा शैशवानन्द-कारिनी",
+      "transliteration": "anaṅga-mohinī pañca-śakti-svarūpā śaiśavānanda-kārinī",
+      "num": "Śloka 106"
+    },
+    {
+      "sanskrit": "गजेन्द्र-गामिनी श्याम-लता अनङ्ग-लता योषित्-शक्ति-स्वरूपा योषिद्- आनन्द-कारिणी",
+      "transliteration": "gajendra-gāminī śyāma-latā anaṅga-latā yoṣit-śakti-svarūpā yoṣid- ānanda-kāriṇī",
+      "num": "Śloka 107"
+    },
+    {
+      "sanskrit": "प्रेम-प्रिया प्रेम-रूपा प्रेमानन्द-तरङ्गिणी प्रेम-शक्तिमयी",
+      "transliteration": "prema-priyā prema-rūpā premānanda-taraṅgiṇī prema-śaktimayī",
+      "num": "Śloka 108"
+    },
+    {
+      "sanskrit": "कृष्ण-प्रेमवती धन्या कृष्ण-प्रेम-तरङ्गिणी प्रेम-भक्ति-प्रदा प्रेमा प्रेमानन्द-तरङ्गिणी",
+      "transliteration": "kṛṣṇa-premavatī dhanyā kṛṣṇa-prema-taraṅgiṇī prema-bhakti-pradā premā premānanda-taraṅgiṇī",
+      "num": "Śloka 109"
+    },
+    {
+      "sanskrit": "प्रेम-क्रीडा-परीताङ्गी प्रेम-भक्ति-तरङ्गिणी प्रेमार्थ-दायिणी सर्वश्वेता नित्य-तरङ्गिणी",
+      "transliteration": "prema-krīḍā-parītāṅgī prema-bhakti-taraṅgiṇī premārtha-dāyiṇī sarvaśvetā nitya-taraṅgiṇī",
+      "num": "Śloka 110"
+    },
+    {
+      "sanskrit": "हाव-भावान्विता रौद्रा रुद्रानन्द-प्रकाशिनी कपिला शृङ्खला केश-पाश- सम्बन्धिनी घटी",
+      "transliteration": "hāva-bhāvānvitā raudrā rudrānanda-prakāśinī kapilā śṛṅkhalā keśa-pāśa- sambandhinī ghaṭī",
+      "num": "Śloka 111"
+    },
+    {
+      "sanskrit": "कुटीर-वासिनी धूम्रा धूम्र-केशा जलोदरी ब्रह्माण्ड-गोचरा ब्रह्म-रूपिणी भाव-भाविनी",
+      "transliteration": "kuṭīra-vāsinī dhūmrā dhūmra-keśā jalodarī brahmāṇḍa-gocarā brahma-rūpiṇī bhāva-bhāvinī",
+      "num": "Śloka 112"
+    },
+    {
+      "sanskrit": "संसार-नाशिनी शैवा शैवलानन्द-दायिनी शिशिरा हेम-रागाड्ब्या मेघ-रूपा अति-सुन्दरी",
+      "transliteration": "saṁsāra-nāśinī śaivā śaivalānanda-dāyinī śiśirā hema-rāgāḍbyā megha-rūpā ati-sundarī",
+      "num": "Śloka 113"
+    },
+    {
+      "sanskrit": "मनोरमा वेद-वादिनी सुसेविनी",
+      "transliteration": "manoramā veda-vādinī susevinī",
+      "num": "Śloka 114"
+    },
+    {
+      "sanskrit": "किशोर-सङ्ग-सम्सर्गा गौर-चन्द्रानना कला कलाधिनाथ-वदना कलानाथाधिरोहिणी",
+      "transliteration": "kiśora-saṅga-samsargā gaura-candrānanā kalā kalādhinātha-vadanā kalānāthādhirohiṇī",
+      "num": "Śloka 115"
+    },
+    {
+      "sanskrit": "विराग-कुशला हेम-पिङ्गला हेम-मण्डना भाण्डीर-तालवन-गा कैवर्ती पीवरी शुकी",
+      "transliteration": "virāga-kuśalā hema-piṅgalā hema-maṇḍanā bhāṇḍīra-tālavana-gā kaivartī pīvarī śukī",
+      "num": "Śloka 116"
+    },
+    {
+      "sanskrit": "शुकदेव- गुणातीता शुकदेव-प्रिया सखी विकलोत्कर्षिणी कोषा कौषेयाम्बर-धारिणी",
+      "transliteration": "śukadeva- guṇātītā śukadeva-priyā sakhī vikalotkarṣiṇī koṣā kauṣeyāmbara-dhāriṇī",
+      "num": "Śloka 117"
+    },
+    {
+      "sanskrit": "जगद्-उत्पत्ति-कारिका सृष्टि-स्थिति-करी",
+      "transliteration": "jagad-utpatti-kārikā sṛṣṭi-sthiti-karī",
+      "num": "Śloka 118"
+    },
+    {
+      "sanskrit": "केश-शैवल-धात्री चन्द्र-गात्री सु-कोमला पद्माङ्गराग-सम्रागा विन्ध्याद्रि- परिवासिणी",
+      "transliteration": "keśa-śaivala-dhātrī candra-gātrī su-komalā padmāṅgarāga-samrāgā vindhyādri- parivāsiṇī",
+      "num": "Śloka 119"
+    },
+    {
+      "sanskrit": "विन्ध्यालया श्याम-सखी सखी संसार-रागिणी भूता भविष्या भव्या भव्य-गात्रा भवातिगा",
+      "transliteration": "vindhyālayā śyāma-sakhī sakhī saṁsāra-rāgiṇī bhūtā bhaviṣyā bhavyā bhavya-gātrā bhavātigā",
+      "num": "Śloka 120"
+    },
+    {
+      "sanskrit": "भव-नाशान्त-कारिणी आकाश-रूपा सु-वेशिनी",
+      "transliteration": "bhava-nāśānta-kāriṇī ākāśa-rūpā su-veśinī",
+      "num": "Śloka 121"
+    },
+    {
+      "sanskrit": "कैवल्य-पथ-दा शुभा मुक्ति-हेतुर् मुक्ति-हेतु-लङ्घिनी लङ्घन-क्षमा",
+      "transliteration": "kaivalya-patha-dā śubhā mukti-hetur mukti-hetu-laṅghinī laṅghana-kṣamā",
+      "num": "Śloka 122"
+    },
+    {
+      "sanskrit": "विशाल-नेत्रा रति",
+      "transliteration": "viśāla-netrā rati",
+      "num": "Śloka 123"
+    },
+    {
+      "sanskrit": "भक्त्य्- अतीता भक्त-गति भक्तिका शिव-भक्ति-दा शिव-शक्ति-स्वरूपा शिवार्धाङ्ग-विहारिणी",
+      "transliteration": "bhakty- atītā bhakta-gati bhaktikā śiva-bhakti-dā śiva-śakti-svarūpā śivārdhāṅga-vihāriṇī",
+      "num": "Śloka 124"
+    },
+    {
+      "sanskrit": "शिरीष-कुसुमामोदा शिरीष-कुसुमोज्ज्वला शिरीष-मृध्वी शैरीषि शिरीष-कुसुमाकृति",
+      "transliteration": "śirīṣa-kusumāmodā śirīṣa-kusumojjvalā śirīṣa-mṛdhvī śairīṣi śirīṣa-kusumākṛti",
+      "num": "Śloka 125"
+    },
+    {
+      "sanskrit": "वामाङ्ग-हारिणी विष्णोः शिव-भक्ति-सुखान्विता विजिता विजितामोदा गगना गण-तोषिता",
+      "transliteration": "vāmāṅga-hāriṇī viṣṇoḥ śiva-bhakti-sukhānvitā vijitā vijitāmodā gaganā gaṇa-toṣitā",
+      "num": "Śloka 126"
+    },
+    {
+      "sanskrit": "हयास्या हेरम्ब-सुता गण-माता सुखेश्वरी सेवितेप्सित-सर्वदा",
+      "transliteration": "hayāsyā heramba-sutā gaṇa-mātā sukheśvarī sevitepsita-sarvadā",
+      "num": "Śloka 127"
+    },
+    {
+      "sanskrit": "सर्वज्ञत्व-विधात्री कुल- क्षेत्र-निवासिनी लवङ्गा पाण्डव-सखी सखी-मध्य-निवासिनी",
+      "transliteration": "sarvajñatva-vidhātrī kula- kṣetra-nivāsinī lavaṅgā pāṇḍava-sakhī sakhī-madhya-nivāsinī",
+      "num": "Śloka 128"
+    },
+    {
+      "sanskrit": "ग्राम्या गीता गया गम्या गमनातीत-निर्भरा सर्वाङ्ग-सुन्दरी",
+      "transliteration": "grāmyā gītā gayā gamyā gamanātīta-nirbharā sarvāṅga-sundarī",
+      "num": "Śloka 129"
+    },
+    {
+      "sanskrit": "गङ्गेरिता पूत- गात्रा पवित्र-कुल-दीपिका पवित्र-गुण-शीलाढ्या पवित्रानन्द-दायिनी",
+      "transliteration": "gaṅgeritā pūta- gātrā pavitra-kula-dīpikā pavitra-guṇa-śīlāḍhyā pavitrānanda-dāyinī",
+      "num": "Śloka 130"
+    },
+    {
+      "sanskrit": "पवित्र-गुण-सीमाढ्या पवित्र-कुल-दिपनी कम्पमाना कंस-हरा विन्ध्याचल-निवासिनी",
+      "transliteration": "pavitra-guṇa-sīmāḍhyā pavitra-kula-dipanī kampamānā kaṁsa-harā vindhyācala-nivāsinī",
+      "num": "Śloka 131"
+    },
+    {
+      "sanskrit": "गोवर्धनेश्वरी गोवर्धन-हास्या गगनेशी गजी",
+      "transliteration": "govardhaneśvarī govardhana-hāsyā gaganeśī gajī",
+      "num": "Śloka 132"
+    },
+    {
+      "sanskrit": "हरिणी हरिणी हार-धारिणी कनकाकृति विद्युत्-प्रभा विप्र-माता गोप-माता गयेश्वरी",
+      "transliteration": "hariṇī hariṇī hāra-dhāriṇī kanakākṛti vidyut-prabhā vipra-mātā gopa-mātā gayeśvarī",
+      "num": "Śloka 133"
+    },
+    {
+      "sanskrit": "गवि-वासिनी गति-ज्ञा गीत-कुशला दनुजेन्द्र-निवारिणी",
+      "transliteration": "gavi-vāsinī gati-jñā gīta-kuśalā danujendra-nivāriṇī",
+      "num": "Śloka 134"
+    },
+    {
+      "sanskrit": "निर्वाण-दात्री नैर्वाणी हेतु-युक्ता गयोत्तरा पर्वताधिनिवासा निवास- कुशला",
+      "transliteration": "nirvāṇa-dātrī nairvāṇī hetu-yuktā gayottarā parvatādhinivāsā nivāsa- kuśalā",
+      "num": "Śloka 135"
+    },
+    {
+      "sanskrit": "सन्न्यास-धर्म-कुशला सन्न्यासीस् (सन्न्यासेशी शरन्-मुखि शरच्-चन्द्र-मुखी श्याम-हारा क्षेत्र-निवासिनी",
+      "transliteration": "sannyāsa-dharma-kuśalā sannyāsīs (sannyāseśī śaran-mukhi śarac-candra-mukhī śyāma-hārā kṣetra-nivāsinī",
+      "num": "Śloka 136"
+    },
+    {
+      "sanskrit": "वसन्त-राग-सम्रागा वसन्त-वसनाकृति चतुर्-भुजा शड्-भुजा द्वि- भुजा गौर-विग्रहा",
+      "transliteration": "vasanta-rāga-samrāgā vasanta-vasanākṛti catur-bhujā śaḍ-bhujā dvi- bhujā gaura-vigrahā",
+      "num": "Śloka 137"
+    },
+    {
+      "sanskrit": "सहस्रास्या विहास्या मुद्रास्या मद-दायिनी अपावृता",
+      "transliteration": "sahasrāsyā vihāsyā mudrāsyā mada-dāyinī apāvṛtā",
+      "num": "Śloka 138"
+    },
+    {
+      "sanskrit": "कृष्ण-तोशण-तत्-परा भक्त-फल-प्रदा",
+      "transliteration": "kṛṣṇa-tośaṇa-tat-parā bhakta-phala-pradā",
+      "num": "Śloka 139"
+    },
+    {
+      "sanskrit": "हरि-भक्ति-प्रदायिनी चैतन्य-प्रिया",
+      "transliteration": "hari-bhakti-pradāyinī caitanya-priyā",
+      "num": "Śloka 140"
+    },
+    {
+      "sanskrit": "उग्र-रूपा शिव-क्रोडा कृष्ण-क्रोडा जलोदरी महोदरी महा-दुर्ग-कान्तार- सुस्थ-वासिणी",
+      "transliteration": "ugra-rūpā śiva-kroḍā kṛṣṇa-kroḍā jalodarī mahodarī mahā-durga-kāntāra- sustha-vāsiṇī",
+      "num": "Śloka 141"
+    },
+    {
+      "sanskrit": "चन्द्र-प्रेम-तरङ्गिणी समुद्र-मथनोद्भूता समुद्र-जल-वासिनी",
+      "transliteration": "candra-prema-taraṅgiṇī samudra-mathanodbhūtā samudra-jala-vāsinī",
+      "num": "Śloka 142"
+    },
+    {
+      "sanskrit": "समुद्रामृत-रुपा समुद्र-जल-वासिका केश-पाश-रता निद्रा क्षुधा प्रेम-तरङ्गिका",
+      "transliteration": "samudrāmṛta-rupā samudra-jala-vāsikā keśa-pāśa-ratā nidrā kṣudhā prema-taraṅgikā",
+      "num": "Śloka 143"
+    },
+    {
+      "sanskrit": "नागरा नागरि-रागा नागरानन्द-कारिणी",
+      "transliteration": "nāgarā nāgari-rāgā nāgarānanda-kāriṇī",
+      "num": "Śloka 144"
+    },
+    {
+      "sanskrit": "नागरालिङ्गन-परा नागराङ्गन-मङ्गला उच्च-नीचा हैमवती प्रिया कृष्ण-तरङ्ग-दा",
+      "transliteration": "nāgarāliṅgana-parā nāgarāṅgana-maṅgalā ucca-nīcā haimavatī priyā kṛṣṇa-taraṅga-dā",
+      "num": "Śloka 145"
+    },
+    {
+      "sanskrit": "प्रेमालिङ्गन-सिद्धाङ्गी सिद्धा साध्य-विलासिका मङ्गलामोद-जननी मेखलामोद-धारिणी",
+      "transliteration": "premāliṅgana-siddhāṅgī siddhā sādhya-vilāsikā maṅgalāmoda-jananī mekhalāmoda-dhāriṇī",
+      "num": "Śloka 146"
+    },
+    {
+      "sanskrit": "रत्न-मञ्जीर-भूषाङ्गी रत्न-भूषण-भूषणा जम्बाल-मालिका कृष्ण-प्राणा प्राण-विमोचना",
+      "transliteration": "ratna-mañjīra-bhūṣāṅgī ratna-bhūṣaṇa-bhūṣaṇā jambāla-mālikā kṛṣṇa-prāṇā prāṇa-vimocanā",
+      "num": "Śloka 147"
+    },
+    {
+      "sanskrit": "सेवकानन्द-दायिका विचित्र-मणि-भूषणा",
+      "transliteration": "sevakānanda-dāyikā vicitra-maṇi-bhūṣaṇā",
+      "num": "Śloka 148"
+    },
+    {
+      "sanskrit": "राधा-रमण-कान्ता राध्या राधन-रूपिणी कैलास-वासिनी कृष्ण-प्राण-सर्वस्व-दायिनी",
+      "transliteration": "rādhā-ramaṇa-kāntā rādhyā rādhana-rūpiṇī kailāsa-vāsinī kṛṣṇa-prāṇa-sarvasva-dāyinī",
+      "num": "Śloka 149"
+    },
+    {
+      "sanskrit": "कृष्णावतार-निरता कृष्ण-भक्त-फलार्थिनी याचकायाचकानन्द-कारिणी याचकोज्ज्वला",
+      "transliteration": "kṛṣṇāvatāra-niratā kṛṣṇa-bhakta-phalārthinī yācakāyācakānanda-kāriṇī yācakojjvalā",
+      "num": "Śloka 150"
+    },
+    {
+      "sanskrit": "हरि-भूषण- भुषाढ्या आनन्द-युक्ता अर्द्र- पाद-गा है-है-ताल-धरा थै-थै-शब्द-शक्ति-प्रकाशिनी",
+      "transliteration": "hari-bhūṣaṇa- bhuṣāḍhyā ānanda-yuktā ardra- pāda-gā hai-hai-tāla-dharā thai-thai-śabda-śakti-prakāśinī",
+      "num": "Śloka 151"
+    },
+    {
+      "sanskrit": "जगद्-आनन्द-कर्त्री सान्द्रानन्द-विशारदा",
+      "transliteration": "jagad-ānanda-kartrī sāndrānanda-viśāradā",
+      "num": "Śloka 152"
+    },
+    {
+      "sanskrit": "पण्डिता पण्डित-गुणा पण्डितानन्द-कारिणी परिपालन-कर्त्री स्थिति-विनोदिनी",
+      "transliteration": "paṇḍitā paṇḍita-guṇā paṇḍitānanda-kāriṇī paripālana-kartrī sthiti-vinodinī",
+      "num": "Śloka 153"
+    },
+    {
+      "sanskrit": "सम्हार-शब्दाढ्या विद्वज्-जन-मनोहरा विदुषां प्रीति-जननी विद्वत्-प्रेम-विवर्धिनी",
+      "transliteration": "samhāra-śabdāḍhyā vidvaj-jana-manoharā viduṣāṁ prīti-jananī vidvat-prema-vivardhinī",
+      "num": "Śloka 154"
+    },
+    {
+      "sanskrit": "नादेशी नाद-रूपा नाद-बिन्दु-विधारिणी शून्य-स्थान-स्थिता शून्य- रूप-पादप-वासिनी",
+      "transliteration": "nādeśī nāda-rūpā nāda-bindu-vidhāriṇī śūnya-sthāna-sthitā śūnya- rūpa-pādapa-vāsinī",
+      "num": "Śloka 155"
+    },
+    {
+      "sanskrit": "कार्त्तिक-व्रत-कर्त्री वसना-हारिणी शिला-तल-निवासिनी",
+      "transliteration": "kārttika-vrata-kartrī vasanā-hāriṇī śilā-tala-nivāsinī",
+      "num": "Śloka 156"
+    },
+    {
+      "sanskrit": "क्षुद्र-कीटाङ्ग- सम्सर्गा सङ्ग-दोष- विनाशिनी",
+      "transliteration": "kṣudra-kīṭāṅga- samsargā saṅga-doṣa- vināśinī",
+      "num": "Śloka 157"
+    },
+    {
+      "sanskrit": "कन्दर्प-कोटि-जननी काम-बीज-प्रदायिनी",
+      "transliteration": "kandarpa-koṭi-jananī kāma-bīja-pradāyinī",
+      "num": "Śloka 158"
+    },
+    {
+      "sanskrit": "अणिमाद्य्-अष्ट-सिद्धि-दा यामिनी",
+      "transliteration": "aṇimādy-aṣṭa-siddhi-dā yāminī",
+      "num": "Śloka 159"
+    },
+    {
+      "sanskrit": "याग-योग-हरा भुक्ति-मुक्ति-दात्री हिरण्य-दा कपाल-मालिनी देवी धाम-रूपिणी अपूर्व-दा",
+      "transliteration": "yāga-yoga-harā bhukti-mukti-dātrī hiraṇya-dā kapāla-mālinī devī dhāma-rūpiṇī apūrva-dā",
+      "num": "Śloka 160"
+    },
+    {
+      "sanskrit": "कृपान्विता गुणा गौण्या गुणातीत-फल-प्रदा कुष्माण्ड-भूत-वेताल-नाशिनी शरदान्विता",
+      "transliteration": "kṛpānvitā guṇā gauṇyā guṇātīta-phala-pradā kuṣmāṇḍa-bhūta-vetāla-nāśinī śaradānvitā",
+      "num": "Śloka 161"
+    },
+    {
+      "sanskrit": "सीतला शवला हेला लीला लावण्य- मङ्गला विद्यार्थिनी विद्यमाना",
+      "transliteration": "sītalā śavalā helā līlā lāvaṇya- maṅgalā vidyārthinī vidyamānā",
+      "num": "Śloka 162"
+    },
+    {
+      "sanskrit": "आन्वीक्षिकी शास्त्र-रूपा नाग-माता क्रीडा- कौतुक-रूपिणी",
+      "transliteration": "ānvīkṣikī śāstra-rūpā nāga-mātā krīḍā- kautuka-rūpiṇī",
+      "num": "Śloka 163"
+    },
+    {
+      "sanskrit": "हरि-भावन-शीला हरि-तोषण-तत्-परा हरि-प्राणा शिवान्विता",
+      "transliteration": "hari-bhāvana-śīlā hari-toṣaṇa-tat-parā hari-prāṇā śivānvitā",
+      "num": "Śloka 164"
+    },
+    {
+      "sanskrit": "नरेश्वरी नरातीता नर-सेव्या नराङ्गना",
+      "transliteration": "nareśvarī narātītā nara-sevyā narāṅganā",
+      "num": "Śloka 165"
+    },
+    {
+      "sanskrit": "यशोदानन्दन-प्राण-वल्लभा हरि-वल्लभा यशोदानन्दनारम्या यशोदानन्दनेश्वरी",
+      "transliteration": "yaśodānandana-prāṇa-vallabhā hari-vallabhā yaśodānandanāramyā yaśodānandaneśvarī",
+      "num": "Śloka 166"
+    },
+    {
+      "sanskrit": "यशोदानन्दनाक्रिडा यशोदा-क्रोड-वासिनी यशोदानन्दन-प्राणा यशोदानन्दनार्थदा",
+      "transliteration": "yaśodānandanākriḍā yaśodā-kroḍa-vāsinī yaśodānandana-prāṇā yaśodānandanārthadā",
+      "num": "Śloka 167"
+    },
+    {
+      "sanskrit": "वत्सला कौशला काला करुणार्णव-रूपिणी स्वर्ग-लक्ष्मी भूमि-लक्ष्मी द्रौपदी पाण्डव- प्रिया",
+      "transliteration": "vatsalā kauśalā kālā karuṇārṇava-rūpiṇī svarga-lakṣmī bhūmi-lakṣmī draupadī pāṇḍava- priyā",
+      "num": "Śloka 168"
+    },
+    {
+      "sanskrit": "अर्जुन-सखी भौमी भैमी भीम-कुलोद्वहा भुवना मोहना क्षीणा पानासक्त-तरा",
+      "transliteration": "arjuna-sakhī bhaumī bhaimī bhīma-kulodvahā bhuvanā mohanā kṣīṇā pānāsakta-tarā",
+      "num": "Śloka 169"
+    },
+    {
+      "sanskrit": "पानार्थिनी पान-पात्रा पान-पानन्द-दायिनी",
+      "transliteration": "pānārthinī pāna-pātrā pāna-pānanda-dāyinī",
+      "num": "Śloka 170"
+    },
+    {
+      "sanskrit": "दधि-भाण्डार्थिनी कृष्ण-क्रोधिनी नन्दनाङ्गना घृत-लिप्ता तक्र-युक्ता यमुना-पार-कौतुका",
+      "transliteration": "dadhi-bhāṇḍārthinī kṛṣṇa-krodhinī nandanāṅganā ghṛta-liptā takra-yuktā yamunā-pāra-kautukā",
+      "num": "Śloka 171"
+    },
+    {
+      "sanskrit": "विचित्र-कथका कृष्ण-हास्य-भाषण-तत्-परा गोपाङ्गनावेष्टिता कृष्ण-सङ्गार्थिनी",
+      "transliteration": "vicitra-kathakā kṛṣṇa-hāsya-bhāṣaṇa-tat-parā gopāṅganāveṣṭitā kṛṣṇa-saṅgārthinī",
+      "num": "Śloka 172"
+    },
+    {
+      "sanskrit": "रासासक्ता रास-रति आसवासक्त-वासना हारिणी आनन्दार्पित-चेतना",
+      "transliteration": "rāsāsaktā rāsa-rati āsavāsakta-vāsanā hāriṇī ānandārpita-cetanā",
+      "num": "Śloka 173"
+    },
+    {
+      "sanskrit": "दारु-हरिद्रिका सुबलस्य स्वसा कृष्ण-भार्या भाषाति-वेगिनी",
+      "transliteration": "dāru-haridrikā subalasya svasā kṛṣṇa-bhāryā bhāṣāti-veginī",
+      "num": "Śloka 174"
+    },
+    {
+      "sanskrit": "श्रीदामस्य शखी कैलासिनी केशिनी हरिद्-अम्बर-धारिणी",
+      "transliteration": "śrīdāmasya śakhī kailāsinī keśinī harid-ambara-dhāriṇī",
+      "num": "Śloka 175"
+    },
+    {
+      "sanskrit": "हरि-सान्निध्य-दात्री हरि-कौतुक-मङ्गला हरि-प्रदा हरि-द्वारा यमुना-जल-वासिनी",
+      "transliteration": "hari-sānnidhya-dātrī hari-kautuka-maṅgalā hari-pradā hari-dvārā yamunā-jala-vāsinī",
+      "num": "Śloka 176"
+    },
+    {
+      "sanskrit": "जैत्र-प्रदा जितार्थी आतप-रूपा रौद्र-रूपा यशो-ऽर्थिनी",
+      "transliteration": "jaitra-pradā jitārthī ātapa-rūpā raudra-rūpā yaśo-'rthinī",
+      "num": "Śloka 177"
+    },
+    {
+      "sanskrit": "कृष्णार्थिनी कृष्ण-कला कृष्णानन्द-विधायिनी कृष्णार्थ-वासना",
+      "transliteration": "kṛṣṇārthinī kṛṣṇa-kalā kṛṣṇānanda-vidhāyinī kṛṣṇārtha-vāsanā",
+      "num": "Śloka 178"
+    },
+    {
+      "sanskrit": "कृष्णार्थ-रहिता भक्ता भक्त-भुक्ति-शुभ-प्रदा श्री-कृष्ण-रहिता दीना विरहिणी हरेः",
+      "transliteration": "kṛṣṇārtha-rahitā bhaktā bhakta-bhukti-śubha-pradā śrī-kṛṣṇa-rahitā dīnā virahiṇī hareḥ",
+      "num": "Śloka 179"
+    },
+    {
+      "sanskrit": "मथुरा मथुरा-राज- गेह-भावन-भावना श्री-कृष्ण-भावनामोदा उन्माद-विधायिनी",
+      "transliteration": "mathurā mathurā-rāja- geha-bhāvana-bhāvanā śrī-kṛṣṇa-bhāvanāmodā unmāda-vidhāyinī",
+      "num": "Śloka 180"
+    },
+    {
+      "sanskrit": "कृष्णार्थ-व्याकुला कृष्णसार-चर्म-धरा शुभा अलकेश्वर-पूज्या कुवेरेश्वर-वल्लभा",
+      "transliteration": "kṛṣṇārtha-vyākulā kṛṣṇasāra-carma-dharā śubhā alakeśvara-pūjyā kuvereśvara-vallabhā",
+      "num": "Śloka 181"
+    },
+    {
+      "sanskrit": "धन-धान्य-विधात्री जाया काया प्रणवा प्रणवेशी प्रणवार्थ-स्वरूपिणी",
+      "transliteration": "dhana-dhānya-vidhātrī jāyā kāyā praṇavā praṇaveśī praṇavārtha-svarūpiṇī",
+      "num": "Śloka 182"
+    },
+    {
+      "sanskrit": "ब्रह्म-विष्णु- शिवार्धाङ्ग-हारिणी शैव-शिंसपा राक्षसी-नाशिनी भूत-प्रेत-प्राण- विनाशिनी",
+      "transliteration": "brahma-viṣṇu- śivārdhāṅga-hāriṇī śaiva-śiṁsapā rākṣasī-nāśinī bhūta-preta-prāṇa- vināśinī",
+      "num": "Śloka 183"
+    },
+    {
+      "sanskrit": "सकलेप्सित-दात्री च शची साध्वी अरुन्धती\nपति-व्रता पति-प्राणा पति-वाक्य-विनोदिनी\nअशेष-साधनी कल्प- वासिनी कल्प-रूपिणी",
+      "transliteration": "sakalepsita-dātrī ca śacī sādhvī arundhatī\npati-vratā pati-prāṇā pati-vākya-vinodinī\naśeṣa-sādhanī kalpa- vāsinī kalpa-rūpiṇī",
+      "num": "Śloka 184"
+    }
+  ]
+}

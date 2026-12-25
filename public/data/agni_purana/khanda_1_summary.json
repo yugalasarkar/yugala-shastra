@@ -1,0 +1,3841 @@
+{
+  "khanda": 1,
+  "khandaName": "प्रथमभागः — श्रीअग्निमहापुराणम्",
+  "khandaIast": "Prathamabhāga · Śrī Agni Mahāpurāṇam",
+  "chapters": 383,
+  "totalVerses": 11135,
+  "totalSyllables": 363326,
+  "totalGranthas": 11353.9,
+  "adhyayas": [
+    {
+      "adhyaya": 1,
+      "title": "प्रश्नो",
+      "sanskritTitle": "प्रश्नो",
+      "englishTitle": "Adhyāya 1",
+      "verseCount": 18,
+      "syllables": 630,
+      "granthas": 19.7,
+      "colophon": "इत्यादिमहापुराणे आग्नेये प्रश्नो नाम प्रथमोध्यायः ॥"
+    },
+    {
+      "adhyaya": 2,
+      "title": "मत्स्यावतारो",
+      "sanskritTitle": "मत्स्यावतारो",
+      "englishTitle": "Adhyāya 2",
+      "verseCount": 17,
+      "syllables": 547,
+      "granthas": 17.1,
+      "colophon": "इत्यादिमहापुराणे आग्नेये मत्स्यावतारो नाम द्वितीयो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 3,
+      "title": "कूर्मावतारो",
+      "sanskritTitle": "कूर्मावतारो",
+      "englishTitle": "Adhyāya 3",
+      "verseCount": 22,
+      "syllables": 733,
+      "granthas": 22.9,
+      "colophon": "इत्यादिमहापुराणे आग्नेये कूर्मावतारो नाम तृतीयो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 4,
+      "title": "वराहनृसिंहाद्यवतारो",
+      "sanskritTitle": "वराहनृसिंहाद्यवतारो",
+      "englishTitle": "Adhyāya 4",
+      "verseCount": 20,
+      "syllables": 655,
+      "granthas": 20.5,
+      "colophon": "इत्यादिमहापुराणे आग्नेये वराहनृसिंहाद्यवतारो नाम चतुर्थो ऽध्यायः"
+    },
+    {
+      "adhyaya": 5,
+      "title": "रामायणे बालकाण्डवर्णनं",
+      "sanskritTitle": "रामायणे बालकाण्डवर्णनं",
+      "englishTitle": "Adhyāya 5",
+      "verseCount": 14,
+      "syllables": 468,
+      "granthas": 14.6,
+      "colophon": "इत्यादिमहापुराणे आग्नेये रामायणे बालकाण्डवर्णनं नाम पञ्चमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 6,
+      "title": "रामायणे ऽयोध्याकाण्डवर्णनं",
+      "sanskritTitle": "रामायणे ऽयोध्याकाण्डवर्णनं",
+      "englishTitle": "Adhyāya 6",
+      "verseCount": 50,
+      "syllables": 1583,
+      "granthas": 49.5,
+      "colophon": "इत्यादिमहापुराणे आग्नेये रामायणे ऽयोध्याकाण्डवर्णनं नाम षष्ठो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 7,
+      "title": "रामायणे आरण्यककाण्डवर्णनं",
+      "sanskritTitle": "रामायणे आरण्यककाण्डवर्णनं",
+      "englishTitle": "Adhyāya 7",
+      "verseCount": 23,
+      "syllables": 717,
+      "granthas": 22.4,
+      "colophon": "इत्यादिमहापुराणे आग्नेये रामायणे आरण्यककाण्डवर्णनं नाम सप्तमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 8,
+      "title": "रामायाणे किष्किन्धाकाण्डवर्णनं",
+      "sanskritTitle": "रामायाणे किष्किन्धाकाण्डवर्णनं",
+      "englishTitle": "Adhyāya 8",
+      "verseCount": 16,
+      "syllables": 527,
+      "granthas": 16.5,
+      "colophon": "इत्यादिमहापुराणे आग्नेये रामायाणे किष्किन्धाकाण्डवर्णनं नाम अष्टमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 9,
+      "title": "रामायणे सुन्दरकाण्डवर्णनं",
+      "sanskritTitle": "रामायणे सुन्दरकाण्डवर्णनं",
+      "englishTitle": "Adhyāya 9",
+      "verseCount": 32,
+      "syllables": 991,
+      "granthas": 31.0,
+      "colophon": "इत्यादिमहापुराणे आग्नेये रामायणे सुन्दरकाण्डवर्णनं नाम नवमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 10,
+      "title": "रामायणे युद्धकाण्डवर्णनं",
+      "sanskritTitle": "रामायणे युद्धकाण्डवर्णनं",
+      "englishTitle": "Adhyāya 10",
+      "verseCount": 34,
+      "syllables": 1088,
+      "granthas": 34.0,
+      "colophon": "इत्यादिमहापुराणे आग्नेये रामायणे युद्धकाण्डवर्णनं नाम दशमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 11,
+      "title": "रामायणे उत्तरकाण्डवर्णनं",
+      "sanskritTitle": "रामायणे उत्तरकाण्डवर्णनं",
+      "englishTitle": "Adhyāya 11",
+      "verseCount": 13,
+      "syllables": 420,
+      "granthas": 13.1,
+      "colophon": "इत्यादिमहापुराणे आग्नेये रामायणे उत्तरकाण्डवर्णनं नाम एकादशो ऽध्यायः"
+    },
+    {
+      "adhyaya": 12,
+      "title": "हरिवंशवर्णनं",
+      "sanskritTitle": "हरिवंशवर्णनं",
+      "englishTitle": "Adhyāya 12",
+      "verseCount": 54,
+      "syllables": 1708,
+      "granthas": 53.4,
+      "colophon": "इत्यादिमहापुराणे आग्नेये हरिवंशवर्णनं नाम द्वादशो ऽध्यायः"
+    },
+    {
+      "adhyaya": 13,
+      "title": "आदिपर्वादिवर्णनं",
+      "sanskritTitle": "आदिपर्वादिवर्णनं",
+      "englishTitle": "Adhyāya 13",
+      "verseCount": 29,
+      "syllables": 943,
+      "granthas": 29.5,
+      "colophon": "इत्यादिमहापुराणे आग्नेये आदिपर्वादिवर्णनं नाम त्रयोदशो ऽध्यायः"
+    },
+    {
+      "adhyaya": 14,
+      "title": "महाभारतवर्णनं",
+      "sanskritTitle": "महाभारतवर्णनं",
+      "englishTitle": "Adhyāya 14",
+      "verseCount": 27,
+      "syllables": 879,
+      "granthas": 27.5,
+      "colophon": "इत्यादिमहापुराणे आग्नेये महाभारतवर्णनं नाम चतुर्दशो ऽध्यायः"
+    },
+    {
+      "adhyaya": 15,
+      "title": "महाभारतवर्णनं",
+      "sanskritTitle": "महाभारतवर्णनं",
+      "englishTitle": "Adhyāya 15",
+      "verseCount": 15,
+      "syllables": 462,
+      "granthas": 14.4,
+      "colophon": "इत्यादिमहापुराणे आग्नेये महाभारतवर्णनं नाम पञ्चदशो ऽध्यायः"
+    },
+    {
+      "adhyaya": 16,
+      "title": "बुद्धकल्क्यवतारवर्णनं",
+      "sanskritTitle": "बुद्धकल्क्यवतारवर्णनं",
+      "englishTitle": "Adhyāya 16",
+      "verseCount": 13,
+      "syllables": 446,
+      "granthas": 13.9,
+      "colophon": "इत्यादिमहापुराणे आग्नेये बुद्धकल्क्यवतारवर्णनं नाम षोडशो ऽध्यायः"
+    },
+    {
+      "adhyaya": 17,
+      "title": "जगत्सर्गवर्णनं",
+      "sanskritTitle": "जगत्सर्गवर्णनं",
+      "englishTitle": "Adhyāya 17",
+      "verseCount": 17,
+      "syllables": 543,
+      "granthas": 17.0,
+      "colophon": "इत्यादिमहापुराणे आग्नेये जगत्सर्गवर्णनं नाम सप्तदशो ऽध्यायः"
+    },
+    {
+      "adhyaya": 18,
+      "title": "जगत्सर्गवर्णनं",
+      "sanskritTitle": "जगत्सर्गवर्णनं",
+      "englishTitle": "Adhyāya 18",
+      "verseCount": 44,
+      "syllables": 1372,
+      "granthas": 42.9,
+      "colophon": "इत्यादिमहापुराणे आग्नेये जगत्सर्गवर्णनं नाम अष्टादशोऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 19,
+      "title": "प्रतिसर्गवर्णनं",
+      "sanskritTitle": "प्रतिसर्गवर्णनं",
+      "englishTitle": "Adhyāya 19",
+      "verseCount": 28,
+      "syllables": 909,
+      "granthas": 28.4,
+      "colophon": "इत्यादिमहापुराणे आग्नेये प्रतिसर्गवर्णनं नाम ऊनविंशतितमोऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 20,
+      "title": "जगत्सर्गवर्णनं",
+      "sanskritTitle": "जगत्सर्गवर्णनं",
+      "englishTitle": "Adhyāya 20",
+      "verseCount": 23,
+      "syllables": 718,
+      "granthas": 22.4,
+      "colophon": "इत्यादिमहापुराणे आग्नेये जगत्सर्गवर्णनं नाम विंशतितमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 21,
+      "title": "वासुदेवादिपूजाकथनं",
+      "sanskritTitle": "वासुदेवादिपूजाकथनं",
+      "englishTitle": "Adhyāya 21",
+      "verseCount": 27,
+      "syllables": 865,
+      "granthas": 27.0,
+      "colophon": "इत्यादिमहापुराणे आग्नेये वासुदेवादिपूजाकथनं नाम एकविंशतितमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 22,
+      "title": "स्नानविधिकथनं",
+      "sanskritTitle": "स्नानविधिकथनं",
+      "englishTitle": "Adhyāya 22",
+      "verseCount": 9,
+      "syllables": 269,
+      "granthas": 8.4,
+      "colophon": "इत्यादिमहापुराणे आग्नेये स्नानविधिकथनं नाम द्वाविंशोध्यायः"
+    },
+    {
+      "adhyaya": 23,
+      "title": "वासुदेवादिपूजाविधिः",
+      "sanskritTitle": "वासुदेवादिपूजाविधिः",
+      "englishTitle": "Adhyāya 23",
+      "verseCount": 23,
+      "syllables": 733,
+      "granthas": 22.9,
+      "colophon": "इत्यादिमहापुराणे आग्नेये आदिमूर्त्यादिपूजाविधिर्नाम त्रयोविंशो ऽध्यायः"
+    },
+    {
+      "adhyaya": 24,
+      "title": "अग्निकार्यादिकथनं",
+      "sanskritTitle": "अग्निकार्यादिकथनं",
+      "englishTitle": "Adhyāya 24",
+      "verseCount": 58,
+      "syllables": 1822,
+      "granthas": 56.9,
+      "colophon": "इत्यादिमहापुराणे आग्नेये अग्निकार्यादिकथनं नाम चतुर्विंशो ऽध्यायः"
+    },
+    {
+      "adhyaya": 25,
+      "title": "मन्त्रप्रदर्शनं",
+      "sanskritTitle": "मन्त्रप्रदर्शनं",
+      "englishTitle": "Adhyāya 25",
+      "verseCount": 50,
+      "syllables": 1621,
+      "granthas": 50.7,
+      "colophon": "इत्यादिमहापुराणे आग्नेये मन्त्रप्रदर्शनं नाम पञ्चविंशो ऽध्यायः"
+    },
+    {
+      "adhyaya": 26,
+      "title": "मुद्राप्रदर्शनं",
+      "sanskritTitle": "मुद्राप्रदर्शनं",
+      "englishTitle": "Adhyāya 26",
+      "verseCount": 7,
+      "syllables": 238,
+      "granthas": 7.4,
+      "colophon": "इत्यादिमहापुराणे आग्नेये मुद्राप्रदर्शनं नाम षड्विंशो ऽध्यायः"
+    },
+    {
+      "adhyaya": 27,
+      "title": "सर्वदीक्षाकथनं",
+      "sanskritTitle": "सर्वदीक्षाकथनं",
+      "englishTitle": "Adhyāya 27",
+      "verseCount": 75,
+      "syllables": 2437,
+      "granthas": 76.2,
+      "colophon": "इत्यादिमहापुराणे आग्नेये सर्वदीक्षाकथनं नाम सप्तविंशोध्यायः"
+    },
+    {
+      "adhyaya": 28,
+      "title": "आचार्याभिषेको",
+      "sanskritTitle": "आचार्याभिषेको",
+      "englishTitle": "Adhyāya 28",
+      "verseCount": 5,
+      "syllables": 173,
+      "granthas": 5.4,
+      "colophon": "इत्यादिमहापुराणे आग्नेये आचार्याभिषेको नाम अष्टाविंशो ऽध्यायः"
+    },
+    {
+      "adhyaya": 29,
+      "title": "मण्डलादिलक्षणं",
+      "sanskritTitle": "मण्डलादिलक्षणं",
+      "englishTitle": "Adhyāya 29",
+      "verseCount": 50,
+      "syllables": 1597,
+      "granthas": 49.9,
+      "colophon": "इत्यादिमहापुराणे आग्नेये मण्डलादिलक्षणं नाम ऊनत्रिंशो ऽध्यायः"
+    },
+    {
+      "adhyaya": 30,
+      "title": "मण्डलादिवर्णनं",
+      "sanskritTitle": "मण्डलादिवर्णनं",
+      "englishTitle": "Adhyāya 30",
+      "verseCount": 35,
+      "syllables": 1116,
+      "granthas": 34.9,
+      "colophon": "इत्यादिमहापुराणे आग्नेये मण्डलादिवर्णनं नाम त्रिंशो ऽध्यायः"
+    },
+    {
+      "adhyaya": 31,
+      "title": "कुशापमार्जनं",
+      "sanskritTitle": "कुशापमार्जनं",
+      "englishTitle": "Adhyāya 31",
+      "verseCount": 48,
+      "syllables": 1530,
+      "granthas": 47.8,
+      "colophon": "इत्यादिमहापुराणे आग्नेये कुशापमार्जनं नाम एकत्रिंशो ऽध्यायः"
+    },
+    {
+      "adhyaya": 32,
+      "title": "अष्टचत्वारिंशत्संस्कारकथनं",
+      "sanskritTitle": "अष्टचत्वारिंशत्संस्कारकथनं",
+      "englishTitle": "Adhyāya 32",
+      "verseCount": 12,
+      "syllables": 395,
+      "granthas": 12.3,
+      "colophon": "इत्यादिमहापुराणे आग्नेये अष्टचत्वारिंशत्संस्कारकथनं नाम द्वात्रिंशो ऽध्यायः"
+    },
+    {
+      "adhyaya": 33,
+      "title": "पवित्रारोहणे श्रीधरनित्यपूजाकथनं",
+      "sanskritTitle": "पवित्रारोहणे श्रीधरनित्यपूजाकथनं",
+      "englishTitle": "Adhyāya 33",
+      "verseCount": 56,
+      "syllables": 1797,
+      "granthas": 56.2,
+      "colophon": "इत्यादिमहापुराणे आग्नेये पवित्रारोहणे श्रीधरनित्यपूजाकथनं नाम त्रयस्त्रिंशोध्यायः"
+    },
+    {
+      "adhyaya": 34,
+      "title": "अग्निकार्यकथनं",
+      "sanskritTitle": "अग्निकार्यकथनं",
+      "englishTitle": "Adhyāya 34",
+      "verseCount": 41,
+      "syllables": 1273,
+      "granthas": 39.8,
+      "colophon": "इत्यादिमहापुराणे आग्नेये अग्निकार्यकथनं नाम चतुर्त्रिंशो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 35,
+      "title": "पवित्राधिवासनं",
+      "sanskritTitle": "पवित्राधिवासनं",
+      "englishTitle": "Adhyāya 35",
+      "verseCount": 18,
+      "syllables": 560,
+      "granthas": 17.5,
+      "colophon": "इत्यादिमहापुराणे आग्नेये पवित्राधिवासनं नाम पञ्चत्रिंशो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 36,
+      "title": "विष्णुपवित्रारोहणं",
+      "sanskritTitle": "विष्णुपवित्रारोहणं",
+      "englishTitle": "Adhyāya 36",
+      "verseCount": 22,
+      "syllables": 700,
+      "granthas": 21.9,
+      "colophon": "इत्यादिमहापुराणे आग्नेये विष्णुपवित्रारोहणं नाम षट्त्रिंशो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 37,
+      "title": "सङ्क्षेपपवित्रारोहणं",
+      "sanskritTitle": "सङ्क्षेपपवित्रारोहणं",
+      "englishTitle": "Adhyāya 37",
+      "verseCount": 14,
+      "syllables": 449,
+      "granthas": 14.0,
+      "colophon": "इत्यादिमहापुराणे आग्नेये सङ्क्षेपपवित्रारोहणं नाम सप्तत्रिंशो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 38,
+      "title": "देवालयादिमाहात्म्यवर्णनं",
+      "sanskritTitle": "देवालयादिमाहात्म्यवर्णनं",
+      "englishTitle": "Adhyāya 38",
+      "verseCount": 50,
+      "syllables": 1607,
+      "granthas": 50.2,
+      "colophon": "इत्यादिमहापुराणे आग्नेये देवालयादिमाहात्म्यवर्णनं नाम अष्टत्रिंशोध्यायः ॥"
+    },
+    {
+      "adhyaya": 39,
+      "title": "भूमिपरिग्रहः",
+      "sanskritTitle": "भूमिपरिग्रहः",
+      "englishTitle": "Adhyāya 39",
+      "verseCount": 21,
+      "syllables": 656,
+      "granthas": 20.5,
+      "colophon": "इत्यादिमहापुराणे आग्नेये प्रतिष्ठायां भूपरिग्रहो नामोनचत्वारिंशोध्यायः ॥"
+    },
+    {
+      "adhyaya": 40,
+      "title": "अर्घ्यदानकथनं",
+      "sanskritTitle": "अर्घ्यदानकथनं",
+      "englishTitle": "Adhyāya 40",
+      "verseCount": 31,
+      "syllables": 1007,
+      "granthas": 31.5,
+      "colophon": "इत्यादिमहापुराणे आग्नेये अर्घ्यदानकथनं नाम चत्वारिंशो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 41,
+      "title": "पातालयोगकथनं",
+      "sanskritTitle": "पातालयोगकथनं",
+      "englishTitle": "Adhyāya 41",
+      "verseCount": 36,
+      "syllables": 1166,
+      "granthas": 36.4,
+      "colophon": "इत्यादिमहापुराणे आग्नेये पातालयोगकथनं नाम एकचत्वारिंशो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 42,
+      "title": "प्रासादलक्षणं",
+      "sanskritTitle": "प्रासादलक्षणं",
+      "englishTitle": "Adhyāya 42",
+      "verseCount": 25,
+      "syllables": 817,
+      "granthas": 25.5,
+      "colophon": "इत्यादिमहापुराणे आग्नेये प्रासादलक्षणं नाम द्वाचत्त्वारिंशो ऽध्यायः"
+    },
+    {
+      "adhyaya": 43,
+      "title": "प्रासाददेवतास्थापनादिकथनम्",
+      "sanskritTitle": "प्रासाददेवतास्थापनादिकथनम्",
+      "englishTitle": "Adhyāya 43",
+      "verseCount": 27,
+      "syllables": 936,
+      "granthas": 29.2,
+      "colophon": ""
+    },
+    {
+      "adhyaya": 44,
+      "title": "प्रतिमालक्षणं",
+      "sanskritTitle": "प्रतिमालक्षणं",
+      "englishTitle": "Adhyāya 44",
+      "verseCount": 49,
+      "syllables": 1570,
+      "granthas": 49.1,
+      "colophon": "इत्यादिमहापुराणे आग्नेये प्रतिमालक्षणं नाम चतुश् चत्वारिंशोध्यायः ॥"
+    },
+    {
+      "adhyaya": 45,
+      "title": "पिण्डिकालक्ष्मादिलक्षणं",
+      "sanskritTitle": "पिण्डिकालक्ष्मादिलक्षणं",
+      "englishTitle": "Adhyāya 45",
+      "verseCount": 15,
+      "syllables": 479,
+      "granthas": 15.0,
+      "colophon": "इत्यादिमहापुराणे आग्नेये पिण्डिकालक्ष्मादिलक्षणं नाम पञ्चचत्वारिंशो ऽध्यायः"
+    },
+    {
+      "adhyaya": 46,
+      "title": "शालग्रामादिमूर्तिलक्षणं",
+      "sanskritTitle": "शालग्रामादिमूर्तिलक्षणं",
+      "englishTitle": "Adhyāya 46",
+      "verseCount": 13,
+      "syllables": 437,
+      "granthas": 13.7,
+      "colophon": "इत्यादिमहापुराणे आग्नेये शालग्रामादिमूर्तिलक्षणं नाम षट्चत्वारिंशो ऽध्यायः"
+    },
+    {
+      "adhyaya": 47,
+      "title": "शालग्रामादिपूजाकथनं",
+      "sanskritTitle": "शालग्रामादिपूजाकथनं",
+      "englishTitle": "Adhyāya 47",
+      "verseCount": 13,
+      "syllables": 416,
+      "granthas": 13.0,
+      "colophon": "इत्यादिमहापुराणे आग्नेये शालग्रामादिपूजाकथनं नाम सप्तचत्वारिंशो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 48,
+      "title": "चतुर्विंशतिमूर्तिस्तोत्रं",
+      "sanskritTitle": "चतुर्विंशतिमूर्तिस्तोत्रं",
+      "englishTitle": "Adhyāya 48",
+      "verseCount": 14,
+      "syllables": 484,
+      "granthas": 15.1,
+      "colophon": "इत्यादिमहापुराणे आग्नेये चतुर्विंशतिमूर्तिस्तोत्रं नाम अष्टाचत्वारिंशो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 49,
+      "title": "प्रतिमालक्षणं",
+      "sanskritTitle": "प्रतिमालक्षणं",
+      "englishTitle": "Adhyāya 49",
+      "verseCount": 27,
+      "syllables": 848,
+      "granthas": 26.5,
+      "colophon": "इत्यादिमहापुराणे आग्नेये प्रतिमालक्षणं नाम ऊनपञ्चाशो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 50,
+      "title": "देवीप्रतिमालक्षणं",
+      "sanskritTitle": "देवीप्रतिमालक्षणं",
+      "englishTitle": "Adhyāya 50",
+      "verseCount": 42,
+      "syllables": 1367,
+      "granthas": 42.7,
+      "colophon": "इत्यादिमहापुराणे आग्नेये देवीप्रतिमालक्षणं नाम पञ्चाशो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 51,
+      "title": "प्रतिमालक्षणं",
+      "sanskritTitle": "प्रतिमालक्षणं",
+      "englishTitle": "Adhyāya 51",
+      "verseCount": 17,
+      "syllables": 557,
+      "granthas": 17.4,
+      "colophon": "इत्यादिमहापुराणे आग्नेये प्रतिमालक्षणं नाम एकपञ्चाशो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 52,
+      "title": "प्रतिमालक्षणं",
+      "sanskritTitle": "प्रतिमालक्षणं",
+      "englishTitle": "Adhyāya 52",
+      "verseCount": 16,
+      "syllables": 496,
+      "granthas": 15.5,
+      "colophon": "इत्यादिमहापुराणे आग्नेये प्रतिमालक्षणं नाम द्विपञ्चाशत्तमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 53,
+      "title": "लिङ्गलक्षणं",
+      "sanskritTitle": "लिङ्गलक्षणं",
+      "englishTitle": "Adhyāya 53",
+      "verseCount": 22,
+      "syllables": 712,
+      "granthas": 22.2,
+      "colophon": "इत्यादिमहापुराणे आग्नेये लिङ्गलक्षणं नाम त्रिपञ्चाशत्तमोध्यायः ॥"
+    },
+    {
+      "adhyaya": 54,
+      "title": "व्यक्ताव्यक्तलक्षणं",
+      "sanskritTitle": "व्यक्ताव्यक्तलक्षणं",
+      "englishTitle": "Adhyāya 54",
+      "verseCount": 48,
+      "syllables": 1502,
+      "granthas": 46.9,
+      "colophon": "इत्यादिमहापुराणे आग्नेये व्यक्ताव्यक्तलक्षणं नाम चतुःपञ्चाशत्तमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 55,
+      "title": "पिण्डिकालक्षणं",
+      "sanskritTitle": "पिण्डिकालक्षणं",
+      "englishTitle": "Adhyāya 55",
+      "verseCount": 9,
+      "syllables": 318,
+      "granthas": 9.9,
+      "colophon": "इत्यादिमहापुराणे आग्नेये पिण्डिकालक्षणं नाम पञ्चपञ्चाशत्तमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 56,
+      "title": "दिक्पतियागो",
+      "sanskritTitle": "दिक्पतियागो",
+      "englishTitle": "Adhyāya 56",
+      "verseCount": 31,
+      "syllables": 1006,
+      "granthas": 31.4,
+      "colophon": "इत्यादिमहापुराणे आग्नेये दिक्पतियागो नाम षट्पञ्चाशत्तमोध्यायः ॥"
+    },
+    {
+      "adhyaya": 57,
+      "title": "कलशाधिवासो",
+      "sanskritTitle": "कलशाधिवासो",
+      "englishTitle": "Adhyāya 57",
+      "verseCount": 26,
+      "syllables": 832,
+      "granthas": 26.0,
+      "colophon": "इत्यादिमहापुराणे आग्नेये कलशाधिवासो नाम सप्तपञ्चाशत्तमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 58,
+      "title": "स्नपनादिविधानं",
+      "sanskritTitle": "स्नपनादिविधानं",
+      "englishTitle": "Adhyāya 58",
+      "verseCount": 34,
+      "syllables": 1103,
+      "granthas": 34.5,
+      "colophon": "इत्यादिमहापुराणे आग्नेये स्नपनादिविधानं नाम अष्टपञ्चाशो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 59,
+      "title": "अधिवासनं",
+      "sanskritTitle": "अधिवासनं",
+      "englishTitle": "Adhyāya 59",
+      "verseCount": 57,
+      "syllables": 1804,
+      "granthas": 56.4,
+      "colophon": "इत्यादिमहापुराणे आग्नेये अधिवासनं नाम ऊनषष्टितमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 60,
+      "title": "वासुदेवप्रतिष्ठादिकथनं",
+      "sanskritTitle": "वासुदेवप्रतिष्ठादिकथनं",
+      "englishTitle": "Adhyāya 60",
+      "verseCount": 35,
+      "syllables": 1105,
+      "granthas": 34.5,
+      "colophon": "इत्यादिमहापुराणे आग्नेये वासुदेवप्रतिष्ठादिकथनं नाम षष्टितमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 61,
+      "title": "ध्वजारोहणं",
+      "sanskritTitle": "ध्वजारोहणं",
+      "englishTitle": "Adhyāya 61",
+      "verseCount": 50,
+      "syllables": 1589,
+      "granthas": 49.7,
+      "colophon": "इत्यादिमहापुराणे आग्नेये ध्वजारोहणं नाम एकषष्टितमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 62,
+      "title": "लक्ष्मीस्थापनं",
+      "sanskritTitle": "लक्ष्मीस्थापनं",
+      "englishTitle": "Adhyāya 62",
+      "verseCount": 13,
+      "syllables": 429,
+      "granthas": 13.4,
+      "colophon": "इत्यादिमहापुराणे आग्नेये लक्ष्मीस्थापनं नाम द्विषष्टितमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 63,
+      "title": "सुदर्शनचक्रादिप्रतिष्ठा",
+      "sanskritTitle": "सुदर्शनचक्रादिप्रतिष्ठा",
+      "englishTitle": "Adhyāya 63",
+      "verseCount": 21,
+      "syllables": 1148,
+      "granthas": 35.9,
+      "colophon": ""
+    },
+    {
+      "adhyaya": 64,
+      "title": "कूपादिप्रतिष्ठा",
+      "sanskritTitle": "कूपादिप्रतिष्ठा",
+      "englishTitle": "Adhyāya 64",
+      "verseCount": 44,
+      "syllables": 1416,
+      "granthas": 44.2,
+      "colophon": "इत्यादिमहापुराणे आग्नेये कूपवापीतडागादिप्रतिष्ठाकथनं नाम"
+    },
+    {
+      "adhyaya": 65,
+      "title": "सभागृहस्थापनं",
+      "sanskritTitle": "सभागृहस्थापनं",
+      "englishTitle": "Adhyāya 65",
+      "verseCount": 23,
+      "syllables": 734,
+      "granthas": 22.9,
+      "colophon": "इत्यादिमहापुराणे आग्नेये सभागृहस्थापनं नाम पञ्चषष्टितमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 66,
+      "title": "समुदायप्रतिष्ठाकथनं",
+      "sanskritTitle": "समुदायप्रतिष्ठाकथनं",
+      "englishTitle": "Adhyāya 66",
+      "verseCount": 29,
+      "syllables": 942,
+      "granthas": 29.4,
+      "colophon": "इत्यादिमहापुराणे आग्नेये समुदायप्रतिष्ठाकथनं नाम षट्षष्टितमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 67,
+      "title": "जीर्णोद्धारकथनं",
+      "sanskritTitle": "जीर्णोद्धारकथनं",
+      "englishTitle": "Adhyāya 67",
+      "verseCount": 5,
+      "syllables": 189,
+      "granthas": 5.9,
+      "colophon": "इत्यादिमहापुराणे आग्नेये जीर्णोद्धारकथनं नाम सप्तषष्टितमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 68,
+      "title": "देवयात्रोत्सवकथनं",
+      "sanskritTitle": "देवयात्रोत्सवकथनं",
+      "englishTitle": "Adhyāya 68",
+      "verseCount": 18,
+      "syllables": 606,
+      "granthas": 18.9,
+      "colophon": "इत्यादिमहापुराणे आग्नेये देवयात्रोत्सवकथनं नाम अष्टषष्टितमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 69,
+      "title": "यज्ञावभृतस्नानं",
+      "sanskritTitle": "यज्ञावभृतस्नानं",
+      "englishTitle": "Adhyāya 69",
+      "verseCount": 23,
+      "syllables": 742,
+      "granthas": 23.2,
+      "colophon": "इत्यादिमहापुराणे आग्नेये यज्ञावभृतस्नानं नाम ऊनसप्ततितमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 70,
+      "title": "वृक्षारामादिप्रतिष्ठा",
+      "sanskritTitle": "वृक्षारामादिप्रतिष्ठा",
+      "englishTitle": "Adhyāya 70",
+      "verseCount": 9,
+      "syllables": 306,
+      "granthas": 9.6,
+      "colophon": ""
+    },
+    {
+      "adhyaya": 71,
+      "title": "विनायकपूजाकथनं",
+      "sanskritTitle": "विनायकपूजाकथनं",
+      "englishTitle": "Adhyāya 71",
+      "verseCount": 7,
+      "syllables": 261,
+      "granthas": 8.2,
+      "colophon": "इत्यादिमहापुराणे आग्नेये विनायकपूजाकथनं नाम एकसप्ततितमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 72,
+      "title": "विशेषस्नानादिकथनम्",
+      "sanskritTitle": "विशेषस्नानादिकथनम्",
+      "englishTitle": "Adhyāya 72",
+      "verseCount": 50,
+      "syllables": 1568,
+      "granthas": 49.0,
+      "colophon": "इत्यादिमहापुराणे आग्नेये स्नानादिविधिर्नाम द्विसप्ततितमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 73,
+      "title": "सूर्यपूजा",
+      "sanskritTitle": "सूर्यपूजा",
+      "englishTitle": "Adhyāya 73",
+      "verseCount": 17,
+      "syllables": 524,
+      "granthas": 16.4,
+      "colophon": "इत्यादिमहापुराणे आग्नेये सूर्यपूजा नाम त्रिसप्ततितमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 74,
+      "title": "शिवपूजा",
+      "sanskritTitle": "शिवपूजा",
+      "englishTitle": "Adhyāya 74",
+      "verseCount": 83,
+      "syllables": 2608,
+      "granthas": 81.5,
+      "colophon": "इत्यादिमहापुराणे आग्नेये शिवपूजा नाम चतुःसप्ततितमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 75,
+      "title": "अग्निकार्यं",
+      "sanskritTitle": "अग्निकार्यं",
+      "englishTitle": "Adhyāya 75",
+      "verseCount": 67,
+      "syllables": 2193,
+      "granthas": 68.5,
+      "colophon": "इत्यादिमहापुराणे आग्नेये अग्निकार्यं नाम पञ्चसप्ततितमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 76,
+      "title": "चण्डपूजाकथनं",
+      "sanskritTitle": "चण्डपूजाकथनं",
+      "englishTitle": "Adhyāya 76",
+      "verseCount": 14,
+      "syllables": 460,
+      "granthas": 14.4,
+      "colophon": "इत्यादिमहापुराणे आग्नेये चण्डपूजाकथनं नाम षट्सप्ततितमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 77,
+      "title": "वास्तुपूजाकथनं",
+      "sanskritTitle": "वास्तुपूजाकथनं",
+      "englishTitle": "Adhyāya 77",
+      "verseCount": 24,
+      "syllables": 776,
+      "granthas": 24.2,
+      "colophon": "इत्यादिमहापुराणे आग्नेये वास्तुपूजाकथनं नाम सप्तसप्ततितमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 78,
+      "title": "पवित्राधिवासनविधिः",
+      "sanskritTitle": "पवित्राधिवासनविधिः",
+      "englishTitle": "Adhyāya 78",
+      "verseCount": 69,
+      "syllables": 2125,
+      "granthas": 66.4,
+      "colophon": "इत्यादिमहापुराणे आग्नेये पवित्राधिवासनविधिर्नाम अष्टसप्ततितमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 79,
+      "title": "पवित्रारोहणं",
+      "sanskritTitle": "पवित्रारोहणं",
+      "englishTitle": "Adhyāya 79",
+      "verseCount": 41,
+      "syllables": 1383,
+      "granthas": 43.2,
+      "colophon": "इत्यादिमहापुराणे आग्नेये पवित्रारोहणं नाम एकोनाशीतितमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 80,
+      "title": "दमनकारोहणविधिः",
+      "sanskritTitle": "दमनकारोहणविधिः",
+      "englishTitle": "Adhyāya 80",
+      "verseCount": 14,
+      "syllables": 466,
+      "granthas": 14.6,
+      "colophon": "इत्यादिमहापुराणे आग्नेये दमनकारोहणविधिर्नाम अशीतितमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 81,
+      "title": "समयदीक्षाकथनं",
+      "sanskritTitle": "समयदीक्षाकथनं",
+      "englishTitle": "Adhyāya 81",
+      "verseCount": 93,
+      "syllables": 2919,
+      "granthas": 91.2,
+      "colophon": "इत्यादिमहापुराणे आग्नेये समयदीक्षाकथनं नाम एकाशीतितमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 82,
+      "title": "समयदीक्षाकथनं",
+      "sanskritTitle": "समयदीक्षाकथनं",
+      "englishTitle": "Adhyāya 82",
+      "verseCount": 24,
+      "syllables": 758,
+      "granthas": 23.7,
+      "colophon": "इत्यादिमहापुराणे आग्नेये समयदीक्षाकथनं नाम द्व्यशीतितमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 83,
+      "title": "निर्वाणदीक्षाधिवासनं",
+      "sanskritTitle": "निर्वाणदीक्षाधिवासनं",
+      "englishTitle": "Adhyāya 83",
+      "verseCount": 52,
+      "syllables": 1762,
+      "granthas": 55.1,
+      "colophon": ""
+    },
+    {
+      "adhyaya": 84,
+      "title": "निर्वाणदीक्षायां निवृत्तिकलाशोधनं",
+      "sanskritTitle": "निर्वाणदीक्षायां निवृत्तिकलाशोधनं",
+      "englishTitle": "Adhyāya 84",
+      "verseCount": 58,
+      "syllables": 2194,
+      "granthas": 68.6,
+      "colophon": "इत्यादिमहापुराणे आग्नेये निर्वाणदीक्षायां निवृत्तिकलाशोधनं नाम चतुरशीतितमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 85,
+      "title": "निर्वाणदीक्षायां प्रतिष्ठाकलाशोधनं",
+      "sanskritTitle": "निर्वाणदीक्षायां प्रतिष्ठाकलाशोधनं",
+      "englishTitle": "Adhyāya 85",
+      "verseCount": 31,
+      "syllables": 1361,
+      "granthas": 42.5,
+      "colophon": "इत्यादिमहापुराणे आग्नेये निर्वाणदीक्षायां प्रतिष्ठाकलाशोधनं नाम पञ्चाशीतितमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 86,
+      "title": "निर्वाणदीक्षायां विद्याविशोधनं",
+      "sanskritTitle": "निर्वाणदीक्षायां विद्याविशोधनं",
+      "englishTitle": "Adhyāya 86",
+      "verseCount": 21,
+      "syllables": 709,
+      "granthas": 22.2,
+      "colophon": "इत्यादिमहापुराणे आग्नेये निर्वाणदीक्षायां विद्याविशोधनं नाम षडशीतितमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 87,
+      "title": "निर्वाणदीक्षायां शान्तिशोधनं",
+      "sanskritTitle": "निर्वाणदीक्षायां शान्तिशोधनं",
+      "englishTitle": "Adhyāya 87",
+      "verseCount": 23,
+      "syllables": 814,
+      "granthas": 25.4,
+      "colophon": "इत्यादिमहापुराणे आग्नेये निर्वाणदीक्षायां शान्तिशोधनं नाम सप्तशीतितमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 88,
+      "title": "निर्वाणदीक्षासमापनं",
+      "sanskritTitle": "निर्वाणदीक्षासमापनं",
+      "englishTitle": "Adhyāya 88",
+      "verseCount": 52,
+      "syllables": 1860,
+      "granthas": 58.1,
+      "colophon": "इत्यादिमहापुराणे आग्नेये निर्वाणदीक्षासमापनं नाम अष्टाशीतितमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 89,
+      "title": "एकतत्त्वदीक्षा",
+      "sanskritTitle": "एकतत्त्वदीक्षा",
+      "englishTitle": "Adhyāya 89",
+      "verseCount": 5,
+      "syllables": 175,
+      "granthas": 5.5,
+      "colophon": ""
+    },
+    {
+      "adhyaya": 90,
+      "title": "अभिषेकादिकथनं",
+      "sanskritTitle": "अभिषेकादिकथनं",
+      "englishTitle": "Adhyāya 90",
+      "verseCount": 18,
+      "syllables": 575,
+      "granthas": 18.0,
+      "colophon": "इत्यादिमहापुराणे आग्नेये अभिषेकादिकथनं नाम नवतितमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 91,
+      "title": "नानामन्त्रादिकथनं",
+      "sanskritTitle": "नानामन्त्रादिकथनं",
+      "englishTitle": "Adhyāya 91",
+      "verseCount": 17,
+      "syllables": 575,
+      "granthas": 18.0,
+      "colophon": "इत्यादिमहापुराणे आग्नेये नानामन्त्रादिकथनं नाम एकनवतितमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 92,
+      "title": "शिलान्यासकथनं",
+      "sanskritTitle": "शिलान्यासकथनं",
+      "englishTitle": "Adhyāya 92",
+      "verseCount": 59,
+      "syllables": 1970,
+      "granthas": 61.6,
+      "colophon": "इत्यादिमहापुराणे आग्नेये शिलान्यासकथनं नाम द्विनवतितमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 93,
+      "title": "वास्तुपूजा",
+      "sanskritTitle": "वास्तुपूजा",
+      "englishTitle": "Adhyāya 93",
+      "verseCount": 42,
+      "syllables": 1294,
+      "granthas": 40.4,
+      "colophon": ""
+    },
+    {
+      "adhyaya": 94,
+      "title": "शिलान्यासकथनं",
+      "sanskritTitle": "शिलान्यासकथनं",
+      "englishTitle": "Adhyāya 94",
+      "verseCount": 17,
+      "syllables": 549,
+      "granthas": 17.2,
+      "colophon": "इत्यादिमहापुराणे आग्नेये शिलान्यासकथनं नाम चतुर्णवतितमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 95,
+      "title": "प्रतिष्ठासामग्री",
+      "sanskritTitle": "प्रतिष्ठासामग्री",
+      "englishTitle": "Adhyāya 95",
+      "verseCount": 60,
+      "syllables": 1854,
+      "granthas": 57.9,
+      "colophon": "इत्याग्नेये महापुराणे प्रतिष्ठासामग्री नाम पञ्चनवतितमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 96,
+      "title": "शिवलिङ्गाधिवासनविधिः",
+      "sanskritTitle": "शिवलिङ्गाधिवासनविधिः",
+      "englishTitle": "Adhyāya 96",
+      "verseCount": 124,
+      "syllables": 4180,
+      "granthas": 130.6,
+      "colophon": "इत्याग्नेये महापुराणे अधिवासनविधिर्नाम षण्णवतितमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 97,
+      "title": "शिवप्रतिष्ठा",
+      "sanskritTitle": "शिवप्रतिष्ठा",
+      "englishTitle": "Adhyāya 97",
+      "verseCount": 87,
+      "syllables": 2836,
+      "granthas": 88.6,
+      "colophon": "इत्याग्नेये महापुराणे शिवप्रतिष्ठा नाम सप्तनवतितमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 98,
+      "title": "गौरीप्रतिष्ठाविधिः",
+      "sanskritTitle": "गौरीप्रतिष्ठाविधिः",
+      "englishTitle": "Adhyāya 98",
+      "verseCount": 7,
+      "syllables": 566,
+      "granthas": 17.7,
+      "colophon": "इत्याग्नेये महापुराणे गौरीप्रतिष्ठा नामाष्टनवतितमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 99,
+      "title": "सूर्यप्रतिष्ठाविधिः",
+      "sanskritTitle": "सूर्यप्रतिष्ठाविधिः",
+      "englishTitle": "Adhyāya 99",
+      "verseCount": 5,
+      "syllables": 174,
+      "granthas": 5.4,
+      "colophon": "इत्याग्नेये महापुराणे सूर्यप्रतिष्ठा नामैकोनशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 100,
+      "title": "द्वारप्रतिष्ठा",
+      "sanskritTitle": "द्वारप्रतिष्ठा",
+      "englishTitle": "Adhyāya 100",
+      "verseCount": 9,
+      "syllables": 302,
+      "granthas": 9.4,
+      "colophon": "इत्याग्नेये महापुराणे द्वारप्रतिष्ठा नाम शततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 101,
+      "title": "प्रासादकृत्यप्रतिष्ठा",
+      "sanskritTitle": "प्रासादकृत्यप्रतिष्ठा",
+      "englishTitle": "Adhyāya 101",
+      "verseCount": 13,
+      "syllables": 412,
+      "granthas": 12.9,
+      "colophon": "इत्याग्नेये महापुराणे प्रासादकृत्यप्रतिष्ठा नामैकाधिकशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 102,
+      "title": "ध्वजारोहणम्",
+      "sanskritTitle": "ध्वजारोहणम्",
+      "englishTitle": "Adhyāya 102",
+      "verseCount": 30,
+      "syllables": 955,
+      "granthas": 29.8,
+      "colophon": "इत्याग्नेये महापुराणे ध्वजारोहणादिविधिर्नाम द्व्यधिकशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 103,
+      "title": "जीर्णशिवलिङ्गोद्धारः",
+      "sanskritTitle": "जीर्णशिवलिङ्गोद्धारः",
+      "englishTitle": "Adhyāya 103",
+      "verseCount": 21,
+      "syllables": 680,
+      "granthas": 21.2,
+      "colophon": "इत्याग्नेये महपुराणे जीर्णोद्धारो नाम त्र्यधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 104,
+      "title": "सामान्यप्रासादलक्षणं",
+      "sanskritTitle": "सामान्यप्रासादलक्षणं",
+      "englishTitle": "Adhyāya 104",
+      "verseCount": 34,
+      "syllables": 1086,
+      "granthas": 33.9,
+      "colophon": "इत्याग्नेये महापुराणे सामान्यप्रासादलक्षणं नाम चतुरधिकशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 105,
+      "title": "गृहादिवास्तुकथनम्",
+      "sanskritTitle": "गृहादिवास्तुकथनम्",
+      "englishTitle": "Adhyāya 105",
+      "verseCount": 39,
+      "syllables": 1247,
+      "granthas": 39.0,
+      "colophon": "इत्याग्नेये महापुराणे गृहादिवास्तुर्नाम पञ्चाधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 106,
+      "title": "नगरादिवास्तुकथनम्",
+      "sanskritTitle": "नगरादिवास्तुकथनम्",
+      "englishTitle": "Adhyāya 106",
+      "verseCount": 23,
+      "syllables": 732,
+      "granthas": 22.9,
+      "colophon": ""
+    },
+    {
+      "adhyaya": 107,
+      "title": "स्वायम्भुवः सर्गो",
+      "sanskritTitle": "स्वायम्भुवः सर्गो",
+      "englishTitle": "Adhyāya 107",
+      "verseCount": 18,
+      "syllables": 571,
+      "granthas": 17.8,
+      "colophon": "इत्याग्नेये महापुराणे स्वायम्भुवः सर्गो नाम सप्ताधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 108,
+      "title": "भुवनकोषवर्णनम्",
+      "sanskritTitle": "भुवनकोषवर्णनम्",
+      "englishTitle": "Adhyāya 108",
+      "verseCount": 33,
+      "syllables": 1018,
+      "granthas": 31.8,
+      "colophon": ""
+    },
+    {
+      "adhyaya": 109,
+      "title": "तीर्थयात्रा माहात्म्यं",
+      "sanskritTitle": "तीर्थयात्रा माहात्म्यं",
+      "englishTitle": "Adhyāya 109",
+      "verseCount": 24,
+      "syllables": 729,
+      "granthas": 22.8,
+      "colophon": "इत्याग्नेये महापुराणे तीर्थयात्रा माहात्म्यं नाम नवाधिकशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 110,
+      "title": "गङ्गामाहात्म्यं",
+      "sanskritTitle": "गङ्गामाहात्म्यं",
+      "englishTitle": "Adhyāya 110",
+      "verseCount": 6,
+      "syllables": 202,
+      "granthas": 6.3,
+      "colophon": "इत्याग्नेये महापुराणे गङ्गामाहात्म्यं नाम दशाधिकशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 111,
+      "title": "प्रयागमाहात्म्यं",
+      "sanskritTitle": "प्रयागमाहात्म्यं",
+      "englishTitle": "Adhyāya 111",
+      "verseCount": 14,
+      "syllables": 443,
+      "granthas": 13.8,
+      "colophon": "इत्याग्नेये महापुराणे प्रयागमाहात्म्यं नाम एकादशाधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 112,
+      "title": "वाराणसीमाहात्म्यं",
+      "sanskritTitle": "वाराणसीमाहात्म्यं",
+      "englishTitle": "Adhyāya 112",
+      "verseCount": 7,
+      "syllables": 219,
+      "granthas": 6.8,
+      "colophon": "इत्याग्नेये महापुराणे वाराणसीमाहात्म्यं नाम द्वादशाधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 113,
+      "title": "नर्मदाश्रीपर्वतादिमाहात्म्यं",
+      "sanskritTitle": "नर्मदाश्रीपर्वतादिमाहात्म्यं",
+      "englishTitle": "Adhyāya 113",
+      "verseCount": 6,
+      "syllables": 204,
+      "granthas": 6.4,
+      "colophon": "इत्याग्नेये महापुराणे नर्मदाश्रीपर्वतादिमाहात्म्यं नाम त्रयोदशाधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 114,
+      "title": "गयामाहात्म्यं",
+      "sanskritTitle": "गयामाहात्म्यं",
+      "englishTitle": "Adhyāya 114",
+      "verseCount": 41,
+      "syllables": 1309,
+      "granthas": 40.9,
+      "colophon": "इत्याग्नेये महापुराणे गयामाहात्म्यं नाम चतुर्दशाधिकशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 115,
+      "title": "गयामाहात्म्ये गययात्रा",
+      "sanskritTitle": "गयामाहात्म्ये गययात्रा",
+      "englishTitle": "Adhyāya 115",
+      "verseCount": 74,
+      "syllables": 2374,
+      "granthas": 74.2,
+      "colophon": "इत्याग्नेये महापुराणे गयामाहात्म्ये गययात्रा नाम पञ्चदशाधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 116,
+      "title": "गयामाहात्म्ये गयायात्रा",
+      "sanskritTitle": "गयामाहात्म्ये गयायात्रा",
+      "englishTitle": "Adhyāya 116",
+      "verseCount": 43,
+      "syllables": 1339,
+      "granthas": 41.8,
+      "colophon": "इत्याग्नेये महापुराणे गयामाहात्म्ये गयायात्रा नाम षोडशाधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 117,
+      "title": "श्राद्धकल्पो",
+      "sanskritTitle": "श्राद्धकल्पो",
+      "englishTitle": "Adhyāya 117",
+      "verseCount": 64,
+      "syllables": 2108,
+      "granthas": 65.9,
+      "colophon": "इत्याग्नेये महापुराणे श्राद्धकल्पो नाम सप्तदशाधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 118,
+      "title": "भारतवर्षवर्णनं",
+      "sanskritTitle": "भारतवर्षवर्णनं",
+      "englishTitle": "Adhyāya 118",
+      "verseCount": 9,
+      "syllables": 266,
+      "granthas": 8.3,
+      "colophon": "इत्याग्नेये महापुराणे भारतवर्षं नामाष्टादशाधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 119,
+      "title": "महाद्वीपादिवर्णनं",
+      "sanskritTitle": "महाद्वीपादिवर्णनं",
+      "englishTitle": "Adhyāya 119",
+      "verseCount": 28,
+      "syllables": 862,
+      "granthas": 26.9,
+      "colophon": "इत्याग्नेये महपुराणे द्वीपादिवर्णनं नामैकोनविंशत्यधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 120,
+      "title": "भुवनकोषो",
+      "sanskritTitle": "भुवनकोषो",
+      "englishTitle": "Adhyāya 120",
+      "verseCount": 42,
+      "syllables": 1323,
+      "granthas": 41.3,
+      "colophon": "इत्याग्नेये महापुराणे भुवनकोषो नाम विंशत्यधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 121,
+      "title": "ज्योतिःशस्त्रसारो",
+      "sanskritTitle": "ज्योतिःशस्त्रसारो",
+      "englishTitle": "Adhyāya 121",
+      "verseCount": 79,
+      "syllables": 2535,
+      "granthas": 79.2,
+      "colophon": "इत्याग्नेये महापुराणे ज्योतिःशस्त्रसारो नाम एकविंशत्यधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 122,
+      "title": "कालगणनं",
+      "sanskritTitle": "कालगणनं",
+      "englishTitle": "Adhyāya 122",
+      "verseCount": 24,
+      "syllables": 767,
+      "granthas": 24.0,
+      "colophon": "इत्याग्नेये महापुराणे कालगणनं नाम द्वाविंशत्यधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 123,
+      "title": "नानायोगा",
+      "sanskritTitle": "नानायोगा",
+      "englishTitle": "Adhyāya 123",
+      "verseCount": 32,
+      "syllables": 1081,
+      "granthas": 33.8,
+      "colophon": "इत्याग्नेये महापुराणे नानायोगा नाम त्रयोविंशत्यधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 124,
+      "title": "युद्धजयार्णवे ज्योतिःशास्त्रसारो",
+      "sanskritTitle": "युद्धजयार्णवे ज्योतिःशास्त्रसारो",
+      "englishTitle": "Adhyāya 124",
+      "verseCount": 24,
+      "syllables": 780,
+      "granthas": 24.4,
+      "colophon": "इत्याग्नेये महापुराणे युद्धजयार्णवे ज्योतिःशास्त्रसारो नाम चतुर्विंशत्यधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 125,
+      "title": "युद्धजयार्णवे नानाचक्राणि",
+      "sanskritTitle": "युद्धजयार्णवे नानाचक्राणि",
+      "englishTitle": "Adhyāya 125",
+      "verseCount": 52,
+      "syllables": 1693,
+      "granthas": 52.9,
+      "colophon": "इत्याग्नेये महापुराणे युद्धजयार्णवे नानाचक्राणि नाम पञ्चविंशत्यधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 126,
+      "title": "नक्षत्रनिर्णयो",
+      "sanskritTitle": "नक्षत्रनिर्णयो",
+      "englishTitle": "Adhyāya 126",
+      "verseCount": 36,
+      "syllables": 1148,
+      "granthas": 35.9,
+      "colophon": "इत्याग्नेये महापुराणे नक्षत्रनिर्णयो नाम षड्विंशत्यधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 127,
+      "title": "युद्धजयार्णवे नानाबलानि",
+      "sanskritTitle": "युद्धजयार्णवे नानाबलानि",
+      "englishTitle": "Adhyāya 127",
+      "verseCount": 20,
+      "syllables": 619,
+      "granthas": 19.3,
+      "colophon": "इत्याग्नेये महापुराणे युद्धजयार्णवे नानाबलानि नाम सप्तविंशत्यधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 128,
+      "title": "युद्धजयार्णवीयकोटचक्रं",
+      "sanskritTitle": "युद्धजयार्णवीयकोटचक्रं",
+      "englishTitle": "Adhyāya 128",
+      "verseCount": 14,
+      "syllables": 427,
+      "granthas": 13.3,
+      "colophon": "इत्याग्नेये महापुराणे युद्धजयार्णवे कोटचक्रं नामाष्टाविंशत्यधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 129,
+      "title": "अर्घकाण्डं",
+      "sanskritTitle": "अर्घकाण्डं",
+      "englishTitle": "Adhyāya 129",
+      "verseCount": 5,
+      "syllables": 170,
+      "granthas": 5.3,
+      "colophon": "इत्याग्नेये महापुराणे अर्घकाण्डं नाम ऊनत्रिंशदधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 130,
+      "title": "युद्धजयार्णवे मण्डलं",
+      "sanskritTitle": "युद्धजयार्णवे मण्डलं",
+      "englishTitle": "Adhyāya 130",
+      "verseCount": 19,
+      "syllables": 602,
+      "granthas": 18.8,
+      "colophon": "इत्याग्नेये महापुराणे युद्धजयार्णवे मण्डलं नाम त्रिंशदधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 131,
+      "title": "युद्धजयार्णवीयचक्रादिः",
+      "sanskritTitle": "युद्धजयार्णवीयचक्रादिः",
+      "englishTitle": "Adhyāya 131",
+      "verseCount": 20,
+      "syllables": 652,
+      "granthas": 20.4,
+      "colophon": "इत्याग्नेये महापुराणे घातचक्रादिर्नामैकत्रिंशदधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 132,
+      "title": "युद्धजयार्णवे सेवाचक्रं",
+      "sanskritTitle": "युद्धजयार्णवे सेवाचक्रं",
+      "englishTitle": "Adhyāya 132",
+      "verseCount": 26,
+      "syllables": 832,
+      "granthas": 26.0,
+      "colophon": "इत्याग्नेये महापुराणे युद्धजयार्णवे सेवाचक्रं नाम द्वात्रिंशदधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 133,
+      "title": "युद्धजयार्णवे नानाबलानि",
+      "sanskritTitle": "युद्धजयार्णवे नानाबलानि",
+      "englishTitle": "Adhyāya 133",
+      "verseCount": 41,
+      "syllables": 1618,
+      "granthas": 50.6,
+      "colophon": "इत्याग्नेये महापुराणे युद्धजयार्णवे नानाबलानि नाम त्रयस्त्रिंशदधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 134,
+      "title": "युद्धजयार्णवे त्रैलोक्यविजयविद्या",
+      "sanskritTitle": "युद्धजयार्णवे त्रैलोक्यविजयविद्या",
+      "englishTitle": "Adhyāya 134",
+      "verseCount": 3,
+      "syllables": 379,
+      "granthas": 11.8,
+      "colophon": "इत्याग्नेये महापुराणे युद्धजयार्णवे त्रैलोक्यविजयविद्या नाम चतुर्त्रिंशदधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 135,
+      "title": "युद्धार्णवे सङ्ग्रामविजयविद्या",
+      "sanskritTitle": "युद्धार्णवे सङ्ग्रामविजयविद्या",
+      "englishTitle": "Adhyāya 135",
+      "verseCount": 6,
+      "syllables": 779,
+      "granthas": 24.3,
+      "colophon": "इत्याग्नेये महापुराणे युद्धार्णवे सङ्ग्रामविजयविद्या नाम पञ्चत्रिंशदधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 136,
+      "title": "युद्धजयार्णवे नक्षत्रचक्रं",
+      "sanskritTitle": "युद्धजयार्णवे नक्षत्रचक्रं",
+      "englishTitle": "Adhyāya 136",
+      "verseCount": 6,
+      "syllables": 203,
+      "granthas": 6.3,
+      "colophon": "इत्याग्नेये महापुराणे युद्धजयार्णवे नक्षत्रचक्रं नाम षट्त्रिंशदधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 137,
+      "title": "युद्धजयार्णवीयमहामारीविद्या",
+      "sanskritTitle": "युद्धजयार्णवीयमहामारीविद्या",
+      "englishTitle": "Adhyāya 137",
+      "verseCount": 19,
+      "syllables": 613,
+      "granthas": 19.2,
+      "colophon": "इत्याग्नेये महाओपुराणे युद्धजयार्णवे महामारी नाम सप्तत्रिंशदधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 138,
+      "title": "युद्धजयार्णवीयषट्कर्माणि",
+      "sanskritTitle": "युद्धजयार्णवीयषट्कर्माणि",
+      "englishTitle": "Adhyāya 138",
+      "verseCount": 15,
+      "syllables": 444,
+      "granthas": 13.9,
+      "colophon": "इत्याग्नेये महापुराणे युद्धजयार्णवे षट्कर्माणि नामाष्टत्रिंशदधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 139,
+      "title": "युद्धजयार्णवे षष्टिसंवत्सराणि",
+      "sanskritTitle": "युद्धजयार्णवे षष्टिसंवत्सराणि",
+      "englishTitle": "Adhyāya 139",
+      "verseCount": 13,
+      "syllables": 412,
+      "granthas": 12.9,
+      "colophon": "इत्याग्नेये महापुराणे युद्धजयार्णवे षष्टिसंवत्सराणि नाम ऊनचत्वारिंशदधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 140,
+      "title": "युद्धजयार्णवे षोडशपदका",
+      "sanskritTitle": "युद्धजयार्णवे षोडशपदका",
+      "englishTitle": "Adhyāya 140",
+      "verseCount": 17,
+      "syllables": 555,
+      "granthas": 17.3,
+      "colophon": "इत्याग्नेये महापुराणे युद्धजयार्णवे षोडशपदका नाम चत्वारिंशदधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 141,
+      "title": "युद्धजयार्णवे षट्त्रिंशत्पदकज्ञानं",
+      "sanskritTitle": "युद्धजयार्णवे षट्त्रिंशत्पदकज्ञानं",
+      "englishTitle": "Adhyāya 141",
+      "verseCount": 16,
+      "syllables": 510,
+      "granthas": 15.9,
+      "colophon": "इत्याग्नेये महापुराणे युद्धजयार्णवे षट्त्रिंशत्पदकज्ञानं नाम एकचत्वारिंशदधिकशततमो"
+    },
+    {
+      "adhyaya": 142,
+      "title": "युद्धजयार्णवीयमन्त्रौषधादयः",
+      "sanskritTitle": "युद्धजयार्णवीयमन्त्रौषधादयः",
+      "englishTitle": "Adhyāya 142",
+      "verseCount": 20,
+      "syllables": 848,
+      "granthas": 26.5,
+      "colophon": "इत्याग्नेये महापुराणे युद्धजयार्णवे मन्त्रौषधादिर्नाम हि चत्वारिंशदधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 143,
+      "title": "युद्धजयार्णवे कुब्जिकाक्रमपूजा",
+      "sanskritTitle": "युद्धजयार्णवे कुब्जिकाक्रमपूजा",
+      "englishTitle": "Adhyāya 143",
+      "verseCount": 17,
+      "syllables": 567,
+      "granthas": 17.7,
+      "colophon": "इत्याग्नेये महापुराणे युद्धजयार्णवे कुब्जिकाक्रमपूजा नाम त्रिचत्वारिंशदधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 144,
+      "title": "युद्धजयार्णवे कुब्जिकापूजा",
+      "sanskritTitle": "युद्धजयार्णवे कुब्जिकापूजा",
+      "englishTitle": "Adhyāya 144",
+      "verseCount": 37,
+      "syllables": 1419,
+      "granthas": 44.3,
+      "colophon": "इत्याग्नेये महापुराणे युद्धजयार्णवे कुब्जिकापूजा नाम चतुश् चत्वारिंशदधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 145,
+      "title": "मालिनीमन्त्रादिन्यासो",
+      "sanskritTitle": "मालिनीमन्त्रादिन्यासो",
+      "englishTitle": "Adhyāya 145",
+      "verseCount": 30,
+      "syllables": 960,
+      "granthas": 30.0,
+      "colophon": "इत्याग्नेये महापुराणे मालिनीमन्त्रादिन्यासो नाम पञ्चचत्वारिंशदधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 146,
+      "title": "अष्टाष्टकदेवी",
+      "sanskritTitle": "अष्टाष्टकदेवी",
+      "englishTitle": "Adhyāya 146",
+      "verseCount": 22,
+      "syllables": 1146,
+      "granthas": 35.8,
+      "colophon": "इत्याग्नेये महापुराणे अष्टाष्टकादिर्नाम षट्चत्वारिंशदधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 147,
+      "title": "त्वरितापूजादिः",
+      "sanskritTitle": "त्वरितापूजादिः",
+      "englishTitle": "Adhyāya 147",
+      "verseCount": 9,
+      "syllables": 524,
+      "granthas": 16.4,
+      "colophon": "इत्याग्नेये महापुराणे युद्धजयार्णवे त्वरितापूजादिर्नाम सप्तचत्वारिंशदधिकशततमोऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 148,
+      "title": "युद्धजयार्णवे सङ्ग्रामविजयपूजा",
+      "sanskritTitle": "युद्धजयार्णवे सङ्ग्रामविजयपूजा",
+      "englishTitle": "Adhyāya 148",
+      "verseCount": 7,
+      "syllables": 241,
+      "granthas": 7.5,
+      "colophon": "इत्याग्नेये महापुराणे युद्धजयार्णवे सङ्ग्रामविजयपूजा नाम अष्टचत्वारिंशदधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 149,
+      "title": "अयुतलक्षकोटिहोमाः",
+      "sanskritTitle": "अयुतलक्षकोटिहोमाः",
+      "englishTitle": "Adhyāya 149",
+      "verseCount": 15,
+      "syllables": 477,
+      "granthas": 14.9,
+      "colophon": "इत्याग्नेये महापुराणे युद्धजयार्णवे अयुतलक्षकोटिहोमो नामोनपञ्चाशदधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 150,
+      "title": "मन्वन्तराणि",
+      "sanskritTitle": "मन्वन्तराणि",
+      "englishTitle": "Adhyāya 150",
+      "verseCount": 31,
+      "syllables": 974,
+      "granthas": 30.4,
+      "colophon": "इत्याग्नेये महापुराणे मन्वन्तराणि नाम पञ्चाशदधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 151,
+      "title": "वर्णेतरधर्माः",
+      "sanskritTitle": "वर्णेतरधर्माः",
+      "englishTitle": "Adhyāya 151",
+      "verseCount": 18,
+      "syllables": 574,
+      "granthas": 17.9,
+      "colophon": "इत्याग्नेये महापुराणे वर्णान्तरधर्मा नामैकपञ्चाशदधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 152,
+      "title": "गृहस्थवृत्तयो",
+      "sanskritTitle": "गृहस्थवृत्तयो",
+      "englishTitle": "Adhyāya 152",
+      "verseCount": 5,
+      "syllables": 171,
+      "granthas": 5.3,
+      "colophon": "इत्याग्नेये महापुराणे गृहस्थवृत्तयो नाम व्रिपञ्चाशदधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 153,
+      "title": "ब्रह्मचर्याश्रमो",
+      "sanskritTitle": "ब्रह्मचर्याश्रमो",
+      "englishTitle": "Adhyāya 153",
+      "verseCount": 16,
+      "syllables": 509,
+      "granthas": 15.9,
+      "colophon": "इत्याग्नेये महापुराणे ब्रह्मचर्याश्रमो नाम त्रिपञ्चाशदधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 154,
+      "title": "विवाहो",
+      "sanskritTitle": "विवाहो",
+      "englishTitle": "Adhyāya 154",
+      "verseCount": 19,
+      "syllables": 601,
+      "granthas": 18.8,
+      "colophon": "इत्याग्नेये महापुराणे विवाहो नाम सतुःपञ्चाशदधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 155,
+      "title": "आचाराध्यायो",
+      "sanskritTitle": "आचाराध्यायो",
+      "englishTitle": "Adhyāya 155",
+      "verseCount": 31,
+      "syllables": 1004,
+      "granthas": 31.4,
+      "colophon": "इत्याग्नेये महापुराणे आचाराध्यायो नाम पञ्चपञ्चाशदधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 156,
+      "title": "द्रव्यशुद्धिः",
+      "sanskritTitle": "द्रव्यशुद्धिः",
+      "englishTitle": "Adhyāya 156",
+      "verseCount": 15,
+      "syllables": 473,
+      "granthas": 14.8,
+      "colophon": "इत्याग्नेये महापुराणे द्रव्यशुद्धिर्नाम षट्पञ्चाशदधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 157,
+      "title": "शावाशौचं",
+      "sanskritTitle": "शावाशौचं",
+      "englishTitle": "Adhyāya 157",
+      "verseCount": 42,
+      "syllables": 1309,
+      "granthas": 40.9,
+      "colophon": "इत्याग्नेये महापुराणे शावाशौचं नाम सप्तपञ्चाशदाधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 158,
+      "title": "स्रावाद्यशौचं",
+      "sanskritTitle": "स्रावाद्यशौचं",
+      "englishTitle": "Adhyāya 158",
+      "verseCount": 69,
+      "syllables": 2125,
+      "granthas": 66.4,
+      "colophon": "इत्याग्नेये महापुराणे स्रावाद्यशौचं नाम अष्टपञ्चाशदधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 159,
+      "title": "असंस्कृतादिशौचं",
+      "sanskritTitle": "असंस्कृतादिशौचं",
+      "englishTitle": "Adhyāya 159",
+      "verseCount": 15,
+      "syllables": 461,
+      "granthas": 14.4,
+      "colophon": ""
+    },
+    {
+      "adhyaya": 160,
+      "title": "वानप्रस्थाश्रमो",
+      "sanskritTitle": "वानप्रस्थाश्रमो",
+      "englishTitle": "Adhyāya 160",
+      "verseCount": 5,
+      "syllables": 156,
+      "granthas": 4.9,
+      "colophon": "इत्याग्नेये महापुराणे वानप्रस्थाश्रमो नाम षष्ट्यधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 161,
+      "title": "यतिधर्मः",
+      "sanskritTitle": "यतिधर्मः",
+      "englishTitle": "Adhyāya 161",
+      "verseCount": 31,
+      "syllables": 988,
+      "granthas": 30.9,
+      "colophon": ": इत्याग्नेये अशौचनिर्णय इत्य् आदिः, सत्यमानन्दमद्वयमित्यन्तः"
+    },
+    {
+      "adhyaya": 162,
+      "title": "धर्मशास्त्रं",
+      "sanskritTitle": "धर्मशास्त्रं",
+      "englishTitle": "Adhyāya 162",
+      "verseCount": 19,
+      "syllables": 574,
+      "granthas": 17.9,
+      "colophon": "इत्याग्नेये महापुराणे धर्मशास्त्रं नाम द्विषष्ट्यधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 163,
+      "title": "श्राद्धकल्पो",
+      "sanskritTitle": "श्राद्धकल्पो",
+      "englishTitle": "Adhyāya 163",
+      "verseCount": 42,
+      "syllables": 1328,
+      "granthas": 41.5,
+      "colophon": "इत्याग्नेये महापुराणे श्राद्धकल्पो नाम त्रिषष्ट्यधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 164,
+      "title": "नवग्रहहोमो",
+      "sanskritTitle": "नवग्रहहोमो",
+      "englishTitle": "Adhyāya 164",
+      "verseCount": 14,
+      "syllables": 445,
+      "granthas": 13.9,
+      "colophon": "इत्याग्नेये महापुराणे नवग्रहहोमो नाम चतुःषष्ट्यधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 165,
+      "title": "नानाधमा",
+      "sanskritTitle": "नानाधमा",
+      "englishTitle": "Adhyāya 165",
+      "verseCount": 29,
+      "syllables": 920,
+      "granthas": 28.8,
+      "colophon": "इत्याग्नेये महापुराणे नानाधमा नाम पञ्चषष्ट्यधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 166,
+      "title": "वर्णधर्माः",
+      "sanskritTitle": "वर्णधर्माः",
+      "englishTitle": "Adhyāya 166",
+      "verseCount": 22,
+      "syllables": 687,
+      "granthas": 21.5,
+      "colophon": "इत्याग्नेये महापुराणे वर्णधर्मादिर्नाम षट्षष्ट्यधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 167,
+      "title": "अयुतलक्षकोटिहोमाः",
+      "sanskritTitle": "अयुतलक्षकोटिहोमाः",
+      "englishTitle": "Adhyāya 167",
+      "verseCount": 44,
+      "syllables": 1434,
+      "granthas": 44.8,
+      "colophon": "इत्याग्नेये महपुराणे ऽयुतलक्षकोटिहोमा नाम सप्तषष्ट्यधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 168,
+      "title": "महापातकादयः",
+      "sanskritTitle": "महापातकादयः",
+      "englishTitle": "Adhyāya 168",
+      "verseCount": 41,
+      "syllables": 1295,
+      "granthas": 40.5,
+      "colophon": "इत्याग्नेये महापुराणे महापातकादिकथनं नामाष्टषष्ट्यधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 169,
+      "title": "प्रायश्चित्तानि",
+      "sanskritTitle": "प्रायश्चित्तानि",
+      "englishTitle": "Adhyāya 169",
+      "verseCount": 41,
+      "syllables": 1324,
+      "granthas": 41.4,
+      "colophon": "इत्याग्नेये महापुराणे प्रायश्चित्तानि नाम एकोनसप्तत्यधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 170,
+      "title": "प्रायश्चित्तानि",
+      "sanskritTitle": "प्रायश्चित्तानि",
+      "englishTitle": "Adhyāya 170",
+      "verseCount": 46,
+      "syllables": 1421,
+      "granthas": 44.4,
+      "colophon": "इत्याग्नेये महापुराणे प्रायश्चित्तानि नाम सप्तत्यधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 171,
+      "title": "प्रायश्चित्तानि",
+      "sanskritTitle": "प्रायश्चित्तानि",
+      "englishTitle": "Adhyāya 171",
+      "verseCount": 17,
+      "syllables": 553,
+      "granthas": 17.3,
+      "colophon": "इत्याग्नेये महापुरेणे रहस्यादिप्रायश्वित्तं नाम एकसप्तत्यधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 172,
+      "title": "सर्वपापप्रायश्चित्ते पापनाशनस्तोत्रं",
+      "sanskritTitle": "सर्वपापप्रायश्चित्ते पापनाशनस्तोत्रं",
+      "englishTitle": "Adhyāya 172",
+      "verseCount": 22,
+      "syllables": 671,
+      "granthas": 21.0,
+      "colophon": "इत्याग्नेये महापुराणे सर्वपापप्रायश्चित्ते पापनाशनस्तोत्रं नाम द्विसप्तत्यधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 173,
+      "title": "प्रायश्चित्तानि",
+      "sanskritTitle": "प्रायश्चित्तानि",
+      "englishTitle": "Adhyāya 173",
+      "verseCount": 54,
+      "syllables": 1687,
+      "granthas": 52.7,
+      "colophon": "इत्याग्नेये महापुराणे प्रायश्चित्तानि नाम त्रिसप्तत्यधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 174,
+      "title": "प्रायश्चित्तानि",
+      "sanskritTitle": "प्रायश्चित्तानि",
+      "englishTitle": "Adhyāya 174",
+      "verseCount": 24,
+      "syllables": 762,
+      "granthas": 23.8,
+      "colophon": "इत्याग्नेये महापुराणे प्रायश्चित्तानि नाम चतुःसप्तत्यधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 175,
+      "title": "व्रतपरिभाषा",
+      "sanskritTitle": "व्रतपरिभाषा",
+      "englishTitle": "Adhyāya 175",
+      "verseCount": 61,
+      "syllables": 1963,
+      "granthas": 61.3,
+      "colophon": "इत्याग्नेये महापुराणे व्रतपरिभाषानाम पञ्चसप्तत्यधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 176,
+      "title": "प्रतिपद्व्रतानि",
+      "sanskritTitle": "प्रतिपद्व्रतानि",
+      "englishTitle": "Adhyāya 176",
+      "verseCount": 6,
+      "syllables": 202,
+      "granthas": 6.3,
+      "colophon": "इत्याग्नेये महापुराणे प्रतिपद्व्रतानि नाम षट्सप्तत्यधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 177,
+      "title": "द्वितीयाव्रतानि",
+      "sanskritTitle": "द्वितीयाव्रतानि",
+      "englishTitle": "Adhyāya 177",
+      "verseCount": 20,
+      "syllables": 634,
+      "granthas": 19.8,
+      "colophon": "इत्याग्नेये महापुराणे द्वितीयाव्रतानि नाम सप्तसप्तत्यधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 178,
+      "title": "तृतीयाव्रतानि",
+      "sanskritTitle": "तृतीयाव्रतानि",
+      "englishTitle": "Adhyāya 178",
+      "verseCount": 29,
+      "syllables": 875,
+      "granthas": 27.3,
+      "colophon": "इत्याग्नेये महापुराणे तृतीयाव्रतानि नाम अष्टसप्तत्यधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 179,
+      "title": "चतुर्थीव्रतानि",
+      "sanskritTitle": "चतुर्थीव्रतानि",
+      "englishTitle": "Adhyāya 179",
+      "verseCount": 5,
+      "syllables": 193,
+      "granthas": 6.0,
+      "colophon": "इत्याग्नेये महपुराणे चतुर्थीव्रतानि नाम एकोनाशीत्यधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 180,
+      "title": "पञ्चमीव्रतानि",
+      "sanskritTitle": "पञ्चमीव्रतानि",
+      "englishTitle": "Adhyāya 180",
+      "verseCount": 3,
+      "syllables": 91,
+      "granthas": 2.8,
+      "colophon": "इत्याग्नेये महापुराणे पञ्चमीव्रतानि नाम अशीत्यधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 181,
+      "title": "षष्ठीव्रतानि",
+      "sanskritTitle": "षष्ठीव्रतानि",
+      "englishTitle": "Adhyāya 181",
+      "verseCount": 2,
+      "syllables": 74,
+      "granthas": 2.3,
+      "colophon": "इत्याग्नेये महापुराणे षष्ठीव्रतानि नाम एकाशीत्यधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 182,
+      "title": "सप्तमीव्रतानि",
+      "sanskritTitle": "सप्तमीव्रतानि",
+      "englishTitle": "Adhyāya 182",
+      "verseCount": 4,
+      "syllables": 139,
+      "granthas": 4.3,
+      "colophon": "इत्याग्नेये महापुराणे सप्तमीव्रतानि नाम द्व्यशीत्यधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 183,
+      "title": "जयन्त्यष्टमीव्रतं",
+      "sanskritTitle": "जयन्त्यष्टमीव्रतं",
+      "englishTitle": "Adhyāya 183",
+      "verseCount": 17,
+      "syllables": 540,
+      "granthas": 16.9,
+      "colophon": "इत्याग्नेये महापुराणे जयन्त्यष्टमीव्रतं नाम त्र्यशीत्यधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 184,
+      "title": "अष्टमीव्रतानि",
+      "sanskritTitle": "अष्टमीव्रतानि",
+      "englishTitle": "Adhyāya 184",
+      "verseCount": 23,
+      "syllables": 709,
+      "granthas": 22.2,
+      "colophon": "इत्याग्नेये महापुराणे अष्टमीव्रतानि नाम चतुरशीत्यधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 185,
+      "title": "नवमीव्रतानि",
+      "sanskritTitle": "नवमीव्रतानि",
+      "englishTitle": "Adhyāya 185",
+      "verseCount": 15,
+      "syllables": 490,
+      "granthas": 15.3,
+      "colophon": "इत्याग्नेये महापुराणे नवमीव्रतानि नाम पञ्चाशीत्यधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 186,
+      "title": "दशमीव्रतानि",
+      "sanskritTitle": "दशमीव्रतानि",
+      "englishTitle": "Adhyāya 186",
+      "verseCount": 1,
+      "syllables": 42,
+      "granthas": 1.3,
+      "colophon": "इत्याग्नेये महापुराणे दशमीव्रतानि नाम षडशीत्यधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 187,
+      "title": "एकादशीव्रतानि",
+      "sanskritTitle": "एकादशीव्रतानि",
+      "englishTitle": "Adhyāya 187",
+      "verseCount": 9,
+      "syllables": 283,
+      "granthas": 8.8,
+      "colophon": ""
+    },
+    {
+      "adhyaya": 188,
+      "title": "द्वादशीव्रतानि",
+      "sanskritTitle": "द्वादशीव्रतानि",
+      "englishTitle": "Adhyāya 188",
+      "verseCount": 14,
+      "syllables": 444,
+      "granthas": 13.9,
+      "colophon": "इत्याग्नेये महापुराणे नानाद्वादशीव्रतानि नामाष्टाशीत्यधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 189,
+      "title": "श्रवणद्वादशीव्रतं",
+      "sanskritTitle": "श्रवणद्वादशीव्रतं",
+      "englishTitle": "Adhyāya 189",
+      "verseCount": 15,
+      "syllables": 492,
+      "granthas": 15.4,
+      "colophon": "इत्याग्नेये महापुराणे श्रवणद्वादशीव्रतं नामैकोननवत्यधिकशतत्मो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 190,
+      "title": "अखण्डद्वादशीव्रतं",
+      "sanskritTitle": "अखण्डद्वादशीव्रतं",
+      "englishTitle": "Adhyāya 190",
+      "verseCount": 6,
+      "syllables": 205,
+      "granthas": 6.4,
+      "colophon": "इत्याग्नेये महापुराणे अखण्डद्वादशीव्रतं नाम नवत्यधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 191,
+      "title": "त्रयोदशीव्रतानि",
+      "sanskritTitle": "त्रयोदशीव्रतानि",
+      "englishTitle": "Adhyāya 191",
+      "verseCount": 10,
+      "syllables": 332,
+      "granthas": 10.4,
+      "colophon": "इत्याग्नेये महापुराणे त्रयोदशी व्रतानि नामैकनवत्यधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 192,
+      "title": "नानाचतुर्दशीव्रतानि",
+      "sanskritTitle": "नानाचतुर्दशीव्रतानि",
+      "englishTitle": "Adhyāya 192",
+      "verseCount": 11,
+      "syllables": 360,
+      "granthas": 11.2,
+      "colophon": "इत्याग्नेये महापुराणे नानाचतुर्दशीव्रतानि नाम द्विनवत्यधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 193,
+      "title": "शिवरात्रिव्रतं",
+      "sanskritTitle": "शिवरात्रिव्रतं",
+      "englishTitle": "Adhyāya 193",
+      "verseCount": 6,
+      "syllables": 203,
+      "granthas": 6.3,
+      "colophon": "इत्याग्नेये महापुराणे शिवरात्रिव्रतं नाम त्रिनवत्यधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 194,
+      "title": "तिथिव्रतानि",
+      "sanskritTitle": "तिथिव्रतानि",
+      "englishTitle": "Adhyāya 194",
+      "verseCount": 8,
+      "syllables": 255,
+      "granthas": 8.0,
+      "colophon": "इत्याग्नेये महापुराणे तिथिव्रतानि नाम चतुर्नवत्यधिकतशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 195,
+      "title": "वारव्रतानि",
+      "sanskritTitle": "वारव्रतानि",
+      "englishTitle": "Adhyāya 195",
+      "verseCount": 6,
+      "syllables": 186,
+      "granthas": 5.8,
+      "colophon": "इत्याग्नेये महापुराणे वारव्रतानि नाम पञ्चवनत्यधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 196,
+      "title": "नक्षत्रव्रतकानि",
+      "sanskritTitle": "नक्षत्रव्रतकानि",
+      "englishTitle": "Adhyāya 196",
+      "verseCount": 23,
+      "syllables": 720,
+      "granthas": 22.5,
+      "colophon": "इत्याग्नेये महापुराणे नक्षत्रव्रतकानि नाम षण्णवत्यधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 197,
+      "title": "दिवसव्रतानि",
+      "sanskritTitle": "दिवसव्रतानि",
+      "englishTitle": "Adhyāya 197",
+      "verseCount": 16,
+      "syllables": 523,
+      "granthas": 16.3,
+      "colophon": "इत्याग्नेये महपुराणे दिवसव्रतानि नाम सप्तनवत्यधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 198,
+      "title": "मासव्रतानि",
+      "sanskritTitle": "मासव्रतानि",
+      "englishTitle": "Adhyāya 198",
+      "verseCount": 15,
+      "syllables": 473,
+      "granthas": 14.8,
+      "colophon": "इत्याग्नेये महापुराणे मासव्रतानि नाम अष्टनवत्यधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 199,
+      "title": "नानाव्रतानि",
+      "sanskritTitle": "नानाव्रतानि",
+      "englishTitle": "Adhyāya 199",
+      "verseCount": 10,
+      "syllables": 330,
+      "granthas": 10.3,
+      "colophon": "इत्याग्नेये महापुराणे नानाव्रतानि नाम एकोनशताधिकशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 200,
+      "title": "दीपदानव्रतं",
+      "sanskritTitle": "दीपदानव्रतं",
+      "englishTitle": "Adhyāya 200",
+      "verseCount": 19,
+      "syllables": 612,
+      "granthas": 19.1,
+      "colophon": "इत्याग्नेये महापुराणे दीपदानव्रतं नाम द्विशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 201,
+      "title": "नवव्यूहार्चनं",
+      "sanskritTitle": "नवव्यूहार्चनं",
+      "englishTitle": "Adhyāya 201",
+      "verseCount": 16,
+      "syllables": 509,
+      "granthas": 15.9,
+      "colophon": "इत्याग्नेये महापुराणे नवव्यूहार्चनं नाम एकाधिकद्विशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 202,
+      "title": "पुष्पाध्यायो",
+      "sanskritTitle": "पुष्पाध्यायो",
+      "englishTitle": "Adhyāya 202",
+      "verseCount": 23,
+      "syllables": 700,
+      "granthas": 21.9,
+      "colophon": "इत्याग्नेये महापुराणे पुष्पाध्यायो नाम द्व्यधिकद्विशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 203,
+      "title": "नरकस्वरूपवर्णनं",
+      "sanskritTitle": "नरकस्वरूपवर्णनं",
+      "englishTitle": "Adhyāya 203",
+      "verseCount": 23,
+      "syllables": 715,
+      "granthas": 22.3,
+      "colophon": "इत्याग्नेये महापुराणे नरकस्वरूपवर्णनं नाम त्र्यधिकद्विशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 204,
+      "title": "मासोपवासव्रतं",
+      "sanskritTitle": "मासोपवासव्रतं",
+      "englishTitle": "Adhyāya 204",
+      "verseCount": 18,
+      "syllables": 588,
+      "granthas": 18.4,
+      "colophon": "इत्याग्नेये महापुराणे मासोपवासव्रतं नाम चतुरधिकद्विशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 205,
+      "title": "भीष्मपञ्चकं",
+      "sanskritTitle": "भीष्मपञ्चकं",
+      "englishTitle": "Adhyāya 205",
+      "verseCount": 9,
+      "syllables": 300,
+      "granthas": 9.4,
+      "colophon": "इत्याग्नेये महापुराणे भीष्मपञ्चकं नाम पञ्चाधिकद्विशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 206,
+      "title": "अगस्त्यार्घ्यदानव्रतं",
+      "sanskritTitle": "अगस्त्यार्घ्यदानव्रतं",
+      "englishTitle": "Adhyāya 206",
+      "verseCount": 20,
+      "syllables": 668,
+      "granthas": 20.9,
+      "colophon": "इत्याग्नेये महापुराणे अगस्त्यार्घ्यदानव्रतं नाम षडधिकद्विशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 207,
+      "title": "कौमुदव्रतं",
+      "sanskritTitle": "कौमुदव्रतं",
+      "englishTitle": "Adhyāya 207",
+      "verseCount": 5,
+      "syllables": 154,
+      "granthas": 4.8,
+      "colophon": "इत्याग्नेये महापुराणे कौमुदव्रतं नाम सप्ताधिकद्विशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 208,
+      "title": "व्रतदानादिसमुच्चयः",
+      "sanskritTitle": "व्रतदानादिसमुच्चयः",
+      "englishTitle": "Adhyāya 208",
+      "verseCount": 12,
+      "syllables": 382,
+      "granthas": 11.9,
+      "colophon": ""
+    },
+    {
+      "adhyaya": 209,
+      "title": "दानपरिभाषा",
+      "sanskritTitle": "दानपरिभाषा",
+      "englishTitle": "Adhyāya 209",
+      "verseCount": 63,
+      "syllables": 1983,
+      "granthas": 62.0,
+      "colophon": "इत्याग्नेये महापुराणे दानपरिभाषा नाम नवाधिकद्विशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 210,
+      "title": "महादानानि",
+      "sanskritTitle": "महादानानि",
+      "englishTitle": "Adhyāya 210",
+      "verseCount": 34,
+      "syllables": 1082,
+      "granthas": 33.8,
+      "colophon": "इत्याग्नेये महापुराणे महादानानि नाम दशाधिकद्विशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 211,
+      "title": "नानादानानि",
+      "sanskritTitle": "नानादानानि",
+      "englishTitle": "Adhyāya 211",
+      "verseCount": 72,
+      "syllables": 2251,
+      "granthas": 70.3,
+      "colophon": "इत्याग्नेये महापुराणे नानादानानि नामैकादशाधिकद्विशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 212,
+      "title": "मेरुदानानि",
+      "sanskritTitle": "मेरुदानानि",
+      "englishTitle": "Adhyāya 212",
+      "verseCount": 35,
+      "syllables": 1099,
+      "granthas": 34.3,
+      "colophon": "इत्याग्नेये महापुराणे मेरुदानानि नाम द्वादशाधिकद्विशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 213,
+      "title": "पृथ्वीदानानि",
+      "sanskritTitle": "पृथ्वीदानानि",
+      "englishTitle": "Adhyāya 213",
+      "verseCount": 10,
+      "syllables": 297,
+      "granthas": 9.3,
+      "colophon": "इत्याग्नेये महापुराणे पृथ्वीदानानि नाम त्रयोदशाधिकद्विशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 214,
+      "title": "मन्त्रमाहात्म्यं",
+      "sanskritTitle": "मन्त्रमाहात्म्यं",
+      "englishTitle": "Adhyāya 214",
+      "verseCount": 41,
+      "syllables": 1295,
+      "granthas": 40.5,
+      "colophon": "इत्याग्नेये महापुराणे मन्त्रमाहात्म्यं नाम चतुर्दशाधिकद्विशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 215,
+      "title": "सन्ध्याविधिः",
+      "sanskritTitle": "सन्ध्याविधिः",
+      "englishTitle": "Adhyāya 215",
+      "verseCount": 49,
+      "syllables": 1587,
+      "granthas": 49.6,
+      "colophon": "इत्याग्नेये महापुराणे सन्ध्याविधिर्नाम पञ्चदशाधिकद्विशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 216,
+      "title": "गायत्रीनिर्वाणं",
+      "sanskritTitle": "गायत्रीनिर्वाणं",
+      "englishTitle": "Adhyāya 216",
+      "verseCount": 19,
+      "syllables": 603,
+      "granthas": 18.8,
+      "colophon": "इत्याग्नेये महापुराणे गायत्रीनिर्वाणं नाम षोडशाधिकद्विशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 217,
+      "title": "गायत्रीनिर्वाणं",
+      "sanskritTitle": "गायत्रीनिर्वाणं",
+      "englishTitle": "Adhyāya 217",
+      "verseCount": 13,
+      "syllables": 399,
+      "granthas": 12.5,
+      "colophon": "इत्याग्नेये महापुराणे गायत्रीनिर्वाणं नाम सप्तदशाधिकद्विशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 218,
+      "title": "राजाभिषेको",
+      "sanskritTitle": "राजाभिषेको",
+      "englishTitle": "Adhyāya 218",
+      "verseCount": 35,
+      "syllables": 1107,
+      "granthas": 34.6,
+      "colophon": "इत्याग्नेये महापुराणे राजाभिषेको नाम अष्टादशाधिकद्विशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 219,
+      "title": "अभिषेकमन्त्राः",
+      "sanskritTitle": "अभिषेकमन्त्राः",
+      "englishTitle": "Adhyāya 219",
+      "verseCount": 71,
+      "syllables": 2266,
+      "granthas": 70.8,
+      "colophon": "इत्याग्नेये महापुराणे अभिषेकमन्त्रा नामोनविंशत्यधिकद्विशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 220,
+      "title": "शत्रुविजयसहायसम्पत्तिः अनुजीविवृत्तञ्च",
+      "sanskritTitle": "शत्रुविजयसहायसम्पत्तिः अनुजीविवृत्तञ्च",
+      "englishTitle": "Adhyāya 220",
+      "verseCount": 24,
+      "syllables": 764,
+      "granthas": 23.9,
+      "colophon": "इत्याग्नेये महापुराणे सहायसम्पत्तिर्नाम विंशत्यधिकद्विशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 221,
+      "title": "अनुजीविवृत्तं",
+      "sanskritTitle": "अनुजीविवृत्तं",
+      "englishTitle": "Adhyāya 221",
+      "verseCount": 14,
+      "syllables": 454,
+      "granthas": 14.2,
+      "colophon": "इत्याग्नेये महापुराणे अनुजीविवृत्तं नाम विंशत्यधिकद्विशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 222,
+      "title": "राजधर्मो",
+      "sanskritTitle": "राजधर्मो",
+      "englishTitle": "Adhyāya 222",
+      "verseCount": 26,
+      "syllables": 826,
+      "granthas": 25.8,
+      "colophon": "इत्याग्नेये महापुराणे राजधर्मो नाम एकविंशत्यधिकद्विशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 223,
+      "title": "राजधर्मो",
+      "sanskritTitle": "राजधर्मो",
+      "englishTitle": "Adhyāya 223",
+      "verseCount": 33,
+      "syllables": 1050,
+      "granthas": 32.8,
+      "colophon": "इत्याग्नेये महापुराणे राजधर्मो नाम द्वाविंशत्यधिकद्विशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 224,
+      "title": "राजधर्माः",
+      "sanskritTitle": "राजधर्माः",
+      "englishTitle": "Adhyāya 224",
+      "verseCount": 43,
+      "syllables": 1356,
+      "granthas": 42.4,
+      "colophon": "इत्याग्नेये महाओपुराणे स्त्रीरक्षादिकामशास्त्रं नाम त्रयोविंशत्यधिकद्विशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 225,
+      "title": "राजधर्मो",
+      "sanskritTitle": "राजधर्मो",
+      "englishTitle": "Adhyāya 225",
+      "verseCount": 34,
+      "syllables": 1050,
+      "granthas": 32.8,
+      "colophon": "इत्याग्नेये महापुराणे राजधर्मो नाम चतुर्विंशत्यधिकद्विशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 226,
+      "title": "सामाद्युपायो",
+      "sanskritTitle": "सामाद्युपायो",
+      "englishTitle": "Adhyāya 226",
+      "verseCount": 21,
+      "syllables": 667,
+      "granthas": 20.8,
+      "colophon": "इत्याग्नेये महापुराणे सामाद्युपायो नाम पञ्चविंशत्यधिकद्विशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 227,
+      "title": "दण्डप्रणयनं",
+      "sanskritTitle": "दण्डप्रणयनं",
+      "englishTitle": "Adhyāya 227",
+      "verseCount": 67,
+      "syllables": 2090,
+      "granthas": 65.3,
+      "colophon": "इत्याग्नेये महापुराणे दण्डप्रणयनं नाम षड्विंशत्यधिकद्विशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 228,
+      "title": "यात्रा",
+      "sanskritTitle": "यात्रा",
+      "englishTitle": "Adhyāya 228",
+      "verseCount": 8,
+      "syllables": 250,
+      "granthas": 7.8,
+      "colophon": "इत्याग्नेये महापुराणे यात्रा नाम सप्तविंशत्यधिकद्विशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 229,
+      "title": "स्वप्नाध्यायी",
+      "sanskritTitle": "स्वप्नाध्यायी",
+      "englishTitle": "Adhyāya 229",
+      "verseCount": 32,
+      "syllables": 996,
+      "granthas": 31.1,
+      "colophon": "इत्याग्नेये महापुराणे स्वप्नाध्यायी नाम अष्टाविंशत्यधिकद्विशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 230,
+      "title": "माङ्गल्याध्यायो",
+      "sanskritTitle": "माङ्गल्याध्यायो",
+      "englishTitle": "Adhyāya 230",
+      "verseCount": 13,
+      "syllables": 426,
+      "granthas": 13.3,
+      "colophon": "इत्याग्नेये महापुराणे माङ्गल्याध्यायो नाम एकोनत्रिंशदधिकद्विशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 231,
+      "title": "शकुनानि",
+      "sanskritTitle": "शकुनानि",
+      "englishTitle": "Adhyāya 231",
+      "verseCount": 36,
+      "syllables": 1146,
+      "granthas": 35.8,
+      "colophon": "इत्याग्नेये महापुराणे शकुनानि नाम त्रिंशदधिकद्विशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 232,
+      "title": "शकुनानि",
+      "sanskritTitle": "शकुनानि",
+      "englishTitle": "Adhyāya 232",
+      "verseCount": 38,
+      "syllables": 1194,
+      "granthas": 37.3,
+      "colophon": "इत्याग्नेये महापुराणे शकुनानि नाम एकत्रिंशदधिकद्विशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 233,
+      "title": "यात्रामण्डलचिन्तादिः",
+      "sanskritTitle": "यात्रामण्डलचिन्तादिः",
+      "englishTitle": "Adhyāya 233",
+      "verseCount": 25,
+      "syllables": 799,
+      "granthas": 25.0,
+      "colophon": "इत्याग्नेये महाओपुराणे यात्रामण्डलचिन्तादिर्नाम द्वात्रिंशदधिकद्विशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 234,
+      "title": "षाड्गुण्यं",
+      "sanskritTitle": "षाड्गुण्यं",
+      "englishTitle": "Adhyāya 234",
+      "verseCount": 25,
+      "syllables": 801,
+      "granthas": 25.0,
+      "colophon": "इत्याग्नेये महापुराणे उपायषड्गुणादिर्नाम त्रयस्त्रिंशदधिकद्विशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 235,
+      "title": "आजस्रिकं",
+      "sanskritTitle": "आजस्रिकं",
+      "englishTitle": "Adhyāya 235",
+      "verseCount": 17,
+      "syllables": 541,
+      "granthas": 16.9,
+      "colophon": "इत्याग्नेये महापुराणे आजस्रिकं नाम चतुस्त्रिंशदधिकद्विशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 236,
+      "title": "रणदीक्षा",
+      "sanskritTitle": "रणदीक्षा",
+      "englishTitle": "Adhyāya 236",
+      "verseCount": 65,
+      "syllables": 2040,
+      "granthas": 63.8,
+      "colophon": "इत्याग्नेये महापुराणे रणदीक्षा नाम पञ्चत्रिंअशधिकद्विशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 237,
+      "title": "श्रीस्तोत्रं",
+      "sanskritTitle": "श्रीस्तोत्रं",
+      "englishTitle": "Adhyāya 237",
+      "verseCount": 19,
+      "syllables": 630,
+      "granthas": 19.7,
+      "colophon": ""
+    },
+    {
+      "adhyaya": 238,
+      "title": "रामोक्तनीतिः",
+      "sanskritTitle": "रामोक्तनीतिः",
+      "englishTitle": "Adhyāya 238",
+      "verseCount": 23,
+      "syllables": 720,
+      "granthas": 22.5,
+      "colophon": "इत्याग्नेये महापुराणे रामोक्तनीतिर्नाम सप्तत्रिंशदधिकद्विशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 239,
+      "title": "राजधर्मो",
+      "sanskritTitle": "राजधर्मो",
+      "englishTitle": "Adhyāya 239",
+      "verseCount": 48,
+      "syllables": 1530,
+      "granthas": 47.8,
+      "colophon": "इत्याग्नेये महापुराणे राजधर्मो नाम अष्टत्रिंशदधिकद्विशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 240,
+      "title": "षाड्गुण्यं",
+      "sanskritTitle": "षाड्गुण्यं",
+      "englishTitle": "Adhyāya 240",
+      "verseCount": 32,
+      "syllables": 1032,
+      "granthas": 32.2,
+      "colophon": "इत्याग्नेये महापुराणे षाड्गुण्यं नाम एकोनचत्वार्तिंशदधिकद्विशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 241,
+      "title": "सामाद्युपायाः",
+      "sanskritTitle": "सामाद्युपायाः",
+      "englishTitle": "Adhyāya 241",
+      "verseCount": 68,
+      "syllables": 2151,
+      "granthas": 67.2,
+      "colophon": "इत्याग्नेये महापुराणे सामादिर्नाम चत्वारिंशदध्कद्विशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 242,
+      "title": "राजनीतिः",
+      "sanskritTitle": "राजनीतिः",
+      "englishTitle": "Adhyāya 242",
+      "verseCount": 73,
+      "syllables": 2347,
+      "granthas": 73.3,
+      "colophon": "इत्याग्नेये महापुराणे रामोक्तराजनीतिर्नाम एकचत्वारिंशदधिकद्विशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 243,
+      "title": "पुरुषलक्षणं",
+      "sanskritTitle": "पुरुषलक्षणं",
+      "englishTitle": "Adhyāya 243",
+      "verseCount": 26,
+      "syllables": 834,
+      "granthas": 26.1,
+      "colophon": "इत्याग्नेये महापुराणे पुरुषलक्षणं नाम द्विचत्वारिंशदधिकद्विशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 244,
+      "title": "स्त्रीलक्षणं",
+      "sanskritTitle": "स्त्रीलक्षणं",
+      "englishTitle": "Adhyāya 244",
+      "verseCount": 7,
+      "syllables": 202,
+      "granthas": 6.3,
+      "colophon": "इत्याग्नेये महापुराणे स्त्रीलक्षणं नाम त्रिचत्वारिंशदधिकद्विशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 245,
+      "title": "युधलक्षणं",
+      "sanskritTitle": "युधलक्षणं",
+      "englishTitle": "Adhyāya 245",
+      "verseCount": 27,
+      "syllables": 843,
+      "granthas": 26.3,
+      "colophon": "इत्याग्नेये महापुराणे आयुधलक्षणादिर्नाम चतुश् चत्वारिंशदधिकद्विशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 246,
+      "title": "रत्नपरीक्षा",
+      "sanskritTitle": "रत्नपरीक्षा",
+      "englishTitle": "Adhyāya 246",
+      "verseCount": 15,
+      "syllables": 475,
+      "granthas": 14.8,
+      "colophon": "इत्याग्नेये महापुराणे रत्नपरीक्षा नाम पञ्चचत्वारिंशदधिकद्विशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 247,
+      "title": "वास्तुलक्षणं",
+      "sanskritTitle": "वास्तुलक्षणं",
+      "englishTitle": "Adhyāya 247",
+      "verseCount": 31,
+      "syllables": 972,
+      "granthas": 30.4,
+      "colophon": "इत्याग्नेये महापुराणे वास्त्वादिर्नाम षट्तचत्वारिंशदधिकद्विशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 248,
+      "title": "पुष्पादिपूजाफलं",
+      "sanskritTitle": "पुष्पादिपूजाफलं",
+      "englishTitle": "Adhyāya 248",
+      "verseCount": 6,
+      "syllables": 181,
+      "granthas": 5.7,
+      "colophon": "इत्याग्नेये महापुराणे पुष्पादिपूजाफलं नाम सप्तचत्वारिंशदधिकद्विशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 249,
+      "title": "धनुर्वेदाः",
+      "sanskritTitle": "धनुर्वेदाः",
+      "englishTitle": "Adhyāya 249",
+      "verseCount": 38,
+      "syllables": 1158,
+      "granthas": 36.2,
+      "colophon": ""
+    },
+    {
+      "adhyaya": 250,
+      "title": "धनुर्वेदाः",
+      "sanskritTitle": "धनुर्वेदाः",
+      "englishTitle": "Adhyāya 250",
+      "verseCount": 19,
+      "syllables": 620,
+      "granthas": 19.4,
+      "colophon": "इत्याग्नेये महापुराणे धनुर्वेदे नामोनपञ्चाशदधिकद्विशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 251,
+      "title": "धनुर्वेदो",
+      "sanskritTitle": "धनुर्वेदो",
+      "englishTitle": "Adhyāya 251",
+      "verseCount": 13,
+      "syllables": 396,
+      "granthas": 12.4,
+      "colophon": "इत्याग्नेये महापुराणे धनुर्वेदो नाम पञ्चाशदधिकद्विशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 252,
+      "title": "धनुर्वेदाः",
+      "sanskritTitle": "धनुर्वेदाः",
+      "englishTitle": "Adhyāya 252",
+      "verseCount": 34,
+      "syllables": 1031,
+      "granthas": 32.2,
+      "colophon": "इत्याग्नेये महापुराणे धनुर्वेदो नामैकपञ्चाशदधिकद्विशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 253,
+      "title": "व्यवहारो",
+      "sanskritTitle": "व्यवहारो",
+      "englishTitle": "Adhyāya 253",
+      "verseCount": 66,
+      "syllables": 2094,
+      "granthas": 65.4,
+      "colophon": "इत्याग्नेये महापुराणे व्यवहारो नाम द्विपञ्चाशदधिकद्विशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 254,
+      "title": "व्यवहारो",
+      "sanskritTitle": "व्यवहारो",
+      "englishTitle": "Adhyāya 254",
+      "verseCount": 27,
+      "syllables": 843,
+      "granthas": 26.3,
+      "colophon": "इत्याग्नेये महापुराणे व्यवहारो नाम त्रिपञ्चाशदधिकद्विशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 255,
+      "title": "दिव्यानि प्रमाणानि",
+      "sanskritTitle": "दिव्यानि प्रमाणानि",
+      "englishTitle": "Adhyāya 255",
+      "verseCount": 50,
+      "syllables": 1578,
+      "granthas": 49.3,
+      "colophon": "इत्याग्नेये महापुराणे दिव्यानि प्रमाणानि नाम चतुःपञ्चाशदधिकद्विशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 256,
+      "title": "दायविभागो",
+      "sanskritTitle": "दायविभागो",
+      "englishTitle": "Adhyāya 256",
+      "verseCount": 36,
+      "syllables": 1123,
+      "granthas": 35.1,
+      "colophon": "इत्याग्नेये महापुराणे दायविभागो नाम पञ्चपञ्चाशदधिकद्विशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 257,
+      "title": "सीमाविवादादिनिर्णयो",
+      "sanskritTitle": "सीमाविवादादिनिर्णयो",
+      "englishTitle": "Adhyāya 257",
+      "verseCount": 53,
+      "syllables": 1678,
+      "granthas": 52.4,
+      "colophon": "इत्याग्नेये महापुराणे सीमाविवादादिनिर्णयो नाम षट्पञ्चाशदधिकद्विशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 258,
+      "title": "वाक्पारुष्यादिप्रकरणं",
+      "sanskritTitle": "वाक्पारुष्यादिप्रकरणं",
+      "englishTitle": "Adhyāya 258",
+      "verseCount": 84,
+      "syllables": 2606,
+      "granthas": 81.4,
+      "colophon": "इत्याग्नेये महापुराणे वाक्पारुष्यादिप्रकरणं नाम सप्तपञ्चाशदधिकद्विशतत्मो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 259,
+      "title": "ऋग्विधानं",
+      "sanskritTitle": "ऋग्विधानं",
+      "englishTitle": "Adhyāya 259",
+      "verseCount": 99,
+      "syllables": 3122,
+      "granthas": 97.6,
+      "colophon": "इत्याग्नेये महापुराणे ऋग्विधानं नामाष्टपञ्चाशदधिकद्विशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 260,
+      "title": "यजुर्विधानं",
+      "sanskritTitle": "यजुर्विधानं",
+      "englishTitle": "Adhyāya 260",
+      "verseCount": 84,
+      "syllables": 2622,
+      "granthas": 81.9,
+      "colophon": ""
+    },
+    {
+      "adhyaya": 261,
+      "title": "सामविधानं",
+      "sanskritTitle": "सामविधानं",
+      "englishTitle": "Adhyāya 261",
+      "verseCount": 25,
+      "syllables": 778,
+      "granthas": 24.3,
+      "colophon": "इत्याग्नेये महापुराणे सामविधानं नाम षष्ट्यधिकद्विशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 262,
+      "title": "अथर्वविधानं",
+      "sanskritTitle": "अथर्वविधानं",
+      "englishTitle": "Adhyāya 262",
+      "verseCount": 25,
+      "syllables": 800,
+      "granthas": 25.0,
+      "colophon": "इत्याग्नेये महापुराणे अथर्वविधानं नामैकषष्ट्यधिकद्विशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 263,
+      "title": "उत्पातशान्तिः",
+      "sanskritTitle": "उत्पातशान्तिः",
+      "englishTitle": "Adhyāya 263",
+      "verseCount": 33,
+      "syllables": 1020,
+      "granthas": 31.9,
+      "colophon": "इत्याग्नेये महापुराणे उत्पातशान्तिर्नाम द्विषष्ट्यधिकद्विशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 264,
+      "title": "देवपूजावैश्वदेवादिबलिः",
+      "sanskritTitle": "देवपूजावैश्वदेवादिबलिः",
+      "englishTitle": "Adhyāya 264",
+      "verseCount": 29,
+      "syllables": 1011,
+      "granthas": 31.6,
+      "colophon": "इत्याग्नेये महापुराणे देवपूजावैश्वदेवबलिर्नाम त्रिषष्ट्यधिकद्विशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 265,
+      "title": "दिक्पालादिस्नानं",
+      "sanskritTitle": "दिक्पालादिस्नानं",
+      "englishTitle": "Adhyāya 265",
+      "verseCount": 18,
+      "syllables": 587,
+      "granthas": 18.3,
+      "colophon": "इत्याग्नेये महापुराणे दिक्पालादिस्नानं नाम चतुःषष्ठ्यधिकद्विशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 266,
+      "title": "विनायकस्नानं",
+      "sanskritTitle": "विनायकस्नानं",
+      "englishTitle": "Adhyāya 266",
+      "verseCount": 20,
+      "syllables": 653,
+      "granthas": 20.4,
+      "colophon": "इत्याग्नेये महापुराणे विनायकस्नानं नाम पञ्चषष्ट्यधिकद्विशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 267,
+      "title": "महेश्वरस्नानलक्षकोटिहोमादयो",
+      "sanskritTitle": "महेश्वरस्नानलक्षकोटिहोमादयो",
+      "englishTitle": "Adhyāya 267",
+      "verseCount": 24,
+      "syllables": 781,
+      "granthas": 24.4,
+      "colophon": "इत्याग्नेये महापुराणे महेश्वरस्नानलक्षकोटिहोमादयो नाम षट्षष्ट्यधिकद्विशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 268,
+      "title": "नारीजनाविधिः",
+      "sanskritTitle": "नारीजनाविधिः",
+      "englishTitle": "Adhyāya 268",
+      "verseCount": 31,
+      "syllables": 972,
+      "granthas": 30.4,
+      "colophon": "इत्याग्नेये महापुराणे नीराजनाविधिर्नाम सप्तषष्ट्यधिकद्विशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 269,
+      "title": "छत्रादिमन्त्रादयः",
+      "sanskritTitle": "छत्रादिमन्त्रादयः",
+      "englishTitle": "Adhyāya 269",
+      "verseCount": 39,
+      "syllables": 1210,
+      "granthas": 37.8,
+      "colophon": "इत्याग्नेये महापुराणे छत्रादिमन्त्रादयः नामाष्टषष्ठ्यधिकद्विशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 270,
+      "title": "विष्णुपञ्जरं",
+      "sanskritTitle": "विष्णुपञ्जरं",
+      "englishTitle": "Adhyāya 270",
+      "verseCount": 15,
+      "syllables": 524,
+      "granthas": 16.4,
+      "colophon": "इत्याग्नेये महापुराणे विष्णुपञ्जरं नामोनसप्रत्यधिकद्विशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 271,
+      "title": "वेदशाखादयः",
+      "sanskritTitle": "वेदशाखादयः",
+      "englishTitle": "Adhyāya 271",
+      "verseCount": 22,
+      "syllables": 704,
+      "granthas": 22.0,
+      "colophon": ""
+    },
+    {
+      "adhyaya": 272,
+      "title": "दानादिमाहात्म्यं",
+      "sanskritTitle": "दानादिमाहात्म्यं",
+      "englishTitle": "Adhyāya 272",
+      "verseCount": 29,
+      "syllables": 908,
+      "granthas": 28.4,
+      "colophon": ""
+    },
+    {
+      "adhyaya": 273,
+      "title": "सुर्यवंशकीर्तनं",
+      "sanskritTitle": "सुर्यवंशकीर्तनं",
+      "englishTitle": "Adhyāya 273",
+      "verseCount": 39,
+      "syllables": 1244,
+      "granthas": 38.9,
+      "colophon": "इत्याग्नेये महापुराणे सुर्यवंशकीर्तनं नाम द्विसप्तत्यधिकद्विशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 274,
+      "title": "सोमवंशः",
+      "sanskritTitle": "सोमवंशः",
+      "englishTitle": "Adhyāya 274",
+      "verseCount": 23,
+      "syllables": 749,
+      "granthas": 23.4,
+      "colophon": "इत्याग्नेये महापुराणे सोमवंशवर्णनं नम त्रिसप्तत्यधिकद्विशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 275,
+      "title": "यदुवंशवर्णनं",
+      "sanskritTitle": "यदुवंशवर्णनं",
+      "englishTitle": "Adhyāya 275",
+      "verseCount": 51,
+      "syllables": 1615,
+      "granthas": 50.5,
+      "colophon": "इत्याग्नेये महापुराणे यदुवंशवर्णनं नाम चतुःसप्तत्यधिकद्विशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 276,
+      "title": "द्वादशसङ्ग्रामा",
+      "sanskritTitle": "द्वादशसङ्ग्रामा",
+      "englishTitle": "Adhyāya 276",
+      "verseCount": 25,
+      "syllables": 794,
+      "granthas": 24.8,
+      "colophon": "इत्याग्नेये महापुराणे द्वादशसङ्ग्रामा नाम पञ्चसप्तत्यधिकद्विशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 277,
+      "title": "राजवंशवर्णनं",
+      "sanskritTitle": "राजवंशवर्णनं",
+      "englishTitle": "Adhyāya 277",
+      "verseCount": 16,
+      "syllables": 524,
+      "granthas": 16.4,
+      "colophon": "इत्याग्नेये महापुराणे राजवंशवर्णनं नाम षट्सप्तत्यधिकद्विशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 278,
+      "title": "पुरुवंशवर्णनं",
+      "sanskritTitle": "पुरुवंशवर्णनं",
+      "englishTitle": "Adhyāya 278",
+      "verseCount": 42,
+      "syllables": 1280,
+      "granthas": 40.0,
+      "colophon": "इत्याग्नेये महापुराणे पुरुवंशवर्णनं नाम सप्तसप्तत्यधिकद्विशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 279,
+      "title": "सिद्धौषधानि",
+      "sanskritTitle": "सिद्धौषधानि",
+      "englishTitle": "Adhyāya 279",
+      "verseCount": 63,
+      "syllables": 2007,
+      "granthas": 62.7,
+      "colophon": "इत्याग्नेये महापुराणे सिद्धौषधानि नामाष्ट्सप्तत्यधिकद्विशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 280,
+      "title": "सर्वरोगहराण्यौषधानि",
+      "sanskritTitle": "सर्वरोगहराण्यौषधानि",
+      "englishTitle": "Adhyāya 280",
+      "verseCount": 48,
+      "syllables": 1520,
+      "granthas": 47.5,
+      "colophon": "इत्याग्नेये महापुराणे सर्वरोगहराण्यौषधानि नामोनाशीत्यधिकद्विशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 281,
+      "title": "रसादिलक्षणं",
+      "sanskritTitle": "रसादिलक्षणं",
+      "englishTitle": "Adhyāya 281",
+      "verseCount": 33,
+      "syllables": 1036,
+      "granthas": 32.4,
+      "colophon": "इत्याग्नेये महापुराणे रसादिलक्षणं नामाशीत्यधिकद्विसततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 282,
+      "title": "वृक्षायुर्वेदः",
+      "sanskritTitle": "वृक्षायुर्वेदः",
+      "englishTitle": "Adhyāya 282",
+      "verseCount": 13,
+      "syllables": 444,
+      "granthas": 13.9,
+      "colophon": "इत्याग्नेये महापुराणे वृक्षायुर्वेदो नामैकाशीत्यधिकद्विशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 283,
+      "title": "नानारोगहराण्यौषधानि",
+      "sanskritTitle": "नानारोगहराण्यौषधानि",
+      "englishTitle": "Adhyāya 283",
+      "verseCount": 51,
+      "syllables": 1599,
+      "granthas": 50.0,
+      "colophon": "इत्याग्नेये महापुराणे नानारोगहराण्यौषधानि नाम द्व्यशीत्यधिकद्विशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 284,
+      "title": "मन्त्ररूपौषधकथनं",
+      "sanskritTitle": "मन्त्ररूपौषधकथनं",
+      "englishTitle": "Adhyāya 284",
+      "verseCount": 13,
+      "syllables": 447,
+      "granthas": 14.0,
+      "colophon": "इत्याग्नेये महापुराणे मन्त्ररूपौषधकथनं नाम त्र्यशीत्यधिकद्विशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 285,
+      "title": "मृतसञ्जीवनीकरसिद्धयोगो",
+      "sanskritTitle": "मृतसञ्जीवनीकरसिद्धयोगो",
+      "englishTitle": "Adhyāya 285",
+      "verseCount": 77,
+      "syllables": 2419,
+      "granthas": 75.6,
+      "colophon": "इत्याग्नेये महापुराणे मृतसञ्जीवनीकरसिद्धयोगो नाम चतुरशीत्यधिकद्विशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 286,
+      "title": "कल्पसागरो",
+      "sanskritTitle": "कल्पसागरो",
+      "englishTitle": "Adhyāya 286",
+      "verseCount": 25,
+      "syllables": 796,
+      "granthas": 24.9,
+      "colophon": "इत्याग्नेये महापुराणे कल्पसागरो नाम पञ्चाशीत्यधिकद्विशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 287,
+      "title": "गजचिकित्सा",
+      "sanskritTitle": "गजचिकित्सा",
+      "englishTitle": "Adhyāya 287",
+      "verseCount": 33,
+      "syllables": 1051,
+      "granthas": 32.8,
+      "colophon": "इत्याग्नेये महापुराणे गजचिकित्सा नाम षडशीत्यधिकद्विशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 288,
+      "title": "अश्ववाहनसारो",
+      "sanskritTitle": "अश्ववाहनसारो",
+      "englishTitle": "Adhyāya 288",
+      "verseCount": 66,
+      "syllables": 2085,
+      "granthas": 65.2,
+      "colophon": "इत्याग्नेये महापुराणे अश्ववाहनसारो नाम सप्ताशीत्यधिकद्विशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 289,
+      "title": "अश्वचिकित्सा",
+      "sanskritTitle": "अश्वचिकित्सा",
+      "englishTitle": "Adhyāya 289",
+      "verseCount": 55,
+      "syllables": 1720,
+      "granthas": 53.8,
+      "colophon": "इत्याग्नेये महापुराणे अश्वायुर्वेदो नामाष्टाशीत्यधिकद्विशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 290,
+      "title": "अश्वशान्तिः",
+      "sanskritTitle": "अश्वशान्तिः",
+      "englishTitle": "Adhyāya 290",
+      "verseCount": 8,
+      "syllables": 283,
+      "granthas": 8.8,
+      "colophon": "इत्याग्नेये महापुराणे अश्वशान्तिर्नामोननवत्यधिकद्विशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 291,
+      "title": "गजशान्तिः",
+      "sanskritTitle": "गजशान्तिः",
+      "englishTitle": "Adhyāya 291",
+      "verseCount": 24,
+      "syllables": 781,
+      "granthas": 24.4,
+      "colophon": "इत्याग्नेये महापुराणे गजशान्तिर्नाम नवत्यधिकद्विशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 292,
+      "title": "शान्त्यायुर्वेदः",
+      "sanskritTitle": "शान्त्यायुर्वेदः",
+      "englishTitle": "Adhyāya 292",
+      "verseCount": 44,
+      "syllables": 1409,
+      "granthas": 44.0,
+      "colophon": "इत्याग्नेये महापुराणे शान्त्यायुर्वेदो नामैकनवत्यधिकद्विशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 293,
+      "title": "मन्त्रपरिभाषा",
+      "sanskritTitle": "मन्त्रपरिभाषा",
+      "englishTitle": "Adhyāya 293",
+      "verseCount": 51,
+      "syllables": 1629,
+      "granthas": 50.9,
+      "colophon": "इत्याग्नेये महापुराणे मन्त्रपरिभाषा नाम द्विनवत्यधिकद्विशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 294,
+      "title": "नागलक्षणानि",
+      "sanskritTitle": "नागलक्षणानि",
+      "englishTitle": "Adhyāya 294",
+      "verseCount": 41,
+      "syllables": 1292,
+      "granthas": 40.4,
+      "colophon": "इत्याग्नेये महापुराणे नागलक्षणदिर्नाम त्रिनवत्यधिकद्विशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 295,
+      "title": "दष्टचिकित्सा",
+      "sanskritTitle": "दष्टचिकित्सा",
+      "englishTitle": "Adhyāya 295",
+      "verseCount": 29,
+      "syllables": 998,
+      "granthas": 31.2,
+      "colophon": "इत्याग्नेये महापुराणे दष्टचिकित्सा नाम चतुर्णवत्यधिकद्विशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 296,
+      "title": "पञ्चाङ्गरुद्रविधानं",
+      "sanskritTitle": "पञ्चाङ्गरुद्रविधानं",
+      "englishTitle": "Adhyāya 296",
+      "verseCount": 20,
+      "syllables": 619,
+      "granthas": 19.3,
+      "colophon": "इत्याग्नेये महापुराणे पञ्चाङ्गरुद्रविधानन्नाम पञ्चनवत्यधिकद्विशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 297,
+      "title": "विषहृन्मन्त्रौषधं",
+      "sanskritTitle": "विषहृन्मन्त्रौषधं",
+      "englishTitle": "Adhyāya 297",
+      "verseCount": 8,
+      "syllables": 291,
+      "granthas": 9.1,
+      "colophon": "इत्याग्नेये महापुरणे विषहृन्मन्त्रौषधं नाम षन्नवत्यधिकद्विशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 298,
+      "title": "गोनसादिचिकित्सा",
+      "sanskritTitle": "गोनसादिचिकित्सा",
+      "englishTitle": "Adhyāya 298",
+      "verseCount": 21,
+      "syllables": 670,
+      "granthas": 20.9,
+      "colophon": "इत्याग्नेये महापुराणे गोनसादिचिकित्सा नाम सप्तनवत्यधिकद्विशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 299,
+      "title": "ालग्रहहरबालतन्त्रं",
+      "sanskritTitle": "ालग्रहहरबालतन्त्रं",
+      "englishTitle": "Adhyāya 299",
+      "verseCount": 50,
+      "syllables": 1609,
+      "granthas": 50.3,
+      "colophon": ""
+    },
+    {
+      "adhyaya": 300,
+      "title": "ग्रहहृन्मन्त्रादिकं",
+      "sanskritTitle": "ग्रहहृन्मन्त्रादिकं",
+      "englishTitle": "Adhyāya 300",
+      "verseCount": 33,
+      "syllables": 1077,
+      "granthas": 33.7,
+      "colophon": "इत्याग्नेये महापुराणे ग्रहहृन्मन्त्रादिकं नाम नवनवत्यधिकद्विशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 301,
+      "title": "सूर्यार्चनं",
+      "sanskritTitle": "सूर्यार्चनं",
+      "englishTitle": "Adhyāya 301",
+      "verseCount": 18,
+      "syllables": 649,
+      "granthas": 20.3,
+      "colophon": "इत्याग्नेये महापुराणे सूर्यार्चनं नाम त्रिशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 302,
+      "title": "नानामन्त्राः",
+      "sanskritTitle": "नानामन्त्राः",
+      "englishTitle": "Adhyāya 302",
+      "verseCount": 27,
+      "syllables": 914,
+      "granthas": 28.6,
+      "colophon": "इत्याग्नेये महापुराणे नानामन्त्रा नामैकाधिकत्रिशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 303,
+      "title": "अङ्गाक्षरार्चनं",
+      "sanskritTitle": "अङ्गाक्षरार्चनं",
+      "englishTitle": "Adhyāya 303",
+      "verseCount": 16,
+      "syllables": 539,
+      "granthas": 16.8,
+      "colophon": "इत्याग्नेये महापुराणे अङ्गाक्षरार्चनं नाम द्व्यधिकत्रिशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 304,
+      "title": "पञ्चाक्षरादिपूजामन्त्रा",
+      "sanskritTitle": "पञ्चाक्षरादिपूजामन्त्रा",
+      "englishTitle": "Adhyāya 304",
+      "verseCount": 41,
+      "syllables": 1310,
+      "granthas": 40.9,
+      "colophon": "इत्याग्नेये महापुराणे पञ्चाक्षरादिपूजामन्त्रा नाम त्र्यधिकत्रिशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 305,
+      "title": "पञ्चपञ्चाशद्विष्णुनामानि",
+      "sanskritTitle": "पञ्चपञ्चाशद्विष्णुनामानि",
+      "englishTitle": "Adhyāya 305",
+      "verseCount": 17,
+      "syllables": 543,
+      "granthas": 17.0,
+      "colophon": "इत्याग्नेये महापुराणे पञ्चपञ्चाशद्विष्णुनामानि नाम चतुरधिकत्रिशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 306,
+      "title": "नारसिंहादिमन्त्रा",
+      "sanskritTitle": "नारसिंहादिमन्त्रा",
+      "englishTitle": "Adhyāya 306",
+      "verseCount": 18,
+      "syllables": 676,
+      "granthas": 21.1,
+      "colophon": "इत्याग्नेये महापुराणे नारसिंहादिमन्त्रा नाम पञ्चाधिकत्रिशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 307,
+      "title": "त्रैलोक्यमोहनमन्त्रो",
+      "sanskritTitle": "त्रैलोक्यमोहनमन्त्रो",
+      "englishTitle": "Adhyāya 307",
+      "verseCount": 26,
+      "syllables": 1306,
+      "granthas": 40.8,
+      "colophon": "इत्याग्नेये महापुराणे त्रैलोक्यमोहनमन्त्रो नाम षष्ठाधिकत्रिशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 308,
+      "title": "त्रैलोक्यमोहनीलक्ष्म्यादिपूजा",
+      "sanskritTitle": "त्रैलोक्यमोहनीलक्ष्म्यादिपूजा",
+      "englishTitle": "Adhyāya 308",
+      "verseCount": 23,
+      "syllables": 861,
+      "granthas": 26.9,
+      "colophon": "इत्याग्नेये महापुराणे त्रैलोक्यमोहनीलक्ष्म्यादिपूजा नाम सप्ताधिकत्रिशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 309,
+      "title": "त्वरितापूजा",
+      "sanskritTitle": "त्वरितापूजा",
+      "englishTitle": "Adhyāya 309",
+      "verseCount": 17,
+      "syllables": 745,
+      "granthas": 23.3,
+      "colophon": "इत्याग्नेये महापुराणे त्वरितापूजा नामाष्टाधिकत्रिशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 310,
+      "title": "त्वरितामन्त्रादिः",
+      "sanskritTitle": "त्वरितामन्त्रादिः",
+      "englishTitle": "Adhyāya 310",
+      "verseCount": 41,
+      "syllables": 1321,
+      "granthas": 41.3,
+      "colophon": "इत्याग्नेये महापुराणे त्वरितामन्त्रादिर्नाम नवाधिकत्रिशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 311,
+      "title": "त्वरितामूलमन्त्रो",
+      "sanskritTitle": "त्वरितामूलमन्त्रो",
+      "englishTitle": "Adhyāya 311",
+      "verseCount": 36,
+      "syllables": 1169,
+      "granthas": 36.5,
+      "colophon": "इत्याग्नेये महापुराणे त्वरितामूलमन्त्रो नाम दशाधिकत्रिशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 312,
+      "title": "त्वरिताविद्या",
+      "sanskritTitle": "त्वरिताविद्या",
+      "englishTitle": "Adhyāya 312",
+      "verseCount": 25,
+      "syllables": 810,
+      "granthas": 25.3,
+      "colophon": "इत्याग्नेये महापुराणे त्वरिताविद्या नामैकादशाधिकत्रिशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 313,
+      "title": "नानामन्त्रा",
+      "sanskritTitle": "नानामन्त्रा",
+      "englishTitle": "Adhyāya 313",
+      "verseCount": 28,
+      "syllables": 975,
+      "granthas": 30.5,
+      "colophon": "इत्याग्नेये महापुराणे नानामन्त्रा नाम द्वादशाधिकत्रिशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 314,
+      "title": "त्वरिताज्ञानं",
+      "sanskritTitle": "त्वरिताज्ञानं",
+      "englishTitle": "Adhyāya 314",
+      "verseCount": 23,
+      "syllables": 754,
+      "granthas": 23.6,
+      "colophon": "इत्याग्नेये महापुराणे त्वरिताज्ञानं नाम त्रयोदशाधिकत्रिशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 315,
+      "title": "स्तम्भनादिमन्त्रा",
+      "sanskritTitle": "स्तम्भनादिमन्त्रा",
+      "englishTitle": "Adhyāya 315",
+      "verseCount": 14,
+      "syllables": 588,
+      "granthas": 18.4,
+      "colophon": "इत्याग्नेये महापुराणे स्तम्भनादिमन्त्रा नाम चतुर्दशाधिकत्रिशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 316,
+      "title": "नानामन्त्रा",
+      "sanskritTitle": "नानामन्त्रा",
+      "englishTitle": "Adhyāya 316",
+      "verseCount": 5,
+      "syllables": 178,
+      "granthas": 5.6,
+      "colophon": "इत्याग्नेये महापुराणे नानामन्त्रा नाम पञ्चदशाधिकत्रिशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 317,
+      "title": "सकलादिमन्त्रोद्धारो",
+      "sanskritTitle": "सकलादिमन्त्रोद्धारो",
+      "englishTitle": "Adhyāya 317",
+      "verseCount": 34,
+      "syllables": 1047,
+      "granthas": 32.7,
+      "colophon": "इत्याग्नेये महापुराणे सकलादिमन्त्रोद्धारो नाम षोडशाधिकत्रिशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 318,
+      "title": "गणपूजा",
+      "sanskritTitle": "गणपूजा",
+      "englishTitle": "Adhyāya 318",
+      "verseCount": 21,
+      "syllables": 699,
+      "granthas": 21.8,
+      "colophon": "इत्याग्नेये महापुराणे गणपूजा नाम सप्तदशाधिकत्रिशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 319,
+      "title": "वागीश्वरीपूजा",
+      "sanskritTitle": "वागीश्वरीपूजा",
+      "englishTitle": "Adhyāya 319",
+      "verseCount": 10,
+      "syllables": 348,
+      "granthas": 10.9,
+      "colophon": "इत्याग्नेये महापुराणे वागीश्वरीपूजा नामाष्टादशाधिकत्रिशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 320,
+      "title": "मण्डलानि",
+      "sanskritTitle": "मण्डलानि",
+      "englishTitle": "Adhyāya 320",
+      "verseCount": 48,
+      "syllables": 1481,
+      "granthas": 46.3,
+      "colophon": "इत्याग्नेये महापुराणे मण्डलानि नामोनविंशत्यधिकत्रिशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 321,
+      "title": "अघोरास्त्रादिशान्तिकल्पे",
+      "sanskritTitle": "अघोरास्त्रादिशान्तिकल्पे",
+      "englishTitle": "Adhyāya 321",
+      "verseCount": 15,
+      "syllables": 511,
+      "granthas": 16.0,
+      "colophon": "इत्याग्नेये महापुराणे अघोरास्त्रादिशान्तिकल्पे नाम विंशत्यधिकत्रिशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 322,
+      "title": "पाशुपतशान्तिः",
+      "sanskritTitle": "पाशुपतशान्तिः",
+      "englishTitle": "Adhyāya 322",
+      "verseCount": 3,
+      "syllables": 759,
+      "granthas": 23.7,
+      "colophon": "इत्याग्नेये महापुराणे पाशुपतशान्तिर्नामैकविंशत्यधिकत्रिशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 323,
+      "title": "षडङ्गान्यघोरस्त्राणि",
+      "sanskritTitle": "षडङ्गान्यघोरस्त्राणि",
+      "englishTitle": "Adhyāya 323",
+      "verseCount": 22,
+      "syllables": 1250,
+      "granthas": 39.1,
+      "colophon": "इत्याग्नेये महापुराणे षडङ्गान्यघोरस्त्राणि नाम द्वाविंशत्यधिकत्रिशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 324,
+      "title": "रुद्रशान्तिः",
+      "sanskritTitle": "रुद्रशान्तिः",
+      "englishTitle": "Adhyāya 324",
+      "verseCount": 13,
+      "syllables": 1175,
+      "granthas": 36.7,
+      "colophon": "इत्याग्नेये महापुराणे रुद्रशान्तिर्नाम त्रयोविंशत्यधिकत्रिशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 325,
+      "title": "अंशकादिः",
+      "sanskritTitle": "अंशकादिः",
+      "englishTitle": "Adhyāya 325",
+      "verseCount": 23,
+      "syllables": 763,
+      "granthas": 23.8,
+      "colophon": "इत्याग्नेये महापुराणे अंशकादिर्नाम चतुर्विंशत्यधिकत्रिशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 326,
+      "title": "गौर्यादिपूजा",
+      "sanskritTitle": "गौर्यादिपूजा",
+      "englishTitle": "Adhyāya 326",
+      "verseCount": 26,
+      "syllables": 837,
+      "granthas": 26.2,
+      "colophon": "इत्याग्नेये महापुराणे गौर्यादिपूजा नाम पञ्चविंशत्यधिकत्रिशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 327,
+      "title": "देवालयमाहात्म्यं",
+      "sanskritTitle": "देवालयमाहात्म्यं",
+      "englishTitle": "Adhyāya 327",
+      "verseCount": 19,
+      "syllables": 620,
+      "granthas": 19.4,
+      "colophon": "इत्याग्नेये महापुराणे देवालयमाहत्म्यादिर्नाम षड्विंशत्यधिकत्रिशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 328,
+      "title": "छन्दःसारो",
+      "sanskritTitle": "छन्दःसारो",
+      "englishTitle": "Adhyāya 328",
+      "verseCount": 3,
+      "syllables": 105,
+      "granthas": 3.3,
+      "colophon": "इत्याग्नेये महापुराणे छन्दःसारो नाम सप्तविंशत्यधिकत्रिशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 329,
+      "title": "छन्दःसारः",
+      "sanskritTitle": "छन्दःसारः",
+      "englishTitle": "Adhyāya 329",
+      "verseCount": 5,
+      "syllables": 169,
+      "granthas": 5.3,
+      "colophon": "इत्याग्नेये महापुराणे छन्दःसारो नामाष्टाविंशत्यधिकत्रिशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 330,
+      "title": "छन्दःसारः",
+      "sanskritTitle": "छन्दःसारः",
+      "englishTitle": "Adhyāya 330",
+      "verseCount": 22,
+      "syllables": 716,
+      "granthas": 22.4,
+      "colophon": "इत्याग्नेये महापुराणे छन्दःसारो नामोनत्रिंशदधिकत्रिशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 331,
+      "title": "छन्दोजातिनिरूपणं",
+      "sanskritTitle": "छन्दोजातिनिरूपणं",
+      "englishTitle": "Adhyāya 331",
+      "verseCount": 19,
+      "syllables": 589,
+      "granthas": 18.4,
+      "colophon": "इत्याग्नेये महापुराणे छन्दोजातिनिरूपणं नाम त्रिंशदधिकत्रिशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 332,
+      "title": "विषमकथनं",
+      "sanskritTitle": "विषमकथनं",
+      "englishTitle": "Adhyāya 332",
+      "verseCount": 10,
+      "syllables": 332,
+      "granthas": 10.4,
+      "colophon": "इत्याग्नेये महापुराणे विषमकथनं नामैकत्रिंशदधिकत्रिशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 333,
+      "title": "अर्धसमनिरूपणं",
+      "sanskritTitle": "अर्धसमनिरूपणं",
+      "englishTitle": "Adhyāya 333",
+      "verseCount": 6,
+      "syllables": 206,
+      "granthas": 6.4,
+      "colophon": "इत्याग्नेये महापुराणे अर्धसमनिरूपणं नाम द्वात्रिंशदधिकत्रिशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 334,
+      "title": "समवृत्तनिरूपणं",
+      "sanskritTitle": "समवृत्तनिरूपणं",
+      "englishTitle": "Adhyāya 334",
+      "verseCount": 30,
+      "syllables": 952,
+      "granthas": 29.8,
+      "colophon": "इत्याग्नेये महापुराणे समवृत्तनिरूपणं नाम त्रयस्त्रिंशदधिकत्रिशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 335,
+      "title": "प्रस्तारनिरूपणं",
+      "sanskritTitle": "प्रस्तारनिरूपणं",
+      "englishTitle": "Adhyāya 335",
+      "verseCount": 4,
+      "syllables": 156,
+      "granthas": 4.9,
+      "colophon": "इत्याग्नेये महापुराणे प्रस्तारनिरूपणं नाम चतुस्त्रिंशदधिकत्रिशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 336,
+      "title": "शिक्षानिरूपणं",
+      "sanskritTitle": "शिक्षानिरूपणं",
+      "englishTitle": "Adhyāya 336",
+      "verseCount": 21,
+      "syllables": 667,
+      "granthas": 20.8,
+      "colophon": "इत्याग्नेये महापुराणे शिक्षानिरूपणं नाम पञ्चत्रिंशदधिकत्रिशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 337,
+      "title": "अलङ्कारे काव्यादिलक्षणं",
+      "sanskritTitle": "अलङ्कारे काव्यादिलक्षणं",
+      "englishTitle": "Adhyāya 337",
+      "verseCount": 38,
+      "syllables": 1208,
+      "granthas": 37.8,
+      "colophon": "इत्याग्नेये महापुराणे अलङ्कारे काव्यादिलक्षणं नाम षट्त्रिंशदधिकत्रिशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 338,
+      "title": "अलङ्कारे नाटकनिरूपणं",
+      "sanskritTitle": "अलङ्कारे नाटकनिरूपणं",
+      "englishTitle": "Adhyāya 338",
+      "verseCount": 27,
+      "syllables": 876,
+      "granthas": 27.4,
+      "colophon": "इत्याग्नेये महापुराणे अलङ्कारे नाटकनिरूपणं नाम सप्तत्रिंशदधिकत्रिशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 339,
+      "title": "शृङ्गारादिरसनिरूपणं",
+      "sanskritTitle": "शृङ्गारादिरसनिरूपणं",
+      "englishTitle": "Adhyāya 339",
+      "verseCount": 54,
+      "syllables": 1727,
+      "granthas": 54.0,
+      "colophon": "इत्याग्नेये महापुराणे अलङ्कारे शृङ्गारादिरसनिरूपणं नामाष्टत्रिंशदधिकत्रिशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 340,
+      "title": "रीतिनिरूपणं",
+      "sanskritTitle": "रीतिनिरूपणं",
+      "englishTitle": "Adhyāya 340",
+      "verseCount": 10,
+      "syllables": 331,
+      "granthas": 10.3,
+      "colophon": "इत्याग्नेये महापुराणे अलङ्कारे रीतिनिरूपणं नामोनचत्वारिंशदधिकत्रिशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 341,
+      "title": "अलङ्कारे नृत्यादावङ्गकर्मनिरूपणम्",
+      "sanskritTitle": "अलङ्कारे नृत्यादावङ्गकर्मनिरूपणम्",
+      "englishTitle": "Adhyāya 341",
+      "verseCount": 20,
+      "syllables": 640,
+      "granthas": 20.0,
+      "colophon": "इत्याग्नेये महापुराणे अलङ्कारे नृत्यादावङ्गकर्मनिरूपणम् नाम चत्वरिंशदधिकत्रिशततमो"
+    },
+    {
+      "adhyaya": 342,
+      "title": "अभिनयादिनिरूपणं",
+      "sanskritTitle": "अभिनयादिनिरूपणं",
+      "englishTitle": "Adhyāya 342",
+      "verseCount": 33,
+      "syllables": 1022,
+      "granthas": 31.9,
+      "colophon": "इत्याग्नेये महापुराणे अलङ्कारे अभिनयादिनिरूपणं नामैकचत्वारिंशदधिकत्रिशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 343,
+      "title": "अलङ्कारे शब्दालङ्कारनिरूपणं",
+      "sanskritTitle": "अलङ्कारे शब्दालङ्कारनिरूपणं",
+      "englishTitle": "Adhyāya 343",
+      "verseCount": 65,
+      "syllables": 2010,
+      "granthas": 62.8,
+      "colophon": "इत्याग्नेये महापुराणे अलङ्कारे शब्दालङ्कारनिरूपणं नाम द्विचत्वारिंशदधिकत्रिशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 344,
+      "title": "अलङ्कारे अर्थालङ्कारनिरूपणं",
+      "sanskritTitle": "अलङ्कारे अर्थालङ्कारनिरूपणं",
+      "englishTitle": "Adhyāya 344",
+      "verseCount": 32,
+      "syllables": 999,
+      "granthas": 31.2,
+      "colophon": "इत्याग्नेये महापुराणे अलङ्कारे अर्थालङ्कारनिरूपणं नाम त्रिचत्वारिंशदधिकत्रिशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 345,
+      "title": "अलङ्कारे शब्दर्थालङ्कारनिरूपणं",
+      "sanskritTitle": "अलङ्कारे शब्दर्थालङ्कारनिरूपणं",
+      "englishTitle": "Adhyāya 345",
+      "verseCount": 18,
+      "syllables": 588,
+      "granthas": 18.4,
+      "colophon": "इत्याग्नेये महापुराणे अलङ्कारे शब्दर्थालङ्कारनिरूपणं नाम चतुश् चत्वारिंशदधिकत्रिशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 346,
+      "title": "काव्यगुणविवेको",
+      "sanskritTitle": "काव्यगुणविवेको",
+      "englishTitle": "Adhyāya 346",
+      "verseCount": 25,
+      "syllables": 796,
+      "granthas": 24.9,
+      "colophon": "इत्याग्नेये महापुराणे काव्यगुणविवेको नाम पञ्चचत्वारिंशदधिकत्रिशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 347,
+      "title": "अलङ्कारे काव्यदोषविवेको",
+      "sanskritTitle": "अलङ्कारे काव्यदोषविवेको",
+      "englishTitle": "Adhyāya 347",
+      "verseCount": 40,
+      "syllables": 1291,
+      "granthas": 40.3,
+      "colophon": "इत्याग्नेये महापुराणे अलङ्कारे काव्यदोषविवेको नाम षट्चत्वारिंशदधिकत्रिशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 348,
+      "title": "एकाक्षराभिधानं",
+      "sanskritTitle": "एकाक्षराभिधानं",
+      "englishTitle": "Adhyāya 348",
+      "verseCount": 24,
+      "syllables": 853,
+      "granthas": 26.7,
+      "colophon": "इत्याग्नेये महापुराणे एकाक्षराभिधानं नाम सप्तचत्वारिंशदधिकत्रिशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 349,
+      "title": "व्याकरणं",
+      "sanskritTitle": "व्याकरणं",
+      "englishTitle": "Adhyāya 349",
+      "verseCount": 3,
+      "syllables": 149,
+      "granthas": 4.7,
+      "colophon": "इत्याग्नेये महापुराणे व्याकरणे प्रत्याहारो नामाष्टचत्वारिंशदधिकत्रिशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 350,
+      "title": "सन्धिसिद्धरूपं",
+      "sanskritTitle": "सन्धिसिद्धरूपं",
+      "englishTitle": "Adhyāya 350",
+      "verseCount": 13,
+      "syllables": 427,
+      "granthas": 13.3,
+      "colophon": "इत्याग्नेये महापुराणे व्याकरणे सन्धिसिद्धरूपं नामोनपञ्चाशदधिकत्रिशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 351,
+      "title": "व्यकरणे पुंलिङ्गशब्दसिद्धरूपं",
+      "sanskritTitle": "व्यकरणे पुंलिङ्गशब्दसिद्धरूपं",
+      "englishTitle": "Adhyāya 351",
+      "verseCount": 73,
+      "syllables": 2301,
+      "granthas": 71.9,
+      "colophon": "इत्याग्नेये महापुराणे व्यकरणे पुंलिङ्गशब्दसिद्धरूपं नाम पञ्चाशदधिकत्रिशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 352,
+      "title": "स्त्रीलिङ्गशब्दसिद्धरूपं",
+      "sanskritTitle": "स्त्रीलिङ्गशब्दसिद्धरूपं",
+      "englishTitle": "Adhyāya 352",
+      "verseCount": 13,
+      "syllables": 445,
+      "granthas": 13.9,
+      "colophon": "इत्याग्नेये महापुराणे व्याकरणे स्त्रीलिङ्गशब्दसिद्धरूपं नामैकपञ्चाशदधिकत्रिशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 353,
+      "title": "व्याकरणे नपुंसकशब्दसिद्धरूपं",
+      "sanskritTitle": "व्याकरणे नपुंसकशब्दसिद्धरूपं",
+      "englishTitle": "Adhyāya 353",
+      "verseCount": 9,
+      "syllables": 307,
+      "granthas": 9.6,
+      "colophon": "इत्याग्नेये महापुराणे व्याकरणे नपुंसकशब्दसिद्धरूपं नाम द्विपञ्चाशदधिकत्रिशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 354,
+      "title": "व्याकरणे कारकं",
+      "sanskritTitle": "व्याकरणे कारकं",
+      "englishTitle": "Adhyāya 354",
+      "verseCount": 25,
+      "syllables": 805,
+      "granthas": 25.2,
+      "colophon": "इत्याग्नेये महापुराणे व्याकरणे कारकं नाम त्रिपञ्चाशदधिकत्रिशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 355,
+      "title": "व्याकरणे समासो",
+      "sanskritTitle": "व्याकरणे समासो",
+      "englishTitle": "Adhyāya 355",
+      "verseCount": 18,
+      "syllables": 584,
+      "granthas": 18.2,
+      "colophon": "इत्याग्नेये महापुराणे व्याकरणे समासो नाम चतुःपञ्चाशदधिकत्रिशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 356,
+      "title": "व्यकरणे तद्धितसिद्धरूपं",
+      "sanskritTitle": "व्यकरणे तद्धितसिद्धरूपं",
+      "englishTitle": "Adhyāya 356",
+      "verseCount": 30,
+      "syllables": 958,
+      "granthas": 29.9,
+      "colophon": "इत्याग्नेये महापुराणे व्यकरणे तद्धितसिद्धरूपं नाम पञ्चपञ्चाशदधिकत्रिशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 357,
+      "title": "व्याकरणे उणादिसिद्धरूपं",
+      "sanskritTitle": "व्याकरणे उणादिसिद्धरूपं",
+      "englishTitle": "Adhyāya 357",
+      "verseCount": 11,
+      "syllables": 368,
+      "granthas": 11.5,
+      "colophon": "इत्याग्नेये महापुराणे व्याकरणे उणादिसिद्धरूपं नाम षत्पञ्चाशटधिकत्रिशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 358,
+      "title": "व्याकरणे तिङ्सिद्धरूपं",
+      "sanskritTitle": "व्याकरणे तिङ्सिद्धरूपं",
+      "englishTitle": "Adhyāya 358",
+      "verseCount": 30,
+      "syllables": 983,
+      "granthas": 30.7,
+      "colophon": "इत्याग्नेये महापुराणे व्याकरणे तिङ्सिद्धरूपं नाम सप्तपञ्चाशदधिकत्रिशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 359,
+      "title": "कृत्सिद्धरूपं",
+      "sanskritTitle": "कृत्सिद्धरूपं",
+      "englishTitle": "Adhyāya 359",
+      "verseCount": 8,
+      "syllables": 265,
+      "granthas": 8.3,
+      "colophon": "इत्याग्नेये महापुराणे व्याकरणे कृत्सिद्धरूपं नामाष्टपञ्चाशदधिकत्रिशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 360,
+      "title": "स्वर्गपातालादिवर्गाः",
+      "sanskritTitle": "स्वर्गपातालादिवर्गाः",
+      "englishTitle": "Adhyāya 360",
+      "verseCount": 95,
+      "syllables": 3062,
+      "granthas": 95.7,
+      "colophon": "इत्याग्नेये महापुराणे स्वर्गपातालादिवर्गा नामोनषष्ट्यधिकत्रिशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 361,
+      "title": "अव्ययवर्गा",
+      "sanskritTitle": "अव्ययवर्गा",
+      "englishTitle": "Adhyāya 361",
+      "verseCount": 38,
+      "syllables": 1209,
+      "granthas": 37.8,
+      "colophon": "इत्याग्नेये महापुराणे अव्ययवर्गा नाम षष्ट्यधिकत्रिशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 362,
+      "title": "नानार्थवर्गाः",
+      "sanskritTitle": "नानार्थवर्गाः",
+      "englishTitle": "Adhyāya 362",
+      "verseCount": 40,
+      "syllables": 1271,
+      "granthas": 39.7,
+      "colophon": "इत्याग्नेये महापुराणे नानार्थवर्गा नमैकषष्ट्यधिकत्रिशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 363,
+      "title": "भूमिवनौषध्यादिवर्गा",
+      "sanskritTitle": "भूमिवनौषध्यादिवर्गा",
+      "englishTitle": "Adhyāya 363",
+      "verseCount": 78,
+      "syllables": 2464,
+      "granthas": 77.0,
+      "colophon": "इत्याग्नेये महापुराणे भूमिवनौषध्यादिवर्गा नाम द्विषष्ट्यधिकत्रिशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 364,
+      "title": "नृवर्गो",
+      "sanskritTitle": "नृवर्गो",
+      "englishTitle": "Adhyāya 364",
+      "verseCount": 29,
+      "syllables": 927,
+      "granthas": 29.0,
+      "colophon": "इत्याग्नेये महापुराणे नृवर्गो नाम त्रिषष्ट्यधिकत्रिशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 365,
+      "title": "ब्रह्मवर्गो",
+      "sanskritTitle": "ब्रह्मवर्गो",
+      "englishTitle": "Adhyāya 365",
+      "verseCount": 11,
+      "syllables": 361,
+      "granthas": 11.3,
+      "colophon": "इत्याग्नेये महापुराणे ब्रह्मवर्गो नाम चतुःषष्ट्यधिकत्रिशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 366,
+      "title": "क्षत्रबिठ्शूद्रवर्गाः",
+      "sanskritTitle": "क्षत्रबिठ्शूद्रवर्गाः",
+      "englishTitle": "Adhyāya 366",
+      "verseCount": 48,
+      "syllables": 1505,
+      "granthas": 47.0,
+      "colophon": "इत्याग्नेये महापुराणे क्षत्रविट्शीद्रवर्गा माम पञ्चषष्ट्यधिकत्रिशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 367,
+      "title": "सामान्यनामलिङ्गानि",
+      "sanskritTitle": "सामान्यनामलिङ्गानि",
+      "englishTitle": "Adhyāya 367",
+      "verseCount": 27,
+      "syllables": 862,
+      "granthas": 26.9,
+      "colophon": "इत्याग्नेये महापुराणे सामान्यनामलिङ्गानि नाम षट्षष्ट्यधिकत्रिशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 368,
+      "title": "नित्यनैमित्तिकप्राकृतप्रलया",
+      "sanskritTitle": "नित्यनैमित्तिकप्राकृतप्रलया",
+      "englishTitle": "Adhyāya 368",
+      "verseCount": 27,
+      "syllables": 864,
+      "granthas": 27.0,
+      "colophon": "इत्याग्नेये महापुराणे नित्यनैमित्तिकप्राकृतप्रलया नाम सप्तषष्ट्यधिकत्रिशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 369,
+      "title": "त्यन्तिकलयगर्भोत्पत्त्यादयः",
+      "sanskritTitle": "त्यन्तिकलयगर्भोत्पत्त्यादयः",
+      "englishTitle": "Adhyāya 369",
+      "verseCount": 45,
+      "syllables": 1442,
+      "granthas": 45.1,
+      "colophon": "इत्याग्नेये महापुराणे आत्यन्तिकलयगर्भोत्पत्तिनिरूपणं नामाष्टष्ट्यधिकत्रिशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 370,
+      "title": "शरीरावयवाः",
+      "sanskritTitle": "शरीरावयवाः",
+      "englishTitle": "Adhyāya 370",
+      "verseCount": 43,
+      "syllables": 1333,
+      "granthas": 41.7,
+      "colophon": "इत्याग्नेये महापुराणे शरीरावयवा नामो न सप्तत्यधिकत्रिशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 371,
+      "title": "नरकनिरूपणं",
+      "sanskritTitle": "नरकनिरूपणं",
+      "englishTitle": "Adhyāya 371",
+      "verseCount": 39,
+      "syllables": 1230,
+      "granthas": 38.4,
+      "colophon": "इत्याग्नेये महापुराणे नरकनिरूपणं नाम सप्तत्यधिकत्रिशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 372,
+      "title": "यमनियमाः",
+      "sanskritTitle": "यमनियमाः",
+      "englishTitle": "Adhyāya 372",
+      "verseCount": 36,
+      "syllables": 1129,
+      "granthas": 35.3,
+      "colophon": "इत्याग्नेये महापुराणे यमनियमा नामैकसप्तत्यधिकत्रिशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 373,
+      "title": "आसनप्राणायामप्रत्याहारा",
+      "sanskritTitle": "आसनप्राणायामप्रत्याहारा",
+      "englishTitle": "Adhyāya 373",
+      "verseCount": 21,
+      "syllables": 672,
+      "granthas": 21.0,
+      "colophon": "इत्याग्नेये महापुराणे आसनप्राणायामप्रत्याहारा नाम द्विसप्तत्यधिकत्रिशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 374,
+      "title": "ध्यानं",
+      "sanskritTitle": "ध्यानं",
+      "englishTitle": "Adhyāya 374",
+      "verseCount": 34,
+      "syllables": 1093,
+      "granthas": 34.2,
+      "colophon": "इत्याग्नेये महापुराणे ध्यानं नाम त्रिसप्तत्यधिकत्रिशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 375,
+      "title": "धारणा",
+      "sanskritTitle": "धारणा",
+      "englishTitle": "Adhyāya 375",
+      "verseCount": 22,
+      "syllables": 713,
+      "granthas": 22.3,
+      "colophon": "इत्याग्नेये महापुराणे धारणा नाम चतुःसप्तत्यधिकत्रिशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 376,
+      "title": "समाधिः",
+      "sanskritTitle": "समाधिः",
+      "englishTitle": "Adhyāya 376",
+      "verseCount": 44,
+      "syllables": 1399,
+      "granthas": 43.7,
+      "colophon": "इत्याग्नेये महापुराणे समाधिर्नाम पञ्चसप्तत्यधिकत्रिशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 377,
+      "title": "ब्रह्मज्ञानं",
+      "sanskritTitle": "ब्रह्मज्ञानं",
+      "englishTitle": "Adhyāya 377",
+      "verseCount": 24,
+      "syllables": 760,
+      "granthas": 23.8,
+      "colophon": "इत्याग्नेये महापुराणे ब्रह्मज्ञानं नाम षट्सप्तत्यधिकत्रिशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 378,
+      "title": "समाधिः",
+      "sanskritTitle": "समाधिः",
+      "englishTitle": "Adhyāya 378",
+      "verseCount": 22,
+      "syllables": 713,
+      "granthas": 22.3,
+      "colophon": "इत्याग्नेये महापुराणे समाधिर्नाम सप्तसप्तत्यधिकत्रिशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 379,
+      "title": "रह्मज्ञानं",
+      "sanskritTitle": "रह्मज्ञानं",
+      "englishTitle": "Adhyāya 379",
+      "verseCount": 32,
+      "syllables": 1016,
+      "granthas": 31.8,
+      "colophon": "इत्याग्नेये महापुराणे ब्रह्मज्ञानं नामाष्टसप्तत्यधिकत्रिशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 380,
+      "title": "अद्वैतब्रह्मज्ञानं",
+      "sanskritTitle": "अद्वैतब्रह्मज्ञानं",
+      "englishTitle": "Adhyāya 380",
+      "verseCount": 66,
+      "syllables": 2246,
+      "granthas": 70.2,
+      "colophon": "इत्याग्नेये महापुराणे अद्वैतव्रह्मविज्ञानं नमोनाशीत्यधिकत्रिशततमो ऽध्यायः"
+    },
+    {
+      "adhyaya": 381,
+      "title": "गीतासारः",
+      "sanskritTitle": "गीतासारः",
+      "englishTitle": "Adhyāya 381",
+      "verseCount": 58,
+      "syllables": 1840,
+      "granthas": 57.5,
+      "colophon": "इत्याग्नेये महापुराणे गीतासारो नामाशीत्यधिकत्रिशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 382,
+      "title": "यमगीता",
+      "sanskritTitle": "यमगीता",
+      "englishTitle": "Adhyāya 382",
+      "verseCount": 37,
+      "syllables": 1188,
+      "granthas": 37.1,
+      "colophon": "इत्याग्नेये महापुराणे यमगीता नामैकाशीत्यधिकत्रिशततमो ऽध्यायः ॥"
+    },
+    {
+      "adhyaya": 383,
+      "title": "आग्नेयपुराणमाहात्म्यम्",
+      "sanskritTitle": "आग्नेयपुराणमाहात्म्यम्",
+      "englishTitle": "Adhyāya 383",
+      "verseCount": 71,
+      "syllables": 2288,
+      "granthas": 71.5,
+      "colophon": "समाप्तमाग्नेयं पुराणं"
+    }
+  ]
+}

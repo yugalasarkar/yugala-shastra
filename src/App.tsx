@@ -36,6 +36,8 @@ import { StudyDesk } from './components/StudyDesk';
 import { OfflineLibrary } from './components/OfflineLibrary';
 import { LibraryUpdates } from './components/LibraryUpdates';
 import { DailyShloka } from './components/DailyShloka';
+import { StotramView } from './components/StotramView';
+import './stotram-library.css';
 const VerseCardModal = lazy(async () => {
   const module = await import('./components/VerseCardModal');
   return { default: module.VerseCardModal };
@@ -54,6 +56,33 @@ export default function App() {
   const [theme, setTheme] = useState(readTheme);
   const [notebooks, setNotebooks] = useState(readNotebooks);
   const [workspace, setWorkspace] = useState<'search' | 'study' | 'offline' | 'updates' | 'radha'>();
+  const [stotramRoute, setStotramRoute] = useState<{ active: boolean; slug?: string; group?: string }>(() => {
+    if (typeof window === 'undefined') return { active: false };
+    const p = window.location.pathname.replace(/\/+$/, '');
+    if (p === '/stotram' || p.startsWith('/stotram/')) {
+      const slug = p.slice('/stotram'.length).replace(/^\/+/, '') || undefined;
+      const group = new URLSearchParams(window.location.search).get('group') || undefined;
+      return { active: true, slug, group };
+    }
+    return { active: false };
+  });
+  const syncStotramFromUrl = useCallback(() => {
+    const p = window.location.pathname.replace(/\/+$/, '');
+    if (p === '/stotram' || p.startsWith('/stotram/')) {
+      const slug = p.slice('/stotram'.length).replace(/^\/+/, '') || undefined;
+      const group = new URLSearchParams(window.location.search).get('group') || undefined;
+      setStotramRoute({ active: true, slug, group });
+      return true;
+    }
+    setStotramRoute({ active: false });
+    return false;
+  }, []);
+  const openStotram = useCallback((path = '/stotram') => {
+    setWorkspace(undefined);
+    window.history.pushState(null, '', path);
+    syncStotramFromUrl();
+    window.scrollTo({ top: 0 });
+  }, [syncStotramFromUrl]);
   const [studyVerse, setStudyVerse] = useState<VerseReference>();
   useEffect(() => {
     try { localStorage.setItem(notebooksKey, JSON.stringify(notebooks)); }
@@ -66,11 +95,12 @@ export default function App() {
       document.title = 'Śrī Rādhā Rānī · Verified Citation Index | Yugala Shastra';
     }
     const onPop = () => {
+      if (syncStotramFromUrl()) return;
       if (location.pathname.replace(/\/$/, '') === '/radha-index') setWorkspace('radha');
     };
     window.addEventListener('popstate', onPop);
     return () => window.removeEventListener('popstate', onPop);
-  }, []);
+  }, [syncStotramFromUrl]);
   const [savedVerses, setSavedVerses] = useState(readSavedVerses);
   const [savedOpen, setSavedOpen] = useState(false);
   const [report, setReport] = useState<VerseReference>();
@@ -198,7 +228,7 @@ export default function App() {
           if (!current) return;
           setLoadedAdhyayas(getAdhyayasForKhanda(selectedKhanda, selectedGrantha?.id));
         });
-    } else if (selectedGrantha?.id === 'srimad-bhagavatam' || selectedGrantha?.id === 'devi-bhagavatam' || selectedGrantha?.id === 'shiva-purana' || selectedGrantha?.id === 'linga-purana' || selectedGrantha?.id === 'markandeya-purana' || selectedGrantha?.id === 'ramayana' || selectedGrantha?.id === 'brahmavaivarta-purana' || selectedGrantha?.id === 'narada-purana' || selectedGrantha?.id === 'garga-samhita' || selectedGrantha?.id === 'brahma-samhita' || selectedGrantha?.id === 'gita-govinda' || selectedGrantha?.id === 'lalita-madhava' || selectedGrantha?.id === 'madhava-mahotsava' || isMirabaiCollection(selectedGrantha?.id) || selectedGrantha?.id === 'padma-purana' || selectedGrantha?.id === 'visnu-purana' || selectedGrantha?.id === 'vishnudharma' || selectedGrantha?.id === 'brahma-purana' || selectedGrantha?.id === 'matsya-purana' || selectedGrantha?.id === 'brahmanda-purana' || selectedGrantha?.id === 'vayu-purana' || selectedGrantha?.id === 'ananga-manjari-samputika' || selectedGrantha?.id === 'caitanya-caritamrta' || selectedGrantha?.id === 'kalisantaranopanisad' || selectedGrantha?.id === 'isavasya-up' || selectedGrantha?.id === 'katha-up' || selectedGrantha?.id === 'upadesamrta' || isKalisantaranaYajurvedaSection(selectedGrantha?.id, selectedKhanda.id) || isRgvedaSamhitaSection(selectedGrantha?.id, selectedKhanda.id)) {
+    } else if (selectedGrantha?.id === 'srimad-bhagavatam' || selectedGrantha?.id === 'devi-bhagavatam' || selectedGrantha?.id === 'shiva-purana' || selectedGrantha?.id === 'linga-purana' || selectedGrantha?.id === 'markandeya-purana' || selectedGrantha?.id === 'agni-purana' || selectedGrantha?.id === 'ramayana' || selectedGrantha?.id === 'brahmavaivarta-purana' || selectedGrantha?.id === 'narada-purana' || selectedGrantha?.id === 'garga-samhita' || selectedGrantha?.id === 'brahma-samhita' || selectedGrantha?.id === 'gita-govinda' || selectedGrantha?.id === 'lalita-madhava' || selectedGrantha?.id === 'madhava-mahotsava' || isMirabaiCollection(selectedGrantha?.id) || selectedGrantha?.id === 'padma-purana' || selectedGrantha?.id === 'visnu-purana' || selectedGrantha?.id === 'vishnudharma' || selectedGrantha?.id === 'brahma-purana' || selectedGrantha?.id === 'matsya-purana' || selectedGrantha?.id === 'brahmanda-purana' || selectedGrantha?.id === 'vayu-purana' || selectedGrantha?.id === 'ananga-manjari-samputika' || selectedGrantha?.id === 'caitanya-caritamrta' || selectedGrantha?.id === 'kalisantaranopanisad' || selectedGrantha?.id === 'isavasya-up' || selectedGrantha?.id === 'katha-up' || selectedGrantha?.id === 'upadesamrta' || isKalisantaranaYajurvedaSection(selectedGrantha?.id, selectedKhanda.id) || isRgvedaSamhitaSection(selectedGrantha?.id, selectedKhanda.id)) {
       const partId = selectedKhanda.id || 1;
       const summaryUrl = selectedGrantha.id === 'srimad-bhagavatam'
         ? `/data/bhagavatam/skandha_${partId}_summary.json`
@@ -256,6 +286,8 @@ export default function App() {
         ? `/data/linga_purana/khanda_${partId}_summary.json`
         : selectedGrantha.id === 'markandeya-purana'
         ? `/data/markandeya_purana/khanda_${partId}_summary.json`
+        : selectedGrantha.id === 'agni-purana'
+        ? `/data/agni_purana/khanda_${partId}_summary.json`
         : selectedGrantha.id === 'vayu-purana'
         ? `/data/vayu_purana/khanda_${partId}_summary.json`
         : `/data/vishnudharma/khanda_${partId}_summary.json`;
@@ -302,7 +334,7 @@ export default function App() {
     const part = selectedKhanda.id;
 
     async function loadVerses(): Promise<Verse[]> {
-      if (book !== 'mahabharata' && book !== 'ramayana' && book !== harivamshaId && book !== 'srimad-bhagavatam' && book !== 'devi-bhagavatam' && book !== 'shiva-purana' && book !== 'linga-purana' && book !== 'markandeya-purana' && book !== 'brahmavaivarta-purana' && book !== 'narada-purana' && book !== 'garga-samhita' && book !== 'brahma-samhita' && book !== 'gita-govinda' && book !== 'lalita-madhava' && book !== 'madhava-mahotsava' && !isMirabaiCollection(book) && book !== 'padma-purana' && book !== 'visnu-purana' && book !== 'vishnudharma' && book !== 'brahma-purana' && book !== 'matsya-purana' && book !== 'brahmanda-purana' && book !== 'vayu-purana' && book !== 'ananga-manjari-samputika' && book !== 'caitanya-caritamrta' && book !== 'kalisantaranopanisad' && book !== 'isavasya-up' && book !== 'katha-up' && book !== 'upadesamrta' && !isKalisantaranaYajurvedaSection(book, part) && !isRgvedaSamhitaSection(book, part)) {
+      if (book !== 'mahabharata' && book !== 'ramayana' && book !== harivamshaId && book !== 'srimad-bhagavatam' && book !== 'devi-bhagavatam' && book !== 'shiva-purana' && book !== 'linga-purana' && book !== 'markandeya-purana' && book !== 'agni-purana' && book !== 'brahmavaivarta-purana' && book !== 'narada-purana' && book !== 'garga-samhita' && book !== 'brahma-samhita' && book !== 'gita-govinda' && book !== 'lalita-madhava' && book !== 'madhava-mahotsava' && !isMirabaiCollection(book) && book !== 'padma-purana' && book !== 'visnu-purana' && book !== 'vishnudharma' && book !== 'brahma-purana' && book !== 'matsya-purana' && book !== 'brahmanda-purana' && book !== 'vayu-purana' && book !== 'ananga-manjari-samputika' && book !== 'caitanya-caritamrta' && book !== 'kalisantaranopanisad' && book !== 'isavasya-up' && book !== 'katha-up' && book !== 'upadesamrta' && !isKalisantaranaYajurvedaSection(book, part) && !isRgvedaSamhitaSection(book, part)) {
         return getVersesForAdhyaya(book, part, selectedAdhyaya);
       }
 
@@ -353,6 +385,8 @@ export default function App() {
         ? `linga_purana/khanda_${part}`
         : book === 'markandeya-purana'
         ? `markandeya_purana/khanda_${part}`
+        : book === 'agni-purana'
+        ? `agni_purana/khanda_${part}`
         : book === 'vayu-purana'
         ? `vayu_purana/khanda_${part}`
         : book === 'ananga-manjari-samputika'
@@ -511,7 +545,7 @@ export default function App() {
     });
   }, [selectedGrantha.id, selectedKhanda.id, selectedAdhyaya]);
 
-  const atEntrance = window.location.pathname === '/' && viewLevel === 'grantha';
+  const atEntrance = !stotramRoute.active && window.location.pathname === '/' && viewLevel === 'grantha';
   useEffect(() => {
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     const entry = document.querySelector('#main-content')?.animate(
@@ -521,6 +555,7 @@ export default function App() {
   }, [atEntrance, viewLevel, selectedGrantha.id, selectedKhanda.id, selectedAdhyaya]);
   const openHarivamshaIndex = () => navigate({ bookId: 'mahabharata' }, harivamshaIndexPath);
   const handleSelectGrantha = (book: Grantha) => {
+    setStotramRoute({ active: false });
     if (book.id === harivamshaId) openHarivamshaIndex();
     else navigate({ bookId: book.id });
   };
@@ -540,13 +575,15 @@ export default function App() {
       <Header
         tiers={CANON_TIERS}
         onSelectBook={handleSelectGrantha}
-        onHomeClick={() => navigate({ bookId: SAMPLE_GITA_DATA.id }, "/")}
-        onOpenGita={() => navigate({ bookId: 'bhagavad-gita' })}
-        onOpenMahabharata={() => navigate({ bookId: 'mahabharata' })}
-        onOpenBhagavatam={() => navigate({ bookId: 'srimad-bhagavatam' })}
-        isGitaActive={!atEntrance && selectedGrantha?.id === 'bhagavad-gita'}
-        isMahabharataActive={selectedGrantha.id === 'mahabharata' || selectedGrantha.id === harivamshaId}
-        isBhagavatamActive={selectedGrantha?.id === 'srimad-bhagavatam'}
+        onHomeClick={() => { setStotramRoute({ active: false }); navigate({ bookId: SAMPLE_GITA_DATA.id }, "/"); }}
+        onOpenGita={() => { setStotramRoute({ active: false }); navigate({ bookId: 'bhagavad-gita' }); }}
+        onOpenMahabharata={() => { setStotramRoute({ active: false }); navigate({ bookId: 'mahabharata' }); }}
+        onOpenBhagavatam={() => { setStotramRoute({ active: false }); navigate({ bookId: 'srimad-bhagavatam' }); }}
+        onOpenStotram={openStotram}
+        isGitaActive={!atEntrance && !stotramRoute.active && selectedGrantha?.id === 'bhagavad-gita'}
+        isMahabharataActive={!stotramRoute.active && (selectedGrantha.id === 'mahabharata' || selectedGrantha.id === harivamshaId)}
+        isBhagavatamActive={!stotramRoute.active && selectedGrantha?.id === 'srimad-bhagavatam'}
+        isStotramActive={stotramRoute.active}
         isDronePlaying={isDronePlaying}
         onToggleDrone={handleToggleDrone}
         theme={theme}
@@ -567,12 +604,20 @@ export default function App() {
         {droneUnavailable && <p className="empty-note" role="status">Tanpura audio is unavailable in this browser.</p>}
         {storageWarning && <p className="empty-note" role="status">Browser storage is unavailable. Export your saved verses before leaving.</p>}
         <ErrorBoundary>
-          {atEntrance && <LibraryEntrance positions={readingPositions} onNavigate={navigate} onSearch={() => setWorkspace('search')} />}
-          {atEntrance && <VerseLookup key={'verse-lookup-' + selectedGrantha.id} books={books}
+          {stotramRoute.active && (
+            <StotramView
+              slug={stotramRoute.slug}
+              initialGroup={stotramRoute.group}
+              onNavigatePath={openStotram}
+              onBackHome={() => { setStotramRoute({ active: false }); navigate({ bookId: SAMPLE_GITA_DATA.id }, '/'); }}
+            />
+          )}
+          {!stotramRoute.active && atEntrance && <LibraryEntrance positions={readingPositions} onNavigate={navigate} onOpenStotram={openStotram} onSearch={() => setWorkspace('search')} />}
+          {!stotramRoute.active && atEntrance && <VerseLookup key={'verse-lookup-' + selectedGrantha.id} books={books}
             activeBook={selectedGrantha} onNavigate={navigate} />}
           {/* VIEW 1: Grantha and Khanda Overview */}
-          {atEntrance && <DailyShloka onOpen={navigate} saved={savedVerses} onBookmark={toggleBookmark} onReport={setReport} onShare={setActiveCard} />}
-          {viewLevel === 'grantha' && !atEntrance && selectedGrantha && (
+          {!stotramRoute.active && atEntrance && <DailyShloka onOpen={navigate} saved={savedVerses} onBookmark={toggleBookmark} onReport={setReport} onShare={setActiveCard} />}
+          {!stotramRoute.active && viewLevel === 'grantha' && !atEntrance && selectedGrantha && (
             <GranthaView
               key={selectedGrantha.id}
               grantha={selectedGrantha}
@@ -591,7 +636,7 @@ export default function App() {
           )}
 
           {/* VIEW 2: Adhyayas Grid with Quick Switcher Strip */}
-          {viewLevel === 'khanda' && selectedGrantha && selectedKhanda && (
+          {!stotramRoute.active && viewLevel === 'khanda' && selectedGrantha && selectedKhanda && (
             <KhandaView
               key={`${selectedGrantha.id}:${selectedKhanda.id}`}
               grantha={selectedGrantha}
@@ -606,7 +651,7 @@ export default function App() {
           )}
 
           {/* VIEW 3: Pristine Shastric Verse Reader View */}
-          {viewLevel === 'reader' && selectedGrantha && selectedKhanda && (
+          {!stotramRoute.active && viewLevel === 'reader' && selectedGrantha && selectedKhanda && (
             <ReaderView
               grantha={selectedGrantha}
               khanda={selectedKhanda}

@@ -48,6 +48,7 @@ const bookNames: Record<string, string> = {
   'shiva-purana': 'Śrī Śiva Mahāpurāṇam',
   'linga-purana': 'Śrī Liṅga Mahāpurāṇam',
   'markandeya-purana': 'Śrī Mārkaṇḍeya Mahāpurāṇam',
+  'agni-purana': 'Śrī Agni Mahāpurāṇam',
   'brahmavaivarta-purana': 'Brahma-vaivarta Purāṇa',
   'narada-purana': 'Śrī Nāradīya Mahāpurāṇa',
   'garga-samhita': 'Śrī Garga Saṃhitā',
@@ -289,6 +290,7 @@ export function GranthaView({
               : grantha.id === 'shiva-purana' ? 'Read the complete Śrī Śiva Mahāpurāṇam (Yugala Edition · all 7 canonical Saṃhitās + Māhātmyam · 464 Adhyāyas · 24,866 ślokas / 25,540.3 granthas, incl. Śatarudra, Koṭirudra, Umā, Kailāsa & Vāyavīya Saṃhitās) in pure Devanāgarī Sanskrit & IAST.'
               : grantha.id === 'linga-purana' ? 'Read the complete Śrī Liṅga Mahāpurāṇam (Yugala Edition · Pūrvabhāga 108 + Uttarabhāga 55 · 163 Adhyāyas · 9,275 ślokas / 9,315.2 granthas) in pure Devanāgarī Sanskrit & IAST.'
               : grantha.id === 'markandeya-purana' ? 'Read the complete Śrī Mārkaṇḍeya Mahāpurāṇam (Yugala Edition · 134 Adhyāyas including full Durgā Saptaśatī [Ch. 81–93 with Aparājitā Stuti] · 6,767 ślokas / 6,401.9 granthas) in pure Devanāgarī Sanskrit & IAST.'
+              : grantha.id === 'agni-purana' ? 'Read the complete Śrī Agni Mahāpurāṇam (Yugala Edition · Prathamabhāga 383 + Dvitīyabhāga 6 [Sṛṣṭiprakaraṇādayaḥ] · 389 Adhyāyas · 11,363 ślokas / 11,582.7 granthas) in pure Devanāgarī Sanskrit & IAST.'
               : 'Explore the Sanskrit text and its IAST transliteration.'}
           </p>
           <div className="cover-actions">

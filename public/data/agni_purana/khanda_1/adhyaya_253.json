@@ -1,0 +1,346 @@
+{
+  "khanda": 1,
+  "khandaName": "प्रथमभागः — श्रीअग्निमहापुराणम्",
+  "khandaIast": "Prathamabhāga · Śrī Agni Mahāpurāṇam",
+  "adhyaya": 253,
+  "title": "व्यवहारो",
+  "sanskritTitle": "व्यवहारो",
+  "englishTitle": "Adhyāya 253",
+  "colophon": "इत्याग्नेये महापुराणे व्यवहारो नाम द्विपञ्चाशदधिकद्विशततमो ऽध्यायः ॥",
+  "colophonIast": "ityāgneye mahāpurāṇe vyavahāro nāma dvipañcāśadadhikadviśatatamo 'dhyāyaḥ / /",
+  "verseCount": 66,
+  "syllables": 2094,
+  "granthas": 65.4,
+  "verses": [
+    {
+      "verse": "1",
+      "text": "अग्निर् उवाच॥\nव्यवहारकथनं\nव्यवहारं प्रवक्ष्यामि नयानयविवेकदं ।\nचतुष्पाच्च चतुःस्थानश् चतुःसाधन उच्यते ॥००१॥",
+      "transliteration": "agnir uvāca / / vyavahārakathanaṃ\nvyavahāraṃ pravakṣyāmi nayānayavivekadaṃ / catuṣpācca catuḥsthānaś catuḥsādhana ucyate / / 001 / /"
+    },
+    {
+      "verse": "2",
+      "text": "चतुर्हितश् चतुर्व्यापी चतुष्कारी च कीर्त्यते ।\nअष्टाङ्गो ऽष्टादशपदः शतशाखस्तथैव च ॥००२॥",
+      "transliteration": "caturhitaś caturvyāpī catuṣkārī ca kīrtyate / aṣṭāṅgo 'ṣṭādaśapadaḥ śataśākhastathaiva ca / / 002 / /"
+    },
+    {
+      "verse": "3",
+      "text": "त्रियोनिर्द्व्यभियोगश् च द्विद्वारो द्विगतिस् तथा ।\nधर्मश् च व्यवहारश् च चरित्रं राजशासनं ॥००३॥",
+      "transliteration": "triyonirdvyabhiyogaś ca dvidvāro dvigatis tathā / dharmaś ca vyavahāraś ca caritraṃ rājaśāsanaṃ / / 003 / /"
+    },
+    {
+      "verse": "4",
+      "text": "चतुष्पाद्व्यवहाराणामुत्तरः पूर्वसाधकः ।\nतत्र सत्ये स्थितो धर्मो व्यवहारस्तु साक्षिषु ॥००४॥",
+      "transliteration": "catuṣpādvyavahārāṇāmuttaraḥ pūrvasādhakaḥ / tatra satye sthito dharmo vyavahārastu sākṣiṣu / / 004 / /"
+    },
+    {
+      "verse": "5",
+      "text": "चरित्रं सङ्ग्रहे पुंसां राजाज्ञायान्तु शासनं ।\nसामाभ्युपायसाध्यत्वाच्चतुःसाधन उच्यते ॥००५॥",
+      "transliteration": "caritraṃ saṅgrahe puṃsāṃ rājājñāyāntu śāsanaṃ / sāmābhyupāyasādhyatvāccatuḥsādhana ucyate / / 005 / /"
+    },
+    {
+      "verse": "6",
+      "text": "चतुर्णामाश्रमाणाञ्च रक्षणात्स चतुर्हितः ।\nकर्तारं साक्षिणश् चैव सत्यान्राजानमेव च ॥००६॥",
+      "transliteration": "caturṇāmāśramāṇāñca rakṣaṇātsa caturhitaḥ / kartāraṃ sākṣiṇaś caiva satyānrājānameva ca / / 006 / /"
+    },
+    {
+      "verse": "7",
+      "text": "व्याप्नोति पादगो यस्माच्चतुर्व्यापी ततः स्मृतः ।\nधर्मस्यार्थस्य यशसो लोकपङ्क्तेस्तथैव च ॥००७॥",
+      "transliteration": "vyāpnoti pādago yasmāccaturvyāpī tataḥ smṛtaḥ / dharmasyārthasya yaśaso lokapaṅktestathaiva ca / / 007 / /"
+    },
+    {
+      "verse": "8",
+      "text": "चतुर्णाङ्करणादेष चतुष्कारी प्रकीर्तितः ।\nराजा सपुरुषः सभ्याः शास्त्रं गणकलेखकौ ॥००८॥",
+      "transliteration": "caturṇāṅkaraṇādeṣa catuṣkārī prakīrtitaḥ / rājā sapuruṣaḥ sabhyāḥ śāstraṃ gaṇakalekhakau / / 008 / /"
+    },
+    {
+      "verse": "9",
+      "text": "हिरण्यमग्निरुदकमष्टाङ्गः समुदाहृतः ।\nकामात् क्रोधाच्च लोभाच्च त्रिभ्यो यस्मात् प्रवर्तते ॥००९॥",
+      "transliteration": "hiraṇyamagnirudakamaṣṭāṅgaḥ samudāhṛtaḥ / kāmāt krodhācca lobhācca tribhyo yasmāt pravartate / / 009 / /"
+    },
+    {
+      "verse": "10",
+      "text": "त्रियोनिः कीर्त्यते तेन त्रयमेतद्विवादकृत् ।\nद्व्यभियोगस्तु विज्ञेयः शङ्कातत्त्वाभियोगतः ॥०१०॥",
+      "transliteration": "triyoniḥ kīrtyate tena trayametadvivādakṛt / dvyabhiyogastu vijñeyaḥ śaṅkātattvābhiyogataḥ / / 010 / /"
+    },
+    {
+      "verse": "11",
+      "text": "शङ्काषड्भिस्तु संसर्गात्तत्त्वषोढादिदर्शणात् ।\nपक्षद्वयाभिसम्बन्धाद्द्विद्वारः समुदाहृतः ॥०११॥",
+      "transliteration": "śaṅkāṣaḍbhistu saṃsargāttattvaṣoḍhādidarśaṇāt / pakṣadvayābhisambandhāddvidvāraḥ samudāhṛtaḥ / / 011 / /"
+    },
+    {
+      "verse": "12",
+      "text": "पूर्ववादस्तयोः पक्षः प्रतिपक्षस्त्वनन्तरः ।\nभूतच्छलानुसारित्वाद्द्विगतिः समुदाहृता ॥०१२॥",
+      "transliteration": "pūrvavādastayoḥ pakṣaḥ pratipakṣastvanantaraḥ / bhūtacchalānusāritvāddvigatiḥ samudāhṛtā / / 012 / /"
+    },
+    {
+      "verse": "13",
+      "text": "ऋणन्देयमदेयञ्च येन यत्र यथा च यत् ।\nदानग्रहणधर्मश् च ऋणादानमिति स्मृतम् ॥०१३॥",
+      "transliteration": "ṛṇandeyamadeyañca yena yatra yathā ca yat / dānagrahaṇadharmaś ca ṛṇādānamiti smṛtam / / 013 / /"
+    },
+    {
+      "verse": "14",
+      "text": "स्वद्रव्यं यत्र विश्रम्भान्निक्षिपत्यविशङ्कितः ।\nनिक्षेपन्नाम तत् प्रोक्तं व्यवहारपदम्बुधैः ॥०१४॥",
+      "transliteration": "svadravyaṃ yatra viśrambhānnikṣipatyaviśaṅkitaḥ / nikṣepannāma tat proktaṃ vyavahārapadambudhaiḥ / / 014 / /"
+    },
+    {
+      "verse": "15",
+      "text": "वणिक्प्रभृतयो यत्र कर्म सम्भूय कुर्वते ।\nतत्सम्भूयसमुप्त्यानं व्यवहारपदं विदुः ॥०१५॥",
+      "transliteration": "vaṇikprabhṛtayo yatra karma sambhūya kurvate / tatsambhūyasamuptyānaṃ vyavahārapadaṃ viduḥ / / 015 / /"
+    },
+    {
+      "verse": "16",
+      "text": "दत्त्वाप्रदानिकं नाम तद्विवादपदं स्मृतं ॥०१६॥",
+      "transliteration": "dattvāpradānikaṃ nāma tadvivādapadaṃ smṛtaṃ / / 016 / /"
+    },
+    {
+      "verse": "17",
+      "text": "अभ्युपेत्य च शुश्रूषां यस्तां न प्रतिपद्यते ।\nअशुश्रूषाभ्युपेत्यैतद्विवादपदमुच्यते ॥०१७॥",
+      "transliteration": "abhyupetya ca śuśrūṣāṃ yastāṃ na pratipadyate / aśuśrūṣābhyupetyaitadvivādapadamucyate / / 017 / /"
+    },
+    {
+      "verse": "18",
+      "text": "भृत्यानां वेतनस्योक्तादानादानविधिक्रिया ।\nवेतनस्यानपाकर्म तद्विवादपदं स्मृतम् ॥०१८॥",
+      "transliteration": "bhṛtyānāṃ vetanasyoktādānādānavidhikriyā / vetanasyānapākarma tadvivādapadaṃ smṛtam / / 018 / /"
+    },
+    {
+      "verse": "19",
+      "text": "निक्षिप्तं वा परद्रव्यं नष्टं लब्ध्वा प्रहृत्य वा ।\nकिक्रीयते परोक्षं यत् स ज्ञेयो ऽस्वामिविक्रयः ॥०१९॥",
+      "transliteration": "nikṣiptaṃ vā paradravyaṃ naṣṭaṃ labdhvā prahṛtya vā / kikrīyate parokṣaṃ yat sa jñeyo 'svāmivikrayaḥ / / 019 / /"
+    },
+    {
+      "verse": "20",
+      "text": "विक्रीय पण्यं मूल्येन क्रेत्रे यच्च न दीयते ।\nविक्रीयासम्प्रदानन्तद्विवादपदमुच्यते ॥०२०॥",
+      "transliteration": "vikrīya paṇyaṃ mūlyena kretre yacca na dīyate / vikrīyāsampradānantadvivādapadamucyate / / 020 / /"
+    },
+    {
+      "verse": "21",
+      "text": "क्रीत्वा मूल्येन यत्पण्यं क्रेता न बहु मन्यते ।\nक्रीत्वा मूल्येन यत् पण्यं दुष्क्रीतं मन्यते क्रयी ॥०२१॥",
+      "transliteration": "krītvā mūlyena yatpaṇyaṃ kretā na bahu manyate / krītvā mūlyena yat paṇyaṃ duṣkrītaṃ manyate krayī / / 021 / /"
+    },
+    {
+      "verse": "22",
+      "text": "पाषण्डनैगमादीनां स्थितिः समय उच्यते ।\nसमयस्यानपाकर्म तद्विवादपदं स्मृतं ॥०२२॥",
+      "transliteration": "pāṣaṇḍanaigamādīnāṃ sthitiḥ samaya ucyate / samayasyānapākarma tadvivādapadaṃ smṛtaṃ / / 022 / /"
+    },
+    {
+      "verse": "23",
+      "text": "सेतुकेदारमर्यादाविकृष्टाकृष्टनिश् चयाः ।\nक्षेत्राधिकारे यत्र स्युर्विवादः क्षेत्रजस्तु सः ॥०२३॥",
+      "transliteration": "setukedāramaryādāvikṛṣṭākṛṣṭaniś cayāḥ / kṣetrādhikāre yatra syurvivādaḥ kṣetrajastu saḥ / / 023 / /"
+    },
+    {
+      "verse": "24",
+      "text": "वैवाहिको विधिः स्त्रीनां यत्र पुंसाञ्च कीर्त्यते ।\nस्त्रीपुंसयोगसञ्ज्ञन्तु तद्विवादपदं स्मृतम् ॥०२४॥",
+      "transliteration": "vaivāhiko vidhiḥ strīnāṃ yatra puṃsāñca kīrtyate / strīpuṃsayogasañjñantu tadvivādapadaṃ smṛtam / / 024 / /"
+    },
+    {
+      "verse": "25",
+      "text": "विभागोर्थस्य पैत्रस्य पुत्रैर् यस्तु प्रकल्प्यते ।\nदायमागमिति प्रोक्तं तद्विवादपदं बुधैः ॥०२५॥",
+      "transliteration": "vibhāgorthasya paitrasya putrair yastu prakalpyate / dāyamāgamiti proktaṃ tadvivādapadaṃ budhaiḥ / / 025 / /"
+    },
+    {
+      "verse": "26",
+      "text": "सहसा क्रियते कर्म यत् किञ्चित् बलदर्पितैः ।\nतत् साहसमिति प्रोक्तं विवादपदमुच्यते ॥०२६॥",
+      "transliteration": "sahasā kriyate karma yat kiñcit baladarpitaiḥ / tat sāhasamiti proktaṃ vivādapadamucyate / / 026 / /"
+    },
+    {
+      "verse": "27",
+      "text": "देशजातिकुलादीनामाक्रोशत्यङ्गसंयुतम् ।\nयद्वचः प्रतिकूलार्थं वाक्पारुष्यं तदुच्यते ॥०२७॥",
+      "transliteration": "deśajātikulādīnāmākrośatyaṅgasaṃyutam / yadvacaḥ pratikūlārthaṃ vākpāruṣyaṃ taducyate / / 027 / /"
+    },
+    {
+      "verse": "28",
+      "text": "परगात्रेष्वभिद्रेही हस्तपादायुधादिभिः ।\nअग्न्यादिभिश् चोपघातैर् दण्डपारुष्यमुच्यते ॥०२८॥",
+      "transliteration": "paragātreṣvabhidrehī hastapādāyudhādibhiḥ / agnyādibhiś copaghātair daṇḍapāruṣyamucyate / / 028 / /"
+    },
+    {
+      "verse": "29",
+      "text": "अक्षवज्जशलाकाद्यैर् दैवतं द्यूतमुच्यते ।\nपञ्चक्रिडावयोभिश् च प्राणिद्युतसमाह्वयः ॥०२९॥",
+      "transliteration": "akṣavajjaśalākādyair daivataṃ dyūtamucyate / pañcakriḍāvayobhiś ca prāṇidyutasamāhvayaḥ / / 029 / /"
+    },
+    {
+      "verse": "30",
+      "text": "प्रकीर्णकः पुनर्ज्ञेयो व्यवहारो निराश्रयः ।\nराज्ञामाज्ञाप्रतोघातस्तत्कर्माकरणन्तथा ॥०३०॥",
+      "transliteration": "prakīrṇakaḥ punarjñeyo vyavahāro nirāśrayaḥ / rājñāmājñāpratoghātastatkarmākaraṇantathā / / 030 / /"
+    },
+    {
+      "verse": "31",
+      "text": "व्यवहारो ऽष्टादशपदस्तेषां भेदो ऽथ वै शतम् ।\nक्रियाभेदान्मनुष्यानां शतशाखो निगद्यते ॥०३१॥",
+      "transliteration": "vyavahāro 'ṣṭādaśapadasteṣāṃ bhedo 'tha vai śatam / kriyābhedānmanuṣyānāṃ śataśākho nigadyate / / 031 / /"
+    },
+    {
+      "verse": "32",
+      "text": "व्यवहारान्नृपः पश्येज् ज्ञानिविप्रैर् अकोपनः ।\nशत्रुमित्रसमाः सभ्या अलोभाः श्रुतिवेदिनः ॥०३२॥",
+      "transliteration": "vyavahārānnṛpaḥ paśyej jñāniviprair akopanaḥ / śatrumitrasamāḥ sabhyā alobhāḥ śrutivedinaḥ / / 032 / /"
+    },
+    {
+      "verse": "33",
+      "text": "अपश्यता कार्यवशात् सभ्यैर् विप्रं नियोजयेत् ।\nरागाल्लोभाद्भयाद्वापि स्मृत्यपेतादिकारिणः ॥०३३॥",
+      "transliteration": "apaśyatā kāryavaśāt sabhyair vipraṃ niyojayet / rāgāllobhādbhayādvāpi smṛtyapetādikāriṇaḥ / / 033 / /"
+    },
+    {
+      "verse": "34",
+      "text": "सभ्याः पृथक् पृथग् दण्ड्या विवादाद्व्दिगुणो दमः ।\nस्मृत्याचारएष्व्यपेतेन मार्गेण धर्षितः परैः ॥०३४॥",
+      "transliteration": "sabhyāḥ pṛthak pṛthag daṇḍyā vivādādvdiguṇo damaḥ / smṛtyācāraeṣvyapetena mārgeṇa dharṣitaḥ paraiḥ / / 034 / /"
+    },
+    {
+      "verse": "35",
+      "text": "आवेदयति यद्राज्ञे व्यवहारपदं हि तत् ।\nप्रत्यर्थिनो ऽग्रतो लेख्यं यथा वेदितमर्थिना ॥०३५॥",
+      "transliteration": "āvedayati yadrājñe vyavahārapadaṃ hi tat / pratyarthino 'grato lekhyaṃ yathā veditamarthinā / / 035 / /"
+    },
+    {
+      "verse": "36",
+      "text": "समामासतदर्धाहर्नामजात्यादिचिह्नितम् ।\nश्रुतार्थस्योत्तरं लेख्यं पूर्वावेदकसन्निधौ ॥०३६॥",
+      "transliteration": "samāmāsatadardhāharnāmajātyādicihnitam / śrutārthasyottaraṃ lekhyaṃ pūrvāvedakasannidhau / / 036 / /"
+    },
+    {
+      "verse": "37",
+      "text": "तप्तो ऽर्थी लेखयेत्सद्यः प्रतिज्ञातार्थसाधनम् ।\nतत्सिद्धौ सिद्धमाप्नोति विपरीतमतो ऽन्यथा ॥०३७॥",
+      "transliteration": "tapto 'rthī lekhayetsadyaḥ pratijñātārthasādhanam / tatsiddhau siddhamāpnoti viparītamato 'nyathā / / 037 / /"
+    },
+    {
+      "verse": "38",
+      "text": "अभियोगमनिस्तीर्य नैनं प्रत्यभियोजयेत् ॥०३८॥",
+      "transliteration": "abhiyogamanistīrya nainaṃ pratyabhiyojayet / / 038 / /"
+    },
+    {
+      "verse": "39",
+      "text": "अभियुक्तञ्च नान्येन त्यक्तं विप्रकृतिं नयेत् ।\nकुर्यात् प्रत्यभियोगन्तु कलहे साहसेषु च ॥०३९॥",
+      "transliteration": "abhiyuktañca nānyena tyaktaṃ viprakṛtiṃ nayet / kuryāt pratyabhiyogantu kalahe sāhaseṣu ca / / 039 / /"
+    },
+    {
+      "verse": "40",
+      "text": "उभयोः प्रतिभूर्ग्राह्यः समर्थः काम्यनिर्णये ।\nनिह्नवे भावितो दद्याद्धनं राज्ञे तु तत्समम् ॥०४०॥",
+      "transliteration": "ubhayoḥ pratibhūrgrāhyaḥ samarthaḥ kāmyanirṇaye / nihnave bhāvito dadyāddhanaṃ rājñe tu tatsamam / / 040 / /"
+    },
+    {
+      "verse": "41",
+      "text": "मिथ्याभियोगाद् द्विगुणमभियोगाद्धनं हरेत् ।\nसाहसस्तेयपारुष्येष्वभिशापात्यये स्त्रियाः ॥०४१॥",
+      "transliteration": "mithyābhiyogād dviguṇamabhiyogāddhanaṃ haret / sāhasasteyapāruṣyeṣvabhiśāpātyaye striyāḥ / / 041 / /"
+    },
+    {
+      "verse": "42",
+      "text": "विचारयेत्सद्यः एव कालो ऽन्यत्रेच्छया स्मृतः ।\nदेशाद्देशान्तरं याति सृक्कणी परिलेढि च ॥०४२॥",
+      "transliteration": "vicārayetsadyaḥ eva kālo 'nyatrecchayā smṛtaḥ / deśāddeśāntaraṃ yāti sṛkkaṇī parileḍhi ca / / 042 / /"
+    },
+    {
+      "verse": "43",
+      "text": "ललाटं स्विद्यते चास्य मुखवैवर्ण्यमेव च ।\nस्वभावाद्विकृतं गच्छेन्मनोवाक्कायकर्मभिः ॥०४३॥",
+      "transliteration": "lalāṭaṃ svidyate cāsya mukhavaivarṇyameva ca / svabhāvādvikṛtaṃ gacchenmanovākkāyakarmabhiḥ / / 043 / /"
+    },
+    {
+      "verse": "44",
+      "text": "अभियोगे ऽथ वा साक्ष्ये वाग्दुष्टः परिकीर्तितः ।\nसन्दिग्धार्थं स्वतन्त्रो यः साधयेद्यश् च निष्पतेत् ॥०४४॥",
+      "transliteration": "abhiyoge 'tha vā sākṣye vāgduṣṭaḥ parikīrtitaḥ / sandigdhārthaṃ svatantro yaḥ sādhayedyaś ca niṣpatet / / 044 / /"
+    },
+    {
+      "verse": "45",
+      "text": "न चाहूतो वदेत् किञ्चिद्धनी दण्ड्यश् च स स्मृतः ।\nसाक्षिषूभयतः सत्सु साक्षिणः पूर्ववादिनः ॥०४५॥",
+      "transliteration": "na cāhūto vadet kiñciddhanī daṇḍyaś ca sa smṛtaḥ / sākṣiṣūbhayataḥ satsu sākṣiṇaḥ pūrvavādinaḥ / / 045 / /"
+    },
+    {
+      "verse": "46",
+      "text": "पूर्वपक्षे ऽधरीभूते भवन्त्युत्तरवादिनः ।\nसगणश्चेद्विवादः स्यात्तत्र हीनन्तु दापयेत् ॥०४६॥",
+      "transliteration": "pūrvapakṣe 'dharībhūte bhavantyuttaravādinaḥ / sagaṇaścedvivādaḥ syāttatra hīnantu dāpayet / / 046 / /"
+    },
+    {
+      "verse": "47",
+      "text": "दत्तं पणं वसञ्चैव धनिनो धनमेव च ।\nछलन्निरस्य दूतेन व्यवहारान्नयेन्नृपः ॥०४७॥",
+      "transliteration": "dattaṃ paṇaṃ vasañcaiva dhanino dhanameva ca / chalannirasya dūtena vyavahārānnayennṛpaḥ / / 047 / /"
+    },
+    {
+      "verse": "48",
+      "text": "भूतमप्यर्थमप्यस्तं हीयते व्यवहारतः ।\nनिह्नुते निखिलानेकमेकदेशविभावितम् ॥०४८॥",
+      "transliteration": "bhūtamapyarthamapyastaṃ hīyate vyavahārataḥ / nihnute nikhilānekamekadeśavibhāvitam / / 048 / /"
+    },
+    {
+      "verse": "49",
+      "text": "दाप्यः सर्वान्नृपेणार्थान्न ग्राह्यस्त्वनिवेदितः ।\nस्मृत्योर्विरोधे न्यायस्तु वल्लवान् व्यवहारतः ॥०४९॥",
+      "transliteration": "dāpyaḥ sarvānnṛpeṇārthānna grāhyastvaniveditaḥ / smṛtyorvirodhe nyāyastu vallavān vyavahārataḥ / / 049 / /"
+    },
+    {
+      "verse": "50",
+      "text": "अर्थशास्त्राद्धि बलवद्धर्मशास्त्रमिति स्थितिः ।\nप्रमाणं लिखितं भुक्तिः साक्षिणश्चेति किर्तितम् ॥०५०॥",
+      "transliteration": "arthaśāstrāddhi balavaddharmaśāstramiti sthitiḥ / pramāṇaṃ likhitaṃ bhuktiḥ sākṣiṇaśceti kirtitam / / 050 / /"
+    },
+    {
+      "verse": "51",
+      "text": "एषामन्यतमाभावे दिव्यान्यतममुच्यते ।\nसर्वेष्वेव विवादेषु बलवत्युत्तरा क्रिया ॥०५१॥",
+      "transliteration": "eṣāmanyatamābhāve divyānyatamamucyate / sarveṣveva vivādeṣu balavatyuttarā kriyā / / 051 / /"
+    },
+    {
+      "verse": "52",
+      "text": "आधौ प्रतिग्रहे क्रीते पूर्वा तु बलवत्तरा ।\nपश्यतो ब्रुवतो भूमेर्हानिर्विंशतिवार्षिकी ॥०५२॥",
+      "transliteration": "ādhau pratigrahe krīte pūrvā tu balavattarā / paśyato bruvato bhūmerhānirviṃśativārṣikī / / 052 / /"
+    },
+    {
+      "verse": "53",
+      "text": "परेण भुज्यमाना या धनस्य दशवार्षिकी ।\nआधिसौमोपनिःक्षेपजडबालधनैर् विना ॥०५३॥",
+      "transliteration": "pareṇa bhujyamānā yā dhanasya daśavārṣikī / ādhisaumopaniḥkṣepajaḍabāladhanair vinā / / 053 / /"
+    },
+    {
+      "verse": "54",
+      "text": "तथोपनिधिराजस्त्रीश्रोत्रियाणां धनैर् अपि ।\nआध्यादीनां विहर्तारं धनिने दापयेद्धनं ॥०५४॥",
+      "transliteration": "tathopanidhirājastrīśrotriyāṇāṃ dhanair api / ādhyādīnāṃ vihartāraṃ dhanine dāpayeddhanaṃ / / 054 / /"
+    },
+    {
+      "verse": "55",
+      "text": "दण्ड्यं च तत्समं राज्ञे शक्त्यपेक्ष्यमथापि वा ।\nआगमोप्यधिको भुक्तिं विना पूर्वक्रमागतां ॥०५५॥",
+      "transliteration": "daṇḍyaṃ ca tatsamaṃ rājñe śaktyapekṣyamathāpi vā / āgamopyadhiko bhuktiṃ vinā pūrvakramāgatāṃ / / 055 / /"
+    },
+    {
+      "verse": "56",
+      "text": "आगमोपि बलन्नैव भुक्तिः स्तोकापि यत्र न ।\nआगमेन विशुद्धेन भोगो याति प्रमाणताम् ॥०५६॥",
+      "transliteration": "āgamopi balannaiva bhuktiḥ stokāpi yatra na / āgamena viśuddhena bhogo yāti pramāṇatām / / 056 / /"
+    },
+    {
+      "verse": "57",
+      "text": "अविशुद्धागमो भोगः प्रामाण्यं नाधिगच्छति ।\nआगमस्तु कृतो येन सो ऽभियुक्तस्तमुद्धरेत् ॥०५७॥",
+      "transliteration": "aviśuddhāgamo bhogaḥ prāmāṇyaṃ nādhigacchati / āgamastu kṛto yena so 'bhiyuktastamuddharet / / 057 / /"
+    },
+    {
+      "verse": "58",
+      "text": "न तत्सुतस्तत्सुतो वा भुक्तिस्तत्र गरीयसी ।\nयोभियुक्तः परेतः स्यात् तस्य ऋक्थात्तमुद्धरेत् ॥०५८॥",
+      "transliteration": "na tatsutastatsuto vā bhuktistatra garīyasī / yobhiyuktaḥ paretaḥ syāt tasya ṛkthāttamuddharet / / 058 / /"
+    },
+    {
+      "verse": "59",
+      "text": "न तत्र कारणं भुक्तिरागमेन विनाकृता ।\nबलोपाधिविनिर्वृत्तान् व्यवहारान्निवर्तयेत् ॥०५९॥",
+      "transliteration": "na tatra kāraṇaṃ bhuktirāgamena vinākṛtā / balopādhivinirvṛttān vyavahārānnivartayet / / 059 / /"
+    },
+    {
+      "verse": "60",
+      "text": "स्त्रीनक्तमन्तरागारवहिःशत्रुकृतस् तथा ।\nमत्तोन्मत्तार्तव्यसनिबालभीतप्रयोजितः ॥०६०॥",
+      "transliteration": "strīnaktamantarāgāravahiḥśatrukṛtas tathā / mattonmattārtavyasanibālabhītaprayojitaḥ / / 060 / /"
+    },
+    {
+      "verse": "61",
+      "text": "असम्बद्धकृतश् चैव व्यवहारो न सिद्ध्यति ।\nप्रनष्टाधिशतं देयं नृपेण धनिने धनं ॥०६१॥",
+      "transliteration": "asambaddhakṛtaś caiva vyavahāro na siddhyati / pranaṣṭādhiśataṃ deyaṃ nṛpeṇa dhanine dhanaṃ / / 061 / /"
+    },
+    {
+      "verse": "62",
+      "text": "विभावयेन्नचेल्लिङ्गैस्तत्समं दातुमर्हति ।\nदेयञ्चौरहृतं द्रव्यं राज्ञा जनपदाय तु ॥०६२॥",
+      "transliteration": "vibhāvayennacelliṅgaistatsamaṃ dātumarhati / deyañcaurahṛtaṃ dravyaṃ rājñā janapadāya tu / / 062 / /"
+    },
+    {
+      "verse": "63",
+      "text": "अशीतिभागो वृद्धिः स्यान्मासि मासि सबन्धके ।\nवर्णक्रमाच्छतं द्वित्रिचतुष्पञ्चकमन्यथा ॥०६३॥",
+      "transliteration": "aśītibhāgo vṛddhiḥ syānmāsi māsi sabandhake / varṇakramācchataṃ dvitricatuṣpañcakamanyathā / / 063 / /"
+    },
+    {
+      "verse": "64",
+      "text": "सप्ततिस्तु पशुस्त्रीणां रसस्याष्टगुणा परा ।\nवस्त्रधान्यहिरण्यानां चतुस्त्रिद्विगुणा तथा ॥०६४॥",
+      "transliteration": "saptatistu paśustrīṇāṃ rasasyāṣṭaguṇā parā / vastradhānyahiraṇyānāṃ catustridviguṇā tathā / / 064 / /"
+    },
+    {
+      "verse": "65",
+      "text": "ग्रामान्तरात्तु दशकं सामुद्रादपि विंशतिं ।\nदद्युर्वा स्वकृतां वृद्धिं सर्वे सर्वासु जातिषु ॥०६५॥",
+      "transliteration": "grāmāntarāttu daśakaṃ sāmudrādapi viṃśatiṃ / dadyurvā svakṛtāṃ vṛddhiṃ sarve sarvāsu jātiṣu / / 065 / /"
+    },
+    {
+      "verse": "66",
+      "text": "प्रपन्न साधयन्नर्थं न वाच्या नृपतिर्भवेत् ।\nसाध्यमानो नृपं गच्छेद्दण्ड्यो दाप्यश् च तद्धनं ॥०६६॥",
+      "transliteration": "prapanna sādhayannarthaṃ na vācyā nṛpatirbhavet / sādhyamāno nṛpaṃ gaccheddaṇḍyo dāpyaś ca taddhanaṃ / / 066 / /"
+    }
+  ]
+}

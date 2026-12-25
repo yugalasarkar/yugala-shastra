@@ -387,6 +387,59 @@ if mkp_dir:
                 add('https://book.yugala.org' + path + '/' + quote(vid),
                     f'{label} {part}.{ch}.{number}', text + '\n' + v.get('transliteration', ''), 'verse', label)
 
+# Full Śrī Agni Mahāpurāṇam (389 chapters: Prathamabhāga 383 + Dvitīyabhāga 6)
+agp_dirs = [archive/'agni_purana', project/'public/data/agni_purana']
+agp_dir = next((d for d in agp_dirs if d.exists()), None)
+if agp_dir:
+    for file in sorted(agp_dir.glob('khanda_*/adhyaya_*.json'), key=lambda p: (int(p.parent.name.split('_')[-1]), int(p.stem.split('_')[-1]))):
+        part = int(file.parent.name.split('_')[-1])
+        ch = int(file.stem.split('_')[-1])
+        data = json.loads(file.read_text())
+        rows = data.get('verses', [])
+        path = f'/agni-purana/{part}/{ch}'
+        label = 'Śrī Agni Mahāpurāṇam'
+        chapter(path, f'{label} {part}.{ch}', rows)
+        seen = {}
+        for i, v in enumerate(rows):
+            number = str(v.get('verse', i + 1))
+            seen[number] = seen.get(number, 0) + 1
+            vid = number if seen[number] == 1 else number + '~' + str(seen[number])
+            text = v.get('text', '')
+            if text:
+                add('https://book.yugala.org' + path + '/' + quote(vid),
+                    f'{label} {part}.{ch}.{number}', text + '\n' + v.get('transliteration', ''), 'verse', label)
+
+# Stotram Library (all 33 prayers moved from yugala.org/stotram)
+stotram_dir = next((d for d in [project/'public/data/stotram', archive/'stotram'] if d.exists()), None)
+if stotram_dir and (stotram_dir / 'catalog.json').exists():
+    scat = json.loads((stotram_dir / 'catalog.json').read_text())
+    for meta in scat.get('prayers', []):
+        pfile = stotram_dir / 'prayers' / f"{meta['id']}.json"
+        if not pfile.exists():
+            continue
+        detail = json.loads(pfile.read_text())
+        path = f"/stotram/{detail['id']}"
+        label = f"{detail['titleTranslit']} ({detail['titleSanskrit']})"
+        norm_rows = [
+            {
+                'verse': str(v.get('num', i + 1)),
+                'text': v.get('sanskrit', ''),
+                'transliteration': v.get('transliteration', ''),
+            }
+            for i, v in enumerate(detail.get('verses', []))
+            if v.get('sanskrit')
+        ]
+        chapter(path, label, norm_rows)
+        for i, v in enumerate(detail.get('verses', [])):
+            sa = (v.get('sanskrit') or '').strip()
+            if not sa:
+                continue
+            num = str(v.get('num', i + 1)).strip()
+            anchor = 'verse-' + re.sub(r'[^\w.-]+', '-', num)
+            body_text = '\n'.join(x for x in [sa, v.get('transliteration', ''), v.get('translation', '')] if x)
+            add(f"https://book.yugala.org{path}#{quote(anchor)}",
+                f"{detail['titleTranslit']} {num}", body_text, 'verse', 'Stotram Library')
+
 # Additional live archive books (Ṛgveda Saṃhitā, Īśāvāsya, Kaṭha, Upadeśāmṛta)
 for folder, slug, label in [
     ('rgveda', 'rgveda-sakala', 'Ṛgveda Saṃhitā'),

@@ -42,6 +42,7 @@ const books = {
   'shiva-purana': ['Śrī Śiva Mahāpurāṇam', 'शिवमहापुराणम्', 'Shiva Purana, Siva Purana, Shiva Mahapurana, Vidyeshvara, Rudra, Shatarudra, Kotirudra, Uma, Kailasa, Vayaviya'],
   'linga-purana': ['Śrī Liṅga Mahāpurāṇam', 'श्रीलिङ्गमहापुराणम्', 'Linga Purana, Linga Mahapurana, Purvabhaga, Uttarabhaga, Shaiva Purana'],
   'markandeya-purana': ['Śrī Mārkaṇḍeya Mahāpurāṇam', 'श्रीमार्कण्डेयमहापुराणम्', 'Markandeya Purana, Markandeya Mahapurana, Durga Saptashati, Devi Mahatmyam, Chandi Path, Aparajita Stuti'],
+  'agni-purana': ['Śrī Agni Mahāpurāṇam', 'श्रीअग्निमहापुराणम्', 'Agni Purana, Agni Mahapurana, Agneya Purana, Srishti Prakarana, Markandeyopakhyana, Dhanurveda, Ayurveda, Yama Gita'],
   'brahmavaivarta-purana': ['Brahma-vaivarta Mahāpurāṇa', 'श्रीब्रह्मवैवर्तमहापुराणम्', 'Brahma-vaivarta Purana'],
   'narada-purana': ['Śrī Nāradīya Mahāpurāṇa', 'श्रीनारदीयमहापुराणम्', 'Narada Purana'],
   'garga-samhita': ['Śrī Garga Saṃhitā', 'श्रीगर्गसंहिता', 'Garga Samhita'],
@@ -73,6 +74,7 @@ const BOOK_COVERS = {
   'shiva-purana': '/book-art/shiva-purana-cover.webp',
   'linga-purana': '/book-art/linga-purana-cover.webp',
   'markandeya-purana': '/book-art/markandeya-purana-cover.webp',
+  'agni-purana': '/book-art/agni-purana-cover.webp',
   'brahmavaivarta-purana': '/book-art/brahmavaivarta-purana-cover.webp',
   'narada-purana': '/book-art/narada-purana-cover.webp',
   'garga-samhita': '/book-art/garga-samhita-cover.webp',
@@ -210,6 +212,7 @@ const shelfBooks = [
   ['shiva-purana', 'Śrī Śiva Mahāpurāṇam', 'शिवमहापुराणम्', 'पुराणानि'],
   ['linga-purana', 'Śrī Liṅga Mahāpurāṇam', 'श्रीलिङ्गमहापुराणम्', 'पुराणानि'],
   ['markandeya-purana', 'Śrī Mārkaṇḍeya Mahāpurāṇam', 'श्रीमार्कण्डेयमहापुराणम्', 'पुराणानि'],
+  ['agni-purana', 'Śrī Agni Mahāpurāṇam', 'श्रीअग्निमहापुराणम्', 'पुराणानि'],
   ['brahmavaivarta-purana', 'Brahma-vaivarta Purāṇa', 'श्रीब्रह्मवैवर्तमहापुराणम्', 'पुराणानि'],
   ['narada-purana', 'Śrī Nāradīya Purāṇa', 'श्रीनारदीयमहापुराणम्', 'पुराणानि'],
   ['padma-purana', 'Śrī Padma Purāṇa', 'श्रीपद्ममहापुराणम्', 'पुराणानि'],
@@ -777,6 +780,8 @@ async function originalVerses(book, section, chapter, searchRows, urlPrefix) {
     ? `linga_purana/khanda_${section}`
     : book === 'markandeya-purana'
     ? `markandeya_purana/khanda_${section}`
+    : book === 'agni-purana'
+    ? `agni_purana/khanda_${section}`
     : book === 'vayu-purana'
     ? `vayu_purana/khanda_${section}`
     : book === 'ananga-manjari-samputika'
@@ -1850,6 +1855,102 @@ await renderMirabaiCollection({
   sectionIndexSa: 'त्रिखण्डात्मिका बृहत्पदावली (भाग २)',
 });
 
+// Stotram Library SEO pages (/stotram + all individual /stotram/<slug> pages)
+const stotramCatalog = await json('../public/data/stotram/catalog.json');
+const stotramGroupMap = new Map(stotramCatalog.groups.map(g => [g.id, g]));
+const stotramListHtml = stotramCatalog.groups.map(g => {
+  const items = stotramCatalog.prayers.filter(p => p.group === g.id);
+  return `<section><h2><span lang="sa">${escape(g.sanskrit)}</span> · ${escape(g.title)}</h2>` +
+    (items.length
+      ? '<ol>' + items.map(p => `<li>${link('/stotram/' + p.id, `${p.titleSanskrit} — ${p.titleTranslit}`)} (${p.verseCount} verses${p.author ? ' · ' + escape(p.author) : ''})</li>`).join('') + '</ol>'
+      : `<p>Verified ${escape(g.title)} stotrams are queued for this section.</p>`) +
+    '</section>';
+}).join('\n');
+
+page(
+  '/stotram',
+  'Stotram Library (स्तोत्रसङ्ग्रहः) — Rādhā, Kṛṣṇa, Yugala, Śiva, Pārvatī & Sarasvatī',
+  `Read ${stotramCatalog.totalPrayers} authentic Sanskrit stotrams, kavacas, aṣṭakams, sahasranāmas, and daily prayers in Devanāgarī and IAST — organized for Rādhā, Kṛṣṇa, Yugala, Śiva, Pārvatī, and Sarasvatī.`,
+  `<p>${stotramCatalog.totalPrayers} sacred prayers (${stotramCatalog.totalVerses} verses & passages) in pure Devanāgarī Sanskrit and IAST transliteration.</p>` + stotramListHtml,
+  {
+    sanskritTitle: 'स्तोत्रसङ्ग्रहः',
+    priority: '0.95',
+    keywords: 'Stotram, Stotra, Sanskrit prayers, Radha Stotram, Radha Kripa Kataksha, Radha Sahasranama, Krishna Stotram, Damodarashtakam, Madhurashtakam, Yugala Ashtakam, Shiva Stotram, Parvati Stotram, Sarasvati Stotram, Vishnu Sahasranama, Narasimha Kavacham, Sanskrit hymns, Devanagari IAST',
+    breadcrumbs: [['/', 'Yugala Shastra']],
+    extraSchemas: [
+      {
+        '@context': 'https://schema.org',
+        '@type': 'CollectionPage',
+        name: 'Stotram Library (स्तोत्रसङ्ग्रहः)',
+        url: canonical('/stotram'),
+        inLanguage: ['sa', 'en'],
+        hasPart: stotramCatalog.prayers.map((p, idx) => ({
+          '@type': 'CreativeWork',
+          position: idx + 1,
+          name: `${p.titleTranslit} (${p.titleSanskrit})`,
+          url: canonical('/stotram/' + p.id),
+        })),
+      },
+    ],
+  },
+);
+
+for (const meta of stotramCatalog.prayers) {
+  const detail = await json(`../public/data/stotram/prayers/${meta.id}.json`);
+  const g = stotramGroupMap.get(meta.group);
+  const versesHtml = detail.verses.map((v, i) => {
+    if (!v.sanskrit && v.heading) return `<h2>${escape(v.heading)}</h2>`;
+    const num = String(v.num ?? i + 1);
+    return `<section id="verse-${escape(num.replace(/[^\p{L}\p{N}.-]/gu, '-'))}">` +
+      `<h3>${v.heading ? escape(v.heading) + ' · ' : ''}Śloka ${escape(num)}</h3>` +
+      `<p lang="sa">${escape(v.sanskrit).replace(/\n/g, '<br>')}</p>` +
+      (v.transliteration ? `<p><em>${escape(v.transliteration).replace(/\n/g, '<br>')}</em></p>` : '') +
+      (v.translation ? `<p>${escape(v.translation)}</p>` : '') +
+      '</section>';
+  }).join('\n');
+  const desc = detail.metadataEnglish ||
+    `Read ${detail.titleTranslit} (${detail.titleSanskrit}) — ${detail.verseCount} verses in Devanāgarī Sanskrit and IAST transliteration${detail.author ? ', ' + detail.author : ''}.`;
+  page(
+    `/stotram/${detail.id}`,
+    `${detail.titleTranslit} (${detail.titleSanskrit})`,
+    desc,
+    `<p>${g ? escape(`${g.sanskrit} · ${g.title}`) + ' · ' : ''}${detail.verseCount} verses${detail.author ? ' · ' + escape(detail.author) : ''}</p>` + versesHtml,
+    {
+      sanskritTitle: detail.titleSanskrit,
+      textPage: true,
+      priority: '0.85',
+      author: detail.author || undefined,
+      keywords: [
+        detail.titleTranslit,
+        foldLatin(detail.titleTranslit),
+        detail.titleSanskrit,
+        g ? `${g.title} Stotram` : '',
+        g ? g.sanskrit : '',
+        detail.author || '',
+        'Stotram, Sanskrit prayer, Devanagari, IAST',
+      ].filter(Boolean).join(', '),
+      breadcrumbs: [['/', 'Yugala Shastra'], ['/stotram', 'Stotram Library']],
+      extraSchemas: [
+        {
+          '@context': 'https://schema.org',
+          '@type': 'CreativeWork',
+          name: detail.titleTranslit,
+          alternateName: detail.titleSanskrit,
+          url: canonical(`/stotram/${detail.id}`),
+          inLanguage: detail.hasTranslation ? ['sa', 'en'] : ['sa'],
+          genre: 'Sanskrit Stotram',
+          ...(detail.author ? { author: { '@type': 'Person', name: detail.author } } : {}),
+          isPartOf: {
+            '@type': 'CollectionPage',
+            name: 'Stotram Library (स्तोत्रसङ्ग्रहः)',
+            url: canonical('/stotram'),
+          },
+        },
+      ],
+    },
+  );
+}
+
 const updates = await json('../public/library-updates.json');
 page('/updates', 'New in the library — Yugala Shastra',
   'Published additions and source updates in the Yugala Sanskrit scripture library.',
@@ -1892,6 +1993,7 @@ await writeFile('dist/llms.txt', `# Yugala Shastra — Sacred Sanskrit Scripture
 - [Śrī Śiva Mahāpurāṇam (Yugala Edition · 7 Saṃhitās + Māhātmyam, 464 Adhyāyas, 24,866 Ślokas)](${origin}/shiva-purana)
 - [Śrī Liṅga Mahāpurāṇam (Yugala Edition · Pūrvabhāga + Uttarabhāga, 163 Adhyāyas, 9,275 Ślokas)](${origin}/linga-purana)
 - [Śrī Mārkaṇḍeya Mahāpurāṇam (Yugala Edition · 134 Adhyāyas incl. Durgā Saptaśatī Ch. 81–93, 6,767 Ślokas)](${origin}/markandeya-purana)
+- [Śrī Agni Mahāpurāṇam (Yugala Edition · 389 Adhyāyas across Prathamabhāga & Dvitīyabhāga, 11,363 Ślokas)](${origin}/agni-purana)
 - [Śrī Padma Mahāpurāṇa (7 Khaṇḍas)](${origin}/padma-purana)
 - [Śrī Viṣṇu Mahāpurāṇam + Viṣṇudharmottara](${origin}/visnu-purana)
 - [Śrī Brahma-vaivarta Mahāpurāṇa](${origin}/brahmavaivarta-purana)
@@ -1919,6 +2021,10 @@ await writeFile('dist/llms.txt', `# Yugala Shastra — Sacred Sanskrit Scripture
 - [Mīrā-Sudhā-Sindhu (Saint-Poetess Mīrābāī · 16 Vibhāgas, 1,312 Padas)](${origin}/meera-sudha-sindhu)
 - [Mīrā Bṛhat Padāvalī Part 1 (Saint-Poetess Mīrābāī · 7 Śatakas, 663 Padas with Rāga & Tāla)](${origin}/meera-brihat-padavali-1)
 - [Mīrā Bṛhat Padāvalī Part 2 (Saint-Poetess Mīrābāī · 3 Sections, 215 Main Padas)](${origin}/meera-brihat-padavali-2)
+
+## Stotram Library (स्तोत्रसङ्ग्रहः)
+- [All Stotrams (${stotramCatalog.totalPrayers} Sacred Sanskrit Prayers in Devanāgarī & IAST — Rādhā, Kṛṣṇa, Yugala, Śiva, Pārvatī & Sarasvatī)](${origin}/stotram)
+${stotramCatalog.prayers.map(p => `- [${p.titleTranslit} (${p.titleSanskrit})](${origin}/stotram/${p.id})`).join('\n')}
 
 ## Machine Discovery
 - Full XML Sitemap: ${origin}/sitemap.xml

@@ -48,6 +48,12 @@ export const bookCovers: Record<string, { src: string; alt: string; width?: numb
     width: 682,
     height: 1024,
   },
+  'agni-purana': {
+    src: '/book-art/agni-purana-cover.webp',
+    alt: 'Śrī Agni Mahāpurāṇam (श्रीअग्निमहापुराणम्) — Yugala Edition crimson-and-gold temple cover depicting Lord Agni seated on his sacred ram holding a flaming torch and sacrificial fire bowl',
+    width: 682,
+    height: 1024,
+  },
   'brahmavaivarta-purana': { src: '/book-art/brahmavaivarta-purana-cover.webp', alt: 'Śrī Brahma-vaivarta Mahāpurāṇa — devotional cover with Śrī Rādhā and Śrī Kṛṣṇa in the lotus lake' },
   'narada-purana': {
     src: '/book-art/narada-purana-cover.webp',

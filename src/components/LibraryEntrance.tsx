@@ -11,7 +11,7 @@ import {
 import { BookOrnament } from './BookOrnament';
 import { ShelfBookCard } from './ShelfBookCard';
 
-type ShelfCategory = 'all' | 'purana' | 'pancaratra' | 'itihasa' | 'veda' | 'rasa' | 'mirabai';
+type ShelfCategory = 'all' | 'purana' | 'pancaratra' | 'itihasa' | 'veda' | 'stotram' | 'rasa' | 'mirabai';
 
 interface ShelfEdition {
   id: string;
@@ -68,6 +68,15 @@ const ALL_EDITIONS: ShelfEdition[] = [
     nameSa: 'श्रीमार्कण्डेयमहापुराणम्',
     nameEn: 'Śrī Mārkaṇḍeya Mahāpurāṇam',
     verses: '६,७६७ श्लोकाः · १३४ अध्यायाः (दुर्गासप्तशतीसहितम्)',
+    isAttested: false,
+  },
+  {
+    id: 'agni-purana',
+    category: 'purana',
+    categoryLabel: 'पुराणानि',
+    nameSa: 'श्रीअग्निमहापुराणम्',
+    nameEn: 'Śrī Agni Mahāpurāṇam',
+    verses: '११,३६३ श्लोकाः · ३८९ अध्यायाः (द्विभागात्मकम्)',
     isAttested: false,
   },
   {
@@ -361,17 +370,20 @@ const CATEGORY_TABS: { id: ShelfCategory; labelSa: string; labelEn: string }[] =
   { id: 'pancaratra', labelSa: 'पाञ्चरात्रम् व तन्त्रम्', labelEn: 'Pāñcarātra & Tantra' },
   { id: 'itihasa', labelSa: 'इतिहासः', labelEn: 'Itihāsa' },
   { id: 'veda', labelSa: 'वेदः', labelEn: 'Veda' },
+  { id: 'stotram', labelSa: 'स्तोत्राणि', labelEn: 'Stotram' },
   { id: 'rasa', labelSa: 'रसशास्त्रम् व धारा', labelEn: 'Rasa & Dhārā' },
   { id: 'mirabai', labelSa: 'मीराँबाई', labelEn: 'Mīrābāī' },
 ];
 
 export function LibraryEntrance({
   onNavigate,
+  onOpenStotram,
   onSearch,
   positions,
 }: {
   positions: Record<string, ReadingPosition>;
   onNavigate: (location: LibraryLocation) => void;
+  onOpenStotram: (path?: string) => void;
   onSearch: () => void;
 }) {
   const [activeTab, setActiveTab] = useState<ShelfCategory>('all');
@@ -407,7 +419,10 @@ export function LibraryEntrance({
               role="tab"
               aria-selected={isSelected}
               className={`shelf-tab-button ${isSelected ? 'active' : ''}`}
-              onClick={() => setActiveTab(tab.id)}
+              onClick={() => {
+                if (tab.id === 'stotram') onOpenStotram('/stotram');
+                else setActiveTab(tab.id);
+              }}
             >
               <span className="tab-sa" lang="sa">
                 {tab.labelSa}

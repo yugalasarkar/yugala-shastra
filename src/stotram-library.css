@@ -1,0 +1,525 @@
+/* Yugala Shastra · Stotram Library & Reader */
+.stotram-shell {
+  max-width: 72rem;
+  margin-inline: auto;
+  padding-block: clamp(0.5rem, 2vw, 1.5rem) 4rem;
+}
+
+.stotram-hero {
+  margin-bottom: 1.75rem;
+}
+
+.stotram-kicker {
+  font-family: var(--font-sa, 'Tiro Devanagari Sanskrit', serif);
+  color: var(--orange-ink, #9a3412);
+  font-size: 1.1rem;
+  letter-spacing: 0.04em;
+  margin: 0.25rem 0 0.15rem;
+}
+
+.stotram-search-wrap {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  max-width: 34rem;
+  margin: 1.25rem auto 0;
+  padding: 0.65rem 1rem;
+  background: var(--paper-bright, #fffdf8);
+  border: 1px solid var(--rule, rgba(120, 74, 34, 0.22));
+  border-radius: 999px;
+  color: var(--muted, #6f5b4a);
+}
+
+.stotram-search-wrap input {
+  flex: 1;
+  border: 0;
+  background: transparent;
+  color: var(--ink, #2a1d14);
+  font: inherit;
+  font-size: 0.96rem;
+  outline: none;
+}
+
+.stotram-search-wrap button {
+  background: transparent;
+  border: 0;
+  color: inherit;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+}
+
+.stotram-group-tabs {
+  margin-bottom: 2.25rem;
+}
+
+.stotram-sections {
+  display: grid;
+  gap: 2.5rem;
+}
+
+.stotram-deity-section {
+  scroll-margin-top: 6rem;
+}
+
+.stotram-deity-header {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  padding-bottom: 0.85rem;
+  margin-bottom: 1.15rem;
+  border-bottom: 1px solid var(--rule, rgba(120, 74, 34, 0.22));
+}
+
+.stotram-deity-header h2 {
+  margin: 0;
+  font-family: var(--font-sa, 'Tiro Devanagari Sanskrit', serif);
+  font-size: clamp(1.35rem, 2.4vw, 1.8rem);
+  font-weight: 500;
+  color: var(--stotram-accent, var(--ink));
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.55rem;
+}
+
+.stotram-deity-en {
+  font-family: var(--font-serif, 'Newsreader', serif);
+  font-size: 0.82em;
+  color: var(--ink, #2a1d14);
+  opacity: 0.88;
+}
+
+.stotram-deity-header p {
+  margin: 0.15rem 0 0;
+  font-size: 0.9rem;
+  color: var(--muted, #6f5b4a);
+}
+
+.stotram-deity-count {
+  margin-left: auto;
+  padding: 0.28rem 0.7rem;
+  border-radius: 999px;
+  border: 1px solid var(--rule, rgba(120, 74, 34, 0.24));
+  font-size: 0.82rem;
+  color: var(--stotram-accent, var(--orange-ink));
+  white-space: nowrap;
+}
+
+.stotram-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(17.5rem, 1fr));
+  gap: 1rem;
+}
+
+.stotram-card {
+  position: relative;
+  background: var(--paper-bright, #fffdf8);
+  border: 1px solid var(--rule, rgba(120, 74, 34, 0.2));
+  border-radius: 0.9rem;
+  transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+}
+
+.stotram-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--stotram-accent, var(--orange-ink));
+  box-shadow: 0 10px 24px rgba(56, 32, 16, 0.08);
+}
+
+.stotram-card-link {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 1.1rem 1.15rem 1rem;
+  text-decoration: none;
+  color: inherit;
+}
+
+.stotram-card-top {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.55rem;
+  padding-right: 2rem;
+}
+
+.stotram-card-index {
+  display: inline-grid;
+  place-items: center;
+  min-width: 1.65rem;
+  height: 1.65rem;
+  padding-inline: 0.35rem;
+  border-radius: 999px;
+  font-family: var(--font-sa, 'Tiro Devanagari Sanskrit', serif);
+  font-size: 0.86rem;
+  color: var(--stotram-accent, var(--orange-ink));
+  border: 1px solid color-mix(in srgb, var(--stotram-accent, #9a3412) 32%, transparent);
+}
+
+.stotram-pill-note {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 0.15rem 0.5rem;
+  border-radius: 999px;
+  border: 1px solid var(--rule, rgba(120, 74, 34, 0.24));
+  color: var(--muted, #6f5b4a);
+}
+
+.stotram-card-sa {
+  margin: 0;
+  font-family: var(--font-sa, 'Tiro Devanagari Sanskrit', serif);
+  font-size: 1.24rem;
+  line-height: 1.45;
+  color: var(--ink, #2a1d14);
+}
+
+.stotram-card-en {
+  margin: 0.25rem 0 0;
+  font-size: 0.94rem;
+  color: var(--stotram-accent, var(--orange-ink));
+  font-weight: 500;
+}
+
+.stotram-card-author {
+  margin: 0.35rem 0 0;
+  font-size: 0.83rem;
+  color: var(--muted, #6f5b4a);
+}
+
+.stotram-card-foot {
+  margin-top: auto;
+  padding-top: 0.85rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  font-size: 0.82rem;
+  color: var(--muted, #6f5b4a);
+  border-top: 1px solid color-mix(in srgb, var(--rule, #9a7b5a) 55%, transparent);
+}
+
+.stotram-card-save {
+  position: absolute;
+  top: 0.85rem;
+  right: 0.85rem;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 999px;
+  border: 1px solid var(--rule, rgba(120, 74, 34, 0.2));
+  background: transparent;
+  color: var(--muted, #6f5b4a);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+
+.stotram-card-save.is-on {
+  color: var(--stotram-accent, var(--orange-ink));
+  border-color: var(--stotram-accent, var(--orange-ink));
+  background: color-mix(in srgb, var(--stotram-accent, #9a3412) 10%, transparent);
+}
+
+.stotram-coming-soon {
+  padding: 1.25rem 1.4rem;
+  border: 1px dashed var(--rule, rgba(120, 74, 34, 0.3));
+  border-radius: 0.9rem;
+  background: color-mix(in srgb, var(--paper-bright, #fffdf8) 65%, transparent);
+}
+
+.stotram-coming-soon p {
+  margin: 0 0 0.25rem;
+  font-family: var(--font-sa, 'Tiro Devanagari Sanskrit', serif);
+  font-size: 1.05rem;
+  color: var(--ink, #2a1d14);
+}
+
+.stotram-coming-soon small {
+  color: var(--muted, #6f5b4a);
+  font-size: 0.86rem;
+}
+
+.stotram-empty-card {
+  text-align: center;
+  padding: 2.5rem 1.5rem;
+  border: 1px solid var(--rule, rgba(120, 74, 34, 0.2));
+  border-radius: 1rem;
+  background: var(--paper-bright, #fffdf8);
+}
+
+/* Reader view */
+.stotram-reader {
+  max-width: 54rem;
+}
+
+.stotram-breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.88rem;
+  color: var(--muted, #6f5b4a);
+  margin-bottom: 1.4rem;
+}
+
+.stotram-breadcrumb a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.stotram-breadcrumb a:hover {
+  color: var(--stotram-accent, var(--orange-ink));
+  text-decoration: underline;
+}
+
+.stotram-reader-head {
+  text-align: center;
+  padding: 1.75rem 1.5rem 1.35rem;
+  background: var(--paper-bright, #fffdf8);
+  border: 1px solid var(--rule, rgba(120, 74, 34, 0.22));
+  border-radius: 1.1rem;
+  margin-bottom: 1.75rem;
+}
+
+.stotram-reader-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.86rem;
+  color: var(--stotram-accent, var(--orange-ink));
+  margin-bottom: 0.5rem;
+}
+
+.stotram-reader-sa {
+  margin: 0;
+  font-family: var(--font-sa, 'Tiro Devanagari Sanskrit', serif);
+  font-size: clamp(1.9rem, 4vw, 2.75rem);
+  line-height: 1.35;
+  color: var(--ink, #2a1d14);
+}
+
+.stotram-reader-en {
+  margin: 0.35rem 0 0;
+  font-size: 1.2rem;
+  color: var(--stotram-accent, var(--orange-ink));
+}
+
+.stotram-reader-sub {
+  margin: 0.65rem auto 0;
+  max-width: 38rem;
+  color: var(--muted, #6f5b4a);
+  font-size: 0.95rem;
+}
+
+.stotram-reader-meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.7rem 1.2rem;
+  margin-top: 0.85rem;
+  font-size: 0.86rem;
+  color: var(--muted, #6f5b4a);
+}
+
+.stotram-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 1.35rem;
+  padding-top: 1.1rem;
+  border-top: 1px solid var(--rule, rgba(120, 74, 34, 0.18));
+}
+
+.stotram-tool-btn,
+.stotram-japa-btn,
+.stotram-japa-reset,
+.stotram-font-ctrl button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.42rem 0.8rem;
+  border-radius: 999px;
+  border: 1px solid var(--rule, rgba(120, 74, 34, 0.26));
+  background: transparent;
+  color: var(--ink, #2a1d14);
+  font: inherit;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.stotram-tool-btn.is-on {
+  background: var(--stotram-accent, var(--orange-ink));
+  border-color: var(--stotram-accent, var(--orange-ink));
+  color: #fff;
+}
+
+.stotram-font-ctrl {
+  display: inline-flex;
+  gap: 0.25rem;
+}
+
+.stotram-font-ctrl button {
+  padding: 0.42rem 0.55rem;
+}
+
+.stotram-japa {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.stotram-japa-btn {
+  font-family: var(--font-sa, 'Tiro Devanagari Sanskrit', serif);
+  border-color: var(--stotram-accent, var(--orange-ink));
+  color: var(--stotram-accent, var(--orange-ink));
+}
+
+.stotram-japa-reset {
+  padding: 0.42rem 0.5rem;
+}
+
+.stotram-notice {
+  margin: 0.7rem 0 0;
+  font-size: 0.84rem;
+  color: var(--stotram-accent, var(--orange-ink));
+}
+
+.stotram-verses {
+  display: grid;
+  gap: 1.05rem;
+}
+
+.stotram-section-heading {
+  margin: 1rem 0 0.25rem;
+  text-align: center;
+  font-family: var(--font-serif, 'Newsreader', serif);
+  font-size: 1.25rem;
+  color: var(--stotram-accent, var(--orange-ink));
+}
+
+.stotram-verse-card {
+  padding: 1.25rem 1.4rem;
+  background: var(--paper-bright, #fffdf8);
+  border: 1px solid var(--rule, rgba(120, 74, 34, 0.2));
+  border-radius: 0.95rem;
+  scroll-margin-top: 6rem;
+}
+
+.stotram-verse-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.65rem;
+}
+
+.stotram-verse-num {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--stotram-accent, var(--orange-ink));
+}
+
+.stotram-verse-actions {
+  display: inline-flex;
+  gap: 0.35rem;
+}
+
+.stotram-verse-actions button {
+  width: 1.9rem;
+  height: 1.9rem;
+  border-radius: 999px;
+  border: 1px solid var(--rule, rgba(120, 74, 34, 0.2));
+  background: transparent;
+  color: var(--muted, #6f5b4a);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+
+.stotram-sanskrit {
+  margin: 0;
+  white-space: pre-line;
+  font-family: var(--font-sa, 'Tiro Devanagari Sanskrit', serif);
+  font-size: calc(1.38rem * var(--stotram-scale, 1));
+  line-height: 1.78;
+  color: var(--ink, #2a1d14);
+}
+
+.stotram-iast {
+  margin: 0.85rem 0 0;
+  white-space: pre-line;
+  font-size: calc(0.98rem * var(--stotram-scale, 1));
+  line-height: 1.68;
+  color: var(--muted, #5c4b3c);
+  font-style: italic;
+}
+
+.stotram-translation {
+  margin: 0.75rem 0 0;
+  padding-top: 0.7rem;
+  border-top: 1px dashed var(--rule, rgba(120, 74, 34, 0.22));
+  font-size: calc(0.95rem * var(--stotram-scale, 1));
+  line-height: 1.65;
+  color: var(--ink, #2a1d14);
+}
+
+.stotram-pager {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.stotram-pager-link {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem 1.15rem;
+  border: 1px solid var(--rule, rgba(120, 74, 34, 0.22));
+  border-radius: 0.9rem;
+  background: var(--paper-bright, #fffdf8);
+  text-decoration: none;
+  color: inherit;
+}
+
+.stotram-pager-link.is-next {
+  justify-content: flex-end;
+  text-align: right;
+}
+
+.stotram-pager-link span {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+}
+
+.stotram-pager-link small {
+  font-size: 0.74rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--muted, #6f5b4a);
+}
+
+.stotram-pager-link strong {
+  font-family: var(--font-sa, 'Tiro Devanagari Sanskrit', serif);
+  font-size: 1.05rem;
+  font-weight: 500;
+}
+
+.stotram-pager-link em {
+  font-style: normal;
+  font-size: 0.84rem;
+  color: var(--stotram-accent, var(--orange-ink));
+}
+
+@media (max-width: 640px) {
+  .stotram-pager {
+    grid-template-columns: 1fr;
+  }
+  .stotram-deity-header {
+    flex-wrap: wrap;
+  }
+}

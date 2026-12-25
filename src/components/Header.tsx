@@ -24,9 +24,11 @@ interface HeaderProps {
   onOpenGita: () => void;
   onOpenMahabharata: () => void;
   onOpenBhagavatam: () => void;
+  onOpenStotram: (path?: string) => void;
   isGitaActive: boolean;
   isMahabharataActive: boolean;
   isBhagavatamActive: boolean;
+  isStotramActive: boolean;
   isDronePlaying: boolean;
   onToggleDrone: () => void;
   selectedGranthaId?: string;
@@ -58,9 +60,11 @@ export function Header({
   onOpenGita,
   onOpenMahabharata,
   onOpenBhagavatam,
+  onOpenStotram,
   isGitaActive,
   isMahabharataActive,
   isBhagavatamActive,
+  isStotramActive,
   isDronePlaying,
   onToggleDrone,
   theme,
@@ -96,6 +100,7 @@ export function Header({
   const shivaPurana = CANON_GRANTHAS.purana?.find((b) => b.id === 'shiva-purana');
   const lingaPurana = CANON_GRANTHAS.purana?.find((b) => b.id === 'linga-purana');
   const markandeyaPurana = CANON_GRANTHAS.purana?.find((b) => b.id === 'markandeya-purana');
+  const agniPurana = CANON_GRANTHAS.purana?.find((b) => b.id === 'agni-purana');
   const brahmavaivarta = CANON_GRANTHAS.purana?.find((b) => b.id === 'brahmavaivarta-purana');
   const naradaPurana = CANON_GRANTHAS.purana?.find((b) => b.id === 'narada-purana');
   const padma = CANON_GRANTHAS.purana?.find((b) => b.id === 'padma-purana');
@@ -247,6 +252,20 @@ export function Header({
                 isAttested: false,
                 grantha: markandeyaPurana,
                 isActive: selectedGranthaId === 'markandeya-purana',
+              },
+            ]
+          : []),
+        ...(agniPurana
+          ? [
+              {
+                id: 'agni-purana',
+                titleSa: 'श्रीअग्निमहापुराणम्',
+                titleEn: 'Śrī Agni Mahāpurāṇam',
+                path: '/agni-purana',
+                badge: '११,३६३ श्लोकाः',
+                isAttested: false,
+                grantha: agniPurana,
+                isActive: selectedGranthaId === 'agni-purana',
               },
             ]
           : []),
@@ -692,6 +711,71 @@ export function Header({
           grantha: v,
           isActive: selectedGranthaId === v.id,
         })),
+    },
+    {
+      id: 'stotram',
+      nameSa: 'स्तोत्राणि',
+      nameEn: 'Stotram',
+      desc: 'राधा, कृष्णः, युगलम्, शिवः, पार्वती, सरस्वती',
+      books: [
+        {
+          id: 'stotram-all',
+          titleSa: 'सर्वस्तोत्राणि',
+          titleEn: 'All Stotrams',
+          path: '/stotram',
+          badge: '३३ स्तोत्राणि',
+          open: () => onOpenStotram('/stotram'),
+          isActive: isStotramActive,
+        },
+        {
+          id: 'stotram-radha',
+          titleSa: 'राधा',
+          titleEn: 'Rādhā',
+          path: '/stotram?group=radha',
+          badge: '१५ स्तोत्राणि',
+          open: () => onOpenStotram('/stotram?group=radha'),
+        },
+        {
+          id: 'stotram-krishna',
+          titleSa: 'कृष्णः',
+          titleEn: 'Kṛṣṇa',
+          path: '/stotram?group=krishna',
+          badge: '९ स्तोत्राणि',
+          open: () => onOpenStotram('/stotram?group=krishna'),
+        },
+        {
+          id: 'stotram-yugala',
+          titleSa: 'युगलम्',
+          titleEn: 'Yugala',
+          path: '/stotram?group=yugala',
+          badge: '९ स्तोत्राणि',
+          open: () => onOpenStotram('/stotram?group=yugala'),
+        },
+        {
+          id: 'stotram-shiva',
+          titleSa: 'शिवः',
+          titleEn: 'Śiva',
+          path: '/stotram?group=shiva',
+          badge: 'शीघ्रम्',
+          open: () => onOpenStotram('/stotram?group=shiva'),
+        },
+        {
+          id: 'stotram-parvati',
+          titleSa: 'पार्वती',
+          titleEn: 'Pārvatī',
+          path: '/stotram?group=parvati',
+          badge: 'शीघ्रम्',
+          open: () => onOpenStotram('/stotram?group=parvati'),
+        },
+        {
+          id: 'stotram-sarasvati',
+          titleSa: 'सरस्वती',
+          titleEn: 'Sarasvatī',
+          path: '/stotram?group=sarasvati',
+          badge: 'शीघ्रम्',
+          open: () => onOpenStotram('/stotram?group=sarasvati'),
+        },
+      ],
     },
   ];
 

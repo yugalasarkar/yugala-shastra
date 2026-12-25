@@ -192,6 +192,16 @@ button:disabled { cursor: default; }
   --folio-shadow: #7f1d1d;
   --chapter-cover: #f4e2db;
 }
+.site-shell[data-book="agni-purana"] {
+  --orange-ink: #9a3412;
+  --cover-paper: #fcf2e8;
+  --cover-edge: #c98629;
+  --folio-surface: radial-gradient(ellipse at 36% 10%, #fff8f0, #f0d0b0 64%, #cf8f5a);
+  --folio-panel: radial-gradient(ellipse at 45% 21%, #fdf2e6, #e6b88e 61%, #c47a42);
+  --folio-highlight: #fffaf4;
+  --folio-shadow: #7c2d12;
+  --chapter-cover: #f7e3ce;
+}
 .page-width { width: min(100% - clamp(2rem, 8vw, 8rem), 76rem); margin-inline: auto; }
 .site-main { flex: 1; padding-block: clamp(1.5rem, 4vw, 3.75rem) 5rem; }
 .site-header { background: var(--paper-bright); border-bottom: 1px solid var(--rule); position: relative; z-index: 10; }
