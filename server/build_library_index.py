@@ -365,6 +365,28 @@ if lng_dir:
                 add('https://book.yugala.org' + path + '/' + quote(vid),
                     f'{label} {part}.{ch}.{number}', text + '\n' + v.get('transliteration', ''), 'verse', label)
 
+# Full Śrī Mārkaṇḍeya Mahāpurāṇam (134 chapters incl. Durgā Saptaśatī 81–93)
+mkp_dirs = [archive/'markandeya_purana', project/'public/data/markandeya_purana']
+mkp_dir = next((d for d in mkp_dirs if d.exists()), None)
+if mkp_dir:
+    for file in sorted(mkp_dir.glob('khanda_*/adhyaya_*.json')):
+        part = int(file.parent.name.split('_')[-1])
+        ch = int(file.stem.split('_')[-1])
+        data = json.loads(file.read_text())
+        rows = data.get('verses', [])
+        path = f'/markandeya-purana/{part}/{ch}'
+        label = 'Śrī Mārkaṇḍeya Mahāpurāṇam'
+        chapter(path, f'{label} {part}.{ch}', rows)
+        seen = {}
+        for i, v in enumerate(rows):
+            number = str(v.get('verse', i + 1))
+            seen[number] = seen.get(number, 0) + 1
+            vid = number if seen[number] == 1 else number + '~' + str(seen[number])
+            text = v.get('text', '')
+            if text:
+                add('https://book.yugala.org' + path + '/' + quote(vid),
+                    f'{label} {part}.{ch}.{number}', text + '\n' + v.get('transliteration', ''), 'verse', label)
+
 # Additional live archive books (Ṛgveda Saṃhitā, Īśāvāsya, Kaṭha, Upadeśāmṛta)
 for folder, slug, label in [
     ('rgveda', 'rgveda-sakala', 'Ṛgveda Saṃhitā'),

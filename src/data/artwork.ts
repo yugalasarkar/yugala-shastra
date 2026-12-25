@@ -30,6 +30,7 @@ export function bookImprint(bookId?: string) {
   if (bookId === 'devi-bhagavatam') return { path: lotus, ink: '#8b1e2d' };
   if (bookId === 'shiva-purana') return { path: wheel, ink: '#1d3557' };
   if (bookId === 'linga-purana') return { path: lotus, ink: '#7c4a12' };
+  if (bookId === 'markandeya-purana') return { path: lotus, ink: '#7f1d1d' };
   if (bookId === 'brahmavaivarta-purana') return { path: lotus, ink: '#8f2d56' };
   if (bookId === 'brahma-purana') return { path: lotus, ink: '#8a5a1b' };
   if (bookId === 'matsya-purana') return { path: conch, ink: '#17385f' };

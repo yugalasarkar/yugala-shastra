@@ -95,6 +95,7 @@ export function Header({
   const deviBhagavatam = CANON_GRANTHAS.purana?.find((b) => b.id === 'devi-bhagavatam');
   const shivaPurana = CANON_GRANTHAS.purana?.find((b) => b.id === 'shiva-purana');
   const lingaPurana = CANON_GRANTHAS.purana?.find((b) => b.id === 'linga-purana');
+  const markandeyaPurana = CANON_GRANTHAS.purana?.find((b) => b.id === 'markandeya-purana');
   const brahmavaivarta = CANON_GRANTHAS.purana?.find((b) => b.id === 'brahmavaivarta-purana');
   const naradaPurana = CANON_GRANTHAS.purana?.find((b) => b.id === 'narada-purana');
   const padma = CANON_GRANTHAS.purana?.find((b) => b.id === 'padma-purana');
@@ -228,10 +229,24 @@ export function Header({
                 titleSa: 'श्रीलिङ्गमहापुराणम्',
                 titleEn: 'Śrī Liṅga Mahāpurāṇam',
                 path: '/linga-purana',
-                badge: '९,२७८ श्लोकाः',
+                badge: '९,२७५ श्लोकाः',
                 isAttested: false,
                 grantha: lingaPurana,
                 isActive: selectedGranthaId === 'linga-purana',
+              },
+            ]
+          : []),
+        ...(markandeyaPurana
+          ? [
+              {
+                id: 'markandeya-purana',
+                titleSa: 'श्रीमार्कण्डेयमहापुराणम्',
+                titleEn: 'Śrī Mārkaṇḍeya Mahāpurāṇam',
+                path: '/markandeya-purana',
+                badge: '६,७६७ श्लोकाः',
+                isAttested: false,
+                grantha: markandeyaPurana,
+                isActive: selectedGranthaId === 'markandeya-purana',
               },
             ]
           : []),

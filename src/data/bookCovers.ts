@@ -42,6 +42,12 @@ export const bookCovers: Record<string, { src: string; alt: string; width?: numb
     width: 864,
     height: 1152,
   },
+  'markandeya-purana': {
+    src: '/book-art/markandeya-purana-cover.webp',
+    alt: 'Śrī Mārkaṇḍeya Mahāpurāṇam (श्रीमार्कण्डेयमहापुराणम्) — Yugala Edition crimson-and-gold manuscript cover featuring Bhagavatī Devī Durgā with hanging lamps and hibiscus lotuses',
+    width: 682,
+    height: 1024,
+  },
   'brahmavaivarta-purana': { src: '/book-art/brahmavaivarta-purana-cover.webp', alt: 'Śrī Brahma-vaivarta Mahāpurāṇa — devotional cover with Śrī Rādhā and Śrī Kṛṣṇa in the lotus lake' },
   'narada-purana': {
     src: '/book-art/narada-purana-cover.webp',

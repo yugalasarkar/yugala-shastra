@@ -41,6 +41,7 @@ const books = {
   'devi-bhagavatam': ['Śrīmad Devī Bhāgavatam Mahāpurāṇam', 'श्रीमद्देवीभागवतमहापुराणम्', 'Devi Bhagavatam, Srimad Devi Bhagavatam, Devi Gita, Prakritikhanda'],
   'shiva-purana': ['Śrī Śiva Mahāpurāṇam', 'शिवमहापुराणम्', 'Shiva Purana, Siva Purana, Shiva Mahapurana, Vidyeshvara, Rudra, Shatarudra, Kotirudra, Uma, Kailasa, Vayaviya'],
   'linga-purana': ['Śrī Liṅga Mahāpurāṇam', 'श्रीलिङ्गमहापुराणम्', 'Linga Purana, Linga Mahapurana, Purvabhaga, Uttarabhaga, Shaiva Purana'],
+  'markandeya-purana': ['Śrī Mārkaṇḍeya Mahāpurāṇam', 'श्रीमार्कण्डेयमहापुराणम्', 'Markandeya Purana, Markandeya Mahapurana, Durga Saptashati, Devi Mahatmyam, Chandi Path, Aparajita Stuti'],
   'brahmavaivarta-purana': ['Brahma-vaivarta Mahāpurāṇa', 'श्रीब्रह्मवैवर्तमहापुराणम्', 'Brahma-vaivarta Purana'],
   'narada-purana': ['Śrī Nāradīya Mahāpurāṇa', 'श्रीनारदीयमहापुराणम्', 'Narada Purana'],
   'garga-samhita': ['Śrī Garga Saṃhitā', 'श्रीगर्गसंहिता', 'Garga Samhita'],
@@ -71,6 +72,7 @@ const BOOK_COVERS = {
   'devi-bhagavatam': '/book-art/devi-bhagavatam-cover.webp',
   'shiva-purana': '/book-art/shiva-purana-cover.webp',
   'linga-purana': '/book-art/linga-purana-cover.webp',
+  'markandeya-purana': '/book-art/markandeya-purana-cover.webp',
   'brahmavaivarta-purana': '/book-art/brahmavaivarta-purana-cover.webp',
   'narada-purana': '/book-art/narada-purana-cover.webp',
   'garga-samhita': '/book-art/garga-samhita-cover.webp',
@@ -207,6 +209,7 @@ const shelfBooks = [
   ['devi-bhagavatam', 'Śrīmad Devī Bhāgavatam Mahāpurāṇam', 'श्रीमद्देवीभागवतमहापुराणम्', 'पुराणानि'],
   ['shiva-purana', 'Śrī Śiva Mahāpurāṇam', 'शिवमहापुराणम्', 'पुराणानि'],
   ['linga-purana', 'Śrī Liṅga Mahāpurāṇam', 'श्रीलिङ्गमहापुराणम्', 'पुराणानि'],
+  ['markandeya-purana', 'Śrī Mārkaṇḍeya Mahāpurāṇam', 'श्रीमार्कण्डेयमहापुराणम्', 'पुराणानि'],
   ['brahmavaivarta-purana', 'Brahma-vaivarta Purāṇa', 'श्रीब्रह्मवैवर्तमहापुराणम्', 'पुराणानि'],
   ['narada-purana', 'Śrī Nāradīya Purāṇa', 'श्रीनारदीयमहापुराणम्', 'पुराणानि'],
   ['padma-purana', 'Śrī Padma Purāṇa', 'श्रीपद्ममहापुराणम्', 'पुराणानि'],
@@ -772,6 +775,8 @@ async function originalVerses(book, section, chapter, searchRows, urlPrefix) {
     ? `shiva_purana/khanda_${section}`
     : book === 'linga-purana'
     ? `linga_purana/khanda_${section}`
+    : book === 'markandeya-purana'
+    ? `markandeya_purana/khanda_${section}`
     : book === 'vayu-purana'
     ? `vayu_purana/khanda_${section}`
     : book === 'ananga-manjari-samputika'
@@ -1886,6 +1891,7 @@ await writeFile('dist/llms.txt', `# Yugala Shastra — Sacred Sanskrit Scripture
 - [Śrīmad Devī Bhāgavatam Mahāpurāṇam (Yugala Edition · 12 Skandhas + Māhātmyam, 323 Adhyāyas, 18,992 Ślokas)](${origin}/devi-bhagavatam)
 - [Śrī Śiva Mahāpurāṇam (Yugala Edition · 7 Saṃhitās + Māhātmyam, 464 Adhyāyas, 24,866 Ślokas)](${origin}/shiva-purana)
 - [Śrī Liṅga Mahāpurāṇam (Yugala Edition · Pūrvabhāga + Uttarabhāga, 163 Adhyāyas, 9,275 Ślokas)](${origin}/linga-purana)
+- [Śrī Mārkaṇḍeya Mahāpurāṇam (Yugala Edition · 134 Adhyāyas incl. Durgā Saptaśatī Ch. 81–93, 6,767 Ślokas)](${origin}/markandeya-purana)
 - [Śrī Padma Mahāpurāṇa (7 Khaṇḍas)](${origin}/padma-purana)
 - [Śrī Viṣṇu Mahāpurāṇam + Viṣṇudharmottara](${origin}/visnu-purana)
 - [Śrī Brahma-vaivarta Mahāpurāṇa](${origin}/brahmavaivarta-purana)

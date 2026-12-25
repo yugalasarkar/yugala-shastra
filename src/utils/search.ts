@@ -17,6 +17,6 @@ export function matchesChapter(chapter: Adhyaya, query: string) {
     .some((field) => field && searchKey(field).includes(query));
 }
 
-export const fullTextBooks = new Set(['bhagavad-gita', 'mahabharata', 'ramayana', 'harivamsa-purana', 'srimad-bhagavatam', 'devi-bhagavatam', 'shiva-purana', 'linga-purana', 'brahmavaivarta-purana', 'narada-purana', 'garga-samhita', 'brahma-samhita', 'gita-govinda', 'lalita-madhava', 'madhava-mahotsava', 'meera-sudha-sindhu', 'meera-brihat-padavali-1', 'meera-brihat-padavali-2', 'padma-purana', 'visnu-purana', 'vishnudharma', 'brahma-purana', 'matsya-purana', 'brahmanda-purana', 'vayu-purana', 'ananga-manjari-samputika', 'caitanya-caritamrta', 'kalisantaranopanisad', 'rgveda-sakala', 'isavasya-up', 'katha-up', 'upadesamrta']);
+export const fullTextBooks = new Set(['bhagavad-gita', 'mahabharata', 'ramayana', 'harivamsa-purana', 'srimad-bhagavatam', 'devi-bhagavatam', 'shiva-purana', 'linga-purana', 'markandeya-purana', 'brahmavaivarta-purana', 'narada-purana', 'garga-samhita', 'brahma-samhita', 'gita-govinda', 'lalita-madhava', 'madhava-mahotsava', 'meera-sudha-sindhu', 'meera-brihat-padavali-1', 'meera-brihat-padavali-2', 'padma-purana', 'visnu-purana', 'vishnudharma', 'brahma-purana', 'matsya-purana', 'brahmanda-purana', 'vayu-purana', 'ananga-manjari-samputika', 'caitanya-caritamrta', 'kalisantaranopanisad', 'rgveda-sakala', 'isavasya-up', 'katha-up', 'upadesamrta']);
 
 export const searchableBooks = new Set([...fullTextBooks, vayuId, lakshmiId, naradaId, dharaId, ...manjariWorks.map(work => work.id)]);

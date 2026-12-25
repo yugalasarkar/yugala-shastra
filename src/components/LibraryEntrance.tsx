@@ -58,7 +58,16 @@ const ALL_EDITIONS: ShelfEdition[] = [
     categoryLabel: 'पुराणानि',
     nameSa: 'श्रीलिङ्गमहापुराणम्',
     nameEn: 'Śrī Liṅga Mahāpurāṇam',
-    verses: '९,२७८ श्लोकाः · १६३ अध्यायाः (पूर्व + उत्तरभागः)',
+    verses: '९,२७५ श्लोकाः · १६३ अध्यायाः (पूर्व + उत्तरभागः)',
+    isAttested: false,
+  },
+  {
+    id: 'markandeya-purana',
+    category: 'purana',
+    categoryLabel: 'पुराणानि',
+    nameSa: 'श्रीमार्कण्डेयमहापुराणम्',
+    nameEn: 'Śrī Mārkaṇḍeya Mahāpurāṇam',
+    verses: '६,७६७ श्लोकाः · १३४ अध्यायाः (दुर्गासप्तशतीसहितम्)',
     isAttested: false,
   },
   {

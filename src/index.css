@@ -182,6 +182,16 @@ button:disabled { cursor: default; }
   --folio-shadow: #7c4a12;
   --chapter-cover: #f6ebd4;
 }
+.site-shell[data-book="markandeya-purana"] {
+  --orange-ink: #7f1d1d;
+  --cover-paper: #fbf1ec;
+  --cover-edge: #c48e32;
+  --folio-surface: radial-gradient(ellipse at 36% 10%, #fff7f2, #eccfc4 64%, #c9917f);
+  --folio-panel: radial-gradient(ellipse at 45% 21%, #fdf2ec, #e3b9a8 61%, #be7e69);
+  --folio-highlight: #fff9f5;
+  --folio-shadow: #7f1d1d;
+  --chapter-cover: #f4e2db;
+}
 .page-width { width: min(100% - clamp(2rem, 8vw, 8rem), 76rem); margin-inline: auto; }
 .site-main { flex: 1; padding-block: clamp(1.5rem, 4vw, 3.75rem) 5rem; }
 .site-header { background: var(--paper-bright); border-bottom: 1px solid var(--rule); position: relative; z-index: 10; }
