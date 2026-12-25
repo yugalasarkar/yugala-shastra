@@ -1899,7 +1899,8 @@ for (const meta of stotramCatalog.prayers) {
   const detail = await json(`../public/data/stotram/prayers/${meta.id}.json`);
   const g = stotramGroupMap.get(meta.group);
   const versesHtml = detail.verses.map((v, i) => {
-    if (!v.sanskrit && v.heading) return `<h2>${escape(v.heading)}</h2>`;
+    if (!v.sanskrit && !v.translation && v.heading) return `<h2>${escape(v.heading)}</h2>`;
+    if (!v.sanskrit && v.translation) return `<section><p>${escape(v.translation).replace(/\n/g, '<br>')}</p></section>`;
     const num = String(v.num ?? i + 1);
     return `<section id="verse-${escape(num.replace(/[^\p{L}\p{N}.-]/gu, '-'))}">` +
       `<h3>${v.heading ? escape(v.heading) + ' · ' : ''}Śloka ${escape(num)}</h3>` +

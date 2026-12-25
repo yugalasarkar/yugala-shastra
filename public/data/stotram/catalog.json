@@ -1,8 +1,8 @@
 {
   "title": "Stotram Library",
   "sanskritTitle": "स्तोत्रसङ्ग्रहः",
-  "totalPrayers": 33,
-  "totalVerses": 1844,
+  "totalPrayers": 34,
+  "totalVerses": 1877,
   "groups": [
     {
       "id": "radha",
@@ -10,7 +10,7 @@
       "sanskrit": "राधा",
       "subtitle": "Śrī Rādhā Stotrāṇi, Kavacam, Sahasranāma & Aṣṭakāni",
       "accent": "#9d174d",
-      "count": 15
+      "count": 16
     },
     {
       "id": "krishna",
@@ -277,6 +277,21 @@
       "frequency": 0,
       "excerpt": true,
       "verseCount": 1,
+      "hasTranslation": true
+    },
+    {
+      "id": "radha-kavacham-sanskrit-hindi",
+      "group": "radha",
+      "order": 16,
+      "titleSanskrit": "श्रीराधाकवचम् (संस्कृत-हिन्दी)",
+      "titleTranslit": "Śrī Rādhā Kavacham Sanskrit Hindi",
+      "subtitle": "Complete Sanskrit text with IAST & paired Hindi poetic rendition",
+      "author": "Śrī Nārada Pāñcarātra (Śiva–Pārvatī Saṃvāda)",
+      "metadata": "नारदपाञ्चरात्रान्तर्गतं शिवपार्वतीसंवादात्मकं सम्पूर्णं श्रीराधाकवचम् — संस्कृत मूलपाठ, IAST लिप्यन्तरण एवं हिन्दी भावार्थसहितम्।",
+      "metadataEnglish": "Complete Śrī Rādhā Kavacham (Maṅgalācaraṇam, Pārvatī–Śiva Saṃvāda, Viniyogaḥ, Mūla Kavacam, and Phala-Śrutiḥ) with Devanāgarī Sanskrit, IAST transliteration, and paired Hindi poetic translation.",
+      "frequency": 432.0,
+      "excerpt": false,
+      "verseCount": 34,
       "hasTranslation": true
     },
     {

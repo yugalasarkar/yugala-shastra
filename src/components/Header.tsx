@@ -723,7 +723,7 @@ export function Header({
           titleSa: 'सर्वस्तोत्राणि',
           titleEn: 'All Stotrams',
           path: '/stotram',
-          badge: '३३ स्तोत्राणि',
+          badge: '३४ स्तोत्राणि',
           open: () => onOpenStotram('/stotram'),
           isActive: isStotramActive,
         },
@@ -732,7 +732,7 @@ export function Header({
           titleSa: 'राधा',
           titleEn: 'Rādhā',
           path: '/stotram?group=radha',
-          badge: '१५ स्तोत्राणि',
+          badge: '१६ स्तोत्राणि',
           open: () => onOpenStotram('/stotram?group=radha'),
         },
         {

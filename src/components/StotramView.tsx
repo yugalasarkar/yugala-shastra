@@ -355,7 +355,7 @@ export function StotramView({
                 className={`stotram-tool-btn ${showTranslation ? 'is-on' : ''}`}
                 onClick={() => setShowTranslation((v) => !v)}
               >
-                Meaning
+                Meaning / हिन्दी
               </button>
             )}
             <div className="stotram-font-ctrl" aria-label="Text size">
@@ -413,11 +413,21 @@ export function StotramView({
 
         <div className="stotram-verses" style={{ '--stotram-scale': fontScale } as React.CSSProperties}>
           {verses.map((verse, i) => {
-            if (!verse.sanskrit && verse.heading) {
+            if (!verse.sanskrit && !verse.translation && verse.heading) {
               return (
                 <h2 key={`${verse.anchor}-${i}`} className="stotram-section-heading">
                   {verse.heading}
                 </h2>
+              );
+            }
+            if (!verse.sanskrit && verse.translation) {
+              if (!showTranslation) return null;
+              return (
+                <section id={verse.anchor} key={`${verse.anchor}-${i}`} className="stotram-verse-card">
+                  <p className="stotram-translation" style={{ marginTop: 0, paddingTop: 0, borderTop: 0 }}>
+                    {verse.translation}
+                  </p>
+                </section>
               );
             }
             const shareUrl = `${window.location.origin}/stotram/${detail.id}#${verse.anchor}`;
