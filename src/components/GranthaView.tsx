@@ -6,6 +6,7 @@ import { ManjariPreface } from './ManjariPreface';
 import { manjariWork } from '../data/manjariWorks';
 import { DharaPreface } from './DharaPreface';
 import { bookCovers } from '../data/bookCovers';
+import { pdfEditions } from '../data/pdfEditions';
 import { ChapterArtwork } from './ChapterArtwork';
 import { useEffect, useRef, useState } from 'react';
 import type { ReactNode } from 'react';
@@ -210,6 +211,7 @@ export function GranthaView({
   const activeSection = grantha.khandas.find((section) => section.id === sectionId) ?? firstSection;
   const savedSection = grantha.khandas.find((section) => section.id === readingPosition?.khandaId);
   const cover = bookCovers[grantha.id];
+  const pdfEdition = pdfEditions[grantha.id];
   const quote = grantha.desc.split('\n').slice(0, 2).join('\n');
   const searchTerm = searchKey(filterText);
   const showChapters = isGita || isLakshmi || isAnanga || isKalisantarana || isKatha || isRgvedaSakala || Boolean(work);
@@ -297,6 +299,16 @@ export function GranthaView({
             {firstSection && <button type="button" className="action-primary" onClick={startReading}>
               <BookOpen size={17} />{savedSection ? 'Continue reading' : 'Start reading'}
             </button>}
+            {pdfEdition && (
+              <a
+                className="action-secondary"
+                href={pdfEdition.href}
+                download={pdfEdition.fileName}
+                title={`Download Yugala Edition PDF (${pdfEdition.pages.toLocaleString('en-US')} pages · ${pdfEdition.sizeLabel})`}
+              >
+                <Download size={16} aria-hidden="true" />Download PDF
+              </a>
+            )}
             <a className="cover-index-link" href="#contents" onClick={(event) => {
               event.preventDefault();
               document.getElementById('contents')?.focus({ preventScroll: true });
