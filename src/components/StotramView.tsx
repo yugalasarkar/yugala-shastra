@@ -578,6 +578,7 @@ export function StotramView({
                     granthaTitle: detail.titleSanskrit,
                     khandaId: 1,
                     khandaName: detail.titleTranslit,
+                    adhyayaTitle: detail.titleTranslit,
                     chapter: 1,
                     verse: '',
                     verseLabel: 'Hindi lyrics rights / removal request',
