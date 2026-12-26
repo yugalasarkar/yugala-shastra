@@ -12,10 +12,11 @@ export function ReportButton({ onClick }: { onClick: () => void }) {
 }
 
 export function FeedbackDialog({ verse, onClose }: { verse: VerseReference; onClose: () => void }) {
+  const isStotram = verse.bookId.startsWith('stotram/');
   const literal = preservesSource(verse.bookId);
-  const [category, setCategory] = useState(verse.shloka ? 'letter' : 'missing');
+  const [category, setCategory] = useState(isStotram ? 'other' : verse.shloka ? 'letter' : 'missing');
   const [website, setWebsite] = useState('');
-  const path = libraryPath({ ...verse, verse: verse.verse || undefined });
+  const path = isStotram ? `/${verse.bookId}` : libraryPath({ ...verse, verse: verse.verse || undefined });
   const url = new URL(path, libraryOrigin).href;
   const speech = splitSpeakerLine(verse.shloka, verse.transliteration);
   const displayed = literal ? verse.shloka : (speech ? devanagariDisplay(speech.heading) + '\n' : '') + normalizeShastricPunctuation(speech?.verse ?? verse.shloka);
@@ -44,6 +45,8 @@ export function FeedbackDialog({ verse, onClose }: { verse: VerseReference; onCl
   return <ReaderDialog id="verse-report-title" title="Report a verse issue" onClose={onClose}>
     <p className="note-reference">{verse.bookId === harivamshaId
       ? <><span lang="sa">श्रीमन्महाभारतम् · {verse.khandaName}</span> · {verse.chapter}{verse.verse && '.' + verse.verse}</>
+      : isStotram
+        ? <><span lang="sa">{verse.granthaTitle}</span> · {verse.verseLabel || verse.khandaName}</>
       : <><span lang="sa">{verse.granthaTitle}</span> · {literal
         ? `Chapter ${verse.chapter}${verse.verseLabel ? ' · ' + verse.verseLabel : ''}`
         : path.split('/').slice(2).join('.')}</>}</p>

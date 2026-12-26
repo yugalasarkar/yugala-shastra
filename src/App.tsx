@@ -610,6 +610,7 @@ export default function App() {
               initialGroup={stotramRoute.group}
               onNavigatePath={openStotram}
               onBackHome={() => { setStotramRoute({ active: false }); navigate({ bookId: SAMPLE_GITA_DATA.id }, '/'); }}
+              onReport={setReport}
             />
           )}
           {!stotramRoute.active && atEntrance && <LibraryEntrance positions={readingPositions} onNavigate={navigate} onOpenStotram={openStotram} onSearch={() => setWorkspace('search')} />}

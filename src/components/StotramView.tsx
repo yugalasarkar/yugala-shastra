@@ -4,6 +4,7 @@ import {
   ArrowRight,
   Bookmark,
   Copy,
+  Flag,
   Link2,
   Minus,
   Plus,
@@ -13,6 +14,7 @@ import {
 } from 'lucide-react';
 import { BookOrnament } from './BookOrnament';
 import { followLink } from '../utils/readingLocation';
+import type { VerseReference } from '../utils/savedVerses';
 
 export interface StotramGroup {
   id: string;
@@ -62,6 +64,7 @@ interface StotramDetail extends StotramMeta {
   youtubeId?: string;
   youtubeUrl?: string;
   audioCredits?: StotramAudioCredits;
+  lyricsRightsNotice?: string;
   verses: StotramVerse[];
 }
 
@@ -126,11 +129,13 @@ export function StotramView({
   initialGroup,
   onNavigatePath,
   onBackHome,
+  onReport,
 }: {
   slug?: string;
   initialGroup?: string;
   onNavigatePath: (path: string) => void;
   onBackHome: () => void;
+  onReport?: (verse: VerseReference) => void;
 }) {
   const [catalog, setCatalog] = useState<StotramCatalog | null>(null);
   const [detail, setDetail] = useState<StotramDetail | null>(null);
@@ -559,6 +564,33 @@ export function StotramView({
             );
           })}
         </div>
+
+        {detail.lyricsRightsNotice && (
+          <aside className="stotram-rights-note" aria-label="Hindi lyrics rights and removal notice">
+            <p>{detail.lyricsRightsNotice}</p>
+            {onReport && (
+              <button
+                type="button"
+                className="action-secondary stotram-rights-btn"
+                onClick={() =>
+                  onReport({
+                    bookId: `stotram/${detail.id}`,
+                    granthaTitle: detail.titleSanskrit,
+                    khandaId: 1,
+                    khandaName: detail.titleTranslit,
+                    chapter: 1,
+                    verse: '',
+                    verseLabel: 'Hindi lyrics rights / removal request',
+                    shloka: '',
+                    transliteration: '',
+                  })
+                }
+              >
+                <Flag size={15} aria-hidden="true" /> Report / Request edit or removal
+              </button>
+            )}
+          </aside>
+        )}
 
         <nav className="stotram-pager" aria-label="Adjacent stotrams">
           {prevPrayer ? (
