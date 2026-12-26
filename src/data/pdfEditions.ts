@@ -8,7 +8,7 @@ export interface PdfEditionInfo {
 }
 
 export const pdfEditions: Record<string, PdfEditionInfo> = {
-  'agni-purana': {     href: '/pdfs/agni-purana.pdf', fileName: 'agni-purana.pdf', pages: 1269, bytes: 20592809, sizeLabel: '20.6 MB', sha256: '3464dff723013707961ba241afc59c1f21d37959989ca2b8597936f57c65a1d1', },
+  'agni-purana': {     href: '/pdfs/agni-purana.pdf', fileName: 'agni-purana.pdf', pages: 1269, bytes: 20593142, sizeLabel: '20.6 MB', sha256: '4f66fc8153fa0ec4f52964770f680926204b766ac3e9fafa3efacfdbd489d9f4', },
   'ananga-manjari-samputika': {     href: '/pdfs/ananga-manjari-samputika.pdf', fileName: 'ananga-manjari-samputika.pdf', pages: 64, bytes: 3503612, sizeLabel: '3.5 MB', sha256: '60daea7088733992cf71a71a9a9cf1d22f0ef4153f4d87dcdaa26e931d6682bf', },
   'bhagavad-gita': {     href: '/pdfs/bhagavad-gita.pdf', fileName: 'bhagavad-gita.pdf', pages: 90, bytes: 6202197, sizeLabel: '6.2 MB', sha256: '7ef7f9f04482bf1debf21d7233f06277b2b1044d857693d9eed9d9e7d0ea8723', },
   'brahma-purana': {     href: '/pdfs/brahma-purana.pdf', fileName: 'brahma-purana.pdf', pages: 1037, bytes: 23809617, sizeLabel: '23.8 MB', sha256: '1ab7289578eb0e339a40752e7b0f1f8d64a2234af941d7b996644579514bdb81', },

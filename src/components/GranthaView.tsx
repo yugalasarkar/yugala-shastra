@@ -161,6 +161,10 @@ const SATYA_ATTESTED_RECORDS: Record<string, { recordId: string; editionId: stri
     recordId: '0xd27ddfcb23e898e0361d50ac1455cf242e425ca10399d43a3a77e0162d010d73',
     editionId: 'd50a54c6f8d61b4a1c8d89afec7acbb2474977580b392ef1c1c86ce4c6f5d17f',
   },
+  'agni-purana': {
+    recordId: '0x26d9b76c1f302a05890f0269e0a6d72b56ecd61d7eac08828def3624c3662525',
+    editionId: '4e1bd07d1531cbeef20103dd550100dcde0afe61a8611c695985308a6755230d',
+  },
   'meera-brihat-padavali-2': {
     recordId: '0x51a102c6edb49762d75a3c2f2c65797a6877a9a7e5405e1b061ae8bf323ff1a7',
     editionId: 'f7aaaf59a366cd1e27519ec9f70e72dfae9b762f10fa808ae46979f3ed4cd3c6',
