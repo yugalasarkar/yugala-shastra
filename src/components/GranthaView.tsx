@@ -281,6 +281,7 @@ export function GranthaView({
               : (grantha.id === 'rgveda' || isRgvedaSakala) ? 'Read the complete Ṛgveda (Śākala Śākhā · 10 Maṇḍalas · 1,028 Sūktas · 10,552 Ṛcs) in pure Devanāgarī Sanskrit with full Vedic Svaras.'
               : grantha.id === 'garga-samhita' ? 'Read all 10 Khaṇḍas, 263 chapters, and 10,446 ślokas of Śrī Garga Saṃhitā in pure Devanāgarī Sanskrit & IAST.'
               : grantha.id === 'brahma-samhita' ? 'Read all 62 ślokas of Śrī Brahma-saṃhitā (Pañcamādhyāya · Govinda-stuti & Pañca-ślokī) in pure Devanāgarī Sanskrit & IAST.'
+              : grantha.id === 'upadesamrta' ? 'Read all 11 ślokas of Śrīla Rūpa Gosvāmīpāda’s Śrī Upadeśāmṛtam (Nectar of Instruction — complete Bhakti-rasa-śāstra culminating in Śrī Rādhā-kuṇḍa) in pure Devanāgarī Sanskrit & IAST.'
               : grantha.id === 'gita-govinda' ? 'Read all 12 Sargas, 24 Prabandha songs, and 289 ślokas of Mahākavi Śrī Jayadeva Gosvāmī’s Śrī Gīta-govinda in pure Devanāgarī Sanskrit & IAST.'
               : grantha.id === 'madhava-mahotsava' ? 'Read all 9 Ullāsas and 1,172 ślokas of Śrīla Jīva Gosvāmīpāda’s Śrī Mādhava-mahotsavam (Śrī Rādhābhiṣeka-carita Mahākāvyam) in pure Devanāgarī Sanskrit & IAST.'
               : grantha.id === 'lalita-madhava' ? 'Read all 10 Aṅkas and 1,700 dramatic dialogues & verses of Śrīla Rūpa Gosvāmīpāda’s Śrī Lalita-mādhava Nāṭakam (Sanskrit, Prākṛta with Chāyā, & IAST).'

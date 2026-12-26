@@ -187,4 +187,10 @@ export const bookCovers: Record<string, { src: string; alt: string; width?: numb
     width: 768,
     height: 1024,
   },
+  'upadesamrta': {
+    src: '/book-art/upadesamrta-cover.webp?v=2',
+    alt: 'Śrī Upadeśāmṛtam (श्री उपदेशामृत) — ornate gold-and-crimson temple cover depicting Śrīla Rūpa Gosvāmī wearing yellow and white floral garlands beneath a golden carved arch before sacred manuscripts and Śrī Rādhā-kuṇḍa',
+    width: 768,
+    height: 1153,
+  },
 };
