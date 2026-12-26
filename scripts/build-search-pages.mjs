@@ -42,7 +42,7 @@ const books = {
   'shiva-purana': ['Śrī Śiva Mahāpurāṇam', 'शिवमहापुराणम्', 'Shiva Purana, Siva Purana, Shiva Mahapurana, Vidyeshvara, Rudra, Shatarudra, Kotirudra, Uma, Kailasa, Vayaviya'],
   'linga-purana': ['Śrī Liṅga Mahāpurāṇam', 'श्रीलिङ्गमहापुराणम्', 'Linga Purana, Linga Mahapurana, Purvabhaga, Uttarabhaga, Shaiva Purana'],
   'markandeya-purana': ['Śrī Mārkaṇḍeya Mahāpurāṇam', 'श्रीमार्कण्डेयमहापुराणम्', 'Markandeya Purana, Markandeya Mahapurana, Durga Saptashati, Devi Mahatmyam, Chandi Path, Aparajita Stuti'],
-  'agni-purana': ['Śrī Agni Mahāpurāṇam', 'श्रीअग्निमहापुराणम्', 'Agni Purana, Agni Mahapurana, Agneya Purana, Srishti Prakarana, Markandeyopakhyana, Dhanurveda, Ayurveda, Yama Gita'],
+  'agni-purana': ['Śrī Agni Mahāpurāṇam', 'श्रीअग्निमहापुराणम्', 'Agni Purana, Agni Mahapurana, Agneya Purana, Ishanakalpa, Agni Vasishtha, Dhanurveda, Ayurveda, Yama Gita'],
   'brahmavaivarta-purana': ['Brahma-vaivarta Mahāpurāṇa', 'श्रीब्रह्मवैवर्तमहापुराणम्', 'Brahma-vaivarta Purana'],
   'narada-purana': ['Śrī Nāradīya Mahāpurāṇa', 'श्रीनारदीयमहापुराणम्', 'Narada Purana'],
   'garga-samhita': ['Śrī Garga Saṃhitā', 'श्रीगर्गसंहिता', 'Garga Samhita'],
@@ -2021,7 +2021,7 @@ await writeFile('dist/llms.txt', `# Yugala Shastra — Sacred Sanskrit Scripture
 - [Śrī Śiva Mahāpurāṇam (Yugala Edition · 7 Saṃhitās + Māhātmyam, 464 Adhyāyas, 24,866 Ślokas)](${origin}/shiva-purana)
 - [Śrī Liṅga Mahāpurāṇam (Yugala Edition · Pūrvabhāga + Uttarabhāga, 163 Adhyāyas, 9,275 Ślokas)](${origin}/linga-purana)
 - [Śrī Mārkaṇḍeya Mahāpurāṇam (Yugala Edition · 134 Adhyāyas incl. Durgā Saptaśatī Ch. 81–93, 6,767 Ślokas)](${origin}/markandeya-purana)
-- [Śrī Agni Mahāpurāṇam (Yugala Edition · 389 Adhyāyas across Prathamabhāga & Dvitīyabhāga, 11,363 Ślokas)](${origin}/agni-purana)
+- [Śrī Agni Mahāpurāṇam (Yugala Edition · Īśānakalpa, 383 Adhyāyas matching Nārada Purāṇa 1.99, 11,135 Ślokas)](${origin}/agni-purana)
 - [Śrī Padma Mahāpurāṇa (7 Khaṇḍas)](${origin}/padma-purana)
 - [Śrī Viṣṇu Mahāpurāṇam + Viṣṇudharmottara](${origin}/visnu-purana)
 - [Śrī Brahma-vaivarta Mahāpurāṇa](${origin}/brahmavaivarta-purana)

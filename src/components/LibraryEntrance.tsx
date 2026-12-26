@@ -76,7 +76,7 @@ const ALL_EDITIONS: ShelfEdition[] = [
     categoryLabel: 'पुराणानि',
     nameSa: 'श्रीअग्निमहापुराणम्',
     nameEn: 'Śrī Agni Mahāpurāṇam',
-    verses: '११,३६३ श्लोकाः · ३८९ अध्यायाः (द्विभागात्मकम्)',
+    verses: '११,१३५ श्लोकाः · ३८३ अध्यायाः (ईशानकल्पः)',
     isAttested: false,
   },
   {

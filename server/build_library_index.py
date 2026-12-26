@@ -387,7 +387,7 @@ if mkp_dir:
                 add('https://book.yugala.org' + path + '/' + quote(vid),
                     f'{label} {part}.{ch}.{number}', text + '\n' + v.get('transliteration', ''), 'verse', label)
 
-# Full Śrī Agni Mahāpurāṇam (389 chapters: Prathamabhāga 383 + Dvitīyabhāga 6)
+# Full Śrī Agni Mahāpurāṇam (383 canonical Agni-Vasiṣṭha chapters matching Nārada Purāṇa 1.99)
 agp_dirs = [archive/'agni_purana', project/'public/data/agni_purana']
 agp_dir = next((d for d in agp_dirs if d.exists()), None)
 if agp_dir:

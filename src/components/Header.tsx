@@ -262,7 +262,7 @@ export function Header({
                 titleSa: 'श्रीअग्निमहापुराणम्',
                 titleEn: 'Śrī Agni Mahāpurāṇam',
                 path: '/agni-purana',
-                badge: '११,३६३ श्लोकाः',
+                badge: '११,१३५ श्लोकाः',
                 isAttested: false,
                 grantha: agniPurana,
                 isActive: selectedGranthaId === 'agni-purana',
