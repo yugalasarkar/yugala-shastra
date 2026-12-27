@@ -50,6 +50,7 @@ const bookNames: Record<string, string> = {
   'linga-purana': 'Śrī Liṅga Mahāpurāṇam',
   'markandeya-purana': 'Śrī Mārkaṇḍeya Mahāpurāṇam',
   'agni-purana': 'Śrī Agni Mahāpurāṇam',
+  'skanda-purana': 'Śrī Skanda Mahāpurāṇam',
   'brahmavaivarta-purana': 'Brahma-vaivarta Purāṇa',
   'narada-purana': 'Śrī Nāradīya Mahāpurāṇa',
   'garga-samhita': 'Śrī Garga Saṃhitā',
@@ -298,6 +299,7 @@ export function GranthaView({
               : grantha.id === 'linga-purana' ? 'Read the complete Śrī Liṅga Mahāpurāṇam (Yugala Edition · Pūrvabhāga 108 + Uttarabhāga 55 · 163 Adhyāyas · 9,275 ślokas / 9,315.2 granthas) in pure Devanāgarī Sanskrit & IAST.'
               : grantha.id === 'markandeya-purana' ? 'Read the complete Śrī Mārkaṇḍeya Mahāpurāṇam (Yugala Edition · 134 Adhyāyas including full Durgā Saptaśatī [Ch. 81–93 with Aparājitā Stuti] · 6,767 ślokas / 6,401.9 granthas) in pure Devanāgarī Sanskrit & IAST.'
               : grantha.id === 'agni-purana' ? 'Read the complete Śrī Agni Mahāpurāṇam (Yugala Edition · Īśānakalpa, Agni–Vasiṣṭha Saṃvāda matching Nārada Purāṇa 1.99 · 383 Adhyāyas · 11,135 ślokas / 11,353.9 granthas) in pure Devanāgarī Sanskrit & IAST.'
+              : grantha.id === 'skanda-purana' ? 'Read the complete 7-Khaṇḍa Śrī Skanda Mahāpurāṇam (Yugala Edition · Māheśvara, Vaiṣṇava, Brahma, Kāśī, Āvantya [with genuine 116-chapter Skanda Revākhaṇḍa], Nāgara & Prabhāsa · 1,614 Adhyāyas · 89,855 ślokas / ~93,665 granthas; Ambikākhaṇḍa preserved separately) in pure Devanāgarī Sanskrit & IAST.'
               : 'Explore the Sanskrit text and its IAST transliteration.'}
           </p>
           <div className="cover-actions">

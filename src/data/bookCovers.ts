@@ -54,6 +54,12 @@ export const bookCovers: Record<string, { src: string; alt: string; width?: numb
     width: 682,
     height: 1024,
   },
+  'skanda-purana': {
+    src: '/book-art/skanda-purana-cover.webp',
+    alt: 'Śrī Skanda Mahāpurāṇam (श्रीस्कन्दमहापुराणम्) — Yugala Edition golden peacock-arch temple cover depicting Lord Kārttikeya (Skanda) holding His Śakti spear beside His sacred peacock',
+    width: 768,
+    height: 1153,
+  },
   'brahmavaivarta-purana': { src: '/book-art/brahmavaivarta-purana-cover.webp', alt: 'Śrī Brahma-vaivarta Mahāpurāṇa — devotional cover with Śrī Rādhā and Śrī Kṛṣṇa in the lotus lake' },
   'narada-purana': {
     src: '/book-art/narada-purana-cover.webp',

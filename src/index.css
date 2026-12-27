@@ -202,6 +202,16 @@ button:disabled { cursor: default; }
   --folio-shadow: #7c2d12;
   --chapter-cover: #f7e3ce;
 }
+.site-shell[data-book="skanda-purana"] {
+  --orange-ink: #1e3a5f;
+  --cover-paper: #f7f4ec;
+  --cover-edge: #c59b27;
+  --folio-surface: radial-gradient(ellipse at 36% 10%, #fcfaf3, #e7dec2 64%, #c6af78);
+  --folio-panel: radial-gradient(ellipse at 45% 21%, #faf6eb, #dccfa7 61%, #b49556);
+  --folio-highlight: #fffdf8;
+  --folio-shadow: #172554;
+  --chapter-cover: #f0e8d2;
+}
 .page-width { width: min(100% - clamp(2rem, 8vw, 8rem), 76rem); margin-inline: auto; }
 .site-main { flex: 1; padding-block: clamp(1.5rem, 4vw, 3.75rem) 5rem; }
 .site-header { background: var(--paper-bright); border-bottom: 1px solid var(--rule); position: relative; z-index: 10; }

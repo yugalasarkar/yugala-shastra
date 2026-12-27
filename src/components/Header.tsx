@@ -101,6 +101,7 @@ export function Header({
   const lingaPurana = CANON_GRANTHAS.purana?.find((b) => b.id === 'linga-purana');
   const markandeyaPurana = CANON_GRANTHAS.purana?.find((b) => b.id === 'markandeya-purana');
   const agniPurana = CANON_GRANTHAS.purana?.find((b) => b.id === 'agni-purana');
+  const skandaPurana = CANON_GRANTHAS.purana?.find((b) => b.id === 'skanda-purana');
   const brahmavaivarta = CANON_GRANTHAS.purana?.find((b) => b.id === 'brahmavaivarta-purana');
   const naradaPurana = CANON_GRANTHAS.purana?.find((b) => b.id === 'narada-purana');
   const padma = CANON_GRANTHAS.purana?.find((b) => b.id === 'padma-purana');
@@ -266,6 +267,20 @@ export function Header({
                 isAttested: false,
                 grantha: agniPurana,
                 isActive: selectedGranthaId === 'agni-purana',
+              },
+            ]
+          : []),
+        ...(skandaPurana
+          ? [
+              {
+                id: 'skanda-purana',
+                titleSa: 'श्रीस्कन्दमहापुराणम्',
+                titleEn: 'Śrī Skanda Mahāpurāṇam',
+                path: '/skanda-purana',
+                badge: '८९,८५५ श्लोकाः',
+                isAttested: false,
+                grantha: skandaPurana,
+                isActive: selectedGranthaId === 'skanda-purana',
               },
             ]
           : []),

@@ -77,6 +77,15 @@ const ALL_EDITIONS: ShelfEdition[] = [
     nameSa: 'श्रीअग्निमहापुराणम्',
     nameEn: 'Śrī Agni Mahāpurāṇam',
     verses: '११,१३५ श्लोकाः · ३८३ अध्यायाः (ईशानकल्पः)',
+    isAttested: true,
+  },
+  {
+    id: 'skanda-purana',
+    category: 'purana',
+    categoryLabel: 'पुराणानि',
+    nameSa: 'श्रीस्कन्दमहापुराणम्',
+    nameEn: 'Śrī Skanda Mahāpurāṇam',
+    verses: '८९,८५५ श्लोकाः · १,६१४ अध्यायाः (सप्तखण्डाः + रेवाखण्डः)',
     isAttested: false,
   },
   {
